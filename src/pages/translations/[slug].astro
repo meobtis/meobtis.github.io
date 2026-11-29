@@ -1,0 +1,38 @@
+---
+// Dynamic translation reader page: /translations/<slug>/.
+// Generated automatically from src/data/translations.json (built from meobtis/meobtis-en).
+// The translation text itself is fetched directly from raw.githubusercontent.com in the browser.
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+import TranslationView from '../../components/TranslationView.astro';
+import { introductions } from '../../lib/introductions';
+import { translations, type TranslationItem } from '../../lib/translations';
+
+export function getStaticPaths() {
+	return translations.map((item) => ({
+		params: { slug: item.slug },
+		props: { item },
+	}));
+}
+
+interface Props {
+	item: TranslationItem;
+}
+
+const { item } = Astro.props;
+const intros = await introductions();
+const intro = item.work ? intros.get(item.work) : undefined;
+const english = item.englishTitle ?? intro?.data.englishTitle;
+const description = `English translation of ${item.title}${english ? ` (${english})` : ''}, with optional interlinear view.`;
+---
+
+<StarlightPage
+	frontmatter={{
+		title: item.title,
+		description,
+		tableOfContents: false,
+		editUrl: false,
+		lastUpdated: false,
+	}}
+>
+	<TranslationView slug={item.slug} />
+</StarlightPage>

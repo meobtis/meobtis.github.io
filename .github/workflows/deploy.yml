@@ -2,12 +2,22 @@ name: Deploy to GitHub Pages
 
 on:
   # Trigger the workflow every time you push to the `main` branch
-  # Using a different branch name? Replace `main` with your branch’s name
   push:
     branches: [ main ]
+  # Triggered automatically when any source Markdown repository in the meobtis org is pushed
+  repository_dispatch:
+    types: [ source-updated ]
+  # Daily fallback sync in case a dispatch is missed
+  schedule:
+    - cron: '0 3 * * *'
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
-  
+
+# Cancel any in-progress deploy when a newer push or dispatch arrives
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
 # Allow this job to clone the repo and create a page deployment
 permissions:
   contents: read
@@ -20,15 +30,10 @@ jobs:
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v7
-      - name: Install, build, and upload your site
+      - name: Rebuild indexes and build site
         uses: withastro/action@v6
-        # with:
-          # path: . # The root location of your Astro project inside the repository. (optional)
-          # node-version: 24 # The specific version of Node that should be used to build your site. Defaults to 24. (optional)
-          # package-manager: pnpm@latest # The Node package manager that should be used to install dependencies and build your site. Automatically detected based on your lockfile. (optional)
-          # build-cmd: pnpm run build # The command to run to build your site. Runs the package build script/task by default. (optional)
-        # env:
-          # PUBLIC_POKEAPI: 'https://pokeapi.co/api/v2' # Use single quotation marks for the variable value. (optional)
+        with:
+          build-cmd: pnpm run catalog && pnpm run translations && pnpm run build
 
   deploy:
     needs: build

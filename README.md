@@ -14,6 +14,9 @@ fetches the Markdown from the source repository and renders it in the browser. *
 are stored in this repository or in the deployed site**, only the index
 (`src/data/catalog.json`: titles, categories and links).
 
+English translations come from [meobtis/meobtis-en](https://github.com/meobtis/meobtis-en) in the same way: the site
+keeps only an index of them (`src/data/translations.json`), and each `/translations/<slug>/` page fetches its text.
+
 ## Sources
 
 | Source | Markdown repository | Original |
@@ -47,7 +50,7 @@ flowchart LR
     R -. "fetch in browser" .-> RAW["raw.githubusercontent.com<br/>meobtis/gretil, meobtis/dsbc"]
 ```
 
-1. **Load.** `pnpm catalog` clones or updates each source repository into `.cache/sources/`
+1. **Load.** `pnpm run catalog` clones or updates each source repository into `.cache/sources/`
    (git-ignored). It reads the YAML front matter of every Markdown file under `texts/`
    (title, author, script, source category, original URL) and turns it into an *edition*
    record.
@@ -161,14 +164,22 @@ Empty categories are hidden.
    [`scripts/catalog/sources.mjs`](scripts/catalog/sources.mjs) that maps the front matter
    to edition records (see the comment at the top of that file). If the source has its own
    categories, map them in `taxonomy.mjs`.
-3. Run `pnpm catalog --report`, review the merges, add overrides where needed, and commit
+3. Run `pnpm run catalog --report`, review the merges, add overrides where needed, and commit
    the regenerated `src/data/catalog.json`.
+4. Copy `.github/workflows/notify-meobtis.yml` from another source repository, so that pushes rebuild the site.
+
+## Adding a translation
+
+Add `en/<name>.md` to `meobtis/meobtis-en`, and `interlinear/<name>.md` beside it if there is an interlinear version.
+Front matter gives the `title` and, to link the translation to its Sanskrit work, the DSBC `book_id` or the
+`gretil_id`; `source_url` and `english_title` are optional. After a push the site rebuilds and the page, the sidebar
+entry and the overview appear without any change here. The page address comes from the `title`.
 
 ## Project structure
 
 ```
 .
-├── .github/workflows/deploy.yml   # build and deploy to GitHub Pages on push to main
+├── .github/workflows/deploy.yml   # rebuild the indexes, build and deploy to GitHub Pages
 ├── scripts/catalog/               # catalogue builder
 │   ├── build.mjs                  #   entry point: load → merge → classify → write
 │   ├── sources.mjs                #   one adapter per source repository
@@ -176,11 +187,13 @@ Empty categories are hidden.
 │   ├── classify.mjs               #   rules for texts without a source category
 │   ├── overrides.mjs              #   manual merges, splits, categories, titles
 │   └── text.mjs                   #   Devanāgarī → IAST, title normalisation
+├── scripts/translations.mjs       # translation index builder
 ├── .claude/skills/augment-text/   # Claude Code skill that writes introductions
 ├── scripts/introductions.mjs      # find/missing/check/status helper for introductions
 ├── src/
 │   ├── content/introductions/     # researched introductions, one Markdown file per work
 │   ├── data/catalog.json          # generated catalogue (committed)
+│   ├── data/translations.json     # generated translation index (committed)
 │   ├── lib/catalog.ts             # typed access to the catalogue
 │   ├── components/
 │   │   ├── Footer.astro           # Starlight footer plus source credits
@@ -190,6 +203,7 @@ Empty categories are hidden.
 │   │   └── WorkList.astro         # list of works with their edition links
 │   ├── pages/texts/               # /texts/, /texts/all/, /texts/<group>/<category>/
 │   ├── pages/read/                # /read/<source>/<sourceId>/: one reader page per edition
+│   ├── pages/translations/        # /translations/ and one page per translation
 │   ├── content/docs/              # home page, About and Sources (MDX)
 │   └── styles/rosely.css          # Rosely colours for Starlight
 └── astro.config.mjs               # Starlight config; sidebar generated from the catalogue
@@ -204,9 +218,10 @@ Devanagari and Noto Sans Mono fonts.
 | Command | Action |
 | :--- | :--- |
 | `pnpm install` | Install dependencies |
-| `pnpm catalog` | Fetch the source repositories and regenerate `src/data/catalog.json` |
-| `pnpm catalog --offline` | Regenerate from the existing checkouts in `.cache/sources/` |
-| `pnpm catalog --report` | Also list merges across sources and unclassified works |
+| `pnpm run catalog` | Fetch the source repositories and regenerate `src/data/catalog.json` |
+| `pnpm run catalog --offline` | Regenerate from the existing checkouts in `.cache/sources/` |
+| `pnpm run catalog --report` | Also list merges across sources and unclassified works |
+| `pnpm run translations` | Fetch `meobtis-en` and regenerate `src/data/translations.json` |
 | `pnpm intros find <title>` | Show a work's edition refs and Markdown URLs (for introductions) |
 | `pnpm intros missing [group/category]` | List works without an introduction |
 | `pnpm intros check` | Validate all introductions |
@@ -217,12 +232,25 @@ Devanagari and Noto Sans Mono fonts.
 
 ## Deployment
 
-Every push to `main` builds and deploys the site with GitHub Actions. In the repository's
-**Settings → Pages**, set **Source** to **GitHub Actions**. The workflow builds from the
-committed `catalog.json` and does not fetch the sources. Run `pnpm catalog` and commit the
-result to update the index. Changes to a text in a source repository need no rebuild,
-because reader pages fetch the text when they are opened. Rebuild only when texts are
-added, removed or renamed.
+GitHub Actions builds and deploys the site (`.github/workflows/deploy.yml`). In the repository's **Settings → Pages**,
+set **Source** to **GitHub Actions**. Each run fetches the source repositories, regenerates both indexes and builds,
+so the committed `catalog.json` and `translations.json` serve local development only. A run starts:
+
+- on every push to `main` here;
+- when a source repository or `meobtis-en` is pushed: its `notify-meobtis.yml` workflow sends a
+  `repository_dispatch` event of type `source-updated`;
+- once a day at 03:00 UTC, in case a notice was missed;
+- by hand from the Actions tab.
+
+A newer run cancels one still in progress. A run fails, leaving the published site as it was, if an introduction
+refers to an edition that its source no longer has.
+
+The notices need a token, because a repository's own workflow token cannot start a workflow elsewhere. Create a
+[fine-grained personal access token](https://github.com/settings/personal-access-tokens/new) with resource owner
+`meobtis`, access to the `meobtis.github.io` repository only, and the repository permission **Contents: Read and
+write**. Store it as an [organisation secret](https://github.com/organizations/meobtis/settings/secrets/actions)
+named `MEOBTIS_DISPATCH_TOKEN`, available to the public repositories. Renew it before it expires. Without it the
+notify workflows only warn, and changes appear at the daily run.
 
 ## Credits
 

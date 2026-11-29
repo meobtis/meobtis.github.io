@@ -1,0 +1,71 @@
+{
+	"repo": "meobtis/meobtis-en",
+	"items": [
+		{
+			"slug": "pratityasamutpadamahayanasutra",
+			"title": "Pratītyasamutpādamahāyānasūtra",
+			"englishTitle": "The Mahāyāna Sūtra on Contingent Coarising",
+			"gretil_id": "sa_pratItyasamutpAdamahAyAnasUtra",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratItyasamutpAdamahAyAnasUtra.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Prat%C4%ABtyasamutp%C4%81damah%C4%81y%C4%81nas%C5%ABtra.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Prat%C4%ABtyasamutp%C4%81damah%C4%81y%C4%81nas%C5%ABtra.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Prat%C4%ABtyasamutp%C4%81damah%C4%81y%C4%81nas%C5%ABtra.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Prat%C4%ABtyasamutp%C4%81damah%C4%81y%C4%81nas%C5%ABtra.md"
+		},
+		{
+			"slug": "satyasutra",
+			"title": "Satyasūtra",
+			"englishTitle": "The Discourse on the Truths",
+			"gretil_id": "sa_satyasUtra",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_satyasUtra.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Satyas%C5%ABtra.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Satyas%C5%ABtra.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Satyas%C5%ABtra.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Satyas%C5%ABtra.md"
+		},
+		{
+			"slug": "catusparisat-sutram",
+			"title": "Catuṣpariṣat sūtram",
+			"englishTitle": "The Four Assemblies Sūtra",
+			"book_id": 38,
+			"source_url": "https://www.dsbcproject.org/canon-text/book/38",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/catu%E1%B9%A3pari%E1%B9%A3at%20s%C5%ABtram.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/catu%E1%B9%A3pari%E1%B9%A3at%20s%C5%ABtram.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/catu%E1%B9%A3pari%E1%B9%A3at%20s%C5%ABtram.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/catu%E1%B9%A3pari%E1%B9%A3at%20s%C5%ABtram.md"
+		},
+		{
+			"slug": "ajitasenavyakarana",
+			"title": "Ajitasenavyākaraṇa",
+			"englishTitle": "Ajitasena’s Prediction",
+			"gretil_id": "sa_ajitasenavyAkaraNa",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ajitasenavyAkaraNa.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Ajitasenavy%C4%81kara%E1%B9%87am.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Ajitasenavy%C4%81kara%E1%B9%87am.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Ajitasenavy%C4%81kara%E1%B9%87am.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Ajitasenavy%C4%81kara%E1%B9%87am.md"
+		},
+		{
+			"slug": "salistambasutram",
+			"title": "Śālistambasūtra",
+			"englishTitle": "The Discourse on the Rice Seedling",
+			"book_id": 55,
+			"source_url": "https://www.dsbcproject.org/canon-text/book/55",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/%C5%9A%C4%81listambas%C5%ABtram.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/%C5%9A%C4%81listambas%C5%ABtram.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/%C5%9A%C4%81listambas%C5%ABtram.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/%C5%9A%C4%81listambas%C5%ABtram.md"
+		},
+		{
+			"slug": "prajnaparamitahrdayasutram-samksiptamatrka",
+			"title": "Prajñāpāramitāhṛdayasūtra",
+			"englishTitle": "The Heart of the Perfection of Wisdom",
+			"book_id": 70,
+			"source_url": "https://www.dsbcproject.org/canon-text/book/70",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Praj%C3%B1%C4%81p%C4%81ramit%C4%81h%E1%B9%9Bdayas%C5%ABtram%20%5Bsa%E1%B9%83k%E1%B9%A3iptam%C4%81t%E1%B9%9Bk%C4%81%5D.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Praj%C3%B1%C4%81p%C4%81ramit%C4%81h%E1%B9%9Bdayas%C5%ABtram%20%5Bsa%E1%B9%83k%E1%B9%A3iptam%C4%81t%E1%B9%9Bk%C4%81%5D.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Praj%C3%B1%C4%81p%C4%81ramit%C4%81h%E1%B9%9Bdayas%C5%ABtram%20%5Bsa%E1%B9%83k%E1%B9%A3iptam%C4%81t%E1%B9%9Bk%C4%81%5D.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Praj%C3%B1%C4%81p%C4%81ramit%C4%81h%E1%B9%9Bdayas%C5%ABtram%20%5Bsa%E1%B9%83k%E1%B9%A3iptam%C4%81t%E1%B9%9Bk%C4%81%5D.md"
+		}
+	]
+}

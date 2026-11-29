@@ -20,6 +20,10 @@ parallels:
     ref: DN 14
     title: Mahāpadānasutta
     url: https://tipitaka2500.github.io/tipitaka/7D/1.html
+  - tradition: pali
+    ref: DN 14
+    title: Mahāpadānasutta, translated by Chris Tham
+    url: https://tidipa.github.io/dighanikaya/mahapadanasutta/
   - tradition: chinese
     ref: DA 1 (T 1)
     title: 大本經
@@ -40,7 +44,7 @@ parallels:
     ref: T 4
     title: 七佛父母姓字經
     url: https://cbetaonline.dila.edu.tw/en/T0004_001
-updated: 2026-11-14
+updated: 2026-11-30
 ---
 
 The *Mahāvadānasūtra* is a Sanskrit sūtra about the Buddhas of the past. It is the counterpart of the Pali *Mahāpadāna Sutta* (Dīgha Nikāya 14), an account of the Buddhas who preceded Gotama, with a long narrative of one of them, Vipassī.[^bucknell2014] The Sanskrit text, known from manuscripts, opens with monks gathered at Śrāvastī discussing how the Buddha can know so much about the Buddhas of earlier ages, after which the Buddha himself takes up the question.[^gretil-mav]

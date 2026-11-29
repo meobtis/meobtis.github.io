@@ -13,11 +13,15 @@ parallels:
     ref: SN 12.2
     title: Vibhaṅgasutta
     url: https://tipitaka2500.github.io/tipitaka/12S2/1/1.1/1.1.2.html
+  - tradition: pali
+    ref: SN 12.2
+    title: Vibhaṅgasutta, translated by Chris Tham
+    url: https://tidipa.github.io/samyuttanikaya/nidanasamyutta/vibhangasutta/
   - tradition: chinese
     ref: SA 298 (T 99)
     title: 雜阿含經
     url: https://cbetaonline.dila.edu.tw/en/T0099_012
-updated: 2026-11-13
+updated: 2026-11-30
 ---
 
 The *Pratītyasamutpādavibhaṅgasūtra* is a short discourse of the Buddha on contingent coarising (*pratītyasamutpāda*), the chain of twelve links from ignorance to ageing and death. The Sanskrit text opens in the usual way, with the Buddha at Śrāvastī in Anāthapiṇḍada's park, and announces that he will teach both the "beginning" (*ādi*) and the detailed analysis (*vibhaṅga*) of contingent coarising, which explains the title.[^gretil-pvs] In English the sūtra is known from the 84000 translation as *Teaching the Fundamental Exposition and Detailed Analysis of Dependent Arising* (Toh 211), whose Sanskrit title is given as *Pratītyasamutpādādivibhaṅganirdeśa*.[^84000toh211]

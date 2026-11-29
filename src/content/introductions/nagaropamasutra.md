@@ -12,6 +12,10 @@ parallels:
     ref: SN 12.65
     title: Nagarasutta
     url: https://tipitaka2500.github.io/tipitaka/12S2/1/1.7/1.7.5.html
+  - tradition: pali
+    ref: SN 12.65
+    title: Nagarasutta, translated by Chris Tham
+    url: https://tidipa.github.io/samyuttanikaya/nidanasamyutta/nagarasutta/
   - tradition: chinese
     ref: SA 287 (T 99)
     title: 雜阿含經
@@ -32,7 +36,7 @@ parallels:
     ref: T 715
     title: 佛說舊城喻經
     url: https://cbetaonline.dila.edu.tw/en/T0715_001
-updated: 2026-11-14
+updated: 2026-11-30
 ---
 
 The *Nagaropamasūtra* ("Discourse on the Simile of the City") is a short Sanskrit sūtra preserved in manuscripts from Central Asia. The GRETIL text reconstructs it from the Pelliot/Stein manuscript, supplemented by fragments from other manuscripts and with a further manuscript, noted in the editorial comments, used in an appendix.[^gretil-nag] The edition from which it derives describes the work as an apotropaic text from the *Saṃyuktāgama*.[^gretil-nag]

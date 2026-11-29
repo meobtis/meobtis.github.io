@@ -115,6 +115,7 @@ function counterparts(eds) {
 		if (original) link(original, e);
 	}
 	const category = (e) => bare((e.dsbcCategory ?? []).join('/'));
+	const apart = ({ d, i }) => Math.abs(Number(d.sourceId) - Number(i.sourceId)) || 0;
 	eds
 		.filter((d) => d.script === 'deva')
 		.flatMap((d) =>
@@ -122,7 +123,8 @@ function counterparts(eds) {
 				.filter((i) => i.script === 'iast' && i.source === d.source)
 				.map((i) => ({ d, i, title: similarity(d, i), same: Number(category(d) === category(i)) })),
 		)
-		.sort((a, b) => b.title - a.title || b.same - a.same)
+		// Between equals, DSBC's two scripts of one book have neighbouring IDs.
+		.sort((a, b) => b.title - a.title || b.same - a.same || apart(a) - apart(b))
 		.forEach(({ d, i }) => free(d) && free(i) && link(d, i));
 	for (const e of eds.filter(free)) {
 		const [best] = eds

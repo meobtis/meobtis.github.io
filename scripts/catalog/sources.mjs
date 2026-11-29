@@ -74,6 +74,9 @@ const GRETIL_ALSO_BUDDHIST = new Set([
 	'sa_dramatic-fragments-buddhist',
 ]);
 
+/** A text's script from its front matter: `deva` (formerly also written `devanagari`), else IAST. */
+const scriptOf = (data) => (String(data.script).startsWith('deva') ? 'deva' : 'iast');
+
 /**
  * Some IAST editions are machine transliterations of a Devanāgarī edition from the same source (made with
  * Aksharamukha). They say so in their front matter (`transliterated_from`); `original` is the id of that edition.
@@ -173,7 +176,7 @@ export const SOURCES = [
 			return readTexts(dir)
 				.filter(({ data }) => data.chapter === undefined)
 				.map(({ path, data }) => {
-					const script = data.script === 'devanagari' ? 'deva' : 'iast';
+					const script = scriptOf(data);
 					const parts = String(data.category).split('/');
 					return {
 						source: 'dsbc',
@@ -211,7 +214,7 @@ export const SOURCES = [
 				sourceId: String(data.sarit_id),
 				title: String(data.title).trim(),
 				author: data.author ? String(data.author).trim() : undefined,
-				script: data.script === 'devanagari' ? 'deva' : 'iast',
+				script: scriptOf(data),
 				path,
 				originalUrl: data.source_url,
 				saritCategory: data.category,
@@ -332,7 +335,7 @@ export const SOURCES = [
 				script: 'iast',
 				path,
 				originalUrl: 'https://list.indology.info/pipermail/indology/2019-May/050105.html',
-				note: data.edition ? String(data.edition).replace(/^ARIRIAB\s*/, '') : undefined,
+				note: data.source_edition ? String(data.source_edition).replace(/^ARIRIAB\s*/, '') : undefined,
 			}));
 		},
 	},
@@ -389,7 +392,7 @@ export const SOURCES = [
 				sourceId: String(data.schoyen_id),
 				title: String(data.title).trim(),
 				author: data.author ? String(data.author).trim() : undefined,
-				script: data.script === 'devanagari' ? 'deva' : 'iast',
+				script: scriptOf(data),
 				path,
 				originalUrl: data.source_url,
 			}));

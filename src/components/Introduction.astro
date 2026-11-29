@@ -27,6 +27,12 @@ const html = (await marked.parse(composeIntroduction(intro, editionRef, editionL
 	// Back-links: "↑" (in Noto Sans) instead of "↩", which falls back to an emoji font.
 	.replace(/(data-ref-backref[^>]*>)↩/g, '$1↑');
 const date = intro.data.updated.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
+
+/** What a parallel's link leads to, by its host: its name, and the language of the link text. */
+function parallelHost({ tradition, url }: Introduction['data']['parallels'][number]) {
+	if (new URL(url).hostname === 'tidipa.github.io') return { name: 'Tidipa, English translation', lang: undefined };
+	return tradition === 'pali' ? { name: 'World Tipiṭaka Edition', lang: 'pi-Latn' } : { name: 'CBETA', lang: 'zh-Hant' };
+}
 ---
 
 <section class="introduction" aria-labelledby="introduction">
@@ -40,11 +46,11 @@ const date = intro.data.updated.toLocaleDateString('en-GB', { year: 'numeric', m
 					{intro.data.parallels.map((p) => (
 						<li>
 							<span class="tradition">{p.tradition === 'pali' ? 'Pāli' : 'Chinese'}</span>
-							<a href={p.url} lang={p.tradition === 'pali' ? 'pi-Latn' : 'zh-Hant'}>
+							<a href={p.url} lang={parallelHost(p).lang}>
 								{p.ref}
 								{p.title && ` · ${p.title}`}
 							</a>
-							<span class="host">{p.tradition === 'pali' ? 'World Tipiṭaka Edition' : 'CBETA'} ↗</span>
+							<span class="host">{parallelHost(p).name} ↗</span>
 						</li>
 					))}
 				</ul>

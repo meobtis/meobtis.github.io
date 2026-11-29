@@ -1,11 +1,11 @@
 ---
 title: Trisvabhāvanirdeśa
-englishTitle: Treatise on the Three Natures
+englishTitle: Treatise on the Three Intrinsic Natures
 refs:
   - gretil:sa_vasubandhu-trisvabhAvanirdeza
   - dsbc:338
   - dsbc:564
-summary: A short Yogācāra verse treatise, traditionally ascribed to Vasubandhu, that explains experience through the three natures (fabricated, dependent and perfected), using the illusory elephant as its central image.
+summary: A short Yogācāra verse treatise, traditionally ascribed to Vasubandhu, that explains experience through the three intrinsic natures (fabricated, dependent and perfected), using the illusory elephant as its central image.
 editions:
   - ref: gretil:sa_vasubandhu-trisvabhAvanirdeza
     history: >-
@@ -19,9 +19,9 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Trisvabhāvanirdeśa* (Treatise on the Three Natures, also rendered "Exposition on the Three Natures") is a short Sanskrit work in verse belonging to the Yogācāra tradition. It is traditionally listed among the works of Vasubandhu, and in the digital editions it opens with a homage to Mañjuśrī and is ascribed to the master Vasubandhu.[^gretil-tsn][^sep-vasubandhu] The Stanford Encyclopedia of Philosophy groups it with the *Thirty Verses* as one of Vasubandhu's concise Yogācāra works.[^sep-vasubandhu]
+The *Trisvabhāvanirdeśa* (Treatise on the Three Intrinsic Natures, also rendered "Exposition on the Three Natures") is a short Sanskrit work in verse belonging to the Yogācāra tradition. It is traditionally listed among the works of Vasubandhu, and in the digital editions it opens with a homage to Mañjuśrī and is ascribed to the master Vasubandhu.[^gretil-tsn][^sep-vasubandhu] The Stanford Encyclopedia of Philosophy groups it with the *Thirty Verses* as one of Vasubandhu's concise Yogācāra works.[^sep-vasubandhu]
 
-The verses open by naming the three natures (*svabhāva*): the fabricated (*parikalpita*), the dependent (*paratantra*) and the perfected (*pariniṣpanna*).[^gretil-tsn] Gold's account presents them as three aspects of one reality: how a thing appears, the causal process that produces the appearance, and the absence of the thing as it appears. The text is poetic and does not argue against objections; it illustrates the natures with the magician's illusory elephant, where the elephant stands for the fabricated nature and its appearance for the dependent nature.[^sep-vasubandhu]
+The verses open by naming the three intrinsic natures (*svabhāva*): the fabricated (*parikalpita*), the dependent (*paratantra*) and the perfected (*pariniṣpanna*).[^gretil-tsn] Gold's account presents them as three aspects of one reality: how a thing appears, the causal process that produces the appearance, and the absence of the thing as it appears. The text is poetic and does not argue against objections; it illustrates the intrinsic natures with the magician's illusory elephant, where the elephant stands for the fabricated intrinsic nature and its appearance for the dependent intrinsic nature.[^sep-vasubandhu]
 
 Attribution to Vasubandhu is contested. Some scholars doubt it, and others regard the work as late and different from his other writings; Kapstein's article on the question is a principal discussion.[^wiki-vasubandhu][^kapstein2017] Little else about its date and transmission could be verified here, and Tibetan and Chinese translations, commentaries and manuscripts are not discussed in the sources consulted. An English translation with commentary by Jay Garfield is reported to exist.[^wiki-vasubandhu]
 

@@ -4,7 +4,7 @@ refs:
   - gretil:sa_tattvaratnAvaloka
   - dsbc:358
   - dsbc:592
-summary: A short Sanskrit verse treatise of twenty stanzas on the fourth initiation and the goal of practice, which closes by naming Paṇḍita Vāgīśvarakīrti as its author.
+summary: A short Sanskrit treatise of twenty verses on the fourth initiation and the goal of practice, which closes by naming Paṇḍita Vāgīśvarakīrti as its author.
 editions:
   - ref: gretil:sa_tattvaratnAvaloka
     history: >-
@@ -18,9 +18,9 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Tattvaratnāvaloka* ("Looking at the Jewel of Reality") is a short Sanskrit work in verse. The digital texts present it as a single sequence of twenty numbered stanzas, and the Digital Sanskrit Buddhist Canon files it among its commentarial literature on the Yogottara class of tantras.[^dsbc358] Its closing colophon states that the work is by Paṇḍita Vāgīśvarakīrti; the GRETIL header does not record an author, so the attribution rests on that colophon as printed in the edition.[^gretil-tra][^dsbc358]
+The *Tattvaratnāvaloka* ("Looking at the Jewel of Reality") is a short Sanskrit work in verse. The digital texts present it as a single sequence of twenty numbered verses, and the Digital Sanskrit Buddhist Canon files it among its commentarial literature on the Yogottara class of tantras.[^dsbc358] Its closing colophon states that the work is by Paṇḍita Vāgīśvarakīrti; the GRETIL header does not record an author, so the attribution rests on that colophon as printed in the edition.[^gretil-tra][^dsbc358]
 
-After an opening salutation to the teacher, the verses refer to the "fourth initiation" and to the need to understand it through clear wording. They then compare the views of non-Buddhist schools, including the Vedāntins, and of the Śrāvakas and Pratyekabuddhas about the goal to be realized, and contrast these with the Mahāyāna account of a goal gained through the six perfections and the ten stages. The closing stanzas stress that the ultimate cannot be captured by words or by similes such as dream, illusion or mirage.[^dsbc358] This summary is drawn from the text itself. No scholarly study, translation, English title or manuscript description was found, and little reliable information is documented on its date, any Tibetan or Chinese versions, or its reception.
+After an opening salutation to the teacher, the verses refer to the "fourth initiation" and to the need to understand it through clear wording. They then compare the views of non-Buddhist schools, including the Vedāntins, and of the Śrāvakas and Pratyekabuddhas about the goal to be realized, and contrast these with the Mahāyāna account of a goal gained through the six perfections and the ten stages. The closing verses stress that the ultimate cannot be captured by words or by similes such as dream, illusion or mirage.[^dsbc358] This summary is drawn from the text itself. No scholarly study, translation, English title or manuscript description was found, and little reliable information is documented on its date, any Tibetan or Chinese versions, or its reception.
 
 [^gretil-tra]: Göttingen State and University Library. (n.d.). *Tattvaratnāvaloka* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_tattvaratnAvaloka.xml
 [^dsbc358]: University of the West. (n.d.). *Tattvaratnāvalokaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/358

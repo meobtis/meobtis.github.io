@@ -5,7 +5,7 @@ refs:
   - gretil:sa_avadAnazataka
   - dsbc:361-iast
   - dsbc:361
-summary: A Sanskrit collection of one hundred Buddhist avadāna legends in ten chapters, illustrating how good and bad deeds ripen into their results and what leads to buddhahood or arhatship.
+summary: A Sanskrit collection of one hundred Buddhist avadāna legends in ten chapters, illustrating how good and bad deeds ripen into their fruits and what leads to buddhahood or the liberated state.
 editions:
   - ref: gretil:sa_avadAnazataka
     history: >-
@@ -19,9 +19,9 @@ editions:
 updated: 2026-11-14
 ---
 
-The *Avadānaśataka* (often rendered "The Hundred Legends" or "A Century of Edifying Tales") is a Sanskrit collection of one hundred *avadāna*, narrative stories of the deeds of the Buddha, his disciples and others, and of the results of those deeds. It is arranged in ten sections of ten stories each, and each section has its own theme.[^nariman1919] Many stories combine a frame set in the Buddha's lifetime with an account of past lives, and the collection is closely related to the Jātaka literature.[^bagchi2011]
+The *Avadānaśataka* (often rendered "The Hundred Legends" or "A Century of Edifying Tales") is a Sanskrit collection of one hundred *avadāna*, narrative stories of the deeds of the Buddha, his disciples and others, and of the fruits of those deeds. It is arranged in ten sections of ten stories each, and each section has its own theme.[^nariman1919] Many stories combine a frame set in the Buddha's lifetime with an account of past lives, and the collection is closely related to the Jātaka literature.[^bagchi2011]
 
-According to Nariman's survey, the first four sections show the kinds of deeds that lead to buddhahood or to the state of a pratyekabuddha, the fifth gathers stories of hungry ghosts (*preta*), the sixth tells of humans and animals reborn among the gods, and the last four describe how disciples attained arhatship.[^nariman1919]
+According to Nariman's survey, the first four sections show the kinds of deeds that lead to buddhahood or to the state of a pratyekabuddha, the fifth gathers stories of hungry ghosts (*preta*), the sixth tells of humans and animals who appear again among the gods, and the last four describe how disciples attained the liberated state.[^nariman1919]
 
 The date is not fixed. Nariman assigns the work to the second century CE, partly on the strength of a mention of the *dīnāra* coin, and notes that it was already translated into Chinese in the first half of the third century.[^nariman1919] The Chinese version, the *Zhuanji baiyuan jing* (Chuan tsi pai yuan king), is attributed to a lay Indo-Scythian believer from the Yuezhi country who worked in the Han and Wu period.[^bagchi2011] Dating of the Sanskrit work thus rests on indirect evidence and scholars differ on details.
 

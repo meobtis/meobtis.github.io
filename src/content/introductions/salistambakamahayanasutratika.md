@@ -4,7 +4,7 @@ refs:
   - gretil:sa_nAgArjuna-zAlistambakamahAyAnasUtraTIkA
   - dsbc:321
   - dsbc:483
-summary: A commentary (ṭīkā) on the Śālistamba Sūtra, the Rice Seedling Sūtra on dependent arising, attributed to Nāgārjuna and available here as a Sanskrit re-translation from the Tibetan.
+summary: A commentary (ṭīkā) on the Śālistamba Sūtra, the Rice Seedling Sūtra on contingent coarising, attributed to Nāgārjuna and available here as a Sanskrit re-translation from the Tibetan.
 editions:
   - ref: gretil:sa_nAgArjuna-zAlistambakamahAyAnasUtraTIkA
     history: >-
@@ -18,7 +18,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Śālistambakamahāyānasūtraṭīkā* is a commentary on the *Śālistamba Sūtra*, the "Rice Seedling" sūtra, in which Maitreya explains, at Śāriputra's request, a brief teaching the Buddha gave on seeing a rice seedling. The sūtra treats outer and inner dependent arising and the twelve links.[^84000toh210]
+The *Śālistambakamahāyānasūtraṭīkā* is a commentary on the *Śālistamba Sūtra*, the "Rice Seedling" sūtra, in which Maitreya explains, at Śāriputra's request, a brief teaching the Buddha gave on seeing a rice seedling. The sūtra treats outer and inner contingent coarising and the twelve links.[^84000toh210]
 
 Three Indian commentaries on the sūtra survive in Tibetan and Mongolian translation: Kamalaśīla's *Śālistambaṭīkā*, and a *Śālistambakamahāyānasūtraṭīkā* and a *Śālistambakakārikā*, both attributed to Nāgārjuna. Jeffrey Schoening studied and translated them in 1995.[^84000toh210] No complete Sanskrit text of the sūtra itself is known to survive, only quotations and modern reconstructions.[^84000toh210]
 

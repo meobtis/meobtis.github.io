@@ -3,7 +3,7 @@ title: Tattvasaṃgraha
 englishTitle: The Compendium of Principles
 refs:
   - gretil:sa_zAntarakSita-tattvasaMgraha
-summary: Śāntarakṣita's eighth-century verse compendium of about 3,600 stanzas in 26 chapters, surveying and critiquing the Indian philosophical schools of his day from a Buddhist standpoint.
+summary: Śāntarakṣita's eighth-century compendium of about 3,600 verses in 26 chapters, surveying and critiquing the Indian philosophical schools of his day from a Buddhist standpoint.
 editions:
   - ref: gretil:sa_zAntarakSita-tattvasaMgraha
     history: >-
@@ -11,7 +11,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Tattvasaṃgraha* (here rendered "The Compendium of Principles"; the Sanskrit title is also glossed "Summary of Reality") is a work by the Indian Buddhist scholar Śāntarakṣita. It is an encyclopaedic verse text of 3,645 stanzas arranged in 26 chapters, each called an "investigation" (*parīkṣā*), and it belongs to the "tenets" (*siddhānta*) genre of surveying and assessing rival philosophical systems.[^wiki-tattvasamgraha][^sep-madhyamaka]
+The *Tattvasaṃgraha* (here rendered "The Compendium of Principles"; the Sanskrit title is also glossed "Summary of Reality") is a work by the Indian Buddhist scholar Śāntarakṣita. It is an encyclopaedic text of 3,645 verses arranged in 26 chapters, each called an "investigation" (*parīkṣā*), and it belongs to the "tenets" (*siddhānta*) genre of surveying and assessing rival philosophical systems.[^wiki-tattvasamgraha][^sep-madhyamaka]
 
 Rather than expounding Buddhist doctrine in isolation, the text is organised chiefly around the examination and refutation of non-Buddhist positions. Early chapters treat the proposed sources of the world, such as the primordial matter of Sāṃkhya and the creator God of Nyāya. Later chapters turn to substance, quality, action, universals and inherence, the meaning of words, perception and inference, Jain epistemology, time, materialism, and scriptural authority. The work also gives space to Buddhist positions such as the Pudgalavāda and to the Yogācāra view that things arise from consciousness.[^wiki-tattvasamgraha][^wiki-shantarakshita][^sep-madhyamaka] Its opening six verses are read by scholars as a kind of table of contents.[^wiki-tattvasamgraha]
 

@@ -18,7 +18,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Tārāsragdharāstotra*, also called the *Sragdharāstotra* ("hymn in the sragdharā metre"), is a hymn of thirty-seven verses in praise of the Buddhist goddess Tārā. The GRETIL edition numbers its verses 1 to 37, and the colophon in one of the manuscripts used by Blonay calls it the "Sragdharā hymn of the noble lady Tārā".[^gretil-sragdhara][^blonay1895] No established English title was found, and the work is usually cited by its Sanskrit name.
+The *Tārāsragdharāstotra*, also called the *Sragdharāstotra* ("hymn in the sragdharā metre"), is a hymn of thirty-seven verses in praise of the Buddhist goddess Tārā. The GRETIL edition numbers its verses 1 to 37, and the colophon in one of the manuscripts used by Blonay calls it the "Sragdharā hymn of the liberated lady Tārā".[^gretil-sragdhara][^blonay1895] No established English title was found, and the work is usually cited by its Sanskrit name.
 
 The poem is written as the personal plea of a suffering devotee who takes refuge in Tārā as the saviour of those in distress. It is composed throughout in the long and demanding sragdharā metre, in an ornate courtly style; Blonay, its first editor, praised it as a skilful poem that places learned diction at the service of fervent devotion.[^blonay1895]
 

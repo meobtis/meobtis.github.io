@@ -6,7 +6,7 @@ refs:
   - dsbc:364-iast
   - dsbc:364
   - titus:divyavad
-summary: A Sanskrit anthology of thirty-eight Buddhist avadāna narratives, many connected with the Mūlasarvāstivāda tradition, explaining through past-life stories how deeds bring their results.
+summary: A Sanskrit anthology of thirty-eight Buddhist avadāna narratives, many connected with the Mūlasarvāstivāda tradition, explaining through past-life stories how deeds bring their fruits.
 editions:
   - ref: gretil:sa_divyAvadAna
     history: >-

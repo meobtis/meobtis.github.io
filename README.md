@@ -2,8 +2,11 @@
 
 **Markdown Editions Of Buddhist Texts In Sanskrit**: <https://meobtis.github.io>
 
-MEOBTIS is an index of Buddhist texts in Sanskrit from several digital collections. Each
-collection is converted to Markdown in its own repository in the
+MEOBTIS features **readable Markdown editions** of Buddhist texts in Sanskrit from multiple sources, as well as
+**[English translations](https://meobtis.github.io/translations/)** of selected texts, including interlinear versions.
+Some of these texts are translated into English for the first time.
+
+Each collection is converted to Markdown in its own repository in the
 [meobtis](https://github.com/meobtis) organisation. This repository is the website that
 merges them into one catalogue, organised by category, and lets you read every text.
 
@@ -16,6 +19,8 @@ are stored in this repository or in the deployed site**, only the index
 
 English translations come from [meobtis/meobtis-en](https://github.com/meobtis/meobtis-en) in the same way: the site
 keeps only an index of them (`src/data/translations.json`), and each `/translations/<slug>/` page fetches its text.
+Where there is an interlinear version, a switch on the page shows it in four lines: Sanskrit, grammatical analysis,
+word-by-word gloss and translation.
 
 ## Sources
 
@@ -25,6 +30,12 @@ keeps only an index of them (`src/data/translations.json`), and each `/translati
 | DSBC: Digital Sanskrit Buddhist Canon (IAST and Devanāgarī) | [meobtis/dsbc](https://github.com/meobtis/dsbc) | <https://www.dsbcproject.org> |
 | SARIT: Search and Retrieval of Indic Texts (TEI critical editions) | [meobtis/sarit](https://github.com/meobtis/sarit) | <https://sarit.indology.info> |
 | Schøyen: one text transcribed from *Buddhist Manuscripts in the Schøyen Collection* (ed. J. Braarvig) | [meobtis/schoyen](https://github.com/meobtis/schoyen) | <https://www.hermesbooks.no/downloads> |
+| Archive Nepal: Nepalbhasa manuscripts, as transcribed on Wikisource | [meobtis/wikisource](https://github.com/meobtis/wikisource) | <https://www.archivenepal.org> |
+| Critical editions of works of Nāgārjuna (Ye Shaoyong; Li Xuezhu; Phurtsham; Yonezawa) | [meobtis/nagarjuna](https://github.com/meobtis/nagarjuna) | printed editions, named in each text |
+| *The Mahāvastu: A New Edition* (Katarzyna Marciniak) | [meobtis/mahavastu](https://github.com/meobtis/mahavastu) | printed edition, named in each text |
+| ARIRIAB (Annual Report of the International Research Institute for Advanced Buddhology) and *St Petersburg Sanskrit Fragments* | [meobtis/iriab](https://github.com/meobtis/iriab) | printed editions, named in each text |
+| BDRC: e-texts of the Buddhist Digital Resource Center | [meobtis/bdrc](https://github.com/meobtis/bdrc) | <https://www.bdrc.io> |
+| TITUS: Thesaurus Indogermanischer Text- und Sprachmaterialien | [meobtis/titus](https://github.com/meobtis/titus) | <https://titus.uni-frankfurt.de/texte/texte2.htm#buskt> |
 
 **The source repositories are complete; this website decides what to show.** A repository has every text of its source,
 whatever the subject, with the metadata a site needs, for example `buddhist: true` or `false` in `meobtis/sarit`. The
@@ -84,7 +95,8 @@ flowchart LR
 Cases the rules get wrong are corrected in
 [`scripts/catalog/overrides.mjs`](scripts/catalog/overrides.mjs). The overrides can merge
 editions the key misses, split editions it wrongly joins, and override a category, a
-title or an edition label. `pnpm catalog --report` lists every work merged across sources
+title or an edition label, and choose a work's best edition, the one its **Read** button opens (`BEST`, where the default
+order of sources would put a less complete or less readable one first). `pnpm catalog --report` lists every work merged across sources
 and any work that could not be classified.
 
 ### Introductions

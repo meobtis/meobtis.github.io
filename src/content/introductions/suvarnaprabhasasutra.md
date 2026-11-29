@@ -5,7 +5,7 @@ refs:
   - gretil:sa_suvarNaprabhAsasUtra
   - dsbc:60
   - dsbc:447
-summary: A Mahāyāna sūtra, known in English as the Sūtra of Golden Light, on the purification of karma, the nature of a buddha, and the protection of rulers and realms by the Buddha and by guardian deities.
+summary: A Mahāyāna sūtra, known in English as the Sūtra of Golden Light, on the purification of action, the nature of a buddha, and the protection of rulers and realms by the Buddha and by guardian deities.
 editions:
   - ref: gretil:sa_suvarNaprabhAsasUtra
     history: >-
@@ -21,7 +21,7 @@ updated: 2026-11-13
 
 The *Suvarṇaprabhāsasūtra* (also *Suvarṇabhāsottama*, "the sublime golden light") is a Mahāyāna sūtra known in English as the Sūtra of Golden Light, or, in the 84000 translation, the Sūtra of the Sublime Golden Light. The Sanskrit text transmitted in Nepalese manuscripts is divided into 21 chapters, as in the digital editions here, which open with an introductory chapter (*nidānaparivarta*).[^dsbc60][^84000toh556]
 
-Its contents are varied. The sūtra teaches the purification of karma through confession, the nature and lifespan of the buddhas, the three bodies of a buddha, the bhūmis and emptiness, and gives instruction to kings on ruling well. Guardian deities vow to protect the sūtra and those who uphold it, and the text includes past-life narratives such as that of the physician Jalavāhana, who saves fish, and of the prince who gives his body to a tigress. The translator of the 84000 version also notes its classification as a Kriyā tantra and early hints of later maṇḍala structures.[^84000toh556]
+Its contents are varied. The sūtra teaches the purification of action through confession, the nature and lifespan of the buddhas, the three bodies of a buddha, the bhūmis and emptiness, and gives instruction to kings on ruling well. Guardian deities vow to protect the sūtra and those who uphold it, and the text includes past-life narratives such as that of the physician Jalavāhana, who saves fish, and of the prince who gives his body to a tigress. The translator of the 84000 version also notes its classification as a Kriyā tantra and early hints of later maṇḍala structures.[^84000toh556]
 
 Neither author nor place of composition is known. According to the 84000 introduction, a version of the sūtra existed in India by the early fifth century CE; Johannes Nobel held that the Sanskrit text as it survives is no earlier than the middle of the fifth century, although Dharmakṣema may have translated an earlier form.[^84000toh556]
 

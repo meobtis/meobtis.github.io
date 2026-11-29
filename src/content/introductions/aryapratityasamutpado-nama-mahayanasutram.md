@@ -1,11 +1,11 @@
 ---
 title: Āryapratītyasamutpādo nāma mahāyānasūtram
-englishTitle: The Dependent Origination Mahāyāna Sūtra
+englishTitle: The Mahāyāna Sūtra on Contingent Coarising
 refs:
   - dsbc:28
   - dsbc:414
   - gretil:sa_pratItyasamutpAdamahAyAnasUtra
-summary: A very short Mahāyāna sūtra in Sanskrit in which the Buddha, asked by Avalokiteśvara, teaches the dependent-origination verse and the merit of reciting it.
+summary: A very short Mahāyāna sūtra in Sanskrit in which the Buddha, asked by Avalokiteśvara, teaches the verse on contingent coarising and the merit of reciting it.
 editions:
   - ref: dsbc:28
     history: >-
@@ -19,9 +19,9 @@ editions:
 updated: 2026-11-27
 ---
 
-The *Āryapratītyasamutpāda* ("The Noble Sūtra of Dependent Origination") is a very brief Mahāyāna sūtra, a single short chapter. It is found in the Digital Sanskrit Buddhist Canon in a printing of Vaidya's 1961 collection of Mahāyāna sūtras.[^dsbc28]
+The *Āryapratītyasamutpāda* ("The Mahāyāna Sūtra on Contingent Coarising") is a very brief Mahāyāna sūtra, a single short chapter. It is found in the Digital Sanskrit Buddhist Canon in a printing of Vaidya's 1961 collection of Mahāyāna sūtras.[^dsbc28]
 
-The text opens in the usual way ("Thus have I heard"), with the Buddha on a rock in the heaven of the Thirty-Three gods, surrounded by great disciples, bodhisattvas such as Maitreya, Avalokiteśvara and Vajrapāṇi, and gods including Brahmā, Śakra and Pañcaśikha. Avalokiteśvara asks the Buddha to teach the assembly, and the Buddha answers with the well-known verse beginning *ye dharmā hetuprabhavā* ("of those phenomena that arise from a cause, the Tathāgata has stated the cause, and also their cessation"). He then declares that dependent origination is the Dharma-body of the Tathāgatas, that whoever sees it sees the Tathāgata, and that a devotee who recites the verse while making a miniature caitya, tree or parasol will gain merit and be reborn in the Brahmā world and later among the Pure Abode gods. The assembly then rejoices.[^dsbc28]
+The text opens in the usual way ("Thus have I heard"), with the Buddha on a rock in the heaven of the Thirty-Three gods, surrounded by great disciples, bodhisattvas such as Maitreya, Avalokiteśvara and Vajrapāṇi, and gods including Brahmā, Śakra and Pañcaśikha. Avalokiteśvara asks the Buddha to teach the assembly, and the Buddha answers with the well-known verse beginning *ye dharmā hetuprabhavā* ("Whatever phenomena arise from a primary cause, the Tathāgata indeed has declared their primary cause, and whatever is their cessation"). He then declares that contingent coarising is the Dharma-body of the Tathāgatas, that whoever sees it sees the Tathāgata, and that a devotee who recites the verse while making a miniature caitya, tree or parasol will gain merit and appear again in the Brahmā world and later among the Pure Abode gods. The assembly then rejoices.[^dsbc28]
 
 Little reliable information on the authorship, date, translations or manuscripts of this particular short text could be found in the sources consulted, and none is asserted here. The verse itself, also called the *Pratītyasamutpāda-gāthā*, is known in Sanskrit and Pali and was widely treated as a protective formula; it was inscribed on caityas, stūpas and images and placed inside them.[^wiki-gatha] The sūtra thus presents a Mahāyāna framing for this widespread devotional verse.
 

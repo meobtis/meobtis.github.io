@@ -4,7 +4,7 @@ refs:
   - gretil:sa_nAgArjuna-kriyAsaMgrahakArikA
   - dsbc:315
   - dsbc:602
-summary: A very short Sanskrit verse summary of ritual procedures, ten stanzas long, covering the founding and consecration of a Buddhist shrine, and attributed in its colophon to Nāgārjuna.
+summary: A very short Sanskrit summary of ritual procedures in ten verses, covering the founding and consecration of a Buddhist shrine, and attributed in its colophon to Nāgārjuna.
 editions:
   - ref: gretil:sa_nAgArjuna-kriyAsaMgrahakArikA
     history: >-

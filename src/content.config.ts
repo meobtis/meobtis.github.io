@@ -4,8 +4,11 @@ import { z } from 'astro/zod';
 import { docsLoader } from '@astrojs/starlight/loaders';
 import { docsSchema } from '@astrojs/starlight/schema';
 
-/** Parallels may link only to the Pāli on tipitaka2500.github.io or the Chinese on CBETA. */
-const PARALLEL_HOSTS = ['tipitaka2500.github.io', 'cbetaonline.dila.edu.tw'];
+/**
+ * Parallels may link only to the Pāli on tipitaka2500.github.io, its English translation on tidipa.github.io, or the
+ * Chinese on CBETA.
+ */
+const PARALLEL_HOSTS = ['tipitaka2500.github.io', 'tidipa.github.io', 'cbetaonline.dila.edu.tw'];
 
 /** An edition reference as used in src/data/catalog.json: "<source>:<sourceId>", e.g. "gretil:sa_…", "dsbc:22". */
 const editionRef = z.string().regex(/^[a-z]+:[^\s]+$/, 'Expected "<source>:<sourceId>", e.g. "dsbc:22"');

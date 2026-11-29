@@ -3,7 +3,7 @@ title: Mahāpratisarā Pañcarakṣā
 englishTitle: The Great Amulet
 refs:
   - gretil:sa_mahApratisarA-paJcarakSA
-summary: A Sanskrit dhāraṇī scripture on the protective goddess Mahāpratisarā, first of the five "Protectresses" (Pañcarakṣā), prescribing a spell to be written as an amulet against illness, spirits and misfortune.
+summary: A Sanskrit dhāraṇī scripture on the protective goddess Mahāpratisarā, first of the five "Protectresses" (Pañcarakṣā), prescribing an incantation to be written as an amulet against illness, spirits and misfortune.
 editions:
   - ref: gretil:sa_mahApratisarA-paJcarakSA
     history: >-
@@ -13,7 +13,7 @@ updated: 2026-11-13
 
 The *Mahāpratisarā* ("The Great Amulet", also rendered in 84000's translation as "The Noble Queen of Incantations: The Great Amulet") is a Mahāyāna dhāraṇī scripture devoted to the goddess Mahāpratisarā, whose name refers to the amulet (*pratisara*) through which her protection is obtained. In its Sanskrit form it opens with the usual "Thus have I heard" and sets the discourse in the palace of Śakra, with a vast assembly of bodhisattvas and monks.[^84000toh561] The digital text here is headed *Mahāpratisarā vidyārājñī*, "queen of incantations".[^gretil-mp]
 
-According to the introduction to the 84000 translation, the work is structured around two dhāraṇīs, four mantra formulas, nine narrative vignettes and two ritual procedures. It prescribes writing the incantation on amulets worn on the neck or arm, tied to banners, or placed in stūpas or on funeral pyres. The benefits promised include preventing and curing illness, conceiving male offspring, controlling nonhuman spirits and guarding against the results of negative actions; one passage also claims it increases merit and leads to liberation from saṃsāra.[^84000toh561]
+According to the introduction to the 84000 translation, the work is structured around two dhāraṇīs, four mantra formulas, nine narrative vignettes and two ritual procedures. It prescribes writing the incantation on amulets worn on the neck or arm, tied to banners, or placed in stūpas or on funeral pyres. The benefits promised include preventing and curing illness, conceiving male offspring, controlling nonhuman spirits and guarding against the fruits of negative actions; one passage also claims it increases merit and leads to release from the cycle of rebirth.[^84000toh561]
 
 The text is one of five scriptures known collectively as the Pañcarakṣā, "Five Protectresses" (Tibetan *gzungs chen grwa lnga*, "Five Great Dhāraṇīs"), the others being the Mahāsahasrapramardanī, the Mahāmāyūrī, the Mahāśītavatī and the Mahāmantrānusāriṇī.[^84000toh561] The same source reports that the earliest Sanskrit witnesses are Gilgit fragments from around the early seventh century, that the work may have circulated in recensions of the sixth and late seventh centuries, and that the five were grouped together in the early eighth century.[^84000toh561]
 

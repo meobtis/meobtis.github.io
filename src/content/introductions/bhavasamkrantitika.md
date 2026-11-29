@@ -4,7 +4,7 @@ refs:
   - gretil:sa_maitreyanAtha-bhavasaMkrAntiTIkA
   - dsbc:326
   - dsbc:569
-summary: A short Sanskrit commentary, attributed to Maitreyanātha, on the Bhavasaṅkrānti treatise ascribed to Nāgārjuna, which asks how rebirth can be explained if nothing passes over from one existence to the next.
+summary: A short Sanskrit commentary, attributed to Maitreyanātha, on the Bhavasaṅkrānti treatise ascribed to Nāgārjuna, which asks how appearing again can be explained if nothing passes over from one existence to the next.
 editions:
   - ref: gretil:sa_maitreyanAtha-bhavasaMkrAntiTIkA
     history: >-
@@ -20,7 +20,7 @@ updated: 2026-11-13
 
 The *Bhavasaṅkrāntiṭīkā* is a brief Sanskrit commentary attributed to a "Paṇḍita Maitreyanātha". In the Tibetan Tengyur it is catalogued as Toh 3841 and is described as a word-by-word commentary on the *Bhavasaṅkrānti* treatise (Toh 3840) attributed to Nāgārjuna.[^84000toh226] That treatise is one of several similarly titled works ascribed to Nāgārjuna, each of which contains verses that loosely match the verse section of the *Bhavasaṅkrāntisūtra* ("Transmigration Through Existences"); the relationship between the sūtra and these treatises is ambiguous, and some scholars have suggested that the treatises may have influenced the sūtra's verses rather than the reverse.[^84000toh226] No established English title for the commentary was found.
 
-The opening of the Sanskrit text shows its concerns. It discusses how a being can arise if existence does not arise from an existent or from a non-existent thing, using the images of seed and sprout, and it supports its argument with quotations that include the *Laṅkāvatāra* and the *Śālistamba* sūtras and verses ascribed to Śūra (Āryaśūra).[^gretil-bhavasamkranti] These are the themes of dependent origination and emptiness applied to the question of rebirth, and they fit the subject of the sūtra and treatises it comments on, although this introduction has not examined the whole text.
+The opening of the Sanskrit text shows its concerns. It discusses how an existent can arise if existence does not arise from an existent or from a non-existent, using the images of seed and sprout, and it supports its argument with quotations that include the *Laṅkāvatāra* and the *Śālistamba* sūtras and verses ascribed to Śūra (Āryaśūra).[^gretil-bhavasamkranti] These are the themes of contingent coarising and emptiness applied to the question of appearing again, and they fit the subject of the sūtra and treatises it comments on, although this introduction has not examined the whole text.
 
 Little is documented about the commentator. The attribution to Maitreyanātha, and the identification of the commentary's author with any other figure of that name, should be treated with caution; the sources consulted do not discuss the matter, and the date of the work is not established in them. The Sanskrit source texts of the sūtra were not known until a manuscript was found in the Potala Palace in Lhasa, and the 84000 introduction notes that Sanskrit fragments of the sūtra also survive in quotation in Śāntideva's *Śikṣāsamuccaya*.[^84000toh226]
 

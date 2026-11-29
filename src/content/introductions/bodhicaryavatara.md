@@ -24,7 +24,7 @@ updated: 2026-11-13
 ---
 The *Bodhicaryāvatāra* ("Entering the Conduct of Awakening", commonly rendered in English as *The Way of the Bodhisattva*) is a Sanskrit poem in ten chapters, which leads the reader through the path of becoming a bodhisattva. In its most widely known form it has just over 900 verses.[^iep] It is sometimes also cited under the variant title *Bodhisattvacaryāvatāra*.
 
-The chapters are organised around the bodhisattva's practice. According to the Internet Encyclopedia of Philosophy, chapter III concerns the awakening mind (*bodhicitta*), chapter V good conduct, and chapters VI to IX the last four perfections: patient endurance, heroic strength, meditation (including the equalisation and exchange of self and other) and the metaphysical insight of the Madhyamaka tradition.[^iep]
+The chapters are organised around the bodhisattva's practice. According to the Internet Encyclopedia of Philosophy, chapter III concerns the awakening mind (*bodhicitta*), chapter V good conduct, and chapters VI to IX the last four perfections: patient endurance, heroic strength, mental disposition (including the equalisation and exchange of self and other) and the metaphysical wisdom of the Madhyamaka tradition.[^iep]
 
 The work is attributed to Śāntideva, who is also credited with the *Śikṣāsamuccaya*. Tibetan hagiographies place him as a monk at Nālandā, a tradition that most modern historians doubt in its details, although there is no good reason to deny that he was a monk there. Because the Chinese pilgrim Yijing does not mention him, the works are thought to have been composed, or to have become famous, after Yijing left India in 685; they are dated approximately to the eighth century.[^iep]
 

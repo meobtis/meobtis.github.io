@@ -9,7 +9,7 @@ refs:
   - gretil:sa_nAgArjuna-madhyamakazAstra
   - dsbc:242
   - dsbc:534
-summary: Nāgārjuna's verse treatise, the foundational text of the Madhyamaka (Middle Way) school, which analyses causation, motion, the self and other concepts to argue that things lack intrinsic nature (svabhāva).
+summary: Nāgārjuna's verse treatise, the foundational text of the Madhyamaka (Middle Way) school, which analyses causation, motion, the self and other concepts to argue that existents lack intrinsic nature (svabhāva).
 editions:
   - ref: gretil:sa_nAgArjuna-mUlamadhyamakakArikA
     history: >-
@@ -35,9 +35,9 @@ editions:
 updated: 2026-11-27
 ---
 
-The *Mūlamadhyamakakārikā* ("Root Verses on the Middle Way"), also known simply as the *Madhyamakakārikā* and in English as the *Fundamental Wisdom of the Middle Way*, is a philosophical treatise in Sanskrit verse ascribed to Nāgārjuna. The Stanford Encyclopedia of Philosophy counts it as 450 stanzas and calls it Nāgārjuna's most important work, the central text of the "philosophy of the Middle Way", in which his thought is set out in full.[^sep] The verses are cited by chapter and verse, and the digital texts here follow that scheme (for example 1.1 is the opening verse of the first chapter, on conditions).[^gretil-mmk] The editions based on Vaidya's divide it into 27 chapters (*prakaraṇa*), the first being the "Examination of Conditions" (*Pratyayaparīkṣā*).[^dsbc242]
+The *Mūlamadhyamakakārikā* ("Root Verses on the Middle Way"), also known simply as the *Madhyamakakārikā* and in English as the *Fundamental Wisdom of the Middle Way*, is a philosophical treatise in Sanskrit verse ascribed to Nāgārjuna. The Stanford Encyclopedia of Philosophy counts it as 450 verses and calls it Nāgārjuna's most important work, the central text of the "philosophy of the Middle Way", in which his thought is set out in full.[^sep] The verses are cited by chapter and verse, and the digital texts here follow that scheme (for example 1.1 is the opening verse of the first chapter, on causes).[^gretil-mmk] The editions based on Vaidya's divide it into 27 chapters (*prakaraṇa*), the first being the "Examination of Causes" (*Pratyayaparīkṣā*).[^dsbc242]
 
-The treatise examines, in turn, central notions such as causation, motion, the self, and knowledge, and argues that none of them can be sustained if things are assumed to possess an independent, intrinsic nature (*svabhāva*). Its focus is emptiness (*śūnyatā*), understood as the absence of such intrinsic nature.[^sep] The Sanskrit opens with a dedicatory verse praising the Buddha as the teacher of dependent origination (*pratītyasamutpāda*), the "pacification of conceptual proliferation".[^dsbc931]
+The treatise examines, in turn, central notions such as causation, motion, the self, and knowledge, and argues that none of them can be sustained if existents are assumed to possess an independent, intrinsic nature (*svabhāva*). Its focus is emptiness (*śūnyatā*), understood as the absence of such intrinsic nature.[^sep] The Sanskrit opens with a dedicatory verse praising the Buddha as the teacher of contingent coarising (*pratītyasamutpāda*), the "pacification of proliferation".[^dsbc931]
 
 Nāgārjuna is placed by modern scholarship roughly between 150 and 250 CE, probably mainly in southern India. The same entry cautions that several authors named Nāgārjuna may have existed, though it describes the attribution of this text to him as largely uncontested.[^sep]
 

@@ -5,7 +5,7 @@ refs:
   - gretil:sa_arthavinizcayasUtra
   - dsbc:25
   - dsbc:410
-summary: A short Buddhist discourse that sets out twenty-seven groups of doctrinal and meditative categories, from the five aggregates to the special qualities of a buddha.
+summary: A short Buddhist discourse that sets out twenty-seven groups of doctrinal and meditative categories, from the five collections to the special qualities of a buddha.
 editions:
   - ref: gretil:sa_arthavinizcayasUtra
     history: >-
@@ -21,7 +21,7 @@ updated: 2026-11-13
 
 The *Arthaviniścayasūtra* is a short Buddhist discourse that gathers a long series of doctrinal categories under a single heading, the "exposition of the Dharma called the ascertainment of meanings". Its English title varies: the 84000 translation calls it *Distinctly Ascertaining the Meanings*,[^84000toh317] while N. H. Samtani rendered it as *Gathering the Meanings*.[^anandajoti2016] It is transmitted in Sanskrit manuscripts and in Tibetan and Chinese translations.
 
-The text opens with a list of topics and then treats each in turn. Ānandajoti Bhikkhu counts twenty-seven numbered topics, beginning with the five aggregates, the eighteen elements and the twelve sense-spheres, and continuing through dependent origination, the four noble truths, the four absorptions and formless attainments, the foundations of mindfulness, the factors of awakening, the noble eightfold path and mindfulness of breathing. It ends with the special qualities of a buddha, such as the ten powers, the eighteen exclusive qualities and the thirty-two marks.[^anandajoti2016] Some topics are bare lists, some explain themselves, and others are listed and then explained.[^anandajoti2016] The 84000 introduction describes the whole as a gradual contemplation of reality and of freedom from suffering, moving from the aggregates through selflessness and the path to the higher stages of realisation.[^84000toh317]
+The text opens with a list of topics and then treats each in turn. Ānandajoti Bhikkhu counts twenty-seven numbered topics, beginning with the five collections, the eighteen components and the twelve sense bases, and continuing through contingent coarising, the four realisations, the four mental dispositions and formless attainments, the foundations of awareness, the factors of awakening, the eightfold path and awareness of breathing. It ends with the special qualities of a buddha, such as the ten powers, the eighteen exclusive qualities and the thirty-two characteristics.[^anandajoti2016] Some topics are bare lists, some explain themselves, and others are listed and then explained.[^anandajoti2016] The 84000 introduction describes the whole as a gradual contemplation of reality and of release from dissatisfaction, moving from the collections through not-self and the path to the higher stages of realisation.[^84000toh317]
 
 Its date and author are not established in the sources consulted. Ānandajoti Bhikkhu argues that the work grew over time from a core of topics and notes parallels with the Pāḷi *Saṅgītisuttaṁ*.[^anandajoti2016] An overview of the text describes it as abhidharma-like in character, with Sautrāntika or Sarvāstivāda affiliations, although the DSBC files it among Mahāyāna sūtras, so classifications differ.[^wikipedia-avs] The Tibetan colophon says that the Indian preceptors Jinamitra and Prajñāvarman and the translator Yeshé Dé translated it, which places the translation in the early ninth century; the text is Toh 317 in the Kangyur.[^84000toh317]
 

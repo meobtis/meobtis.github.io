@@ -14,7 +14,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Nairātmyāyā Bhagavatyā Āśīḥstutiḥ* ("Benedictory praise of the Blessed Lady Nairātmyā") is a short Sanskrit hymn of seven verses in long, elaborate metres. It opens with a salutation to the venerable Nairātmā and closes with the colophon stating that the benedictory praise of the Blessed Nairātmyā is complete.[^dsbc929]
+The *Nairātmyāyā Bhagavatyā Āśīḥstutiḥ* ("Benedictory praise of Bhagavatī Nairātmyā") is a short Sanskrit hymn of seven verses in long, elaborate metres. It opens with a salutation to the venerable Nairātmā and closes with the colophon stating that the benedictory praise of Bhagavatī Nairātmyā is complete.[^dsbc929]
 
 Each verse ends with a petition that the goddess protect or bless the audience. The verses describe her wrathful and dancing form, her ornaments and the skull-cup, curved knife and *khaṭvāṅga* she carries, her victory over Māra, and the white lotus and blood-filled vessel in her hands. The seventh verse identifies the three channels of the subtle body with her: the left channel (*lalanā*) with emptiness (*śūnyatā*) and wisdom (*prajñā*), the right (*rasanā*) with compassion (*karuṇā*), and the central (*avadhūtī*) with their non-dual union.[^dsbc929]
 

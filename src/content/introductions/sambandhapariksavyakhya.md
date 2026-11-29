@@ -4,7 +4,7 @@ englishTitle: Commentary on the Analysis of Relations
 refs:
   - dsbc:522
   - bdrc:P7170188A
-summary: A Sanskrit commentary accompanying Dharmakīrti's short treatise Sambandhaparīkṣā, "Analysis of Relations", which argues that relations between things have no real existence.
+summary: A Sanskrit commentary accompanying Dharmakīrti's short treatise Sambandhaparīkṣā, "Analysis of Relations", which argues that relations between existents have no real existence.
 editions:
   - ref: dsbc:522
     history: >-

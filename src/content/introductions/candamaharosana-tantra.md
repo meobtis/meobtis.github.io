@@ -15,7 +15,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Caṇḍamahāroṣaṇa tantra* ("The Tantra of the Fierce Great Wrath") is a Buddhist tantra of the Unexcelled Yoga class, listed as Toh 431 in the Degé Kangyur. It is presented as revealed teaching: the Lord Vajrasattva speaks in the form of Acala to his consort Vajradhātvīśvarī, and the human author is anonymous.[^84000toh431] The opening lines of the digital text show this setting, with Vajrasattva dwelling among a retinue of vajra-yogins and yoginīs and uttering a verse on the four joys.[^dsbc762]
+The *Caṇḍamahāroṣaṇa tantra* ("The Tantra of the Fierce Great Wrath") is a Buddhist tantra of the Unexcelled Yoga class, listed as Toh 431 in the Degé Kangyur. It is presented as revealed teaching: the Bhagavān Vajrasattva speaks in the form of Acala to his consort Vajradhātvīśvarī, and the human author is anonymous.[^84000toh431] The opening lines of the digital text show this setting, with Vajrasattva dwelling among a retinue of vajra-yogins and yoginīs and uttering a verse on the four joys.[^dsbc762]
 
 The soteriological part of the work, roughly its first sixteen chapters, is centred on the four joys. After the opening chapters on the introduction, the maṇḍala, empowerments and the deity, it covers development-stage and completion-stage practice, and later chapters turn to mantras, magical rites (above all rites of enthralment), materia medica and unusual practices. Chapter 13 treats inverted conduct.[^84000toh431] The deity is the wrathful Acala, who also appears in earlier literature such as the *Acalakalpa*, and the tantra is a primary source for his iconography.[^84000toh431][^wiki-acala]
 

@@ -5,7 +5,7 @@ refs:
   - dsbc:24
   - dsbc:409
   - gretil:sa_aparimitAyuHsUtra
-summary: A short Mahāyāna sūtra in which the Buddha praises the buddha Aparimitāyurjñāna and teaches a dhāraṇī promising long life and good rebirth to those who write, recite or hear it.
+summary: A short Mahāyāna sūtra in which the Buddha praises the buddha Aparimitāyurjñāna and teaches a dhāraṇī promising long life and appearing again in a good state to those who write, recite or hear it.
 editions:
   - ref: dsbc:24
     history: >-
@@ -19,7 +19,7 @@ editions:
 updated: 2026-11-27
 ---
 
-The *Aparimitāyuḥ nāma mahāyāna sūtram* is a short Mahāyāna sūtra, better known in English as the Aparimitāyurjñāna Sūtra ("Immeasurable Longevity and Wisdom"). It concerns a buddha named Aparimitāyurjñāna, who is said to dwell in a realm above this world, and it promises long life and a good rebirth to those who write, recite, hear or honour the text. Although it is called a sūtra, all Kangyur collections place it among the Action Tantras. In Tibetan tradition it is known as the *Tsédo* ("Sūtra of Longevity") and is widely used in liturgy and for people in poor health.[^84000toh674]
+The *Aparimitāyuḥ nāma mahāyāna sūtram* is a short Mahāyāna sūtra, better known in English as the Aparimitāyurjñāna Sūtra ("Immeasurable Longevity and Wisdom"). It concerns a buddha named Aparimitāyurjñāna, who is said to dwell in a realm above this world, and it promises long life and appearing again in a good state to those who write, recite, hear or honour the text. Although it is called a sūtra, all Kangyur collections place it among the Action Tantras. In Tibetan tradition it is known as the *Tsédo* ("Sūtra of Longevity") and is widely used in liturgy and for people in poor health.[^84000toh674]
 
 The text is built around a dhāraṇī that recurs many times; the 84000 introduction counts twenty-nine repetitions in the Tibetan version.[^84000toh674] The Sanskrit text in this edition opens in the usual way at Śrāvastī, where the Buddha addresses Mañjuśrī about the buddha Aparimitāyurjñānasuviniścitatejorāja in the world Aparimitaguṇasaṃcaya, and about the benefits of copying and hearing his name.
 

@@ -11,7 +11,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Ratnagotravibhāga*, also known as the *Mahāyānottaratantraśāstra* ("Treatise on the Highest Continuum of the Great Vehicle"), is a Mahāyāna treatise on the buddha-nature (*tathāgatagarbha*) doctrine. It is transmitted in Sanskrit as a combination of verses and a prose commentary (*vyākhyā*), and the opening of the text presents seven "vajra topics": the Buddha, the Dharma, the Saṅgha, the element (*dhātu*), awakening, the qualities and the buddha-activity.[^gretil-rgv][^wiki-rgv]
+The *Ratnagotravibhāga*, also known as the *Mahāyānottaratantraśāstra* ("Treatise on the Highest Continuum of the Great Vehicle"), is a Mahāyāna treatise on the buddha-nature (*tathāgatagarbha*) doctrine. It is transmitted in Sanskrit as a combination of verses and a prose commentary (*vyākhyā*), and the opening of the text presents seven "vajra topics": the Buddha, the Dharma, the Saṅgha, the component (*dhātu*), awakening, the qualities and the buddha-activity.[^gretil-rgv][^wiki-rgv]
 
 Modern scholars generally regard the work as a compilation of basic verses, further verses and prose commentary rather than a single composition. One analysis, by Takasaki, separates a small core of verses from a larger body of supplementary verses, although this view has been disputed.[^wiki-rgv]
 

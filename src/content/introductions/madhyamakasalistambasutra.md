@@ -1,11 +1,11 @@
 ---
 title: Madhyamakaśālistambasūtra
-englishTitle: The Rice Seedling
+englishTitle: The Discourse on the Rice Seedling
 refs:
   - gretil:sa_madhyamakazAlistambasUtra
   - dsbc:46
   - dsbc:432
-summary: A short Mahāyāna sūtra, usually called the Śālistamba Sūtra, in which Maitreya explains to Śāriputra the Buddha's brief teaching on dependent arising, using the growth of a rice seedling as the model.
+summary: A short Mahāyāna sūtra, usually called the Śālistamba Sūtra, in which Maitreya explains to Śāriputra the Buddha's brief teaching on contingent coarising, using the growth of a rice seedling as the model.
 editions:
   - ref: gretil:sa_madhyamakazAlistambasUtra
     history: >-
@@ -19,7 +19,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The work edited here as the *Madhyamakaśālistambasūtra* is the Śālistamba Sūtra, known in English as "The Rice Seedling". It is a short Mahāyāna sūtra in which, at the request of Śāriputra, Maitreya explains a brief teaching that the Buddha gave while looking at a rice seedling. The sūtra treats outer dependent arising, illustrated by the growth of a plant from a seed, and inner dependent arising, the twelvefold chain from ignorance to ageing and death, and presents understanding of this process as the way of release from it.[^84000toh210] The Sanskrit text printed by Vaidya opens with verses on dependent arising as the "pacification of conceptual proliferation" and then explains the outer and inner sequences through the six elements (earth, water, fire, wind, space, and either season or consciousness).[^gretil-salistamba]
+The work edited here as the *Madhyamakaśālistambasūtra* is the Śālistamba Sūtra, "The Discourse on the Rice Seedling". It is a short Mahāyāna sūtra in which, at the request of Śāriputra, Maitreya explains a brief teaching that the Buddha gave while looking at a rice seedling. The sūtra treats outer contingent coarising, illustrated by the growth of a plant from a seed, and inner contingent coarising, the twelvefold chain from ignorance to ageing and death, and presents understanding of this process as the way of release from it.[^84000toh210] The Sanskrit text printed by Vaidya opens with verses on contingent coarising as the "pacification of proliferation" and then explains the outer and inner sequences through the six components (earth, water, fire, wind, space, and either season or consciousness).[^gretil-salistamba]
 
 No complete Sanskrit manuscript of the sūtra is known; Sanskrit passages survive as quotations in works by Yaśomitra, Candrakīrti, Prajñākaramati, Śāntideva and Vācaspatimiśra, and modern Sanskrit reconstructions have been made by La Vallée Poussin (1913), Ayaswami Sastri (1950), Gokhale (1961) and Reat (1993).[^84000toh210] The relation of the Sanskrit printed in Vaidya's volume to these reconstructions has not been checked here.
 

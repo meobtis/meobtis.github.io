@@ -4,7 +4,7 @@ refs:
   - gretil:sa_nairAtmyaparipRcchAmahAyAnasUtra
   - dsbc:51
   - dsbc:429
-summary: A short Sanskrit Mahāyāna text, presented as a dialogue in which Mahāyāna speakers answer non-Buddhist questioners about the absence of a self.
+summary: A short Sanskrit Mahāyāna text, presented as a dialogue in which Mahāyāna speakers answer non-Buddhist questioners about not-self.
 editions:
   - ref: gretil:sa_nairAtmyaparipRcchAmahAyAnasUtra
     history: >-
@@ -18,9 +18,9 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Nairātmyaparipṛcchā* ("Questions on Selflessness") is a short Mahāyāna sūtra in Sanskrit. Its edition by P. L. Vaidya appears in the first part of the *Mahāyāna-sūtra-saṃgrahaḥ*, a collection of Mahāyāna sūtras, on pages 174 and following.[^gretil-nairatmya] The text is cast as a dialogue in which non-Buddhist questioners (*tīrthika*) ask the Mahāyāna speakers how the body can be without a supreme self (*paramātman*) when it nevertheless exhibits laughter, weeping, anger and pride.[^gretil-nairatmya]
+The *Nairātmyaparipṛcchā* ("Questions on Not-Self") is a short Mahāyāna sūtra in Sanskrit. Its edition by P. L. Vaidya appears in the first part of the *Mahāyāna-sūtra-saṃgrahaḥ*, a collection of Mahāyāna sūtras, on pages 174 and following.[^gretil-nairatmya] The text is cast as a dialogue in which non-Buddhist questioners (*tīrthika*) ask the Mahāyāna speakers how the body can be without a supreme self (*paramātman*) when it nevertheless exhibits laughter, weeping, anger and pride.[^gretil-nairatmya]
 
-In the Sanskrit text, the Mahāyāna speakers reply that one can say neither that a supreme self exists nor that it does not, and compare the phenomena in question to a dream, an illusion and a magical display. They then set out two levels, conventional (*saṃvṛti*) and ultimate (*paramārtha*), and present verses on them.[^gretil-nairatmya] Beyond the edition records, little reliable information on the work's date, authorship, Tibetan or Chinese translations, or manuscript sources could be found in the sources consulted, so none is asserted here.
+In the Sanskrit text, the Mahāyāna speakers reply that one can say neither that a supreme self exists nor that it does not, and compare the phenomena in question to a dream, an illusion and a magical display. They then set out two levels, convention (*saṃvṛti*) and the ultimate (*paramārtha*), and present verses on them.[^gretil-nairatmya] Beyond the edition records, little reliable information on the work's date, authorship, Tibetan or Chinese translations, or manuscript sources could be found in the sources consulted, so none is asserted here.
 
 [^gretil-nairatmya]: Göttingen State and University Library. (n.d.). *Nairātmyaparipṛcchāmahāyānasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nairAtmyaparipRcchAmahAyAnasUtra.xml
 [^dsbc51]: University of the West. (n.d.). *Nairātmyaparipṛcchā nāma mahāyānasūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/51

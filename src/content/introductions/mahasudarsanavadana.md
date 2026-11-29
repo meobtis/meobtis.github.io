@@ -3,7 +3,7 @@ title: Mahāsudarśanāvadāna
 englishTitle: The Legend of King Mahāsudarśana
 refs:
   - gretil:sa_mahAsudarzanAvadAna
-summary: A Sanskrit avadāna, preserved in a Gilgit manuscript, telling of the wheel-turning king Mahāsudarśana, a past life of the Buddha, in a version parallel to the Pali Mahāsudassana Sutta.
+summary: A Sanskrit avadāna, preserved in a Gilgit manuscript, telling of the universal monarch Mahāsudarśana, a past life of the Buddha, in a version parallel to the Pali Mahāsudassana Sutta.
 editions:
   - ref: gretil:sa_mahAsudarzanAvadAna
     history: >-
@@ -11,9 +11,9 @@ editions:
 updated: 2026-11-14
 ---
 
-The *Mahāsudarśanāvadāna* is a Sanskrit *avadāna*, an edifying narrative, about King Mahāsudarśana, a wheel-turning monarch (*cakravartin*) endowed with the seven treasures and four human accomplishments. The text is divided into numbered sections and includes verse, ending with a verse on the end of rebirth for the Tathāgata.[^gretil-msuav]
+The *Mahāsudarśanāvadāna* is a Sanskrit *avadāna*, an edifying narrative, about King Mahāsudarśana, a universal monarch (*cakravartin*) endowed with the seven treasures and four human accomplishments. The text is divided into numbered sections and includes verse, ending with a verse on the end of appearing again for the Tathāgata.[^gretil-msuav]
 
-The text opens with a speaker addressing a "great king" (*mahārāja*) and recalling what he did for the benefit of beings while aspiring to supreme awakening, namely having once been King Mahāsudarśana, and ends with a verse on the end of rebirth for the Tathāgata.[^gretil-msuav]
+The text opens with a speaker addressing a "great king" (*mahārāja*) and recalling what he did for the benefit of beings while aspiring to supreme awakening, namely having once been King Mahāsudarśana, and ends with a verse on the end of appearing again for the Tathāgata.[^gretil-msuav]
 
 The story corresponds to the Pali *Mahāsudassana Sutta* (DN 17), whose Chinese counterpart in the *Madhyama-āgama* is MĀ 68 (大善見王).[^bucknell2014] Anālayo notes that in the Dīrgha-āgama collections the same story is not a separate discourse but part of the *Mahāparinirvāṇa* discourse, DĀ 2 in Chinese and DĀ (Skt) 6 in the Sanskrit collection.[^analayo2017a] Authorship, date and school are not stated in the edition's header, and the sources consulted here do not discuss them.[^gretil-msuav]
 

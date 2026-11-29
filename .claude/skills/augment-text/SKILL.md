@@ -143,6 +143,15 @@ still apply in full.
   something is unknown, say it is unknown or leave it out.
 - **Hedge appropriately**: "is traditionally attributed to", "probably composed", "scholars
   date it to …". Do not present a tradition as historical fact.
+- **Terminology.** Render Buddhist doctrinal terms as the owner translates them, whatever
+  the sources say. Read the glossary before writing:
+  `/Users/christie/Repositories/Pali/kavi/src/kavi/glossaries/sanskrit.txt` (`default.txt`
+  for Pāli); each line is `stem: rendering | renderings that must give way to it`. For
+  example: contingent coarising (never "dependent origination" or "dependent arising"),
+  dissatisfaction (duḥkha), awakening, collections (skandha), awareness (smṛti),
+  realisations (āryasatya), liberated (ārya), appearing again (punarbhava), release (mokṣa).
+  This applies to `englishTitle`, `summary`, the body and the edition histories. Titles of
+  other people's publications, quotations and the reference list stay as published.
 - **Your own words.** Paraphrase; quote at most a short phrase, in quotation marks, with its
   source. Never copy paragraphs from sources.
 - **Style**: plain, neutral, encyclopaedic English with British spelling (as on the rest of

@@ -3,7 +3,7 @@ title: Megha sūtram
 refs:
   - dsbc:50
   - dsbc:436
-summary: A short Mahāyāna rainmaking dhāraṇī-sūtra set in the palace of the nāga kings, in which the Buddha teaches loving-kindness, lists of buddha names and mantras to relieve the nāgas' suffering and bring timely rain.
+summary: A short Mahāyāna rainmaking dhāraṇī-sūtra set in the palace of the nāga kings, in which the Buddha teaches goodwill, lists of buddha names and mantras to relieve the nāgas' dissatisfaction and bring timely rain.
 editions:
   - ref: dsbc:50
     history: >-
@@ -14,7 +14,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Megha sūtra* in this edition is a brief Mahāyāna discourse of the dhāraṇī-sūtra type. It opens with the Buddha staying in the palace of the nāga kings Nanda and Upananda, where a great assembly of nāga kings gathers and makes vows, and one nāga sovereign asks how all nāgas might be freed from suffering so that rain falls in season and crops grow in Jambudvīpa. The Buddha answers that loving-kindness (*maitrī*) relieves that suffering, and goes on to give a dhāraṇī, lists of buddha names and mantra phrases to be recited in times of drought.[^dsbc50]
+The *Megha sūtra* in this edition is a brief Mahāyāna discourse of the dhāraṇī-sūtra type. It opens with the Buddha staying in the palace of the nāga kings Nanda and Upananda, where a great assembly of nāga kings gathers and makes vows, and one nāga sovereign asks how all nāgas might be freed from dissatisfaction so that rain falls in season and crops grow in Jambudvīpa. The Buddha answers that goodwill (*maitrī*) relieves that dissatisfaction, and goes on to give a dhāraṇī, lists of buddha names and mantra phrases to be recited in times of drought.[^dsbc50]
 
 The text appears to be closely related to the short rainmaking sūtra preserved in the Tibetan Kangyur as *The Great Cloud (2)* (Toh 235). According to 84000, that text presents itself as a chapter of the longer *Great Cloud* (Toh 232), was used for rainmaking rituals, was translated into Chinese four times between the sixth and eighth centuries, survives in several Dunhuang manuscripts and is preserved in Sanskrit only in part.[^84000toh235] This identification rests on matching content and has not been confirmed in a scholarly source consulted here. The title is also close to that of the *Mahāmegha sūtra*, which is a separate entry in this index. Little else about the date, authorship or manuscript basis of this Sanskrit text was found, beyond the 1880 printed edition named in the digital edition's record.
 

@@ -558,6 +558,41 @@ export const PRIMARY = new Set([
 ]);
 
 /**
+ * The best edition of a work, where it is not the one the default order puts first: the one the Read button opens.
+ * Chosen by comparing the texts (how complete, then how readable); one per work. Unlike PRIMARY, this changes only
+ * which edition comes first, not the work's title, author or category, or the editions' link labels.
+ */
+export const BEST = new Set([
+	// More complete than the edition the default order gives
+	'titus:cps', // Catuṣpariṣatsūtra: Vargas E and 1–21 with restorations marked; DSBC and BDRC have only E, unmarked
+	'titus:bcar', // Buddhacarita: to the end of canto 17 (also readable: GRETIL's first file is coded for analysis)
+	'titus:hayagriv', // Hayagrīvavidyā: the manuscript and the xylograph texts
+	'sarit:caryamelapakapradipa', // Caryāmelāpakapradīpa: Wedemeyer's full text
+	'sarit:jitari-jatinirakrti', // Jātinirākṛti: Bühnemann's edition
+	'gretil:sa_dhvajAgrakeyUrAdhAriNI-alt', // the whole sūtra with its setting (Giunta)
+	'gretil:sa_maJjuzrInAmasaMgIti-alt', // Davidson's edition, with the concluding prose
+	'gretil:sa_paJcaviMzatisAhasrikA-prajJApAramitA1-8', // Kimura I–VIII, not the leaves from Anurādhapura
+	'gretil:sa_zatasAhasrikAprajJApAramitA-1', // Śatasāhasrikā: Part I, from the beginning
+	'nagarjuna:ratnavali-phurtsham', // Ratnāvalī: all five chapters, from the complete manuscript
+	'schoyen:sarvadharmapravrttinirdesa', // Braarvig: transliteration and reconstruction, in order
+	'bdrc:PE57C5CC9', // Santānāntarasiddhiṭīkā: Vinītadeva's commentary in full
+	'dsbc:579', // Upodghātaḥ: with the songs that follow the introduction (Devanāgarī only)
+	// A newer critical edition of the same extent
+	'nagarjuna:mulamadhyamakakarika-ye-2011',
+	'sarit:tarkarahasya', // Yaita 2005
+	// As complete, and readable as continuous text (no split compounds, input notes or page markers in the text)
+	'gretil:sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA',
+	'gretil:sa_arcaTa-hetubinduTIkA',
+	'sarit:dharmottarapradipa-iast',
+	'dsbc:288', // Hetubindu
+	'dsbc:294', // Nyāyabindu
+	'dsbc:308', // Vādanyāya
+	'dsbc:269', // Śikṣāsamuccaya
+	'dsbc:919', // Sambandhaparīkṣā: the twenty-five kārikās
+	'titus:sardulak', // Śārdūlakarṇāvadāna
+]);
+
+/**
  * Devanāgarī title for an edition's work, where the first Devanāgarī edition names a variant of it;
  * an empty string shows none.
  */

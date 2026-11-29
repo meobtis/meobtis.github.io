@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { classifyGretil } from './classify.mjs';
-import { CATEGORY_OVERRIDES, EDITION_NOTES, MERGE, PRIMARY, SPLIT, TITLE_DEVA_OVERRIDES, TITLE_OVERRIDES } from './overrides.mjs';
+import { BEST, CATEGORY_OVERRIDES, EDITION_NOTES, MERGE, PRIMARY, SPLIT, TITLE_DEVA_OVERRIDES, TITLE_OVERRIDES } from './overrides.mjs';
 import { SOURCES, checkout } from './sources.mjs';
 import { CATEGORY_IDS, TAXONOMY, classifyVinaya, isVinayaPitaka, mapDsbcCategory, mapSaritCategory } from './taxonomy.mjs';
 import { capitalise, devaToIast, titleKey } from './text.mjs';
@@ -58,6 +58,7 @@ for (const e of editions) {
 	else firstByKey.set(e.key, e.ref);
 }
 for (const ref of PRIMARY) if (!byRef.has(ref)) console.warn(`overrides: unknown edition ${ref} in PRIMARY`);
+for (const ref of BEST) if (!byRef.has(ref)) console.warn(`overrides: unknown edition ${ref} in BEST`);
 for (const group of MERGE) {
 	for (const ref of group) if (!byRef.has(ref)) console.warn(`overrides: unknown edition ${ref} in MERGE`);
 	group.slice(1).forEach((ref) => byRef.has(ref) && union(ref, group[0]));
@@ -218,6 +219,8 @@ for (const eds of groups.values()) {
 		const n = (shared[e.label] = (shared[e.label] ?? 0) + 1);
 		if (n > 1) e.label += ` ${n}`;
 	}
+	// The best edition goes first: it is the one the Read button opens.
+	editionsOut.sort((a, b) => BEST.has(b.ref) - BEST.has(a.ref));
 
 	works.push({
 		title,

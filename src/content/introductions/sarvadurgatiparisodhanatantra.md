@@ -6,7 +6,7 @@ refs:
   - dsbc:730
   - dsbc:753
 summary: >-
-  A Buddhist Yoga tantra in three chapters on rituals, maṇḍalas and homa rites for purifying bad rebirths, especially of the dead, known in Tibetan as the Ngan song sbyong rgyud.
+  A Buddhist Yoga tantra in three chapters on rituals, maṇḍalas and homa rites for purifying appearing again in bad states, especially for the dead, known in Tibetan as the Ngan song sbyong rgyud.
 editions:
   - ref: gretil:sa_sarvadurgatiparizodhanatantra
     history: >-

@@ -6,7 +6,7 @@ refs:
   - gretil:sa_zrAvakabhUmi
   - dsbc:336
   - dsbc:578
-summary: The Śrāvakabhūmi, the "Stage of the Disciples", is a book of the Yogācārabhūmi, attributed to Asaṅga, that sets out the path of the śrāvaka (hearer) from the basis of the lineage to liberation.
+summary: The Śrāvakabhūmi, the "Stage of the Disciples", is a book of the Yogācārabhūmi, attributed to Asaṅga, that sets out the path of the śrāvaka (hearer) from the basis of the lineage to release.
 editions:
   - ref: gretil:sa_asaGga-zrAvakabhUmi-edshukla
     history: >-
@@ -22,7 +22,7 @@ updated: 2026-11-13
 
 The Śrāvakabhūmi ("Stage of the Disciples" or "Levels of the Hearers") is one of the books of the *Yogācārabhūmi*, the large compendium of Buddhist yoga practice and doctrine. It is the tenth of the fourteen books of the Basic Section (the *Bhūmivastu*) and, after the *Bodhisattvabhūmi*, is described as the second largest book of that work; it is organised in four *yogasthāna*s (sections on practice).[^wiki-ybh]
 
-As its name indicates, the book deals with the path of the *śrāvaka*, the "hearer" or disciple, rather than with the bodhisattva path treated in the *Bodhisattvabhūmi*. The opening passage of the Sanskrit text begins with the "basis of the lineage" (*gotrabhūmi*), and it goes on to discuss the conditions needed for practice, such as being born as a human in a central region, having intact faculties and faith in the Buddha's teaching, and the favourable circumstances provided by others.[^gretil-shukla]
+As its name indicates, the book deals with the path of the *śrāvaka*, the "hearer" or disciple, rather than with the bodhisattva path treated in the *Bodhisattvabhūmi*. The opening passage of the Sanskrit text begins with the "basis of the lineage" (*gotrabhūmi*), and it goes on to discuss the causes needed for practice, such as being born as a human in a central region, having intact faculties and confidence in the Buddha's teaching, and the favourable circumstances provided by others.[^gretil-shukla]
 
 Like the rest of the *Yogācārabhūmi*, the book is traditionally attributed to Asaṅga, the name given in the GRETIL and DSBC records of this text.[^gretil-shukla][^dsbc336] Several modern scholars, among them Schmithausen, Aramaki, Deleanu and Wayman, regard the Śrāvakabhūmi as belonging to the oldest layer of the *Yogācārabhūmi*, though the question of the work's composition remains a matter of scholarly discussion.[^wiki-ybh] Most of the Basic Section, including this book, survives in Sanskrit, and complete Tibetan and Chinese translations of the whole *Yogācārabhūmi* exist, the latter attributed to Xuanzang.[^wiki-ybh]
 

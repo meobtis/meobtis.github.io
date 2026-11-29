@@ -9,8 +9,8 @@ const translations = JSON.parse(readFileSync(new URL('./src/data/translations.js
 
 const SITE = 'https://meobtis.github.io';
 const DESCRIPTION =
-	'An index of Buddhist texts in Sanskrit from GRETIL, the Digital Sanskrit Buddhist Canon and SARIT, ' +
-	'converted to Markdown and readable online in IAST and Devanāgarī.';
+	'Readable Markdown editions of Buddhist texts in Sanskrit from multiple sources, ' +
+	'with English translations, including interlinear versions, of selected texts.';
 const OG_IMAGE = { url: `${SITE}/meobtis-og.jpeg`, alt: 'Sanskrit manuscript of the Heart Sūtra in Siddhaṃ script' };
 // The logo and share image: a public-domain photograph from Wikimedia Commons (see About › Image credit).
 const IMAGE_CREDIT = {

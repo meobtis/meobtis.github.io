@@ -3,7 +3,7 @@ title: Adbhutakuladīpadharmarājakathā
 refs:
   - wikisource:an-93-mahayan-sutra
   - wikisource:an-93-mahayan-sutra-iast
-summary: A Sanskrit verse narrative in nineteen chapters, ascribed in its colophons to Vikramānanda, that teaches the results of good and bad actions and the merit of giving through the story of Kuladīpa's visit to the realm of Yama Dharmarāja.
+summary: A Sanskrit verse narrative in nineteen chapters, ascribed in its colophons to Vikramānanda, that teaches the fruits of good and bad actions and the merit of giving through the story of Kuladīpa's visit to the realm of Yama Dharmarāja.
 editions:
   - ref: wikisource:an-93-mahayan-sutra
     history: >-
@@ -20,7 +20,7 @@ The opening verses salute Dharmarāja and set up a frame in which Upagupta tells
 
 The word *dharmarāja* is used for more than one figure in the text: verse 13 of the first discourse applies it to the Buddha, whereas later chapters call Yama "Dharmarāja" and describe him in two forms, one peaceful and one terrifying.[^archivenepal-an93] That fits the wider Buddhist picture of Yama as a judge of the dead who presides over the hells.[^wiki-yama] In the later chapters a man named Kuladīpa is taken by Yama's messengers, is brought to a terrible river, is shown the protectors of the directions and Yama himself, and is sent back to life; he then urges his friends to give gifts, and the work closes with an account of a gift made to the Buddha Dīpaṃkara.[^archivenepal-an93]
 
-The copy is dated in its colophon to Nepāl Saṃvat 1035, the month of Śrāvaṇa, the thirteenth day of the dark fortnight, a Tuesday, and ends with a line in Newar.[^archivenepal-an93] Counting from the epoch of 879 CE, this corresponds roughly to 1914–15 CE.[^wiki-sambat] Newar Buddhists have continued to copy Sanskrit manuscripts up to the present day, and Newar Buddhism is described as the tradition that has preserved most surviving Sanskrit Buddhist manuscripts.[^wiki-newar] The work seems to belong to that living tradition of narrative texts on karma and giving, but I did not find an independent source that places it within it.
+The copy is dated in its colophon to Nepāl Saṃvat 1035, the month of Śrāvaṇa, the thirteenth day of the dark fortnight, a Tuesday, and ends with a line in Newar.[^archivenepal-an93] Counting from the epoch of 879 CE, this corresponds roughly to 1914–15 CE.[^wiki-sambat] Newar Buddhists have continued to copy Sanskrit manuscripts up to the present day, and Newar Buddhism is described as the tradition that has preserved most surviving Sanskrit Buddhist manuscripts.[^wiki-newar] The work seems to belong to that living tradition of narrative texts on action and giving, but I did not find an independent source that places it within it.
 
 [^archivenepal-an93]: Archive Nepal. (n.d.). *Mahayan Sutra* [Manuscript, Nepalbhasa manuscripts collection]. Archive Nepal. Retrieved November 22, 2026, from https://www.archivenepal.org/search?q=Mahayan%20Sutra
 [^commons-an93]: Wikimedia Commons contributors. (n.d.). *File:AN 93 Mahayan Sutra.pdf* [Scan linked from the Archive Nepal entry]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:AN_93_Mahayan_Sutra.pdf

@@ -1,11 +1,11 @@
 ---
 title: Śālistambasūtra
-englishTitle: The Rice Seedling
+englishTitle: The Discourse on the Rice Seedling
 refs:
   - gretil:sa_zAlistambasUtra
   - dsbc:55
   - dsbc:440
-summary: A short Mahāyāna sūtra, known in English as "The Rice Seedling", in which Maitreya explains to Śāriputra the Buddha's remark on dependent arising, using the growth of a rice seedling as the model.
+summary: A short Mahāyāna sūtra, "The Discourse on the Rice Seedling", in which Maitreya explains to Śāriputra the Buddha's remark on contingent coarising, using the growth of a rice seedling as the model.
 editions:
   - ref: gretil:sa_zAlistambasUtra
     history: >-
@@ -19,9 +19,9 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Śālistambasūtra* is a short Mahāyāna sūtra known in English as "The Rice Seedling". It is framed as an explanation by the bodhisattva Maitreya, at the request of Śāriputra, of a brief teaching the Buddha gave while looking at a rice seedling: that one who sees dependent arising sees the Dharma, and one who sees the Dharma sees the Buddha. It is regarded as one of the most important sūtras on dependent arising (*pratītyasamutpāda*).[^84000toh210]
+The *Śālistambasūtra* is a short Mahāyāna sūtra, "The Discourse on the Rice Seedling", also known in English as "The Rice Seedling". It is framed as an explanation by the bodhisattva Maitreya, at the request of Śāriputra, of a brief teaching the Buddha gave while looking at a rice seedling: that one who sees contingent coarising sees the Dharma, and one who sees the Dharma sees the Buddha. It is regarded as one of the most important sūtras on contingent coarising (*pratītyasamutpāda*).[^84000toh210]
 
-The text explains the Dharma as the noble eightfold path and the Buddha as the one who awakens to all phenomena, and then treats dependent arising in two parts, outer and inner. The outer kind is illustrated by the growth of a plant from a seed through the conjunction of several elements, the inner kind by the twelve links from ignorance to ageing and death.[^84000toh210] The Sanskrit text printed by Vaidya begins with a Sanskrit passage in which Maitreya answers Śāriputra and goes on to describe the outer sequence as arising from the coming together of the elements earth, water, fire, wind, space and season.[^gretil-salistamba]
+The text explains the Dharma as the eightfold path and the Buddha as the one who awakens to all phenomena, and then treats contingent coarising in two parts, outer and inner. The outer kind is illustrated by the growth of a plant from a seed through the conjunction of several components, the inner kind by the twelve links from ignorance to ageing and death.[^84000toh210] The Sanskrit text printed by Vaidya begins with a Sanskrit passage in which Maitreya answers Śāriputra and goes on to describe the outer sequence as arising from the coming together of the components earth, water, fire, wind, space and season.[^gretil-salistamba]
 
 The introduction to the 84000 translation gives no date of composition. No complete Sanskrit text is known to survive, but the sūtra is extensively quoted in Sanskrit works such as Yaśomitra's *Abhidharmakośavyākhyā*, Candrakīrti's *Prasannapadā* and Śāntideva's *Śikṣāsamuccaya*, and reconstructions of the Sanskrit have been made by de La Vallée Poussin (1913), Sastri (1950), Gokhale (1961) and Reat (1993), the last with an English translation.[^84000toh210] How the text printed by Vaidya relates to these reconstructions has not been checked here.
 

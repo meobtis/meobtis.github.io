@@ -1,6 +1,6 @@
 ---
 title: Prajñāpāramitāhṛdayasūtra
-englishTitle: The Heart Sūtra
+englishTitle: The Heart of the Perfection of Wisdom
 refs:
   - gretil:sa_prajJApAramitAhRdayasUtra
   - gretil:sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA
@@ -9,7 +9,7 @@ refs:
   - dsbc:71
   - dsbc:400
   - dsbc:401
-summary: One of the shortest and best-known Perfection of Wisdom texts, in which Avalokiteśvara teaches that the five aggregates and all phenomena are empty, ending with a brief mantra; it survives in a short and a long version.
+summary: One of the shortest and best-known Perfection of Wisdom texts, in which Avalokiteśvara teaches that the five collections and all phenomena are empty, ending with a brief mantra; it survives in a short and a long version.
 editions:
   - ref: gretil:sa_prajJApAramitAhRdayasUtra
     history: >-
@@ -53,7 +53,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The Heart Sūtra (*Prajñāpāramitāhṛdaya*, "Heart of the Perfection of Wisdom") is one of the
+The Heart of the Perfection of Wisdom (*Prajñāpāramitāhṛdaya*), widely known as the Heart Sūtra, is one of the
 shortest and best known of the Perfection of Wisdom (*prajñāpāramitā*) texts. It exists in
 two versions, both very brief. The short version (*saṃkṣiptamātṛkā*) consists of the
 teaching alone, while the long version (*vistaramātṛkā*) frames the same teaching with a
@@ -62,7 +62,7 @@ Asia; the long version was favoured in Tibet.[^84000toh21]
 
 In the long version, the Buddha is on Vulture Peak near Rājagṛha, and Śāriputra asks the
 bodhisattva Avalokiteśvara how one should practise the perfection of wisdom. Avalokiteśvara
-explains that the five aggregates (*skandha*), and with them all phenomena, lack any intrinsic
+explains that the five collections (*skandha*), and with them all phenomena, lack any intrinsic
 nature and are therefore empty (*śūnya*). He then gives a brief mantra to be recited, and the
 Buddha approves his explanation.[^84000toh21] The mantra, *gate gate pāragate pārasaṃgate
 bodhi svāhā*, closes both versions of the Sanskrit text.[^gretil-short][^gretil-long]

@@ -6,7 +6,7 @@ refs:
   - dsbc:523
   - sarit:samanyadusana-iast
   - sarit:samanyadusana
-summary: A short Sanskrit tract by the Buddhist logician Paṇḍita Aśoka refuting real, eternal and pervasive universals (sāmānya) from the standpoint of the Dharmakīrti tradition.
+summary: A short Sanskrit tract by the Buddhist logician Paṇḍita Aśoka refuting real, permanent and pervasive universals (sāmānya) from the standpoint of the Dharmakīrti tradition.
 editions:
   - ref: gretil:sa_paNDitAzoka-sAmAnyadUSaNadikprasAritA
     history: >-
@@ -26,7 +26,7 @@ editions:
 updated: 2026-11-13
 ---
 
-The *Sāmānyadūṣaṇadikprasāritā* ("The Exposition of the Direction of the Refutation of Universals"), also known in shorter form as the *Sāmānyadūṣaṇa*, is a short philosophical tract attributed to the Buddhist logician Paṇḍita Aśoka. Its opening verse announces its aim: to refute the universal (*sāmānya*) that others have conceived as pervasive, eternal and one, in order to cut the knot of delusion.[^dsbc301] No established English title for the work was found.
+The *Sāmānyadūṣaṇadikprasāritā* ("The Exposition of the Direction of the Refutation of Universals"), also known in shorter form as the *Sāmānyadūṣaṇa*, is a short philosophical tract attributed to the Buddhist logician Paṇḍita Aśoka. Its opening verse announces its aim: to refute the universal (*sāmānya*) that others have conceived as pervasive, permanent and one, in order to cut the knot of delusion.[^dsbc301] No established English title for the work was found.
 
 Aśoka is described in the *Stanford Encyclopedia of Philosophy* as a later Indian Buddhist writer inspired by Dharmakīrti and Dignāga, who in this work ridiculed the idea of real universals with the example of the five fingers of one's own hand, which are plainly perceived without any additional "fingerhood".[^sep-dharmakirti] The text accordingly belongs to the Buddhist epistemological (*pramāṇa*) tradition and argues against realist theories of universals, in particular that a single universal is perceived in many individuals. The printed edition by Thakur pairs it with another tract by the same author, the *Avayavinirākaraṇa*, a refutation of the whole (*avayavin*).[^sarit-samanya]
 

@@ -6,6 +6,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import TranslationView from '../../components/TranslationView.astro';
 import { introductions } from '../../lib/introductions';
 import { translations, type TranslationItem } from '../../lib/translations';
+import { page } from '../../lib/pages';
 
 export function getStaticPaths() {
 	return translations.map((item) => ({
@@ -22,7 +23,8 @@ const { item } = Astro.props;
 const intros = await introductions();
 const intro = item.work ? intros.get(item.work) : undefined;
 const english = item.englishTitle ?? intro?.data.englishTitle;
-const description = `English translation of ${item.title}${english ? ` (${english})` : ''}, with optional interlinear view.`;
+const text = await page('translation', { title: `${item.title}${english ? ` (${english})` : ''}` });
+const description = text.text('description');
 ---
 
 <StarlightPage

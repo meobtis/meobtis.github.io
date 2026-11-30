@@ -1,3 +1,13 @@
+## Content is Markdown, maintained by people
+
+The repository must be human editable and maintainable.
+
+- All content is Markdown in `src/content`, with YAML front matter for structured fields: page prose, titles,
+  descriptions, notes, curated lists and their order. `src/content/README.md` says which file holds what.
+- Order is set in front matter that a person edits, never in code.
+- Components, pages and scripts hold layout and logic only. Short interface labels may stay in components.
+- `src/data/` holds only generated indexes; never edit them by hand.
+
 ## Development
 
 When starting the dev server, use background mode:

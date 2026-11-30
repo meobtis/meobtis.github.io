@@ -1,10 +1,11 @@
 ---
-// The page of one category, shown by /texts/<group>/<category>/ (A–Z) and, where src/data/orders.json defines
+// The page of one category, shown by /texts/<group>/<category>/ (A–Z) and, where src/content/orders defines
 // an order, by /texts/<group>/<category>/<order>/.
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import WorkList from './WorkList.astro';
 import OrderSwitch from './OrderSwitch.astro';
 import { ordersOf } from '../lib/orders';
+import { page } from '../lib/pages';
 import { catalog, listOf, readerUrl, sectionsOf, slugify, worksIn, type Category, type Group } from '../lib/catalog';
 
 interface Props {
@@ -16,7 +17,7 @@ interface Props {
 
 const { group, category, orderId } = Astro.props;
 const works = worksIn(group, category);
-const orders = ordersOf(`${group.id}/${category.id}`, works);
+const orders = await ordersOf(`${group.id}/${category.id}`, works);
 const order = orders.find((o) => o.id === orderId);
 const sections = order ? order.groups : sectionsOf(works);
 // Works in display order, for the structured data.
@@ -25,6 +26,14 @@ const headings = sections
 	.filter((s) => s.heading)
 	.map((s) => ({ depth: 2, slug: slugify(s.heading!), text: `${s.heading} (${s.works.length})` }));
 const editions = works.reduce((n, w) => n + w.editions.length, 0);
+const count = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
+const text = await page('category', {
+	about: category.description,
+	total: works.length,
+	texts: count(works.length, 'text'),
+	editions: count(editions, 'edition'),
+	sources: listOf(catalog.sources.map((s) => s.label)),
+});
 
 // SEO: a collection page with breadcrumbs (Texts › group › category) and its list of works.
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
@@ -64,7 +73,7 @@ const jsonLd = {
 <StarlightPage
 	frontmatter={{
 		title: order ? `${category.label}: ${order.label.toLowerCase()}` : category.label,
-		description: `${category.description} ${works.length} texts in Sanskrit, with Markdown editions from ${listOf(catalog.sources.map((s) => s.label))}.`,
+		description: text.text('description'),
 		head: [
 			{ tag: 'title', content: `${category.label}${order ? ` (${order.label.toLowerCase()})` : ''}: Buddhist texts in Sanskrit | MEOBTIS` },
 			{ tag: 'script', attrs: { type: 'application/ld+json' }, content: JSON.stringify(jsonLd) },
@@ -72,15 +81,10 @@ const jsonLd = {
 	}}
 	headings={headings}
 >
-	<p>
-		{
-			`${category.description} ${works.length} ${works.length === 1 ? 'text' : 'texts'} in ${editions} ${editions === 1 ? 'edition' : 'editions'}. `
-		}
-		Each link opens an edition to read here and names its source; ↗ opens the text on the source’s website.
-	</p>
+	<p set:html={text.inline()} />
 	<p class="breadcrumb"><a href="/texts/">Texts</a> › {group.label}</p>
 	{orders.length > 0 && <OrderSwitch group={group} category={category} orders={orders} current={order} />}
-	{order && <p class="order-note">{order.note}</p>}
+	{order && <p class="order-note" set:html={order.note} />}
 	{
 		order
 			? order.groups.map((g) => (

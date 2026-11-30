@@ -3,6 +3,7 @@
 // dynamically in the browser from raw.githubusercontent.com by TranslationReader.
 import data from '../data/translations.json';
 import { catalog, type Edition, type Work } from './catalog';
+import { inReadingOrder } from './content.mjs';
 
 export interface TranslationRecord {
 	slug: string;
@@ -35,7 +36,8 @@ function editionRefOf(record: TranslationRecord): string | undefined {
 	return undefined;
 }
 
-export const translations: TranslationItem[] = (data as { items: TranslationRecord[] }).items.map((record) => {
+// In the reading order of src/content/pages/translations.md.
+export const translations: TranslationItem[] = inReadingOrder((data as { items: TranslationRecord[] }).items).map((record) => {
 	const ref = editionRefOf(record);
 	const match = ref ? workByRef.get(ref) : undefined;
 	return {

@@ -1,18 +1,19 @@
 ---
-// A reading order of a category (src/data/orders.json), e.g. /texts/sastra/madhyamaka/reading-path/.
+// A reading order of a category (src/content/orders), e.g. /texts/sastra/madhyamaka/reading-path/.
 import CategoryView from '../../../../components/CategoryView.astro';
 import { catalog, worksIn, type Category, type Group } from '../../../../lib/catalog';
 import { ordersOf } from '../../../../lib/orders';
 
-export function getStaticPaths() {
-	return catalog.groups.flatMap((group) =>
-		group.categories.flatMap((category) =>
-			ordersOf(`${group.id}/${category.id}`, worksIn(group, category)).map((order) => ({
+export async function getStaticPaths() {
+	const pages = catalog.groups.flatMap((group) =>
+		group.categories.map(async (category) =>
+			(await ordersOf(`${group.id}/${category.id}`, worksIn(group, category))).map((order) => ({
 				params: { group: group.id, category: category.id, order: order.id },
 				props: { group, category, orderId: order.id },
 			})),
 		),
 	);
+	return (await Promise.all(pages)).flat();
 }
 
 interface Props {

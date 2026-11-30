@@ -17,6 +17,7 @@ import {
 	type Edition,
 	type Work,
 } from '../../lib/catalog';
+import { page } from '../../lib/pages';
 
 export function getStaticPaths() {
 	return catalog.works.flatMap((work) =>
@@ -50,6 +51,24 @@ const searchable = Boolean(intro) && edition === work.editions[0];
 const english = intro?.data.englishTitle;
 const pageTitle = `${work.title}${english ? ` (${english})` : ''} – ${edition.label}`;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
+
+// The page's notes and descriptions are in src/content/pages/reader*.md.
+const descriptions = await page('reader', {
+	work: work.title,
+	author: work.author ? ` by ${work.author}` : '',
+	script,
+	source: source.name,
+});
+const terms = await page('reader-terms', {
+	credit: source.credit,
+	label: source.label,
+	originalUrl: edition.originalUrl,
+	terms: source.terms,
+	termsUrl: source.termsUrl,
+});
+const transliterated = await page('reader-transliterated', {
+	original: devaSource ? ` ([${devaSource.label}](${readerUrl(devaSource)}))` : '',
+});
 const jsonLd = {
 	'@context': 'https://schema.org',
 	'@type': 'Book',
@@ -81,8 +100,8 @@ const jsonLd = {
 	frontmatter={{
 		title: work.title,
 		description: intro
-			? `${intro.data.summary} Sanskrit text (${script}) from ${source.name}.`
-			: `${work.title}${work.author ? ` by ${work.author}` : ''}: Sanskrit text (${script}) from ${source.name}, rendered from Markdown.`,
+			? descriptions.text('descriptionWithIntroduction', { summary: intro.data.summary })
+			: descriptions.text('description'),
 		tableOfContents: false,
 		pagefind: searchable,
 		editUrl: false,
@@ -171,24 +190,14 @@ const jsonLd = {
 	<div data-pagefind-ignore>
 	{
 		edition.transliterated && (
-			<Aside type="note" title="Transliterated edition">
-				<p>
-					This is a machine transliteration into IAST of the Devanāgarī edition
-					{devaSource ? <> (<a href={readerUrl(devaSource)}>{devaSource.label}</a>)</> : ''}, made with{' '}
-					<a href="https://www.aksharamukha.com/python">Aksharamukha</a>. The Devanāgarī text is the authoritative one.
-				</p>
+			<Aside type="note" title={transliterated.text('title')}>
+				<Fragment set:html={transliterated.html()} />
 			</Aside>
 		)
 	}
 
-	<Aside type="note" title="Source and terms of use">
-		<p>
-			{source.credit} <a href={edition.originalUrl}>View this text on the {source.label} website</a>.
-		</p>
-		<p>
-			{source.terms} <a href={source.termsUrl}>Terms</a>. When you quote or reuse this text, please cite the
-			source edition given in the edition details and {source.label}.
-		</p>
+	<Aside type="note" title={terms.text('title')}>
+		<Fragment set:html={terms.html()} />
 	</Aside>
 	</div>
 

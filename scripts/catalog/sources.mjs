@@ -1,10 +1,11 @@
 // Source adapters. Each source is a GitHub repository in the meobtis organisation containing
 // Markdown files with YAML front matter. A repository is complete (every text of its source); the adapter
-// decides which texts MEOBTIS indexes, e.g. SARIT's texts that are not Buddhist are left out here. To add a source, add an entry to SOURCES with a
-// `load(dir)` function that returns edition records:
+// decides which texts MEOBTIS indexes, e.g. SARIT's texts that are not Buddhist are left out here. To add a source, write
+// src/content/sources/<id>.md (name, links, terms, credit) and add a `load(dir)` function to ADAPTERS that returns edition
+// records:
 //
 //   {
-//     source: 'gretil',            // SOURCES[].id
+//     source: 'gretil',            // the source's id
 //     sourceId: 'sa_…',            // stable ID of the text within the source
 //     title: 'Abhidharmakośa',     // as given by the source (IAST or Devanāgarī)
 //     author?: 'Vasubandhu',
@@ -14,14 +15,12 @@
 //     note?: 'alternative version',// distinguishes several editions from one source
 //     dsbcCategory?: ['sūtrapiṭaka', 'avadāna'],
 //   }
-//
-// Each source also gives its attribution: `publisher`, `credit` (one sentence shown with every
-// edition) and its terms of use (`terms`, `termsUrl`).
 
 import { execFileSync } from 'node:child_process';
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { parse as parseYaml } from 'yaml';
+import { listContent } from '../../src/lib/content.mjs';
 import { devaToIast } from './text.mjs';
 
 /** Clone (or update) a source repository into the cache directory and return its path. */
@@ -112,21 +111,9 @@ function splitGretilTitle(raw) {
 	return { title: title.trim(), note: note || undefined };
 }
 
-export const SOURCES = [
-	{
-		id: 'gretil',
-		label: 'GRETIL',
-		name: 'Göttingen Register of Electronic Texts in Indian Languages',
-		homepage: 'https://gretil.sub.uni-goettingen.de/gretil.html',
-		repo: 'meobtis/gretil',
-		// Attribution shown with every edition, in the footer and on the About and Sources pages.
-		publisher: 'Göttingen State and University Library',
-		credit:
-			'Text from GRETIL, the Göttingen Register of Electronic Texts in Indian Languages, ' +
-			'maintained by the Göttingen State and University Library (SUB Göttingen), ' +
-			'and its contributors named in the edition details.',
-		terms: 'Licence as stated in each text; most are licensed CC BY-NC-SA 4.0.',
-		termsUrl: 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+/** How each source's texts are read. Its name, links, credit and terms are in src/content/sources/<id>.md. */
+const ADAPTERS = {
+	gretil: {
 		load(dir) {
 			const manifest = JSON.parse(readFileSync(join(dir, 'data/manifest.json'), 'utf8'));
 			const byId = new Map(manifest.map((e) => [e.id, e]));
@@ -159,18 +146,7 @@ export const SOURCES = [
 			});
 		},
 	},
-	{
-		id: 'dsbc',
-		label: 'DSBC',
-		name: 'Digital Sanskrit Buddhist Canon',
-		homepage: 'https://www.dsbcproject.org',
-		repo: 'meobtis/dsbc',
-		publisher: 'University of the West',
-		credit:
-			'Text from the Digital Sanskrit Buddhist Canon (DSBC), a project of the University of the West ' +
-			'with the Nagarjuna Institute, Kathmandu, and the input and proof-reading staff named in the edition details.',
-		terms: 'For non-commercial educational and research use, under the DSBC usage policy.',
-		termsUrl: 'https://www.dsbcproject.org/pages/usage-policy',
+	dsbc: {
 		load(dir) {
 			// Books are also exported one file per chapter (front matter has `chapter`); index whole books only.
 			return readTexts(dir)
@@ -191,19 +167,7 @@ export const SOURCES = [
 				});
 		},
 	},
-	{
-		id: 'sarit',
-		label: 'SARIT',
-		name: 'Search and Retrieval of Indic Texts',
-		homepage: 'https://sarit.indology.info',
-		repo: 'meobtis/sarit',
-		publisher: 'the SARIT project',
-		credit:
-			'Text from SARIT (Search and Retrieval of Indic Texts), a library of TEI-encoded Indic texts developed with ' +
-			'funding from the German Research Foundation (DFG) and the US National Endowment for the Humanities (NEH), ' +
-			'with the editors and the data-entry and encoding contributors named in the edition details.',
-		terms: 'Licence as stated in each text: CC BY-SA 4.0 or 3.0 (attribution and share-alike). Changes made in converting it are listed in the edition details.',
-		termsUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+	sarit: {
 		load(dir) {
 			// The repository has every SARIT text; MEOBTIS indexes the Buddhist ones (`buddhist: true`).
 			const all = readTexts(dir);
@@ -222,20 +186,7 @@ export const SOURCES = [
 			}));
 		},
 	},
-	{
-		id: 'wikisource',
-		label: 'Archive Nepal',
-		name: 'Archive Nepal: Nepalbhasa manuscripts',
-		homepage:
-			'https://www.archivenepal.org/search?size=n_100_n&filters%5B0%5D%5Bfield%5D=type&filters%5B0%5D%5Bvalues%5D%5B0%5D=Manuscript&filters%5B0%5D%5Btype%5D=all&filters%5B1%5D%5Bfield%5D=collection&filters%5B1%5D%5Bvalues%5D%5B0%5D=Nepalbhasa%20manuscripts&filters%5B1%5D%5Btype%5D=all',
-		repo: 'meobtis/wikisource',
-		publisher: 'Archive Nepal',
-		credit:
-			'Text from the Nepalbhasa manuscripts collection of Archive Nepal, digitised with UNESCO and the Asha Archives. ' +
-			'Archive Nepal stores the manuscripts on Wikisource, where volunteers transcribed them; some pages are unproofread ' +
-			'automatic transcription, and the proofreading levels are given in the edition details.',
-		terms: 'The transcriptions are on Wikisource under the Creative Commons Attribution-ShareAlike licence (CC BY-SA 4.0).',
-		termsUrl: 'https://creativecommons.org/licenses/by-sa/4.0/',
+	wikisource: {
 		load(dir) {
 			// The repository has every transcribed Index of the category; MEOBTIS indexes the Buddhist ones assessed as Sanskrit
 			// or Sanskrit mixed with Newar (`language: sa` or `mixed`), each in Devanāgarī and in IAST; the Newar texts are not indexed.
@@ -256,21 +207,7 @@ export const SOURCES = [
 				});
 		},
 	},
-	{
-		id: 'nagarjuna',
-		label: 'Nāgārjuna editions',
-		name: 'Critical editions of works of Nāgārjuna (Ye Shaoyong; Li Xuezhu; Phurtsham; Yonezawa)',
-		homepage: 'https://github.com/meobtis/nagarjuna',
-		repo: 'meobtis/nagarjuna',
-		publisher: 'Zhongxi Book Company; Tibetan Classics Publishing House; Naritasan Institute for Buddhist Studies',
-		credit:
-			'Sanskrit text of the critical editions by Ye Shaoyong (Mūlamadhyamakakārikā, 2011) and Li Xuezhu and Ye Shaoyong ' +
-			'(Yuktiṣaṣṭikākārikā, 2014) in the Sanskrit–Tibetan–Chinese Buddhist Texts Series (Zhongxi Book Company, Shanghai), and by ' +
-			'Phurtsham (Ratnāvalī, Tibetan Classics Publishing House, Lhasa), and the transliteration of the Vigrahavyāvartanī manuscript by ' +
-			'Yoshiyasu Yonezawa (Journal of the Naritasan Institute for Buddhist Studies 31, 2008). The readings are the work of the editors; the Tibetan ' +
-			'and Chinese texts, translations, notes and apparatus are not reproduced.',
-		terms: 'The editions are in copyright; the Sanskrit text is offered for research and study. Cite the printed editions.',
-		termsUrl: 'https://github.com/meobtis/nagarjuna',
+	nagarjuna: {
 		load(dir) {
 			return readTexts(dir).map(({ path, data }) => ({
 				source: 'nagarjuna',
@@ -289,19 +226,7 @@ export const SOURCES = [
 			}));
 		},
 	},
-	{
-		id: 'mahavastu',
-		label: 'Marciniak',
-		name: 'The Mahāvastu: A New Edition (Katarzyna Marciniak)',
-		homepage: 'https://github.com/meobtis/mahavastu',
-		repo: 'meobtis/mahavastu',
-		publisher: 'International Research Institute for Advanced Buddhology, Soka University',
-		credit:
-			"Sanskrit text of Katarzyna Marciniak's new edition of the Mahāvastu, Vols. II (2020) and III (2019), Bibliotheca " +
-			'Philologica et Philosophica Buddhica XIV (International Research Institute for Advanced Buddhology, Soka University). The ' +
-			'readings are the work of the editor; the introduction, apparatus and footnotes are not reproduced.',
-		terms: 'The edition is in copyright; the Sanskrit text is offered for research and study. Cite the printed volumes.',
-		termsUrl: 'https://github.com/meobtis/mahavastu',
+	mahavastu: {
 		load(dir) {
 			return readTexts(dir).map(({ path, data }) => ({
 				source: 'mahavastu',
@@ -313,19 +238,7 @@ export const SOURCES = [
 			}));
 		},
 	},
-	{
-		id: 'iriab',
-		label: 'ARIRIAB',
-		name: 'Annual Report of the International Research Institute for Advanced Buddhology (ARIRIAB) and St Petersburg Sanskrit Fragments',
-		homepage: 'https://list.indology.info/pipermail/indology/2019-May/050105.html',
-		repo: 'meobtis/iriab',
-		publisher: 'International Research Institute for Advanced Buddhology, Soka University',
-		credit:
-			'Sanskrit text transcribed from an edition in the Annual Report of the International Research Institute for Advanced Buddhology ' +
-			'at Soka University (ARIRIAB) or in St Petersburg Sanskrit Fragments I. The readings are the work of the editor named in the ' +
-			'edition details; the edition\'s introduction, translation, notes and apparatus are not reproduced.',
-		terms: 'The editions are © IRIAB, Soka University, and their authors. The transcriptions are offered for research and study; cite the printed edition.',
-		termsUrl: 'https://github.com/meobtis/iriab',
+	iriab: {
 		load(dir) {
 			return readTexts(dir).map(({ path, data }) => ({
 				source: 'iriab',
@@ -339,18 +252,7 @@ export const SOURCES = [
 			}));
 		},
 	},
-	{
-		id: 'bdrc',
-		label: 'BDRC',
-		name: 'Buddhist Digital Resource Center e-texts',
-		homepage: 'https://www.bdrc.io',
-		repo: 'meobtis/bdrc',
-		publisher: 'Buddhist Digital Resource Center',
-		credit:
-			'Text from the e-texts published by the Buddhist Digital Resource Center (BDRC) as open data in OpenPecha-Data. ' +
-			'The original collection (GRETIL, DSBC or another), editor and input details are given in the edition details.',
-		terms: 'BDRC publishes its e-texts as open data; the original collection\'s terms apply to the text.',
-		termsUrl: 'https://www.bdrc.io',
+	bdrc: {
 		load(dir) {
 			// The repository has every e-text found in OpenPecha-Data that is mainly in Latin or Devanāgarī script; a few are
 			// Tibetan (Wylie), English, Pāli or Gāndhārī layers of a work (`language`). MEOBTIS indexes the Sanskrit Buddhist ones in Latin or Devanāgarī script;
@@ -373,19 +275,7 @@ export const SOURCES = [
 				});
 		},
 	},
-	{
-		id: 'schoyen',
-		label: 'Schøyen',
-		name: 'Buddhist Manuscripts in the Schøyen Collection',
-		homepage: 'https://www.hermesbooks.no/downloads',
-		repo: 'meobtis/schoyen',
-		publisher: 'Hermes Publishing, Oslo',
-		credit:
-			'Text transcribed from an edition in Buddhist Manuscripts in the Schøyen Collection (general editor Jens Braarvig; ' +
-			'Hermes Publishing, Oslo). The readings and restorations are the work of the editor named in the edition details; ' +
-			'the edition\'s introduction, notes, parallel texts and translation are not reproduced.',
-		terms: 'The edition is in copyright, all rights reserved. The transcription is offered for research and study; no licence is granted. Cite the printed edition.',
-		termsUrl: 'https://github.com/meobtis/schoyen/blob/main/LICENSE.md',
+	schoyen: {
 		load(dir) {
 			return readTexts(dir).map(({ path, data }) => ({
 				source: 'schoyen',
@@ -398,18 +288,7 @@ export const SOURCES = [
 			}));
 		},
 	},
-	{
-		id: 'titus',
-		label: 'TITUS',
-		name: 'Thesaurus Indogermanischer Text- und Sprachmaterialien',
-		homepage: 'https://titus.uni-frankfurt.de/texte/texte2.htm#buskt',
-		repo: 'meobtis/titus',
-		publisher: 'Goethe-Universität Frankfurt am Main',
-		credit:
-			'Text from TITUS (Thesaurus Indogermanischer Text- und Sprachmaterialien), Goethe-Universität Frankfurt am Main, ' +
-			'with the data-entry contributors named in the edition details.',
-		terms: 'For scholarly research and study; no parts may be republished without permission from the TITUS project.',
-		termsUrl: 'https://titus.uni-frankfurt.de/texte/texte2.htm#buskt',
+	titus: {
 		load(dir) {
 			return readTexts(dir).map(({ path, data }) => ({
 				source: 'titus',
@@ -422,4 +301,13 @@ export const SOURCES = [
 			}));
 		},
 	},
-];
+};
+
+/** The sources in the order their editions are listed (`order` in src/content/sources). */
+export const SOURCES = listContent('sources').map(({ id, data, body }) => {
+	if (!ADAPTERS[id]) throw new Error(`src/content/sources/${id}.md: no adapter in scripts/catalog/sources.mjs`);
+	const { order, label, name, homepage, repo, publisher, terms, termsUrl } = data;
+	return { id, label, name, homepage, repo, publisher, credit: body, terms, termsUrl, load: ADAPTERS[id].load };
+});
+for (const id of Object.keys(ADAPTERS))
+	if (!SOURCES.some((s) => s.id === id)) throw new Error(`No src/content/sources/${id}.md for the ${id} adapter`);

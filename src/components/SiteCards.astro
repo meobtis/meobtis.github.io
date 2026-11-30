@@ -1,6 +1,11 @@
 ---
-// Cards for related sites (src/data/sites.json), each with a local copy of the site's social-sharing image.
-import sites from '../data/sites.json';
+// Cards for related sites (src/content/sites), each with a local copy of the site's social-sharing image.
+// The cards are the files of src/content/sites.
+import { getCollection } from 'astro:content';
+
+const sites = (await getCollection('sites'))
+	.sort((a, b) => a.data.order - b.data.order)
+	.map((entry) => ({ ...entry.data, description: entry.body?.trim() }));
 ---
 
 <ul class="cards not-content">

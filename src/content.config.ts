@@ -16,6 +16,74 @@ const editionRef = z.string().regex(/^[a-z]+:[^\s]+$/, 'Expected "<source>:<sour
 export const collections = {
 	docs: defineCollection({ loader: docsLoader(), schema: docsSchema() }),
 
+	/** The text of the pages built in code (src/lib/pages.ts). */
+	pages: defineCollection({
+		loader: glob({ base: './src/content/pages', pattern: '*.md' }),
+		schema: z.looseObject({
+			title: z.string().optional(),
+			description: z.string().optional(),
+			descriptionWithIntroduction: z.string().optional(),
+			/** translations.md only: the reading order. */
+			order: z.array(z.string()).optional(),
+		}),
+	}),
+
+	/** The "Related sites" cards on the About page; the body describes the site. */
+	sites: defineCollection({
+		loader: glob({ base: './src/content/sites', pattern: '*.md' }),
+		schema: z.strictObject({
+			title: z.string(),
+			url: z.url(),
+			image: z.string(),
+			alt: z.string(),
+			order: z.number(),
+		}),
+	}),
+
+	/** About › Other collections: a file per group (its body describes it) and, in the group's folder, one per collection. */
+	otherCollections: defineCollection({
+		loader: glob({ base: './src/content/other-collections', pattern: '**/*.md' }),
+		schema: z.union([
+			z.strictObject({
+				name: z.string(),
+				order: z.number(),
+				access: z.string(),
+				/** Why MEOBTIS does not index it. */
+				why: z.string(),
+				links: z.array(z.strictObject({ label: z.string(), url: z.url() })),
+				contents: z
+					.strictObject({
+						label: z.string(),
+						note: z.string(),
+						groups: z.array(z.strictObject({ heading: z.string(), entries: z.array(z.string()) })),
+					})
+					.optional(),
+			}),
+			z.strictObject({ label: z.string(), order: z.number() }),
+		]),
+	}),
+
+	/** Reading orders of a category: one file each; the body introduces the order. See src/lib/orders.ts. */
+	orders: defineCollection({
+		loader: glob({ base: './src/content/orders', pattern: '*.md' }),
+		schema: z.strictObject({
+			/** "group/category", e.g. "sutra/agama". */
+			category: z.string(),
+			/** The last part of the order's address. */
+			id: z.string(),
+			label: z.string(),
+			/** Where a category has several orders, which comes first. */
+			order: z.number(),
+			groups: z.array(
+				z.strictObject({
+					heading: z.string(),
+					note: z.string().optional(),
+					works: z.array(z.strictObject({ ref: editionRef, label: z.string().optional() })),
+				}),
+			),
+		}),
+	}),
+
 	/**
 	 * Introductions: researched descriptions of a work and the history of its editions.
 	 * One Markdown file per work, kept here so the source texts stay untouched. The body is

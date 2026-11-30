@@ -3,21 +3,16 @@
 // so that new sources are credited automatically.
 import Default from '@astrojs/starlight/components/Footer.astro';
 import { catalog } from '../lib/catalog';
+import { page } from '../lib/pages';
+
+// The credit line is src/content/pages/footer.md; {sources} lists the sources.
+const links = catalog.sources.map((s) => `<a href="${s.homepage.replace(/&/g, '&amp;')}" title="${s.name}">${s.label}</a> (${s.publisher})`);
+const sources = links.length > 1 ? `${links.slice(0, -1).join(', ')} and ${links.at(-1)}` : links.join('');
+const credits = (await page('footer', { sources })).inline();
 ---
 
 <Default />
-<p class="source-credits">
-	Texts from{' '}
-	{
-		catalog.sources.map((s, i) => (
-			<>
-				{i > 0 && (i === catalog.sources.length - 1 ? ' and ' : ', ')}
-				<a href={s.homepage} title={s.name}>{s.label}</a> ({s.publisher})
-			</>
-		))
-	}, converted to Markdown by MEOBTIS. Each text is subject to its source’s terms. <a href="/about/#credits">Credits</a> ·
-	<a href="/about/#related-sites">Related sites</a>
-</p>
+<p class="source-credits" set:html={credits} />
 
 <style>
 	.source-credits {
@@ -25,7 +20,7 @@ import { catalog } from '../lib/catalog';
 		font-size: var(--sl-text-xs);
 		color: var(--sl-color-gray-3);
 	}
-	.source-credits a {
+	.source-credits :global(a) {
 		color: inherit;
 	}
 </style>

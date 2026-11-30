@@ -4,25 +4,22 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { readerUrl, sourceById } from '../../lib/catalog';
 import { introductions } from '../../lib/introductions';
 import { translations } from '../../lib/translations';
+import { page } from '../../lib/pages';
 
 const intros = await introductions();
+const text = await page('translations');
 ---
 
 <StarlightPage
 	frontmatter={{
-		title: 'Translations',
-		description:
-			'Selected Buddhist Sanskrit texts translated into English, with an option on each page to show the interlinear grammatical analysis.',
+		title: text.text('title'),
+		description: text.text('description'),
 		tableOfContents: false,
 		editUrl: false,
 		lastUpdated: false,
 	}}
 >
-	<p>
-		Selected Sanskrit-to-English translations from the <a href="https://github.com/meobtis/meobtis-en">meobtis-en</a>{' '}
-		repository, listed in reading order. Each page displays the English translation and includes a switch to show the
-		four-line interlinear view (Sanskrit, grammatical analysis, word-by-word gloss, and translation).
-	</p>
+	<Fragment set:html={text.html()} />
 
 	<ol class="works not-content">
 		{

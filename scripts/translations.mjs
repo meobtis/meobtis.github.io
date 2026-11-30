@@ -23,16 +23,6 @@ const args = new Set(process.argv.slice(2));
 const cacheDir = join(root, '.cache/sources');
 const targetFile = join(root, 'src/data/translations.json');
 
-// Optional reading order for curated texts; any newly added text appears after these alphabetically.
-const READING_ORDER = [
-	'pratityasamutpadamahayanasutra',
-	'satyasutra',
-	'catusparisat-sutram',
-	'ajitasenavyakarana',
-	'salistambasutram',
-	'prajnaparamitahrdayasutram-samksiptamatrka',
-];
-
 const slugify = (s) =>
 	s
 		.normalize('NFD')
@@ -115,11 +105,8 @@ for (const enPath of enFiles) {
 	items.push(record);
 }
 
-const orderOf = (slug) => {
-	const idx = READING_ORDER.indexOf(slug);
-	return idx >= 0 ? idx : READING_ORDER.length;
-};
-items.sort((a, b) => orderOf(a.slug) - orderOf(b.slug) || a.title.localeCompare(b.title));
+// The reading order is set in src/content/pages/translations.md and applied by the site; the index is by title.
+items.sort((a, b) => a.title.localeCompare(b.title));
 
 mkdirSync(dirname(targetFile), { recursive: true });
 writeFileSync(targetFile, JSON.stringify({ repo: REPO, items }, null, '\t') + '\n', 'utf8');

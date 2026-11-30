@@ -1,12 +1,28 @@
 ---
 // The external collections page: groups of collections, each with a description, how it can be
-// used, why MEOBTIS does not index it, and links. Data: src/data/collections.json.
-import data from '../data/collections.json';
+// used, why MEOBTIS does not index it, and links. Content: src/content/other-collections.
+// The groups and collections are the files of src/content/other-collections.
+import { getCollection } from 'astro:content';
+
+const entries = await getCollection('otherCollections');
+const byOrder = (a: (typeof entries)[number], b: (typeof entries)[number]) => a.data.order - b.data.order;
+const groups = entries
+	.filter((group) => !group.id.includes('/'))
+	.sort(byOrder)
+	.map((group) => ({
+		id: group.id,
+		label: 'label' in group.data ? group.data.label : '',
+		description: group.body?.trim(),
+		items: entries
+			.filter((item) => item.id.startsWith(`${group.id}/`))
+			.sort(byOrder)
+			.flatMap((item) => ('name' in item.data ? [{ ...item.data, summary: item.body?.trim() }] : [])),
+	}));
 ---
 
 <div class="collections not-content">
 	{
-		data.groups.map((g) => (
+		groups.map((g) => (
 			<section id={g.id}>
 				<h2>{g.label}</h2>
 				<p class="group-desc">{g.description}</p>

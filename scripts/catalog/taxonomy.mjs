@@ -1,99 +1,15 @@
 // MEOBTIS taxonomy: group → category (one page each) → optional section (heading within a page).
 // Groups and categories are listed in display order.
 
-export const TAXONOMY = [
-	{
-		id: 'sutra',
-		label: 'Sūtra',
-		description: 'Discourses attributed to the Buddha (Sūtrapiṭaka).',
-		categories: [
-			{ id: 'agama', label: 'Āgama', description: 'Early discourses from the Āgama collections.' },
-			{ id: 'mahayana-sutra', label: 'Mahāyāna sūtras', description: 'Mahāyāna sūtras other than the Prajñāpāramitā.' },
-			{ id: 'prajnaparamita', label: 'Prajñāpāramitā', description: 'The Perfection of Wisdom sūtras.' },
-			{ id: 'dharani', label: 'Dhāraṇī', description: 'Dhāraṇī and protective (rakṣā) texts.' },
-			{ id: 'avadana', label: 'Avadāna', description: 'Edifying narratives of deeds and their fruits, including later Nepalese avadānas and vrata stories.' },
-			{ id: 'jataka', label: 'Jātaka', description: 'Stories of the Buddha’s previous lives.' },
-			{ id: 'buddha-life', label: 'Life of the Buddha', description: 'Biographies of the Buddha in sūtra form.' },
-		],
-	},
-	{
-		id: 'vinaya',
-		label: 'Vinaya',
-		description: 'Monastic discipline (Vinayapiṭaka).',
-		categories: [
-			{ id: 'pratimoksa', label: 'Prātimokṣa and karmavācanā', description: 'Codes of monastic rules and the formulas for monastic procedures.' },
-			{ id: 'vinayavastu', label: 'Vinayavastu', description: 'Sections (vastu) of the Mūlasarvāstivāda Vinaya.' },
-			{ id: 'vinaya-other', label: 'Other Vinaya texts', description: 'Other Vinaya texts, manuals and Nepalese pārājikā texts.' },
-		],
-	},
-	{
-		id: 'sastra',
-		label: 'Śāstra',
-		description: 'Treatises and commentaries (Śāstrapiṭaka).',
-		categories: [
-			{ id: 'abhidharma', label: 'Abhidharma', description: 'Abhidharma treatises, including the Abhidharmakośa and its commentaries.' },
-			{ id: 'madhyamaka', label: 'Madhyamaka', description: 'Works of the Middle Way school.' },
-			{ id: 'yogacara', label: 'Yogācāra', description: 'Works of the Yogācāra (Vijñānavāda) school.' },
-			{ id: 'madhyamaka-yogacara', label: 'Madhyamaka–Yogācāra', description: 'Works synthesising Madhyamaka and Yogācāra, and treatises on the bodhisattva path.' },
-			{ id: 'pramana', label: 'Pramāṇa', description: 'Epistemology and logic (pramāṇa, hetuvidyā).' },
-			{ id: 'prajnaparamita-sastra', label: 'Prajñāpāramitā commentaries', description: 'Commentaries on the Perfection of Wisdom, including the Abhisamayālaṅkāra literature.' },
-			{ id: 'lekha', label: 'Lekha', description: 'Epistles and letters of advice.' },
-			{ id: 'sastra-other', label: 'Other treatises', description: 'Treatises that do not fit the categories above.' },
-		],
-	},
-	{
-		id: 'tantra',
-		label: 'Tantra',
-		description: 'Tantras, their commentaries and tantric practice texts (Vajrayāna).',
-		categories: [
-			{ id: 'tantras', label: 'Tantras', description: 'The tantras themselves, grouped by class.' },
-			{ id: 'tantra-commentary', label: 'Tantra commentaries', description: 'Commentaries (ṭīkā, pañjikā) and treatises on the tantras, grouped by class.' },
-			{ id: 'sadhana', label: 'Sādhana and ritual', description: 'Sādhanas, maṇḍala and initiation manuals, and ritual handbooks.' },
-			{ id: 'giti', label: 'Songs of realisation', description: 'Dohā and gīti songs.' },
-		],
-	},
-	{
-		id: 'stotra',
-		label: 'Stotra',
-		description: 'Hymns and praises.',
-		categories: [
-			{ id: 'stotra-buddha', label: 'Hymns to the Buddha', description: 'Hymns to Śākyamuni and the buddhas, the Three Jewels and sacred places.' },
-			{ id: 'stotra-bodhisattva', label: 'Hymns to bodhisattvas', description: 'Hymns to Avalokiteśvara, Mañjuśrī and other bodhisattvas.' },
-			{ id: 'stotra-deity', label: 'Hymns to goddesses and deities', description: 'Hymns to Tārā, Prajñāpāramitā, Vajrayoginī and other deities.' },
-		],
-	},
-	{
-		id: 'literature',
-		label: 'Literature',
-		description: 'Poetry, drama and gnomic verse.',
-		categories: [
-			{ id: 'kavya', label: 'Kāvya', description: 'Ornate poetry.' },
-			{ id: 'nataka', label: 'Nāṭaka', description: 'Drama.' },
-			{ id: 'niti', label: 'Nīti and subhāṣita', description: 'Gnomic and didactic verse.' },
-		],
-	},
-	{
-		id: 'sciences',
-		label: 'Sciences',
-		description: 'Grammar, poetics, astronomy, medicine and the arts.',
-		categories: [
-			{ id: 'vyakarana', label: 'Vyākaraṇa', description: 'Grammar.' },
-			{ id: 'alamkara', label: 'Alaṃkāra and chandas', description: 'Poetics and metrics.' },
-			{ id: 'jyotisa', label: 'Jyotiṣa', description: 'Astronomy and astrology.' },
-			{ id: 'cikitsa', label: 'Cikitsā', description: 'Medicine.' },
-			{ id: 'silpa', label: 'Śilpa', description: 'Arts, crafts and iconometry.' },
-		],
-	},
-	{
-		id: 'other',
-		label: 'Other',
-		description: 'Modern compositions and miscellaneous works.',
-		categories: [
-			{ id: 'modern', label: 'Modern works', description: 'Modern Sanskrit compositions on Buddhism.' },
-			{ id: 'miscellaneous', label: 'Miscellaneous', description: 'Works not classified elsewhere.' },
-		],
-	},
-];
+import { listContent } from '../../src/lib/content.mjs';
+
+/** Groups and their categories, in the order shown: edit them in src/content/categories (one file per group). */
+export const TAXONOMY = listContent('categories').map(({ id, data, body }) => ({
+	id,
+	label: data.label,
+	description: body,
+	categories: data.categories.map((c) => ({ id: c.id, label: c.label, description: c.description })),
+}));
 
 export const CATEGORY_IDS = new Set(TAXONOMY.flatMap((g) => g.categories.map((c) => `${g.id}/${c.id}`)));
 

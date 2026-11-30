@@ -4,6 +4,7 @@
 import { Marked } from 'marked';
 import markedFootnote from 'marked-footnote';
 import { composeIntroduction, type Introduction } from '../lib/introductions';
+import { page } from '../lib/pages';
 
 interface Props {
 	intro: Introduction;
@@ -27,6 +28,9 @@ const html = (await marked.parse(composeIntroduction(intro, editionRef, editionL
 	// Back-links: "↑" (in Noto Sans) instead of "↩", which falls back to an emoji font.
 	.replace(/(data-ref-backref[^>]*>)↩/g, '$1↑');
 const date = intro.data.updated.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
+const editUrl = `https://github.com/meobtis/meobtis.github.io/blob/main/src/content/introductions/${intro.id}.md`;
+// The line under the introduction is src/content/pages/introduction-note.md.
+const status = (await page('introduction-note', { date, editUrl })).inline();
 
 /** What a parallel's link leads to, by its host: its name, and the language of the link text. */
 function parallelHost({ tradition, url }: Introduction['data']['parallels'][number]) {
@@ -57,14 +61,7 @@ function parallelHost({ tradition, url }: Introduction['data']['parallels'][numb
 			</div>
 		)
 	}
-	<p class="intro-status">
-		Based on research on the internet; it may contain inaccuracies. <a href="/about/#introductions"
-			>About the introductions</a
-		> · Updated {date} · <a
-			href={`https://github.com/meobtis/meobtis.github.io/blob/main/src/content/introductions/${intro.id}.md`}
-			>Suggest a correction</a
-		>
-	</p>
+	<p class="intro-status" set:html={status} />
 </section>
 
 <style>

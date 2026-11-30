@@ -3,26 +3,22 @@
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { Card, CardGrid } from '@astrojs/starlight/components';
 import { catalog, categoryUrl, slugify } from '../../lib/catalog';
+import { page } from '../../lib/pages';
 
 const total = catalog.works.length;
 const editions = catalog.works.reduce((n, w) => n + w.editions.length, 0);
 const groups = catalog.groups.filter((g) => g.count > 0);
+const text = await page('texts', { total, editions, sources: catalog.sources.length });
 ---
 
 <StarlightPage
 	frontmatter={{
-		title: 'Texts',
-		description: `Index of ${total} Buddhist texts in Sanskrit, organised by category, with links to Markdown editions.`,
+		title: text.text('title'),
+		description: text.text('description'),
 	}}
 	headings={groups.map((g) => ({ depth: 2, slug: slugify(g.label), text: g.label }))}
 >
-	<p>
-		The index lists <strong>{total}</strong> Buddhist texts in Sanskrit, with <strong>{editions}</strong> Markdown
-		editions converted from {catalog.sources.length} sources. When a text is available from more than one source, it
-		is listed once, with a link to each edition. Every link names its source. You can also browse <a
-			href="/texts/all/">all texts A–Z</a
-		> or use the search.
-	</p>
+	<Fragment set:html={text.html()} />
 
 	<CardGrid>
 		{

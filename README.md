@@ -22,6 +22,13 @@ keeps only an index of them (`src/data/translations.json`), and each `/translati
 Where there is an interlinear version, a switch on the page shows it in four lines: Sanskrit, grammatical analysis,
 word-by-word gloss and translation.
 
+## Editing the site
+
+**All content is Markdown in [`src/content`](src/content), made to be edited by hand.** Page text, titles, lists and
+their order live there, with structured fields in YAML front matter; the code holds layout and logic only.
+[`src/content/README.md`](src/content/README.md) says which file to edit for what. `src/data/` holds only generated
+indexes.
+
 ## Sources
 
 | Source | Markdown repository | Original |
@@ -43,7 +50,7 @@ catalogue builder (`scripts/catalog`) then chooses what MEOBTIS indexes and merg
 indexes the Buddhist texts (24 of 83), and for GRETIL the texts in its two Buddhist sections and five Buddhist editions that GRETIL files under poetry (351 of 766); the others stay in the
 repository.
 
-Other collections that are not indexed (IRIAB and the Gilgit facsimiles, the Schøyen Collection, Nepalese manuscripts, DCS, BuddhaNexus and more) are described, with links, on the site's *Other collections* page: `src/content/docs/about/collections.mdx`, with its data in `src/data/collections.json`.
+Other collections that are not indexed (IRIAB and the Gilgit facsimiles, the Schøyen Collection, Nepalese manuscripts, DCS, BuddhaNexus and more) are described, with links, on the site's *Other collections* page: `src/content/docs/about/collections.mdx`, with one file per collection in `src/content/other-collections/`.
 
 The texts are subject to their sources' terms. GRETIL texts carry a licence in each file,
 mostly CC BY-NC-SA 4.0. SARIT texts are CC BY-SA 4.0 or 3.0. DSBC texts are for non-commercial educational and research use;
@@ -72,7 +79,7 @@ flowchart LR
    `Abhisamayālaṃkāravṛttiḥ sphuṭārthā` and `अभिसमयालङ्कारवृत्तिः स्फुटार्था` become one
    work.
 3. **Classify.** Each work gets a category in the MEOBTIS taxonomy
-   (`scripts/catalog/taxonomy.mjs`), in this order of preference:
+   (listed in `src/content/categories/`; assigned by `scripts/catalog/taxonomy.mjs`), in this order of preference:
    1. a manual override;
    2. DSBC's own category (Sūtrapiṭaka › Avadāna, Śāstrapiṭaka › Pramāṇa, …);
    3. title and author rules for GRETIL texts (`scripts/catalog/classify.mjs`), since
@@ -93,10 +100,10 @@ flowchart LR
    text is found once, through its index entry.
 
 Cases the rules get wrong are corrected in
-[`scripts/catalog/overrides.mjs`](scripts/catalog/overrides.mjs). The overrides can merge
+[`src/content/catalogue/`](src/content/catalogue). The overrides can merge
 editions the key misses, split editions it wrongly joins, and override a category, a
-title or an edition label, and choose a work's best edition, the one its **Read** button opens (`BEST`, where the default
-order of sources would put a less complete or less readable one first). `pnpm catalog --report` lists every work merged across sources
+title or an edition label, and choose a work's best edition, the one its **Read** button opens (`best` in
+`default-editions.md`, where the default order of sources would put a less complete or less readable one first). `pnpm catalog --report` lists every work merged across sources
 and any work that could not be classified.
 
 ### Introductions
@@ -172,8 +179,8 @@ Empty categories are hidden.
    in each text's front matter what a website needs to choose by (such as whether it is Buddhist). Put the texts
    under `texts/`, each with YAML front matter giving at least a title, a script and the
    original URL.
-2. Add an adapter to `SOURCES` in
-   [`scripts/catalog/sources.mjs`](scripts/catalog/sources.mjs) that maps the front matter
+2. Describe it in `src/content/sources/<name>.md` (name, links, terms, credit and `order`), and add an adapter to
+   `ADAPTERS` in [`scripts/catalog/sources.mjs`](scripts/catalog/sources.mjs) that maps the front matter
    to edition records (see the comment at the top of that file). If the source has its own
    categories, map them in `taxonomy.mjs`.
 3. Run `pnpm run catalog --report`, review the merges, add overrides where needed, and commit
@@ -185,7 +192,8 @@ Empty categories are hidden.
 Add `en/<name>.md` to `meobtis/meobtis-en`, and `interlinear/<name>.md` beside it if there is an interlinear version.
 Front matter gives the `title` and, to link the translation to its Sanskrit work, the DSBC `book_id` or the
 `gretil_id`; `source_url` and `english_title` are optional. After a push the site rebuilds and the page, the sidebar
-entry and the overview appear without any change here. The page address comes from the `title`.
+entry and the overview appear without any change here. The page address comes from the `title`. A new translation is
+listed after the others; place it with the `order` list in `src/content/pages/translations.md`.
 
 ## Project structure
 
@@ -195,15 +203,20 @@ entry and the overview appear without any change here. The page address comes fr
 ├── scripts/catalog/               # catalogue builder
 │   ├── build.mjs                  #   entry point: load → merge → classify → write
 │   ├── sources.mjs                #   one adapter per source repository
-│   ├── taxonomy.mjs               #   groups, categories, DSBC category mapping
+│   ├── taxonomy.mjs               #   DSBC category mapping
 │   ├── classify.mjs               #   rules for texts without a source category
-│   ├── overrides.mjs              #   manual merges, splits, categories, titles
+│   ├── overrides.mjs              #   reads the corrections in src/content/catalogue
 │   └── text.mjs                   #   Devanāgarī → IAST, title normalisation
 ├── scripts/translations.mjs       # translation index builder
 ├── .claude/skills/augment-text/   # Claude Code skill that writes introductions
 ├── scripts/introductions.mjs      # find/missing/check/status helper for introductions
 ├── src/
-│   ├── content/introductions/     # researched introductions, one Markdown file per work
+│   ├── content/                   # all hand-written content, in Markdown (see its README)
+│   │   ├── docs/                  #   home page, About, Sources, reading path (MDX)
+│   │   ├── introductions/         #   researched introductions, one file per work
+│   │   ├── pages/                 #   text of the pages built in code; translation order
+│   │   ├── catalogue/             #   merges, splits, titles, categories, default editions
+│   │   └── …                      #   categories, sources, orders, sites, other collections
 │   ├── data/catalog.json          # generated catalogue (committed)
 │   ├── data/translations.json     # generated translation index (committed)
 │   ├── lib/catalog.ts             # typed access to the catalogue
@@ -216,7 +229,6 @@ entry and the overview appear without any change here. The page address comes fr
 │   ├── pages/texts/               # /texts/, /texts/all/, /texts/<group>/<category>/
 │   ├── pages/read/                # /read/<source>/<sourceId>/: one reader page per edition
 │   ├── pages/translations/        # /translations/ and one page per translation
-│   ├── content/docs/              # home page, About and Sources (MDX)
 │   └── styles/rosely.css          # Rosely colours for Starlight
 └── astro.config.mjs               # Starlight config; sidebar generated from the catalogue
 ```

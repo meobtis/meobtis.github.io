@@ -35,6 +35,9 @@ export interface Work {
 	category: string;
 	/** Heading within the category page, e.g. "Yoginī tantra". */
 	section?: string;
+	/** The text this work is a commentary on, and the commentaries on this work: each named by its first edition. */
+	commentaryOn?: string;
+	commentaries?: string[];
 	editions: Edition[];
 }
 
@@ -82,6 +85,24 @@ export const categoryUrl = (group: Group, category: Category) => `/texts/${group
 
 export const worksIn = (group: Group, category: Category) =>
 	catalog.works.filter((w) => w.category === `${group.id}/${category.id}`);
+
+const workByRef = new Map(catalog.works.flatMap((w) => w.editions.map((e) => [e.ref, w])));
+
+/** The text a work is a commentary on, if any. */
+export const textOf = (w: Work) => (w.commentaryOn ? workByRef.get(w.commentaryOn) : undefined);
+
+/** The commentaries on a work, in the order of src/content/catalogue/commentaries.md. */
+export const commentariesOf = (w: Work) => (w.commentaries ?? []).map((ref) => workByRef.get(ref)!);
+
+/** A list without the commentaries whose text (or whose text's text) is in it: those are shown under that text. */
+export function withoutNested(works: Work[]): Work[] {
+	const listed = new Set(works);
+	const nested = (w: Work): boolean => {
+		const text = textOf(w);
+		return Boolean(text) && (listed.has(text!) || nested(text!));
+	};
+	return works.filter((w) => !nested(w));
+}
 
 export const sourceById = Object.fromEntries(catalog.sources.map((s) => [s.id, s]));
 

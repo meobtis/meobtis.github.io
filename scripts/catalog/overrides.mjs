@@ -11,11 +11,15 @@ export const SPLIT = new Set(field('catalogue/split.md', 'split', 'list'));
 export const CATEGORY_OVERRIDES = field('catalogue/categories.md', 'categories', 'map');
 /** Display title for an edition's work. */
 export const TITLE_OVERRIDES = field('catalogue/titles.md', 'titles', 'map');
+/** Author shown for an edition's work. */
+export const AUTHOR_OVERRIDES = field('catalogue/titles.md', 'authors', 'map');
 /** Devanāgarī title for an edition's work; an empty string shows none. */
 export const TITLE_DEVA_OVERRIDES = field('catalogue/titles.md', 'devanagari', 'map');
 /** Edition notes shown in link labels where one source has several editions of a work. */
 export const EDITION_NOTES = field('catalogue/edition-notes.md', 'notes', 'map');
 /** The best edition of a work (the Read button), where the default order would put another first. */
 export const BEST = new Set(field('catalogue/default-editions.md', 'best', 'list'));
+/** The commentaries on each text, in listing order. */
+export const COMMENTARIES = field('catalogue/commentaries.md', 'commentaries', 'list');
 /** Editions ordered first before the work's title, category and labels are decided. */
 export const PRIMARY = new Set(field('catalogue/default-editions.md', 'primary', 'list'));

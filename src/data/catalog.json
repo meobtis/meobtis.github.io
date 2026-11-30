@@ -1,5 +1,5 @@
 {
-	"generated": "2026-11-29T21:26:30.000Z",
+	"generated": "2026-11-30T07:34:32.278Z",
 	"sources": [
 		{
 			"id": "gretil",
@@ -14,7 +14,7 @@
 			"skipped": 415,
 			"url": "https://github.com/meobtis/gretil",
 			"editions": 351,
-			"works": 301
+			"works": 309
 		},
 		{
 			"id": "dsbc",
@@ -28,7 +28,7 @@
 			"termsUrl": "https://www.dsbcproject.org/pages/usage-policy",
 			"url": "https://github.com/meobtis/dsbc",
 			"editions": 913,
-			"works": 446
+			"works": 451
 		},
 		{
 			"id": "sarit",
@@ -113,7 +113,7 @@
 			"termsUrl": "https://www.bdrc.io",
 			"url": "https://github.com/meobtis/bdrc",
 			"editions": 636,
-			"works": 264
+			"works": 272
 		},
 		{
 			"id": "schoyen",
@@ -216,10 +216,10 @@
 					"id": "vinaya-other",
 					"label": "Other Vinaya texts",
 					"description": "Other Vinaya texts, manuals and Nepalese pārājikā texts.",
-					"count": 15
+					"count": 16
 				}
 			],
-			"count": 40
+			"count": 41
 		},
 		{
 			"id": "sastra",
@@ -230,19 +230,19 @@
 					"id": "abhidharma",
 					"label": "Abhidharma",
 					"description": "Abhidharma treatises, including the Abhidharmakośa and its commentaries.",
-					"count": 20
+					"count": 22
 				},
 				{
 					"id": "madhyamaka",
 					"label": "Madhyamaka",
 					"description": "Works of the Middle Way school.",
-					"count": 30
+					"count": 33
 				},
 				{
 					"id": "yogacara",
 					"label": "Yogācāra",
 					"description": "Works of the Yogācāra (Vijñānavāda) school.",
-					"count": 27
+					"count": 29
 				},
 				{
 					"id": "madhyamaka-yogacara",
@@ -254,7 +254,7 @@
 					"id": "pramana",
 					"label": "Pramāṇa",
 					"description": "Epistemology and logic (pramāṇa, hetuvidyā).",
-					"count": 58
+					"count": 60
 				},
 				{
 					"id": "prajnaparamita-sastra",
@@ -272,10 +272,10 @@
 					"id": "sastra-other",
 					"label": "Other treatises",
 					"description": "Treatises that do not fit the categories above.",
-					"count": 2
+					"count": 3
 				}
 			],
-			"count": 189
+			"count": 199
 		},
 		{
 			"id": "tantra",
@@ -542,7 +542,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/PBD67401D.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PBD67401D"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:797"
 		},
 		{
 			"title": "Abhidharmadīpa",
@@ -562,19 +563,6 @@
 					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/a/Abhidharmad%C4%ABpa.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/a/Abhidharmad%C4%ABpa.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalamitra-abhidharmadIpa.xml"
-				},
-				{
-					"ref": "gretil:sa_vimalamitra-abhidharmadIpa-comm",
-					"source": "gretil",
-					"sourceId": "sa_vimalamitra-abhidharmadIpa-comm",
-					"label": "GRETIL (with Vibhāṣāprabhāvṛtti)",
-					"script": "iast",
-					"title": "Abhidharmadīpa with autoentary Vibhāṣāprabhāvṛtti",
-					"counterpart": "dsbc:462",
-					"slug": "gretil/sa_vimalamitra-abhidharmadIpa-comm",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/a/Abhidharmad%C4%ABpa%20with%20auto(_)entary%20Vibh%C4%81%E1%B9%A3%C4%81prabh%C4%81v%E1%B9%9Btti.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/a/Abhidharmad%C4%ABpa%20with%20auto(_)entary%20Vibh%C4%81%E1%B9%A3%C4%81prabh%C4%81v%E1%B9%9Btti.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalamitra-abhidharmadIpa-comm.xml"
 				},
 				{
 					"ref": "gretil:sa_vimalamitra-abhidharmadIpa-1-383",
@@ -603,19 +591,6 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/94"
 				},
 				{
-					"ref": "dsbc:95",
-					"source": "dsbc",
-					"sourceId": "95",
-					"label": "DSBC (Ṭīkā)",
-					"script": "iast",
-					"title": "Abhidharmadīpaṭīkā",
-					"counterpart": "dsbc:462",
-					"slug": "dsbc/95",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/abhidharma/Abhidharmad%C4%ABpa%E1%B9%AD%C4%ABk%C4%81.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/abhidharma/Abhidharmad%C4%ABpa%E1%B9%AD%C4%ABk%C4%81.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/95"
-				},
-				{
 					"ref": "dsbc:461",
 					"source": "dsbc",
 					"sourceId": "461",
@@ -629,19 +604,6 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/461"
 				},
 				{
-					"ref": "dsbc:462",
-					"source": "dsbc",
-					"sourceId": "462",
-					"label": "DSBC देवनागरी (Ṭīkā)",
-					"script": "deva",
-					"title": "अभिधर्मदीपटीका विभासाप्रभावृत्ति",
-					"counterpart": "dsbc:95",
-					"slug": "dsbc/462",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A4%BE%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A4%BE%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/462"
-				},
-				{
 					"ref": "bdrc:P0EB5A807",
 					"source": "bdrc",
 					"sourceId": "P0EB5A807",
@@ -653,6 +615,69 @@
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P0EB5A807.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P0EB5A807.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P0EB5A807"
+				},
+				{
+					"ref": "bdrc:PB14494EF",
+					"source": "bdrc",
+					"sourceId": "PB14494EF",
+					"label": "BDRC (via GRETIL)",
+					"script": "iast",
+					"title": "Abhidharmadīpa",
+					"counterpart": "dsbc:461",
+					"slug": "bdrc/PB14494EF",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB14494EF.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PB14494EF.md",
+					"originalUrl": "https://github.com/Openpecha-Data/PB14494EF"
+				}
+			],
+			"commentaries": [
+				"gretil:sa_vimalamitra-abhidharmadIpa-comm"
+			]
+		},
+		{
+			"title": "Abhidharmadīpa with Vibhāṣāprabhāvṛtti",
+			"titleDeva": "अभिधर्मदीपटीका विभासाप्रभावृत्ति",
+			"author": "Vimalamitra",
+			"category": "sastra/abhidharma",
+			"editions": [
+				{
+					"ref": "gretil:sa_vimalamitra-abhidharmadIpa-comm",
+					"source": "gretil",
+					"sourceId": "sa_vimalamitra-abhidharmadIpa-comm",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Abhidharmadīpa with autoentary Vibhāṣāprabhāvṛtti",
+					"counterpart": "dsbc:462",
+					"slug": "gretil/sa_vimalamitra-abhidharmadIpa-comm",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/a/Abhidharmad%C4%ABpa%20with%20auto(_)entary%20Vibh%C4%81%E1%B9%A3%C4%81prabh%C4%81v%E1%B9%9Btti.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/a/Abhidharmad%C4%ABpa%20with%20auto(_)entary%20Vibh%C4%81%E1%B9%A3%C4%81prabh%C4%81v%E1%B9%9Btti.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalamitra-abhidharmadIpa-comm.xml"
+				},
+				{
+					"ref": "dsbc:95",
+					"source": "dsbc",
+					"sourceId": "95",
+					"label": "DSBC",
+					"script": "iast",
+					"title": "Abhidharmadīpaṭīkā",
+					"counterpart": "dsbc:462",
+					"slug": "dsbc/95",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/abhidharma/Abhidharmad%C4%ABpa%E1%B9%AD%C4%ABk%C4%81.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/abhidharma/Abhidharmad%C4%ABpa%E1%B9%AD%C4%ABk%C4%81.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/95"
+				},
+				{
+					"ref": "dsbc:462",
+					"source": "dsbc",
+					"sourceId": "462",
+					"label": "DSBC देवनागरी",
+					"script": "deva",
+					"title": "अभिधर्मदीपटीका विभासाप्रभावृत्ति",
+					"counterpart": "dsbc:95",
+					"slug": "dsbc/462",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A4%BE%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE%20%E0%A4%B5%E0%A4%BF%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A4%BE%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/462"
 				},
 				{
 					"ref": "bdrc:P1B296122",
@@ -679,21 +704,9 @@
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2C4DE236.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P2C4DE236.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P2C4DE236"
-				},
-				{
-					"ref": "bdrc:PB14494EF",
-					"source": "bdrc",
-					"sourceId": "PB14494EF",
-					"label": "BDRC (via GRETIL)",
-					"script": "iast",
-					"title": "Abhidharmadīpa",
-					"counterpart": "dsbc:461",
-					"slug": "bdrc/PB14494EF",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB14494EF.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PB14494EF.md",
-					"originalUrl": "https://github.com/Openpecha-Data/PB14494EF"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_vimalamitra-abhidharmadIpa"
 		},
 		{
 			"title": "Abhidharmakośa",
@@ -701,23 +714,10 @@
 			"category": "sastra/abhidharma",
 			"editions": [
 				{
-					"ref": "gretil:sa_vasubandhu-abhidharmakozabhASya",
-					"source": "gretil",
-					"sourceId": "sa_vasubandhu-abhidharmakozabhASya",
-					"label": "GRETIL",
-					"script": "iast",
-					"title": "Abhidharmakośabhāṣya",
-					"counterpart": "dsbc:460",
-					"slug": "gretil/sa_vasubandhu-abhidharmakozabhASya",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/a/Abhidharmako%C5%9Babh%C4%81%E1%B9%A3ya.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/a/Abhidharmako%C5%9Babh%C4%81%E1%B9%A3ya.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-abhidharmakozabhASya.xml"
-				},
-				{
 					"ref": "gretil:sa_vasubandhu-abhidharmakoza",
 					"source": "gretil",
 					"sourceId": "sa_vasubandhu-abhidharmakoza",
-					"label": "GRETIL (Kārikās)",
+					"label": "GRETIL",
 					"script": "iast",
 					"title": "Abhidharmakośa",
 					"counterpart": "dsbc:460",
@@ -753,19 +753,6 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/460"
 				},
 				{
-					"ref": "bdrc:P59CC15AD",
-					"source": "bdrc",
-					"sourceId": "P59CC15AD",
-					"label": "BDRC",
-					"script": "iast",
-					"title": "Vasubandhu: Abhidharmakośabhāṣya",
-					"counterpart": "dsbc:460",
-					"slug": "bdrc/P59CC15AD",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P59CC15AD.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P59CC15AD.md",
-					"originalUrl": "https://github.com/Openpecha-Data/P59CC15AD"
-				},
-				{
 					"ref": "bdrc:P046BC64C",
 					"source": "bdrc",
 					"sourceId": "P046BC64C",
@@ -777,19 +764,6 @@
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P046BC64C.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P046BC64C.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P046BC64C"
-				},
-				{
-					"ref": "bdrc:P46FA5001",
-					"source": "bdrc",
-					"sourceId": "P46FA5001",
-					"label": "BDRC (via GRETIL, Bhāṣya)",
-					"script": "iast",
-					"title": "Abhidharmakośabhāṣya",
-					"counterpart": "dsbc:460",
-					"slug": "bdrc/P46FA5001",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P46FA5001.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P46FA5001.md",
-					"originalUrl": "https://github.com/Openpecha-Data/P46FA5001"
 				},
 				{
 					"ref": "bdrc:P954ECCAF",
@@ -804,6 +778,57 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P954ECCAF.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P954ECCAF"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_vasubandhu-abhidharmakozabhASya"
+			]
+		},
+		{
+			"title": "Abhidharmakośabhāṣya",
+			"author": "Vasubandhu",
+			"category": "sastra/abhidharma",
+			"editions": [
+				{
+					"ref": "gretil:sa_vasubandhu-abhidharmakozabhASya",
+					"source": "gretil",
+					"sourceId": "sa_vasubandhu-abhidharmakozabhASya",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Abhidharmakośabhāṣya",
+					"slug": "gretil/sa_vasubandhu-abhidharmakozabhASya",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/a/Abhidharmako%C5%9Babh%C4%81%E1%B9%A3ya.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/a/Abhidharmako%C5%9Babh%C4%81%E1%B9%A3ya.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-abhidharmakozabhASya.xml"
+				},
+				{
+					"ref": "bdrc:P59CC15AD",
+					"source": "bdrc",
+					"sourceId": "P59CC15AD",
+					"label": "BDRC",
+					"script": "iast",
+					"title": "Vasubandhu: Abhidharmakośabhāṣya",
+					"slug": "bdrc/P59CC15AD",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P59CC15AD.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P59CC15AD.md",
+					"originalUrl": "https://github.com/Openpecha-Data/P59CC15AD"
+				},
+				{
+					"ref": "bdrc:P46FA5001",
+					"source": "bdrc",
+					"sourceId": "P46FA5001",
+					"label": "BDRC (via GRETIL, Bhāṣya)",
+					"script": "iast",
+					"title": "Abhidharmakośabhāṣya",
+					"slug": "bdrc/P46FA5001",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P46FA5001.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P46FA5001.md",
+					"originalUrl": "https://github.com/Openpecha-Data/P46FA5001"
+				}
+			],
+			"commentaryOn": "gretil:sa_vasubandhu-abhidharmakoza",
+			"commentaries": [
+				"gretil:sa_yazomitra-sphuTArthA-abhidharmakozavyAkhyA",
+				"dsbc:872-iast"
 			]
 		},
 		{
@@ -839,7 +864,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE/%E0%A4%85%E0%A4%AD%E0%A4%BF%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE%E0%A4%95%E0%A5%8B%E0%A4%B6%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%AE%E0%A5%8D.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/872"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_vasubandhu-abhidharmakozabhASya"
 		},
 		{
 			"title": "Abhidharmāmṛta",
@@ -997,6 +1023,10 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PD3F009DD.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PD3F009DD"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_abhidharmasamuccayabhASya",
+				"iriab:abhidharmasamuccayavyakhya-fols-2v4-8v4"
 			]
 		},
 		{
@@ -1069,7 +1099,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PFB6D94AD.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PFB6D94AD"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_asaGga-abhidharmasamuccaya"
 		},
 		{
 			"title": "Abhidharmasamuccayavyākhyā",
@@ -1220,7 +1251,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/iriab/main/texts/romanized/abhidharmasamuccayavyakhya-part-xxviii.md",
 					"originalUrl": "https://list.indology.info/pipermail/indology/2019-May/050105.html"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_asaGga-abhidharmasamuccaya"
 		},
 		{
 			"title": "Abhisamācārikadharma",
@@ -1281,6 +1313,11 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P2EE03CD4.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P2EE03CD4"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_abhisamayAlaMkAravRttiH-sphuTArthA",
+				"gretil:sa_abhisamayAlaMkAravivaraNa",
+				"dsbc:277"
 			]
 		},
 		{
@@ -1311,7 +1348,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PC5DEE364.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PC5DEE364"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_abhisamayAlaMkAra"
 		},
 		{
 			"title": "Abhisamayālaṃkāravṛttiḥ sphuṭārthā",
@@ -1383,7 +1421,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PF91999D2.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PF91999D2"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_abhisamayAlaMkAra"
 		},
 		{
 			"title": "Abhisamayālaṇkāraloka",
@@ -1429,7 +1468,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PC922EF6A.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PC922EF6A"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_aSTasAhasrikA-prajJApAramitA"
 		},
 		{
 			"title": "Abhisamayālaṅkārāntaḥ pātināṃ padārthānāṃ",
@@ -1475,7 +1515,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P4FFB3922.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P4FFB3922"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_abhisamayAlaMkAra"
 		},
 		{
 			"title": "Abhiṣeka-vidhiḥ",
@@ -2363,19 +2404,6 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AlambanaparIkSA.xml"
 				},
 				{
-					"ref": "gretil:sa_AlambanaparIkSA-comm",
-					"source": "gretil",
-					"sourceId": "sa_AlambanaparIkSA-comm",
-					"label": "GRETIL (with Vṛtti)",
-					"script": "iast",
-					"title": "Ālambanaparīkṣā with Ālambanaparīkṣāvṛtti",
-					"counterpart": "dsbc:502",
-					"slug": "gretil/sa_AlambanaparIkSA-comm",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/a/%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81%20with%20%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81v%E1%B9%9Btti.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/a/%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81%20with%20%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81v%E1%B9%9Btti.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AlambanaparIkSA-comm.xml"
-				},
-				{
 					"ref": "dsbc:283",
 					"source": "dsbc",
 					"sourceId": "283",
@@ -2389,19 +2417,6 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/283"
 				},
 				{
-					"ref": "dsbc:284",
-					"source": "dsbc",
-					"sourceId": "284",
-					"label": "DSBC (Vṛtti)",
-					"script": "iast",
-					"title": "Ālambanaparīkṣāvṛttiḥ",
-					"counterpart": "dsbc:502",
-					"slug": "dsbc/284",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/pram%C4%81%E1%B9%87a/%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81v%E1%B9%9Btti%E1%B8%A5.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/pram%C4%81%E1%B9%87a/%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81v%E1%B9%9Btti%E1%B8%A5.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/284"
-				},
-				{
 					"ref": "dsbc:501",
 					"source": "dsbc",
 					"sourceId": "501",
@@ -2413,12 +2428,48 @@
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3/%E0%A4%86%E0%A4%B2%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3/%E0%A4%86%E0%A4%B2%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/501"
+				}
+			],
+			"commentaries": [
+				"gretil:sa_AlambanaparIkSA-comm"
+			]
+		},
+		{
+			"title": "Ālambanaparīkṣāvṛtti",
+			"titleDeva": "आलम्बनपरीक्षावृत्तिः",
+			"category": "sastra/pramana",
+			"editions": [
+				{
+					"ref": "gretil:sa_AlambanaparIkSA-comm",
+					"source": "gretil",
+					"sourceId": "sa_AlambanaparIkSA-comm",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Ālambanaparīkṣā with Ālambanaparīkṣāvṛtti",
+					"counterpart": "dsbc:502",
+					"slug": "gretil/sa_AlambanaparIkSA-comm",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/a/%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81%20with%20%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81v%E1%B9%9Btti.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/a/%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81%20with%20%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81v%E1%B9%9Btti.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AlambanaparIkSA-comm.xml"
+				},
+				{
+					"ref": "dsbc:284",
+					"source": "dsbc",
+					"sourceId": "284",
+					"label": "DSBC",
+					"script": "iast",
+					"title": "Ālambanaparīkṣāvṛttiḥ",
+					"counterpart": "dsbc:502",
+					"slug": "dsbc/284",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/pram%C4%81%E1%B9%87a/%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81v%E1%B9%9Btti%E1%B8%A5.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/pram%C4%81%E1%B9%87a/%C4%80lambanapar%C4%ABk%E1%B9%A3%C4%81v%E1%B9%9Btti%E1%B8%A5.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/284"
 				},
 				{
 					"ref": "dsbc:502",
 					"source": "dsbc",
 					"sourceId": "502",
-					"label": "DSBC देवनागरी (Vṛtti)",
+					"label": "DSBC देवनागरी",
 					"script": "deva",
 					"title": "आलम्बनपरीक्षावृत्तिः",
 					"counterpart": "dsbc:284",
@@ -2453,7 +2504,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PB7271BD1.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PB7271BD1"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_AlambanaparIkSA"
 		},
 		{
 			"title": "Ālavakasūttam",
@@ -3334,6 +3386,11 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P329666C5.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P329666C5"
 				}
+			],
+			"commentaries": [
+				"dsbc:276",
+				"gretil:sa_ratnAkarazAnti-sAratama",
+				"dsbc:281"
 			]
 		},
 		{
@@ -5835,6 +5892,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/PA6676F62.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PA6676F62"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_prajJAkaramati-bodhicaryAvatArapaJjikA"
 			]
 		},
 		{
@@ -5908,7 +5968,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P446F0F53.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P446F0F53"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_zAntideva-bodhicaryAvatAra"
 		},
 		{
 			"title": "Bodhicittavivaraṇa",
@@ -6327,7 +6388,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P737DC500.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P737DC500"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_Aryadeva-catuHzatikA"
 		},
 		{
 			"title": "Bodhisatvapiṭaka",
@@ -6730,6 +6792,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/P4BD475FE.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P4BD475FE"
 				}
+			],
+			"commentaries": [
+				"dsbc:805"
 			]
 		},
 		{
@@ -6782,7 +6847,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/iriab/main/texts/romanized/buddhapalita-vrtti-tibet-manuscripts-part-x.md",
 					"originalUrl": "https://list.indology.info/pipermail/indology/2019-May/050105.html"
 				}
-			]
+			],
+			"commentaryOn": "nagarjuna:mulamadhyamakakarika-ye-2011"
 		},
 		{
 			"title": "Buddhastotram",
@@ -7125,6 +7191,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/PE5149640.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PE5149640"
 				}
+			],
+			"commentaries": [
+				"dsbc:866"
 			]
 		},
 		{
@@ -7544,6 +7613,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%9A%E0%A4%A4%E0%A5%81%E0%A4%83%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/529"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_candrakIrti-bodhisattvayogAcAracatuHzatakaTIkA"
 			]
 		},
 		{
@@ -7563,7 +7635,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/c/Catu%E1%B8%A5stavasam%C4%81s%C4%81rtha.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amRtAkara-catuHstavasamAsArtha.xml"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:155"
 		},
 		{
 			"title": "Catuḥstotravivaraṇa",
@@ -7617,7 +7690,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/iriab/main/texts/romanized/catuhstotravivarana-part-xxviii.md",
 					"originalUrl": "https://list.indology.info/pipermail/indology/2019-May/050105.html"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_nAgArjuna-lokAtItastava"
 		},
 		{
 			"title": "Caturdharmanirdeśasūtra",
@@ -9152,7 +9226,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PE8547E02.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PE8547E02"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm"
 		},
 		{
 			"title": "Dharmottaraṭippanaka",
@@ -9170,7 +9245,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/sarit/main/texts/romanized/Dharmottara%E1%B9%ADippanaka.md",
 					"originalUrl": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/dharmottaratippanaka.xml"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm"
 		},
 		{
 			"title": "Dhīh Journal",
@@ -10374,7 +10450,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9F%E0%A4%BF%E0%A4%95%E0%A4%BE/%E0%A4%97%E0%A5%81%E0%A4%B9%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AE%E0%A4%BE%E0%A4%9C%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A5%8B%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%A4%E0%A4%A8%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE%20%E0%A4%B7%E0%A4%9F%E0%A5%8D%E0%A4%95%E0%A5%8B%E0%A4%9F%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/738"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:723"
 		},
 		{
 			"title": "Guhyavajravilāsinīsādhanam",
@@ -10772,7 +10849,7 @@
 					"label": "GRETIL",
 					"script": "iast",
 					"title": "Hastavālaprakaraṇavṛtti",
-					"counterpart": "dsbc:547",
+					"counterpart": "dsbc:546",
 					"slug": "gretil/sa_hastavAlaprakaraNavRtti",
 					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/h/Hastav%C4%81laprakara%E1%B9%87av%E1%B9%9Btti.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/h/Hastav%C4%81laprakara%E1%B9%87av%E1%B9%9Btti.md",
@@ -10792,19 +10869,6 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/238"
 				},
 				{
-					"ref": "dsbc:239",
-					"source": "dsbc",
-					"sourceId": "239",
-					"label": "DSBC (Vṛtti)",
-					"script": "iast",
-					"title": "Hastavālaprakaraṇavṛttiḥ",
-					"counterpart": "dsbc:547",
-					"slug": "dsbc/239",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Hastav%C4%81laprakara%E1%B9%87av%E1%B9%9Btti%E1%B8%A5.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Hastav%C4%81laprakara%E1%B9%87av%E1%B9%9Btti%E1%B8%A5.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/239"
-				},
-				{
 					"ref": "dsbc:546",
 					"source": "dsbc",
 					"sourceId": "546",
@@ -10816,12 +10880,35 @@
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/546"
+				}
+			],
+			"commentaries": [
+				"dsbc:239"
+			]
+		},
+		{
+			"title": "Hastavālaprakaraṇavṛtti",
+			"titleDeva": "हस्तवालप्रकरणवृत्तिः",
+			"category": "sastra/madhyamaka",
+			"editions": [
+				{
+					"ref": "dsbc:239",
+					"source": "dsbc",
+					"sourceId": "239",
+					"label": "DSBC",
+					"script": "iast",
+					"title": "Hastavālaprakaraṇavṛttiḥ",
+					"counterpart": "dsbc:547",
+					"slug": "dsbc/239",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Hastav%C4%81laprakara%E1%B9%87av%E1%B9%9Btti%E1%B8%A5.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Hastav%C4%81laprakara%E1%B9%87av%E1%B9%9Btti%E1%B8%A5.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/239"
 				},
 				{
 					"ref": "dsbc:547",
 					"source": "dsbc",
 					"sourceId": "547",
-					"label": "DSBC देवनागरी (Vṛtti)",
+					"label": "DSBC देवनागरी",
 					"script": "deva",
 					"title": "हस्तवालप्रकरणवृत्तिः",
 					"counterpart": "dsbc:239",
@@ -10830,7 +10917,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%B9%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B5%E0%A4%BE%E0%A4%B2%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%95%E0%A4%B0%E0%A4%A3%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF%E0%A4%83.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/547"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_hastavAlaprakaraNavRtti"
 		},
 		{
 			"title": "Hayagrīvavidyā",
@@ -10981,6 +11069,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PD87EB27B.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PD87EB27B"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_arcaTa-hetubinduTIkA"
 			]
 		},
 		{
@@ -11080,6 +11171,10 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PF6119D65.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PF6119D65"
 				}
+			],
+			"commentaryOn": "dsbc:288",
+			"commentaries": [
+				"gretil:sa_durvekamizra-hetubinduTIkAloka"
 			]
 		},
 		{
@@ -11111,7 +11206,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P3B3631B7.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P3B3631B7"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_arcaTa-hetubinduTIkA"
 		},
 		{
 			"title": "Hetutattvopadeśa",
@@ -11278,6 +11374,10 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE/%E0%A4%B9%E0%A5%87%E0%A4%B5%E0%A4%9C%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%A7%E0%A4%A8%E0%A5%8B%E0%A4%AA%E0%A4%BE%E0%A4%AF%E0%A4%BF%E0%A4%95%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/954"
 				}
+			],
+			"commentaries": [
+				"dsbc:950",
+				"dsbc:957"
 			]
 		},
 		{
@@ -13386,7 +13486,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/P2B1B4ABF.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P2B1B4ABF"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:80"
 		},
 		{
 			"title": "Lalitavistara",
@@ -13570,6 +13671,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P9773819C.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P9773819C"
 				}
+			],
+			"commentaries": [
+				"iriab:catuhstotravivarana-fols-1v-5v"
 			]
 		},
 		{
@@ -13911,36 +14015,10 @@
 			"category": "sastra/madhyamaka",
 			"editions": [
 				{
-					"ref": "gretil:sa_madhyamakAvatAra-1-5",
-					"source": "gretil",
-					"sourceId": "sa_madhyamakAvatAra-1-5",
-					"label": "GRETIL",
-					"script": "iast",
-					"title": "Madhyamakāvatāra",
-					"counterpart": "dsbc:537",
-					"slug": "gretil/sa_madhyamakAvatAra-1-5",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/m/Madhyamak%C4%81vat%C4%81ra%201-5.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/m/Madhyamak%C4%81vat%C4%81ra%201-5.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_madhyamakAvatAra-1-5.xml"
-				},
-				{
-					"ref": "dsbc:243",
-					"source": "dsbc",
-					"sourceId": "243",
-					"label": "DSBC",
-					"script": "iast",
-					"title": "Madhyamakāvatāraḥ",
-					"counterpart": "dsbc:537",
-					"slug": "dsbc/243",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Madhyamak%C4%81vat%C4%81ra%E1%B8%A5.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Madhyamak%C4%81vat%C4%81ra%E1%B8%A5.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/243"
-				},
-				{
 					"ref": "dsbc:852",
 					"source": "dsbc",
 					"sourceId": "852",
-					"label": "DSBC (Kārikās)",
+					"label": "DSBC",
 					"script": "iast",
 					"title": "Madhyamakāvatārakārikā",
 					"counterpart": "dsbc:853",
@@ -13950,36 +14028,10 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/852"
 				},
 				{
-					"ref": "dsbc:887",
-					"source": "dsbc",
-					"sourceId": "887",
-					"label": "DSBC (Bhāṣya)",
-					"script": "iast",
-					"title": "Madhyamakāvatārabhāṣya",
-					"counterpart": "dsbc:888",
-					"slug": "dsbc/887",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Madhyamak%C4%81vat%C4%81rabh%C4%81%E1%B9%A3ya.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Madhyamak%C4%81vat%C4%81rabh%C4%81%E1%B9%A3ya.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/887"
-				},
-				{
-					"ref": "dsbc:537",
-					"source": "dsbc",
-					"sourceId": "537",
-					"label": "DSBC देवनागरी",
-					"script": "deva",
-					"title": "मध्यमकावतारः",
-					"counterpart": "dsbc:243",
-					"slug": "dsbc/537",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%83.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%83.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/537"
-				},
-				{
 					"ref": "dsbc:853",
 					"source": "dsbc",
 					"sourceId": "853",
-					"label": "DSBC देवनागरी (Kārikās)",
+					"label": "DSBC देवनागरी",
 					"script": "deva",
 					"title": "मध्यमकावतार-कारिका",
 					"counterpart": "dsbc:852",
@@ -13989,23 +14041,10 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/853"
 				},
 				{
-					"ref": "dsbc:888",
-					"source": "dsbc",
-					"sourceId": "888",
-					"label": "DSBC देवनागरी (Bhāṣya)",
-					"script": "deva",
-					"title": "मध्यमकावतारभाष्य",
-					"counterpart": "dsbc:887",
-					"slug": "dsbc/888",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/888"
-				},
-				{
 					"ref": "bdrc:P4085FE01",
 					"source": "bdrc",
 					"sourceId": "P4085FE01",
-					"label": "BDRC (via DSBC, Kārikās ch. 6)",
+					"label": "BDRC",
 					"script": "iast",
 					"title": "Journal of Indian Philosophy (Madhyamakāvatāra-kārikā Chapter 6)",
 					"counterpart": "bdrc:P7DB27B29",
@@ -14013,32 +14052,6 @@
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4085FE01.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P4085FE01.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P4085FE01"
-				},
-				{
-					"ref": "bdrc:P78188E74",
-					"source": "bdrc",
-					"sourceId": "P78188E74",
-					"label": "BDRC (via DSBC)",
-					"script": "iast",
-					"title": "Madhyamakavataraḥ",
-					"counterpart": "dsbc:537",
-					"slug": "bdrc/P78188E74",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P78188E74.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P78188E74.md",
-					"originalUrl": "https://github.com/Openpecha-Data/P78188E74"
-				},
-				{
-					"ref": "bdrc:PCF2F5F50",
-					"source": "bdrc",
-					"sourceId": "PCF2F5F50",
-					"label": "BDRC (via GRETIL)",
-					"script": "iast",
-					"title": "Madhyamakāvatāra 1-5",
-					"counterpart": "dsbc:537",
-					"slug": "bdrc/PCF2F5F50",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PCF2F5F50.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PCF2F5F50.md",
-					"originalUrl": "https://github.com/Openpecha-Data/PCF2F5F50"
 				},
 				{
 					"ref": "bdrc:P7DB27B29-iast",
@@ -14068,7 +14081,109 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/P7DB27B29.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P7DB27B29"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_madhyamakAvatAra-1-5"
 			]
+		},
+		{
+			"title": "Madhyamakāvatārabhāṣya",
+			"titleDeva": "मध्यमकावतारभाष्य",
+			"category": "sastra/madhyamaka",
+			"editions": [
+				{
+					"ref": "gretil:sa_madhyamakAvatAra-1-5",
+					"source": "gretil",
+					"sourceId": "sa_madhyamakAvatAra-1-5",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Madhyamakāvatāra",
+					"counterpart": "dsbc:537",
+					"slug": "gretil/sa_madhyamakAvatAra-1-5",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/m/Madhyamak%C4%81vat%C4%81ra%201-5.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/m/Madhyamak%C4%81vat%C4%81ra%201-5.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_madhyamakAvatAra-1-5.xml"
+				},
+				{
+					"ref": "dsbc:243",
+					"source": "dsbc",
+					"sourceId": "243",
+					"label": "DSBC",
+					"script": "iast",
+					"title": "Madhyamakāvatāraḥ",
+					"counterpart": "dsbc:537",
+					"slug": "dsbc/243",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Madhyamak%C4%81vat%C4%81ra%E1%B8%A5.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Madhyamak%C4%81vat%C4%81ra%E1%B8%A5.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/243"
+				},
+				{
+					"ref": "dsbc:887",
+					"source": "dsbc",
+					"sourceId": "887",
+					"label": "DSBC (Bhāṣya)",
+					"script": "iast",
+					"title": "Madhyamakāvatārabhāṣya",
+					"counterpart": "dsbc:888",
+					"slug": "dsbc/887",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Madhyamak%C4%81vat%C4%81rabh%C4%81%E1%B9%A3ya.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/madhyamaka/Madhyamak%C4%81vat%C4%81rabh%C4%81%E1%B9%A3ya.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/887"
+				},
+				{
+					"ref": "dsbc:537",
+					"source": "dsbc",
+					"sourceId": "537",
+					"label": "DSBC देवनागरी",
+					"script": "deva",
+					"title": "मध्यमकावतारः",
+					"counterpart": "dsbc:243",
+					"slug": "dsbc/537",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%83.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%83.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/537"
+				},
+				{
+					"ref": "dsbc:888",
+					"source": "dsbc",
+					"sourceId": "888",
+					"label": "DSBC देवनागरी (Bhāṣya)",
+					"script": "deva",
+					"title": "मध्यमकावतारभाष्य",
+					"counterpart": "dsbc:887",
+					"slug": "dsbc/888",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A4%E0%A4%BE%E0%A4%B0%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/888"
+				},
+				{
+					"ref": "bdrc:P78188E74",
+					"source": "bdrc",
+					"sourceId": "P78188E74",
+					"label": "BDRC (via DSBC)",
+					"script": "iast",
+					"title": "Madhyamakavataraḥ",
+					"counterpart": "dsbc:537",
+					"slug": "bdrc/P78188E74",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P78188E74.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P78188E74.md",
+					"originalUrl": "https://github.com/Openpecha-Data/P78188E74"
+				},
+				{
+					"ref": "bdrc:PCF2F5F50",
+					"source": "bdrc",
+					"sourceId": "PCF2F5F50",
+					"label": "BDRC (via GRETIL)",
+					"script": "iast",
+					"title": "Madhyamakāvatāra 1-5",
+					"counterpart": "dsbc:537",
+					"slug": "bdrc/PCF2F5F50",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PCF2F5F50.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PCF2F5F50.md",
+					"originalUrl": "https://github.com/Openpecha-Data/PCF2F5F50"
+				}
+			],
+			"commentaryOn": "dsbc:852"
 		},
 		{
 			"title": "Madhyamārthasaṃgrahaḥ",
@@ -14174,6 +14289,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PE55079DD.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PE55079DD"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_vasubandhu-madhyAntavibhAgakArikAbhASya"
 			]
 		},
 		{
@@ -14205,7 +14323,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PB4A49AD3.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PB4A49AD3"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_maitreya-madhyAntavibhAgakArikA"
 		},
 		{
 			"title": "Mahābodhibhaṭṭārakastotram",
@@ -15912,6 +16031,81 @@
 			"category": "sastra/yogacara",
 			"editions": [
 				{
+					"ref": "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra-alt",
+					"source": "gretil",
+					"sourceId": "sa_asaGga-mahAyAnasUtrAlaMkAra-alt",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Mahāyānasūtrālaṃkāra",
+					"counterpart": "dsbc:573",
+					"slug": "gretil/sa_asaGga-mahAyAnasUtrAlaMkAra-alt",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/m/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/m/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-mahAyAnasUtrAlaMkAra-alt.xml"
+				},
+				{
+					"ref": "dsbc:332",
+					"source": "dsbc",
+					"sourceId": "332",
+					"label": "DSBC",
+					"script": "iast",
+					"title": "Mahāyānasūtrālaṃkāraḥ (kārikāḥ)",
+					"counterpart": "dsbc:573",
+					"slug": "dsbc/332",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/yog%C4%81c%C4%81ra/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra%E1%B8%A5%20(k%C4%81rik%C4%81%E1%B8%A5).md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/yog%C4%81c%C4%81ra/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra%E1%B8%A5%20(k%C4%81rik%C4%81%E1%B8%A5).md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/332"
+				},
+				{
+					"ref": "dsbc:573",
+					"source": "dsbc",
+					"sourceId": "573",
+					"label": "DSBC देवनागरी",
+					"script": "deva",
+					"title": "महायानसूत्रालंकारः कारिका",
+					"counterpart": "dsbc:332",
+					"slug": "dsbc/573",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A4%82%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%83%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A4%82%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%83%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE.md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/573"
+				},
+				{
+					"ref": "bdrc:P9808EA80",
+					"source": "bdrc",
+					"sourceId": "P9808EA80",
+					"label": "BDRC (via GRETIL)",
+					"script": "iast",
+					"title": "Mahāyānasūtrālaṃkāra",
+					"counterpart": "dsbc:573",
+					"slug": "bdrc/P9808EA80",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9808EA80.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P9808EA80.md",
+					"originalUrl": "https://github.com/Openpecha-Data/P9808EA80"
+				},
+				{
+					"ref": "bdrc:PADF677B3",
+					"source": "bdrc",
+					"sourceId": "PADF677B3",
+					"label": "BDRC (via DSBC)",
+					"script": "iast",
+					"title": "Mahayana sutralankara of Asanga with its Svavrtti",
+					"counterpart": "dsbc:573",
+					"slug": "bdrc/PADF677B3",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PADF677B3.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PADF677B3.md",
+					"originalUrl": "https://github.com/Openpecha-Data/PADF677B3"
+				}
+			],
+			"commentaries": [
+				"gretil:sa_asaGga-mahAyAnasUtrAlaMkAra"
+			]
+		},
+		{
+			"title": "Mahāyānasūtrālaṃkārabhāṣya",
+			"author": "Vasubandhu",
+			"category": "sastra/yogacara",
+			"editions": [
+				{
 					"ref": "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra",
 					"source": "gretil",
 					"sourceId": "sa_asaGga-mahAyAnasUtrAlaMkAra",
@@ -15923,19 +16117,6 @@
 					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/m/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/m/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-mahAyAnasUtrAlaMkAra.xml"
-				},
-				{
-					"ref": "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra-alt",
-					"source": "gretil",
-					"sourceId": "sa_asaGga-mahAyAnasUtrAlaMkAra-alt",
-					"label": "GRETIL 2",
-					"script": "iast",
-					"title": "Mahāyānasūtrālaṃkāra",
-					"counterpart": "dsbc:572",
-					"slug": "gretil/sa_asaGga-mahAyAnasUtrAlaMkAra-alt",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/m/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/m/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-mahAyAnasUtrAlaMkAra-alt.xml"
 				},
 				{
 					"ref": "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra-comm",
@@ -15951,23 +16132,10 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_asaGga-mahAyAnasUtrAlaMkAra-comm.xml"
 				},
 				{
-					"ref": "dsbc:332",
-					"source": "dsbc",
-					"sourceId": "332",
-					"label": "DSBC (kārikāḥ)",
-					"script": "iast",
-					"title": "Mahāyānasūtrālaṃkāraḥ (kārikāḥ)",
-					"counterpart": "dsbc:573",
-					"slug": "dsbc/332",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/yog%C4%81c%C4%81ra/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra%E1%B8%A5%20(k%C4%81rik%C4%81%E1%B8%A5).md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/yog%C4%81c%C4%81ra/Mah%C4%81y%C4%81nas%C5%ABtr%C4%81la%E1%B9%83k%C4%81ra%E1%B8%A5%20(k%C4%81rik%C4%81%E1%B8%A5).md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/332"
-				},
-				{
 					"ref": "dsbc:333",
 					"source": "dsbc",
 					"sourceId": "333",
-					"label": "DSBC 2",
+					"label": "DSBC",
 					"script": "iast",
 					"title": "Mahāyānasutrālaṅkāraḥ",
 					"counterpart": "dsbc:572",
@@ -15990,19 +16158,6 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/572"
 				},
 				{
-					"ref": "dsbc:573",
-					"source": "dsbc",
-					"sourceId": "573",
-					"label": "DSBC देवनागरी 2",
-					"script": "deva",
-					"title": "महायानसूत्रालंकारः कारिका",
-					"counterpart": "dsbc:332",
-					"slug": "dsbc/573",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A4%82%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%83%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BE%E0%A4%9A%E0%A4%BE%E0%A4%B0/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B2%E0%A4%82%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%83%20%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/573"
-				},
-				{
 					"ref": "bdrc:P135698C4",
 					"source": "bdrc",
 					"sourceId": "P135698C4",
@@ -16016,19 +16171,6 @@
 					"originalUrl": "https://github.com/Openpecha-Data/P135698C4"
 				},
 				{
-					"ref": "bdrc:P9808EA80",
-					"source": "bdrc",
-					"sourceId": "P9808EA80",
-					"label": "BDRC (via GRETIL)",
-					"script": "iast",
-					"title": "Mahāyānasūtrālaṃkāra",
-					"counterpart": "dsbc:572",
-					"slug": "bdrc/P9808EA80",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9808EA80.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P9808EA80.md",
-					"originalUrl": "https://github.com/Openpecha-Data/P9808EA80"
-				},
-				{
 					"ref": "bdrc:PA55D5512",
 					"source": "bdrc",
 					"sourceId": "PA55D5512",
@@ -16040,21 +16182,9 @@
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA55D5512.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PA55D5512.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PA55D5512"
-				},
-				{
-					"ref": "bdrc:PADF677B3",
-					"source": "bdrc",
-					"sourceId": "PADF677B3",
-					"label": "BDRC (via DSBC) 2",
-					"script": "iast",
-					"title": "Mahayana sutralankara of Asanga with its Svavrtti",
-					"counterpart": "dsbc:572",
-					"slug": "bdrc/PADF677B3",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PADF677B3.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PADF677B3.md",
-					"originalUrl": "https://github.com/Openpecha-Data/PADF677B3"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra-alt"
 		},
 		{
 			"title": "Mahāyānaviṁśikā",
@@ -16965,7 +17095,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P54856EDB.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P54856EDB"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi"
 		},
 		{
 			"title": "Mātṛceṭa: Varṇārhavarṇastotra",
@@ -17378,6 +17509,11 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P964F06E4.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P964F06E4"
 				}
+			],
+			"commentaries": [
+				"iriab:buddhapalita-vrtti-tibet-manuscripts-part-x",
+				"iriab:buddhapalita-mulamadhyamakavrtti-part-xi",
+				"gretil:sa_candrakIrti-prasannapada"
 			]
 		},
 		{
@@ -17397,7 +17533,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/iriab/main/texts/romanized/buddhapalita-mulamadhyamakavrtti-part-xi.md",
 					"originalUrl": "https://list.indology.info/pipermail/indology/2019-May/050105.html"
 				}
-			]
+			],
+			"commentaryOn": "nagarjuna:mulamadhyamakakarika-ye-2011"
 		},
 		{
 			"title": "Mūlasarvāstivāda-vinayavastu",
@@ -18013,6 +18150,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8B%E0%A4%A4%E0%A5%8D%E0%A4%B0/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%A8%E0%A4%BF%E0%A4%B0%E0%A5%8C%E0%A4%AA%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B5%E0%A4%83.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/667"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_amRtAkara-catuHstavasamAsArtha"
 			]
 		},
 		{
@@ -18272,19 +18412,6 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabindu.xml"
 				},
 				{
-					"ref": "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm",
-					"source": "gretil",
-					"sourceId": "sa_dharmakIrti-nyAyabinduprakaraNa-comm",
-					"label": "GRETIL (Śiṣyahita)",
-					"script": "iast",
-					"title": "Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā",
-					"counterpart": "dsbc:513",
-					"slug": "gretil/sa_dharmakIrti-nyAyabinduprakaraNa-comm",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/n/Ny%C4%81yabinduprakara%E1%B9%87a%20with%20Vin%C4%ABtadeva's%20Ny%C4%81yabinduvistara%E1%B9%AD%C4%ABk%C4%81%20(%C5%9Ai%E1%B9%A3yahita)%20and%20Dharmottara's%20Ny%C4%81yabindu%E1%B9%AD%C4%ABk%C4%81.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/n/Ny%C4%81yabinduprakara%E1%B9%87a%20with%20Vin%C4%ABtadeva's%20Ny%C4%81yabinduvistara%E1%B9%AD%C4%ABk%C4%81%20(%C5%9Ai%E1%B9%A3yahita)%20and%20Dharmottara's%20Ny%C4%81yabindu%E1%B9%AD%C4%ABk%C4%81.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabinduprakaraNa-comm.xml"
-				},
-				{
 					"ref": "dsbc:513",
 					"source": "dsbc",
 					"sourceId": "513",
@@ -18322,20 +18449,47 @@
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE645854C.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PE645854C.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PE645854C"
+				}
+			],
+			"commentaries": [
+				"gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm"
+			]
+		},
+		{
+			"title": "Nyāyabinduṭīkā",
+			"author": "Vinītadeva, Dharmottara",
+			"category": "sastra/pramana",
+			"editions": [
+				{
+					"ref": "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm",
+					"source": "gretil",
+					"sourceId": "sa_dharmakIrti-nyAyabinduprakaraNa-comm",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā",
+					"slug": "gretil/sa_dharmakIrti-nyAyabinduprakaraNa-comm",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/n/Ny%C4%81yabinduprakara%E1%B9%87a%20with%20Vin%C4%ABtadeva's%20Ny%C4%81yabinduvistara%E1%B9%AD%C4%ABk%C4%81%20(%C5%9Ai%E1%B9%A3yahita)%20and%20Dharmottara's%20Ny%C4%81yabindu%E1%B9%AD%C4%ABk%C4%81.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/n/Ny%C4%81yabinduprakara%E1%B9%87a%20with%20Vin%C4%ABtadeva's%20Ny%C4%81yabinduvistara%E1%B9%AD%C4%ABk%C4%81%20(%C5%9Ai%E1%B9%A3yahita)%20and%20Dharmottara's%20Ny%C4%81yabindu%E1%B9%AD%C4%ABk%C4%81.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabinduprakaraNa-comm.xml"
 				},
 				{
 					"ref": "bdrc:PE6C8C44B",
 					"source": "bdrc",
 					"sourceId": "PE6C8C44B",
-					"label": "BDRC (via GRETIL, with ṭīkās)",
+					"label": "BDRC",
 					"script": "iast",
 					"title": "Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and",
-					"counterpart": "dsbc:513",
 					"slug": "bdrc/PE6C8C44B",
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE6C8C44B.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PE6C8C44B.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PE6C8C44B"
 				}
+			],
+			"commentaryOn": "dsbc:294",
+			"commentaries": [
+				"sarit:dharmottaratippanaka",
+				"sarit:dharmottarapradipa-iast",
+				"dsbc:296"
 			]
 		},
 		{
@@ -18382,7 +18536,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P029F7DFF.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P029F7DFF"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm"
 		},
 		{
 			"title": "Nyāyapraveśakasūtram",
@@ -18428,6 +18583,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PB68756AB.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PB68756AB"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_haribhadrasUri-nyAyapravezapravRtti"
 			]
 		},
 		{
@@ -18501,7 +18659,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PA75E7DD5.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PA75E7DD5"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:77"
 		},
 		{
 			"title": "Pāṃśupradāna-avadāna",
@@ -19842,7 +20001,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BE/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%B9%E0%A5%83%E0%A4%A6%E0%A4%AF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/905"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA"
 		},
 		{
 			"title": "Prajñāpāramitāhṛdayasūtra",
@@ -19940,6 +20100,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BE/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%BE%E0%A4%B0%E0%A4%AE%E0%A4%BF%E0%A4%A4%E0%A4%BE%E0%A4%B9%E0%A5%83%E0%A4%A6%E0%A4%AF%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D%20%5B%E0%A4%B8%E0%A4%82%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%A4%E0%A4%AE%E0%A4%BE%E0%A4%A4%E0%A5%83%E0%A4%95%E0%A4%BE%5D.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/401"
 				}
+			],
+			"commentaries": [
+				"dsbc:904"
 			]
 		},
 		{
@@ -19990,7 +20153,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/iriab/main/texts/romanized/ratnagunasamcayagathavyakhya-fragment.md",
 					"originalUrl": "https://list.indology.info/pipermail/indology/2019-May/050105.html"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_ratnaguNasaMcayagAthA"
 		},
 		{
 			"title": "Prajñāpāramitāstotra",
@@ -20118,7 +20282,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P09F660F4.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P09F660F4"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_vajracchedikA-prajJApAramitA"
 		},
 		{
 			"title": "Prajñopāyaviniścayasiddhiḥ",
@@ -20327,6 +20492,12 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PB59065EA.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PB59065EA"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_dharmakIrti-pramANavArttisvavRtti",
+				"gretil:sa_zAkyabuddhi-pramANavArttikaTIkA",
+				"sarit:pramanavarttikalankarabhasya-iast",
+				"sarit:pramanavarttikavrtti-iast"
 			]
 		},
 		{
@@ -20363,7 +20534,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/sarit/main/texts/devanagari/Pram%C4%81%E1%B9%87av%C4%81rttika%20Pari%C5%9Bi%E1%B9%A3%E1%B9%ADa%201.md",
 					"originalUrl": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikaparisista-1.xml"
 				}
-			]
+			],
+			"commentaryOn": "sarit:pramanavarttikavrtti-iast"
 		},
 		{
 			"title": "Pramāṇavārttikālaṅkārabhāṣya",
@@ -20399,7 +20571,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/sarit/main/texts/devanagari/Pram%C4%81%E1%B9%87av%C4%81rttik%C4%81la%E1%B9%85k%C4%81rabh%C4%81%E1%B9%A3ya.md",
 					"originalUrl": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikalankarabhasya.xml"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_pramANavArttika"
 		},
 		{
 			"title": "Pramāṇavārttikasvavṛtti",
@@ -20430,6 +20603,10 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PD3BC130B.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PD3BC130B"
 				}
+			],
+			"commentaryOn": "gretil:sa_pramANavArttika",
+			"commentaries": [
+				"sarit:pramanavarttikasvavrttitika-iast"
 			]
 		},
 		{
@@ -20466,7 +20643,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/sarit/main/texts/devanagari/Pram%C4%81%E1%B9%87av%C4%81rttikasvav%E1%B9%9Btti%E1%B9%AD%C4%ABk%C4%81.md",
 					"originalUrl": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikasvavrttitika.xml"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_dharmakIrti-pramANavArttisvavRtti"
 		},
 		{
 			"title": "Pramāṇavārttikaṭīkā",
@@ -20497,7 +20675,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P32137138.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P32137138"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_pramANavArttika"
 		},
 		{
 			"title": "Pramāṇavārttikavṛtti",
@@ -20533,6 +20712,10 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/sarit/main/texts/devanagari/Pram%C4%81%E1%B9%87av%C4%81rttikav%E1%B9%9Btti.md",
 					"originalUrl": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikavrtti.xml"
 				}
+			],
+			"commentaryOn": "gretil:sa_pramANavArttika",
+			"commentaries": [
+				"sarit:pramanavarttikaparisista-1-iast"
 			]
 		},
 		{
@@ -20685,7 +20868,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PB0164B5E.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PB0164B5E"
 				}
-			]
+			],
+			"commentaryOn": "nagarjuna:mulamadhyamakakarika-ye-2011"
 		},
 		{
 			"title": "Pratimālakṣaṇavivaraṇam",
@@ -20731,7 +20915,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PFFF99FE5.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PFFF99FE5"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_samyaksaMbuddhabhASitaM-pratimAlakSaNam"
 		},
 		{
 			"title": "Prātimokṣasūtra",
@@ -21027,6 +21212,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%AE%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A5%80%E0%A4%A4%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%81%E0%A4%A4%E0%A5%8D%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%B9%E0%A5%83%E0%A4%A6%E0%A4%AF%E0%A4%95%E0%A4%BE%E0%A4%B0%E0%A4%BF%E0%A4%95%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/531"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_nAgArjuna-pratItyasamutpAdahRdayavyAkhyAna"
 			]
 		},
 		{
@@ -21100,7 +21288,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PF0542CFB.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PF0542CFB"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_nAgArjuna-pratItyasamutpAdahRdayakArikA"
 		},
 		{
 			"title": "Pratītyasamutpādamahāyānasūtra",
@@ -21583,6 +21772,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PB2B2CB2B.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PB2B2CB2B"
 				}
+			],
+			"commentaries": [
+				"iriab:ratnagunasamcayagathavyakhya-fragment"
 			]
 		},
 		{
@@ -23000,7 +23192,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PA1E6F05D.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PA1E6F05D"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_zAlistambasUtra"
 		},
 		{
 			"title": "Śālistambakamahāyānasūtraṭīkā",
@@ -23073,7 +23266,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PF3E6088F.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PF3E6088F"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_zAlistambasUtra"
 		},
 		{
 			"title": "Śālistambasūtra",
@@ -23119,6 +23313,10 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%AF%E0%A4%BE%E0%A4%A8%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0/%E0%A4%B6%E0%A4%BE%E0%A4%B2%E0%A4%BF%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A5%8D.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/440"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_nAgArjuna-zAlistambakakArikA",
+				"gretil:sa_nAgArjuna-zAlistambakamahAyAnasUtraTIkA"
 			]
 		},
 		{
@@ -23584,7 +23782,7 @@
 					"ref": "dsbc:919",
 					"source": "dsbc",
 					"sourceId": "919",
-					"label": "DSBC 2",
+					"label": "DSBC",
 					"script": "iast",
 					"title": "Sambandhaparīkṣā",
 					"counterpart": "dsbc:918",
@@ -23607,19 +23805,6 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-subandhaparIkSA-1-25.xml"
 				},
 				{
-					"ref": "dsbc:302",
-					"source": "dsbc",
-					"sourceId": "302",
-					"label": "DSBC",
-					"script": "iast",
-					"title": "Sambandhaparīkṣā",
-					"counterpart": "dsbc:918",
-					"slug": "dsbc/302",
-					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/pram%C4%81%E1%B9%87a/Sambandhapar%C4%ABk%E1%B9%A3%C4%81%20(302).md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/pram%C4%81%E1%B9%87a/Sambandhapar%C4%ABk%E1%B9%A3%C4%81%20(302).md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/302"
-				},
-				{
 					"ref": "dsbc:918",
 					"source": "dsbc",
 					"sourceId": "918",
@@ -23632,6 +23817,10 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3/%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/918"
 				}
+			],
+			"commentaries": [
+				"dsbc:921",
+				"dsbc:302"
 			]
 		},
 		{
@@ -23665,7 +23854,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3/%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%E0%A4%B5%E0%A5%83%E0%A4%A4%E0%A5%8D%E0%A4%A4%E0%A4%BF.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/920"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:919"
 		},
 		{
 			"title": "Sambandhaparīkṣāvyākhyā",
@@ -23673,13 +23863,26 @@
 			"category": "sastra/pramana",
 			"editions": [
 				{
+					"ref": "dsbc:302",
+					"source": "dsbc",
+					"sourceId": "302",
+					"label": "DSBC",
+					"script": "iast",
+					"title": "Sambandhaparīkṣā",
+					"counterpart": "dsbc:522",
+					"slug": "dsbc/302",
+					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/pram%C4%81%E1%B9%87a/Sambandhapar%C4%ABk%E1%B9%A3%C4%81%20(302).md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/pram%C4%81%E1%B9%87a/Sambandhapar%C4%ABk%E1%B9%A3%C4%81%20(302).md",
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/302"
+				},
+				{
 					"ref": "dsbc:522",
 					"source": "dsbc",
 					"sourceId": "522",
 					"label": "DSBC देवनागरी",
 					"script": "deva",
 					"title": "सम्बन्धपरीक्षाव्याख्या",
-					"counterpart": "bdrc:P7170188A",
+					"counterpart": "dsbc:302",
 					"slug": "dsbc/522",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3/%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%AE%E0%A4%BE%E0%A4%A3/%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A4%A8%E0%A5%8D%E0%A4%A7%E0%A4%AA%E0%A4%B0%E0%A5%80%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%96%E0%A5%8D%E0%A4%AF%E0%A4%BE.md",
@@ -23698,7 +23901,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P7170188A.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P7170188A"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:919"
 		},
 		{
 			"title": "Saṃghāṭasūtra",
@@ -23806,19 +24010,28 @@
 					"ref": "bdrc:P19D13FC9",
 					"source": "bdrc",
 					"sourceId": "P19D13FC9",
-					"label": "BDRC (via GRETIL)",
+					"label": "BDRC",
 					"script": "iast",
 					"title": "Sāṃkhyakārikā",
 					"slug": "bdrc/P19D13FC9",
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P19D13FC9.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P19D13FC9.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P19D13FC9"
-				},
+				}
+			],
+			"commentaries": [
+				"bdrc:P01118D5D"
+			]
+		},
+		{
+			"title": "Sāṃkhyakārikā with Māṭharavṛtti",
+			"category": "sastra/sastra-other",
+			"editions": [
 				{
 					"ref": "bdrc:P01118D5D",
 					"source": "bdrc",
 					"sourceId": "P01118D5D",
-					"label": "BDRC (via GRETIL, with Māṭharavṛtti)",
+					"label": "BDRC",
 					"script": "iast",
 					"title": "Sāṃkhyakārikā with Māṭhara's commentary Māṭharavṛtti",
 					"slug": "bdrc/P01118D5D",
@@ -23826,7 +24039,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P01118D5D.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P01118D5D"
 				}
-			]
+			],
+			"commentaryOn": "bdrc:P19D13FC9"
 		},
 		{
 			"title": "Saṃskṛtāsaṃskṛtaviniścaya",
@@ -23905,6 +24119,10 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P664E94CB.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P664E94CB"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_vinItadeva-saMtAnAntarasiddhiTIkA",
+				"bdrc:PE57C5CC9"
 			]
 		},
 		{
@@ -23965,7 +24183,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P4995A98E.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P4995A98E"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_dharmakIrti-saMtAnAntarasiddhi"
 		},
 		{
 			"title": "Samyaksambuddhabhāṣitaṃ pratimālakṣaṇam",
@@ -24011,6 +24230,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%B6%E0%A4%BF%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0/%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AF%E0%A4%95%E0%A5%8D%E0%A4%B8%E0%A4%AE%E0%A5%8D%E0%A4%AC%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BF%E0%A4%A4%E0%A4%82%20%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A4%E0%A4%BF%E0%A4%AE%E0%A4%BE%E0%A4%B2%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%A3%E0%A4%AE%E0%A5%8D.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/606"
 				}
+			],
+			"commentaries": [
+				"dsbc:316"
 			]
 		},
 		{
@@ -24270,7 +24492,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P6B2D23FA.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P6B2D23FA"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_dharmakIrti-saMtAnAntarasiddhi"
 		},
 		{
 			"title": "Saptabuddhastotram",
@@ -24640,7 +24863,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/s/S%C4%81ratama.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_ratnAkarazAnti-sAratama.xml"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_aSTasAhasrikA-prajJApAramitA"
 		},
 		{
 			"title": "Sāratamākhyā pañjikā",
@@ -24686,7 +24910,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P7725102B.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P7725102B"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_aSTasAhasrikA-prajJApAramitA"
 		},
 		{
 			"title": "Śārdūlakarṇāvadāna",
@@ -25720,6 +25945,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PF883F7C9.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PF883F7C9"
 				}
+			],
+			"commentaries": [
+				"dsbc:106"
 			]
 		},
 		{
@@ -25754,7 +25982,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%A6%E0%A5%8D%E0%A4%B5%E0%A4%AF%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE/%E0%A4%B8%E0%A5%87%E0%A4%95%E0%A5%8B%E0%A4%A6%E0%A5%8D%E0%A4%A6%E0%A5%87%E0%A4%B6%E0%A4%AA%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%BF%E0%A4%95%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/459"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_nAropa-sekoddeza"
 		},
 		{
 			"title": "Siddhārthacaritakāvyam",
@@ -26261,7 +26490,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/P5B6DDC1F.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P5B6DDC1F"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_vasubandhu-abhidharmakozabhASya"
 		},
 		{
 			"title": "Sphuṭārthā Śrīghanācārasaṃgrahaṭīkā",
@@ -26280,7 +26510,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/s/Sphu%E1%B9%AD%C4%81rth%C4%81%20%C5%9Ar%C4%ABghan%C4%81c%C4%81rasa%E1%B9%83graha%E1%B9%AD%C4%ABk%C4%81.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_jayarakSita-sphuTArthA-zrIghanAcArasaMgrahaTIkA.xml"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_zrIghanAcArasaMgraha"
 		},
 		{
 			"title": "Sragdharāpañcakastotram",
@@ -26473,6 +26704,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/s/%C5%9Ar%C4%ABghan%C4%81c%C4%81rasa%E1%B9%83graha.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zrIghanAcArasaMgraha.xml"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_jayarakSita-sphuTArthA-zrIghanAcArasaMgrahaTIkA"
 			]
 		},
 		{
@@ -26548,6 +26782,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/P356459F6.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P356459F6"
 				}
+			],
+			"commentaries": [
+				"dsbc:737"
 			]
 		},
 		{
@@ -26616,7 +26853,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%E0%A4%B9%E0%A5%87%E0%A4%B5%E0%A4%9C%E0%A5%8D%E0%A4%B0%E0%A4%B8%E0%A4%BE%E0%A4%A7%E0%A4%A8%E0%A4%B5%E0%A4%9C%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%A8%E0%A4%BE%E0%A4%AE%E0%A4%9F%E0%A4%BF%E0%A4%AA%E0%A5%8D%E0%A4%AA%E0%A4%A3%E0%A5%80%E0%A4%B5%E0%A4%BF%E0%A4%B6%E0%A5%81%E0%A4%A6%E0%A5%8D%E0%A4%A7%E0%A4%BF%E0%A4%83.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/949"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:953"
 		},
 		{
 			"title": "Śrīhevajrasya Guṇasragdharanāmastutiḥ",
@@ -28280,6 +28518,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P8DF835E8.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P8DF835E8"
 				}
+			],
+			"commentaries": [
+				"dsbc:323"
 			]
 		},
 		{
@@ -28354,7 +28595,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/P9B5E37C4.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P9B5E37C4"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_tarkabhASA"
 		},
 		{
 			"title": "Tarkarahasya",
@@ -28572,6 +28814,11 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P76FD704F.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P76FD704F"
 				}
+			],
+			"commentaries": [
+				"dsbc:348",
+				"dsbc:800",
+				"dsbc:834"
 			]
 		},
 		{
@@ -28647,7 +28894,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/P38AB5775.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P38AB5775"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi"
 		},
 		{
 			"title": "Tattvajñānasaṁsiddhiṭīkā",
@@ -28722,7 +28970,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/PFD96B95C.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PFD96B95C"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi"
 		},
 		{
 			"title": "Tattvaratnāvalī",
@@ -28901,6 +29150,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P1FA47438.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P1FA47438"
 				}
+			],
+			"commentaries": [
+				"sarit:tattvasangrahapanjika-iast"
 			]
 		},
 		{
@@ -28937,7 +29189,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/sarit/main/texts/devanagari/Tattvasa%E1%B9%85grahapa%C3%B1jik%C4%81.md",
 					"originalUrl": "https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/tattvasangrahapanjika.xml"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_zAntarakSita-tattvasaMgraha"
 		},
 		{
 			"title": "Tattvasiddhiḥ",
@@ -29095,6 +29348,38 @@
 			]
 		},
 		{
+			"title": "Triṃśikāvijñaptibhāṣya",
+			"author": "Sthiramati",
+			"category": "sastra/yogacara",
+			"editions": [
+				{
+					"ref": "gretil:sa_vasubandhu-triMzikAvijJaptikArikA-comm",
+					"source": "gretil",
+					"sourceId": "sa_vasubandhu-triMzikAvijJaptikArikA-comm",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya",
+					"slug": "gretil/sa_vasubandhu-triMzikAvijJaptikArikA-comm",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/t/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/t/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-triMzikAvijJaptikArikA-comm.xml"
+				},
+				{
+					"ref": "bdrc:P90C4A964",
+					"source": "bdrc",
+					"sourceId": "P90C4A964",
+					"label": "BDRC",
+					"script": "iast",
+					"title": "Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya",
+					"slug": "bdrc/P90C4A964",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P90C4A964.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P90C4A964.md",
+					"originalUrl": "https://github.com/Openpecha-Data/P90C4A964"
+				}
+			],
+			"commentaryOn": "gretil:sa_vasubandhu-triMzikAvijJaptikArikA"
+		},
+		{
 			"title": "Triṃśikāvijñaptikārikā",
 			"titleDeva": "त्रिंशिकाविज्ञप्तिकारिकाः",
 			"author": "Vasubandhu",
@@ -29112,19 +29397,6 @@
 					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/t/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/t/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-triMzikAvijJaptikArikA.xml"
-				},
-				{
-					"ref": "gretil:sa_vasubandhu-triMzikAvijJaptikArikA-comm",
-					"source": "gretil",
-					"sourceId": "sa_vasubandhu-triMzikAvijJaptikArikA-comm",
-					"label": "GRETIL (with Bhāṣya)",
-					"script": "iast",
-					"title": "Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya",
-					"counterpart": "dsbc:563",
-					"slug": "gretil/sa_vasubandhu-triMzikAvijJaptikArikA-comm",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/t/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/t/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-triMzikAvijJaptikArikA-comm.xml"
 				},
 				{
 					"ref": "dsbc:337",
@@ -29179,19 +29451,6 @@
 					"originalUrl": "https://github.com/Openpecha-Data/P3AA43AE4"
 				},
 				{
-					"ref": "bdrc:P90C4A964",
-					"source": "bdrc",
-					"sourceId": "P90C4A964",
-					"label": "BDRC (via GRETIL, with Bhāṣya)",
-					"script": "iast",
-					"title": "Triṃśikāvijñaptikārikā with Sthiramati's Triṃśikāvijñaptibhāṣya",
-					"counterpart": "dsbc:563",
-					"slug": "bdrc/P90C4A964",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P90C4A964.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P90C4A964.md",
-					"originalUrl": "https://github.com/Openpecha-Data/P90C4A964"
-				},
-				{
 					"ref": "bdrc:PBD202F4D",
 					"source": "bdrc",
 					"sourceId": "PBD202F4D",
@@ -29204,6 +29463,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PBD202F4D.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PBD202F4D"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_vasubandhu-triMzikAvijJaptikArikA-comm"
 			]
 		},
 		{
@@ -29342,7 +29604,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PF12AFCAA.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PF12AFCAA"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_vajracchedikA-prajJApAramitA"
 		},
 		{
 			"title": "Triskandhasūtra",
@@ -29886,6 +30149,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PE002FA9B.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PE002FA9B"
 				}
+			],
+			"commentaries": [
+				"dsbc:282"
 			]
 		},
 		{
@@ -29989,7 +30255,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/devanagari/P01011D30.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P01011D30"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:308"
 		},
 		{
 			"title": "Vādarahasya also known as Udayananirākaraṇa",
@@ -30209,6 +30476,11 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P85C88B88.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P85C88B88"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_asaGga-trizatikAyAH-prajJApAramitAyAH-kArikAsaptatiH",
+				"gretil:sa_kamalazIla-vajracchedikATIkA",
+				"dsbc:279"
 			]
 		},
 		{
@@ -30228,7 +30500,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/v/Vajracchedik%C4%81%E1%B9%AD%C4%ABk%C4%81.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kamalazIla-vajracchedikATIkA.xml"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_vajracchedikA-prajJApAramitA"
 		},
 		{
 			"title": "Vajradevīstotram",
@@ -30364,7 +30637,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B6%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%BF%E0%A4%A8%E0%A5%80%E0%A4%A4%E0%A4%A8%E0%A5%8D%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%9F%E0%A5%80%E0%A4%95%E0%A4%BE/%E0%A4%B5%E0%A4%9C%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%A6%E0%A5%80%E0%A4%AA%E0%A4%BE.md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/958"
 				}
-			]
+			],
+			"commentaryOn": "dsbc:953"
 		},
 		{
 			"title": "Vajrasattvaniṣpādana Sūtra",
@@ -31188,19 +31462,6 @@
 			"category": "sastra/madhyamaka",
 			"editions": [
 				{
-					"ref": "gretil:sa_nAgArjuna-vigrahavyAvartanI",
-					"source": "gretil",
-					"sourceId": "sa_nAgArjuna-vigrahavyAvartanI",
-					"label": "GRETIL",
-					"script": "iast",
-					"title": "Vigrahavyāvartanī",
-					"counterpart": "dsbc:541",
-					"slug": "gretil/sa_nAgArjuna-vigrahavyAvartanI",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/v/Vigrahavy%C4%81vartan%C4%AB_sa_nAgArjuna-vigrahavyAvartanI.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/v/Vigrahavy%C4%81vartan%C4%AB_sa_nAgArjuna-vigrahavyAvartanI.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-vigrahavyAvartanI.xml"
-				},
-				{
 					"ref": "gretil:sa_nAgArjuna-vigrahavyAvartanI-alt",
 					"source": "gretil",
 					"sourceId": "sa_nAgArjuna-vigrahavyAvartanI-alt",
@@ -31253,33 +31514,6 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/541"
 				},
 				{
-					"ref": "nagarjuna:vigrahavyavartani-yonezawa-2008",
-					"source": "nagarjuna",
-					"sourceId": "vigrahavyavartani-yonezawa-2008",
-					"label": "Nāgārjuna editions",
-					"script": "iast",
-					"title": "Vigrahavyāvartanī",
-					"counterpart": "dsbc:541",
-					"publisher": "Naritasan Institute for Buddhist Studies",
-					"slug": "nagarjuna/vigrahavyavartani-yonezawa-2008",
-					"url": "https://github.com/meobtis/nagarjuna/blob/main/texts/romanized/vigrahavyavartani-yonezawa-2008.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/nagarjuna/main/texts/romanized/vigrahavyavartani-yonezawa-2008.md",
-					"originalUrl": "https://github.com/meobtis/nagarjuna"
-				},
-				{
-					"ref": "bdrc:P5BD5FA4B",
-					"source": "bdrc",
-					"sourceId": "P5BD5FA4B",
-					"label": "BDRC",
-					"script": "iast",
-					"title": "Nāgārjuna: Vigrahavyāvartanīvṛtti",
-					"counterpart": "dsbc:541",
-					"slug": "bdrc/P5BD5FA4B",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5BD5FA4B.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P5BD5FA4B.md",
-					"originalUrl": "https://github.com/Openpecha-Data/P5BD5FA4B"
-				},
-				{
 					"ref": "bdrc:P4464A6F8",
 					"source": "bdrc",
 					"sourceId": "P4464A6F8",
@@ -31291,19 +31525,6 @@
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4464A6F8.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P4464A6F8.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P4464A6F8"
-				},
-				{
-					"ref": "bdrc:P5CE8E219",
-					"source": "bdrc",
-					"sourceId": "P5CE8E219",
-					"label": "BDRC (via GRETIL)",
-					"script": "iast",
-					"title": "Vigrahavyāvartanī",
-					"counterpart": "dsbc:541",
-					"slug": "bdrc/P5CE8E219",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5CE8E219.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P5CE8E219.md",
-					"originalUrl": "https://github.com/Openpecha-Data/P5CE8E219"
 				},
 				{
 					"ref": "bdrc:P98A58F6F",
@@ -31322,7 +31543,7 @@
 					"ref": "bdrc:PF99896BF",
 					"source": "bdrc",
 					"sourceId": "PF99896BF",
-					"label": "BDRC (via GRETIL) 2",
+					"label": "BDRC (via GRETIL)",
 					"script": "iast",
 					"title": "Vigrahavyāvartanī",
 					"counterpart": "dsbc:541",
@@ -31331,7 +31552,67 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PF99896BF.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PF99896BF"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_nAgArjuna-vigrahavyAvartanI"
 			]
+		},
+		{
+			"title": "Vigrahavyāvartanīvṛtti",
+			"author": "Nāgārjuna",
+			"category": "sastra/madhyamaka",
+			"editions": [
+				{
+					"ref": "gretil:sa_nAgArjuna-vigrahavyAvartanI",
+					"source": "gretil",
+					"sourceId": "sa_nAgArjuna-vigrahavyAvartanI",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Vigrahavyāvartanī",
+					"slug": "gretil/sa_nAgArjuna-vigrahavyAvartanI",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/v/Vigrahavy%C4%81vartan%C4%AB_sa_nAgArjuna-vigrahavyAvartanI.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/v/Vigrahavy%C4%81vartan%C4%AB_sa_nAgArjuna-vigrahavyAvartanI.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-vigrahavyAvartanI.xml"
+				},
+				{
+					"ref": "nagarjuna:vigrahavyavartani-yonezawa-2008",
+					"source": "nagarjuna",
+					"sourceId": "vigrahavyavartani-yonezawa-2008",
+					"label": "Nāgārjuna editions",
+					"script": "iast",
+					"title": "Vigrahavyāvartanī",
+					"publisher": "Naritasan Institute for Buddhist Studies",
+					"slug": "nagarjuna/vigrahavyavartani-yonezawa-2008",
+					"url": "https://github.com/meobtis/nagarjuna/blob/main/texts/romanized/vigrahavyavartani-yonezawa-2008.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/nagarjuna/main/texts/romanized/vigrahavyavartani-yonezawa-2008.md",
+					"originalUrl": "https://github.com/meobtis/nagarjuna"
+				},
+				{
+					"ref": "bdrc:P5BD5FA4B",
+					"source": "bdrc",
+					"sourceId": "P5BD5FA4B",
+					"label": "BDRC",
+					"script": "iast",
+					"title": "Nāgārjuna: Vigrahavyāvartanīvṛtti",
+					"slug": "bdrc/P5BD5FA4B",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5BD5FA4B.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P5BD5FA4B.md",
+					"originalUrl": "https://github.com/Openpecha-Data/P5BD5FA4B"
+				},
+				{
+					"ref": "bdrc:P5CE8E219",
+					"source": "bdrc",
+					"sourceId": "P5CE8E219",
+					"label": "BDRC (via GRETIL)",
+					"script": "iast",
+					"title": "Vigrahavyāvartanī",
+					"slug": "bdrc/P5CE8E219",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5CE8E219.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P5CE8E219.md",
+					"originalUrl": "https://github.com/Openpecha-Data/P5CE8E219"
+				}
+			],
+			"commentaryOn": "gretil:sa_nAgArjuna-vigrahavyAvartanI-alt"
 		},
 		{
 			"title": "Vikramāraccivaibhavam",
@@ -31555,21 +31836,20 @@
 		{
 			"title": "Viṃśatikā vijñaptimātratāsiddhi",
 			"titleDeva": "विंशतिका विज्ञप्तिमात्रतासिद्धिः",
-			"author": "Vasubandhu",
 			"category": "sastra/yogacara",
 			"editions": [
 				{
-					"ref": "gretil:sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi",
+					"ref": "gretil:sa_viMzikAvRtti",
 					"source": "gretil",
-					"sourceId": "sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi",
+					"sourceId": "sa_viMzikAvRtti",
 					"label": "GRETIL",
 					"script": "iast",
-					"title": "Viṃśatikā vijñaptimātratāsiddhi",
+					"title": "Viṃśikāvṛtti",
 					"counterpart": "dsbc:576",
-					"slug": "gretil/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/v/Vi%E1%B9%83%C5%9Batik%C4%81%20vij%C3%B1aptim%C4%81trat%C4%81siddhi.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/v/Vi%E1%B9%83%C5%9Batik%C4%81%20vij%C3%B1aptim%C4%81trat%C4%81siddhi.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.xml"
+					"slug": "gretil/sa_viMzikAvRtti",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/v/Vi%E1%B9%83%C5%9Bik%C4%81v%E1%B9%9Btti.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/v/Vi%E1%B9%83%C5%9Bik%C4%81v%E1%B9%9Btti.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viMzikAvRtti.xml"
 				},
 				{
 					"ref": "dsbc:339",
@@ -31598,6 +31878,19 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/576"
 				},
 				{
+					"ref": "bdrc:P4ACBC4FC",
+					"source": "bdrc",
+					"sourceId": "P4ACBC4FC",
+					"label": "BDRC (via GRETIL)",
+					"script": "iast",
+					"title": "Viṃśikāvṛtti",
+					"counterpart": "dsbc:576",
+					"slug": "bdrc/P4ACBC4FC",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4ACBC4FC.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P4ACBC4FC.md",
+					"originalUrl": "https://github.com/Openpecha-Data/P4ACBC4FC"
+				},
+				{
 					"ref": "bdrc:P946E4CC8",
 					"source": "bdrc",
 					"sourceId": "P946E4CC8",
@@ -31609,20 +31902,10 @@
 					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P946E4CC8.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P946E4CC8.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P946E4CC8"
-				},
-				{
-					"ref": "bdrc:PA444E331",
-					"source": "bdrc",
-					"sourceId": "PA444E331",
-					"label": "BDRC (via GRETIL)",
-					"script": "iast",
-					"title": "Viṃśatikā vijñaptimātratāsiddhi",
-					"counterpart": "dsbc:576",
-					"slug": "bdrc/PA444E331",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA444E331.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PA444E331.md",
-					"originalUrl": "https://github.com/Openpecha-Data/PA444E331"
 				}
+			],
+			"commentaries": [
+				"gretil:sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi"
 			]
 		},
 		{
@@ -31673,37 +31956,38 @@
 		},
 		{
 			"title": "Viṃśikāvṛtti",
+			"author": "Vasubandhu",
 			"category": "sastra/yogacara",
 			"editions": [
 				{
-					"ref": "gretil:sa_viMzikAvRtti",
+					"ref": "gretil:sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi",
 					"source": "gretil",
-					"sourceId": "sa_viMzikAvRtti",
+					"sourceId": "sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi",
 					"label": "GRETIL",
 					"script": "iast",
-					"title": "Viṃśikāvṛtti",
-					"slug": "gretil/sa_viMzikAvRtti",
-					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/v/Vi%E1%B9%83%C5%9Bik%C4%81v%E1%B9%9Btti.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/v/Vi%E1%B9%83%C5%9Bik%C4%81v%E1%B9%9Btti.md",
-					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_viMzikAvRtti.xml"
+					"title": "Viṃśatikā vijñaptimātratāsiddhi",
+					"slug": "gretil/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/v/Vi%E1%B9%83%C5%9Batik%C4%81%20vij%C3%B1aptim%C4%81trat%C4%81siddhi.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/v/Vi%E1%B9%83%C5%9Batik%C4%81%20vij%C3%B1aptim%C4%81trat%C4%81siddhi.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.xml"
 				},
 				{
-					"ref": "bdrc:P4ACBC4FC",
+					"ref": "bdrc:PA444E331",
 					"source": "bdrc",
-					"sourceId": "P4ACBC4FC",
+					"sourceId": "PA444E331",
 					"label": "BDRC",
 					"script": "iast",
-					"title": "Viṃśikāvṛtti",
-					"slug": "bdrc/P4ACBC4FC",
-					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4ACBC4FC.md",
-					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P4ACBC4FC.md",
-					"originalUrl": "https://github.com/Openpecha-Data/P4ACBC4FC"
+					"title": "Viṃśatikā vijñaptimātratāsiddhi",
+					"slug": "bdrc/PA444E331",
+					"url": "https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA444E331.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PA444E331.md",
+					"originalUrl": "https://github.com/Openpecha-Data/PA444E331"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_viMzikAvRtti"
 		},
 		{
 			"title": "Vinayasūtra",
-			"titleDeva": "विनयसूत्रम्",
 			"category": "vinaya/vinaya-other",
 			"editions": [
 				{
@@ -31713,17 +31997,25 @@
 					"label": "GRETIL",
 					"script": "iast",
 					"title": "Vinayasūtra",
-					"counterpart": "dsbc:455",
 					"slug": "gretil/sa_vinayasUtra",
 					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/v/Vinayas%C5%ABtra.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/v/Vinayas%C5%ABtra.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vinayasUtra.xml"
-				},
+				}
+			],
+			"commentaries": [
+				"gretil:sa_vinayasUtra-1pravrajyAvastu"
+			]
+		},
+		{
+			"title": "Vinayasūtravṛtti",
+			"category": "vinaya/vinaya-other",
+			"editions": [
 				{
 					"ref": "gretil:sa_vinayasUtra-1pravrajyAvastu",
 					"source": "gretil",
 					"sourceId": "sa_vinayasUtra-1pravrajyAvastu",
-					"label": "GRETIL (1, pravrajyāvastu)",
+					"label": "GRETIL",
 					"script": "iast",
 					"title": "Vinayasūtra",
 					"counterpart": "dsbc:455",
@@ -31771,7 +32063,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/P44AF562A.md",
 					"originalUrl": "https://github.com/Openpecha-Data/P44AF562A"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_vinayasUtra"
 		},
 		{
 			"title": "Vinayaviniścaya",
@@ -32371,6 +32664,9 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/bdrc/main/texts/romanized/PA12F91D6.md",
 					"originalUrl": "https://github.com/Openpecha-Data/PA12F91D6"
 				}
+			],
+			"commentaries": [
+				"nagarjuna:yuktisastikavrtti-fragments-li-ye-2014"
 			]
 		},
 		{
@@ -32415,7 +32711,8 @@
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/iriab/main/texts/romanized/yuktisastikavrtti-folio-xvii.md",
 					"originalUrl": "https://list.indology.info/pipermail/indology/2019-May/050105.html"
 				}
-			]
+			],
+			"commentaryOn": "gretil:sa_nAgArjuna-yuktiSaSTikakArikA"
 		}
 	]
 }

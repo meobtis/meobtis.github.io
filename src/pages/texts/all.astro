@@ -2,7 +2,7 @@
 // Every text in the catalogue, A–Z.
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import WorkList from '../../components/WorkList.astro';
-import { catalog, type Work } from '../../lib/catalog';
+import { catalog, withoutNested, type Work } from '../../lib/catalog';
 import { page } from '../../lib/pages';
 
 const categoryLabels = Object.fromEntries(
@@ -19,7 +19,8 @@ const initial = (w: Work) =>
 		.toUpperCase()
 		.replace(/[^A-Z]/, '#');
 const letters = new Map<string, Work[]>();
-for (const w of catalog.works) {
+// Commentaries are listed under their texts.
+for (const w of withoutNested(catalog.works)) {
 	const k = initial(w);
 	if (!letters.has(k)) letters.set(k, []);
 	letters.get(k)!.push(w);
@@ -44,7 +45,7 @@ const text = await page('texts-all', { total: catalog.works.length });
 		sorted.map(([l, works]) => (
 			<>
 				<h2 id={id(l)}>{l === '#' ? '0–9' : l}</h2>
-				<WorkList works={works} categoryLabels={categoryLabels} />
+				<WorkList works={works} categoryLabels={categoryLabels} nest />
 			</>
 		))
 	}

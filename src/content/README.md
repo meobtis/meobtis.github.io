@@ -12,6 +12,7 @@ front matter at the top of each file (between the `---` lines); running text is 
 | The notes above a text (source and terms, transliteration) | [pages/](pages): `reader-terms.md`, `reader-transliterated.md` |
 | The footer, the line under an introduction, search descriptions, the picture credit | [pages/](pages) |
 | A reading order within a category | [orders/](orders) (one file per order) |
+| Which texts a commentary belongs to, and **the order of the commentaries** | [catalogue/commentaries.md](catalogue/commentaries.md) |
 | Categories and their order | [categories/](categories) (one file per group) |
 | A source's name, credit, terms and links, and the order of editions | [sources/](sources) |
 | Which editions are one work, titles, categories, link labels, and **which edition Read opens** | [catalogue/](catalogue) |
@@ -27,7 +28,7 @@ Order is always set by hand in front matter:
 
 - translations: the `order` list in `pages/translations.md`;
 - files in `sources/`, `categories/`, `sites/`, `other-collections/` and `orders/`: their `order` number;
-- categories within a group, and works within a reading order: the order of the list.
+- categories within a group, works within a reading order, and commentaries under a text: the order of the list.
 
 ## Placeholders
 

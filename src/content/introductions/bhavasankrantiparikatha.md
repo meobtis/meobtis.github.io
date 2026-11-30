@@ -15,13 +15,14 @@ editions:
   - ref: dsbc:570
     history: >-
       The Devanāgarī counterpart of the DSBC romanised text, which the DSBC records name as a parallel version of the same work.[^dsbc325]
-updated: 2026-11-13
+updated: 2026-11-30
 ---
 
 The *Bhavasaṅkrāntiparikathā* is a very short Sanskrit work in verse attributed to Nāgārjuna. It opens with a salutation to Mañjuśrī as a youth (*kumārabhūta*), and its first verses argue that an existent does not arise from a non-existent or from an existent, and that what appears as an existent is an illusion comparable to a flower in the sky.[^gretil-bhavasankranti] The surviving Sanskrit text is a reconstruction, and the editions in this index preserve a number of irregular spellings that reflect that state of the text.[^gretil-bhavasankranti]
 
-Little reliable information on the work is documented beyond its catalogue records. The introduction to the 84000 translation of the *Bhavasaṅkrāntisūtra* lists it, as Toh 4162, as a treatise attributed to Nāgārjuna that is distinct from the *Bhavasaṅkrānti* (Toh 3840), and notes that the authorship of these related treatises is uncertain.[^84000toh226] The same introduction records that the sūtra itself has three Chinese translations and a Sanskrit manuscript from the Potala Palace; no source I could verify reports a Chinese version of the *Parikathā* itself.[^84000toh226]
+Little reliable information on the work is documented beyond its catalogue records. The introduction to the 84000 translation of the *Bhavasaṅkrāntisūtra* lists it, as Toh 4162, as a treatise attributed to Nāgārjuna that is distinct from the *Bhavasaṅkrānti* (Toh 3840), and notes that the authorship of these related treatises is uncertain.[^84000toh226] Maitreyanātha's commentary, the *Bhavasaṅkrāntiṭīkā*, belongs to the other recension, the (*Madhyama*) *Bhavasaṅkrānti* of nineteen verses; the *Parikathā* has sixteen.[^sastri1938] The 84000 introduction records that the sūtra itself has three Chinese translations and a Sanskrit manuscript from the Potala Palace; no source I could verify reports a Chinese version of the *Parikathā* itself.[^84000toh226]
 
 [^gretil-bhavasankranti]: Göttingen State and University Library. (n.d.). *Bhavasaṅkrāntiparikathā (reconstructed text)* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-bhavasaGkrAntiparikathA.xml
 [^dsbc325]: University of the West. (n.d.). *Bhavasaṅkrāntiparikathā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/325
 [^84000toh226]: Kīrtimukha Translation Group (Trans.). (n.d.). *The sūtra on transmigration through existences* (Toh 226). 84000: Translating the Words of the Buddha. Retrieved November 13, 2026, from https://www.84000.co/translation/toh226
+[^sastri1938]: Aiyaswami Sastri, N. (Ed.). (1938). *Bhavasaṅkrānti sūtra and Nāgārjuna's Bhavasaṅkrānti śāstra with the commentary of Maitreyanātha*. Adyar Library. https://archive.org/details/in.ernet.dli.2015.279699

@@ -6,7 +6,17 @@ import WorkList from './WorkList.astro';
 import OrderSwitch from './OrderSwitch.astro';
 import { ordersOf } from '../lib/orders';
 import { page } from '../lib/pages';
-import { catalog, listOf, readerUrl, sectionsOf, slugify, worksIn, type Category, type Group } from '../lib/catalog';
+import {
+	catalog,
+	listOf,
+	readerUrl,
+	sectionsOf,
+	slugify,
+	withoutNested,
+	worksIn,
+	type Category,
+	type Group,
+} from '../lib/catalog';
 
 interface Props {
 	group: Group;
@@ -19,9 +29,10 @@ const { group, category, orderId } = Astro.props;
 const works = worksIn(group, category);
 const orders = await ordersOf(`${group.id}/${category.id}`, works);
 const order = orders.find((o) => o.id === orderId);
-const sections = order ? order.groups : sectionsOf(works);
+// A–Z, commentaries are listed under their texts; a reading order is shown as it is written.
+const sections = order ? order.groups : sectionsOf(withoutNested(works));
 // Works in display order, for the structured data.
-const listed = order ? order.groups.flatMap((g) => g.works) : sections.flatMap((s) => s.works);
+const listed = order ? order.groups.flatMap((g) => g.works) : works;
 const headings = sections
 	.filter((s) => s.heading)
 	.map((s) => ({ depth: 2, slug: slugify(s.heading!), text: `${s.heading} (${s.works.length})` }));
@@ -98,10 +109,10 @@ const jsonLd = {
 					s.heading ? (
 						<>
 							<h2 id={slugify(s.heading)}>{s.heading}</h2>
-							<WorkList works={s.works} />
+							<WorkList works={s.works} nest />
 						</>
 					) : (
-						<WorkList works={s.works} />
+						<WorkList works={s.works} nest />
 					),
 				)
 	}

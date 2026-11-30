@@ -2,7 +2,8 @@
 // A list of works. Each work shows its title (IAST, plus Devanāgarī where a source has it) and author,
 // one "Read" button for its first edition, and the sources it is available from as plain text.
 // Works with several editions list them all, with a link to the original, in a <details> disclosure.
-import { readerUrl, sourceById, type Work } from '../lib/catalog';
+// With `nest`, the commentaries on a work are listed under it; otherwise a commentary names its text.
+import { commentariesOf, readerUrl, sourceById, textOf, type Work } from '../lib/catalog';
 import { introductions } from '../lib/introductions';
 
 interface Props {
@@ -11,20 +12,30 @@ interface Props {
 	categoryLabels?: Record<string, string>;
 	/** Short label shown before a work's title, e.g. its position in a collection ("DĀ (Skt) 4"). */
 	badges?: Map<Work, string>;
+	/** List each work's commentaries under it. */
+	nest?: boolean;
+	/** Set on the list of commentaries under a work. */
+	under?: Work;
 }
 
-const { works, categoryLabels, badges } = Astro.props;
+const { works, categoryLabels, badges, nest, under } = Astro.props;
 const intros = await introductions();
 
 /** Sources of a work in order of first appearance, e.g. ["GRETIL", "DSBC"]. */
 const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.source]?.label ?? e.source))];
 ---
 
-<ul class="works not-content">
+<ul class:list={['works', 'not-content', { commentaries: under }]} aria-label={under && `Commentaries on ${under.title}`}>
 	{
 		works.map((w) => (
 			<li class="work">
 				<div class="work-main">
+					{!under && textOf(w) && (
+						<div class="relation">
+							Commentary on <a href={readerUrl(textOf(w)!.editions[0])} lang="sa-Latn">{textOf(w)!.title}</a>
+						</div>
+					)}
+					{under && <div class="relation">Commentary</div>}
 					<div class="work-title">
 						{badges?.get(w) && <span class="badge">{badges.get(w)}</span>}
 						<span class="iast" lang="sa-Latn">
@@ -77,6 +88,9 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 				<a class="read" href={readerUrl(w.editions[0])} aria-label={`Read ${w.title} (${w.editions[0].label})`}>
 					Read
 				</a>
+				{nest && w.commentaries && (
+					<Astro.self works={commentariesOf(w)} categoryLabels={categoryLabels} nest under={w} />
+				)}
 			</li>
 		))
 	}
@@ -98,6 +112,21 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 		gap: 0.5rem 1.5rem;
 		align-items: center;
 		justify-content: space-between;
+	}
+	/* Commentaries sit under their text, indented along a rule. */
+	.commentaries {
+		flex: 1 0 100%;
+		margin: 0.25rem 0 0;
+		padding-inline-start: 1.25rem;
+		border-inline-start: 2px solid var(--sl-color-accent);
+	}
+	.commentaries > .work {
+		padding: 0.75rem 0;
+		border-bottom: 0;
+	}
+	.relation {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
 	}
 	.work-main {
 		flex: 1 1 20rem;

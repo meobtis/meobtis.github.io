@@ -12,8 +12,10 @@ import {
 	catalog,
 	categoryOf,
 	categoryUrl,
+	commentariesOf,
 	readerUrl,
 	sourceById,
+	textOf,
 	type Edition,
 	type Work,
 } from '../../lib/catalog';
@@ -33,6 +35,8 @@ interface Props {
 const { work, edition } = Astro.props;
 const source = sourceById[edition.source];
 const place = categoryOf(work);
+const text = textOf(work);
+const commentaries = commentariesOf(work);
 const others = work.editions.filter((e) => e !== edition);
 // Switches: the editions in the current script, and the text in the other script that the catalogue pairs with this one.
 const sameScript = work.editions.filter((e) => e.script === edition.script);
@@ -137,6 +141,31 @@ const jsonLd = {
 						<dd>
 							<a href="/texts/">Texts</a> › {place.group.label} ›{' '}
 							<a href={categoryUrl(place.group, place.category)}>{place.category.label}</a>
+						</dd>
+					</>
+				)
+			}
+			{
+				text && (
+					<>
+						<dt>Commentary on</dt>
+						<dd>
+							<a href={readerUrl(text.editions[0])} lang="sa-Latn">{text.title}</a>
+						</dd>
+					</>
+				)
+			}
+			{
+				commentaries.length > 0 && (
+					<>
+						<dt>{commentaries.length > 1 ? 'Commentaries' : 'Commentary'}</dt>
+						<dd>
+							{commentaries.map((c, i) => (
+								<>
+									{i > 0 && ' · '}
+									<a href={readerUrl(c.editions[0])} lang="sa-Latn">{c.title}</a>
+								</>
+							))}
 						</dd>
 					</>
 				)

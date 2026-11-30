@@ -57,8 +57,6 @@ primary:
   - "gretil:sa_pramANavArttika"
   # the whole Jātaka, not stanzas 36–53
   - "iriab:sarvarthasiddhajataka"
-  # Sāṃkhyakārikā: the root text, not Māṭhara's commentary
-  - "bdrc:P19D13FC9"
   # the opening of the text, not two short excerpts
   - "iriab:karmavibhanga-ms-e-part-ix"
 ---

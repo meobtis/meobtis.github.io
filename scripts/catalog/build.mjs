@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { classifyGretil } from './classify.mjs';
-import { BEST, CATEGORY_OVERRIDES, EDITION_NOTES, MERGE, PRIMARY, SPLIT, TITLE_DEVA_OVERRIDES, TITLE_OVERRIDES } from './overrides.mjs';
+import { AUTHOR_OVERRIDES, BEST, CATEGORY_OVERRIDES, COMMENTARIES, EDITION_NOTES, MERGE, PRIMARY, SPLIT, TITLE_DEVA_OVERRIDES, TITLE_OVERRIDES } from './overrides.mjs';
 import { SOURCES, checkout } from './sources.mjs';
 import { CATEGORY_IDS, TAXONOMY, classifyVinaya, isVinayaPitaka, mapDsbcCategory, mapSaritCategory } from './taxonomy.mjs';
 import { capitalise, devaToIast, titleKey } from './text.mjs';
@@ -156,7 +156,9 @@ for (const eds of groups.values()) {
 		override(TITLE_OVERRIDES) ??
 		capitalise(best ? stripNotes(best.title) : devaToIast(stripNotes(deva.title))).replace(/\s+/g, ' ');
 	// A fragment's placeholder does not speak for a work with several editions.
-	const author = eds.find((e) => e.author && (eds.length === 1 || !NOT_AN_AUTHOR.test(e.author)))?.author;
+	const author =
+		override(AUTHOR_OVERRIDES) ??
+		eds.find((e) => e.author && (eds.length === 1 || !NOT_AN_AUTHOR.test(e.author)))?.author;
 	const devaOverride = eds.map((e) => TITLE_DEVA_OVERRIDES[e.ref]).find((v) => v !== undefined);
 	const titleDeva = devaOverride ?? (deva && stripNotes(deva.title));
 
@@ -236,7 +238,27 @@ const collator = new Intl.Collator('en', { sensitivity: 'base' });
 const sortKey = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/^(ārya|arya)\s*/i, '');
 works.sort((a, b) => collator.compare(sortKey(a.title), sortKey(b.title)));
 
-// 4. Write the catalogue.
+// 4. Tie each commentary to its text: `commentaryOn` and `commentaries` name works by their first edition.
+const workByRef = new Map(works.flatMap((w) => w.editions.map((e) => [e.ref, w])));
+const known = (ref) => workByRef.get(ref) ?? console.warn(`commentaries: unknown edition ${ref}`);
+/** Whether `work` is `of`, or a text `of` comments on, directly or through another commentary. */
+const isAbove = (work, of) => Boolean(of) && (work === of || isAbove(work, workByRef.get(of.commentaryOn)));
+for (const { text, commentaries } of COMMENTARIES) {
+	const root = known(text);
+	if (!root) continue;
+	for (const ref of commentaries) {
+		const work = known(ref);
+		if (!work) continue;
+		if (work.commentaryOn || isAbove(work, root)) {
+			console.warn(`commentaries: ${ref} already has a text, or is the text itself`);
+			continue;
+		}
+		work.commentaryOn = root.editions[0].ref;
+		(root.commentaries ??= []).push(work.editions[0].ref);
+	}
+}
+
+// 5. Write the catalogue.
 const count = (pred) => works.filter(pred).length;
 const catalog = {
 	generated: new Date().toISOString(),

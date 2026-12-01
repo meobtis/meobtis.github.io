@@ -50,9 +50,16 @@ const find = (x) => (parent.get(x) === x ? x : (parent.set(x, find(parent.get(x)
 const union = (a, b) => parent.set(find(a), find(b));
 const byRef = new Map(editions.map((e) => [e.ref, e]));
 
+// A copy rebuilt from a DSBC file belongs with that text, whatever it is titled: BDRC titles many such copies by the
+// book or journal they appeared in.
+const dsbcByPath = new Map(editions.filter((e) => e.source === 'dsbc').map((e) => [e.path.normalize('NFC'), e]));
+const originalOf = (e) => (e.copyOf ? dsbcByPath.get(e.copyOf.normalize('NFC')) : undefined);
+
 const firstByKey = new Map();
 for (const e of editions) {
-	if (SPLIT.has(e.ref)) continue;
+	const original = originalOf(e);
+	if (original) union(e.ref, original.ref);
+	if (original || SPLIT.has(e.ref)) continue;
 	e.key = titleKey(e.title);
 	if (firstByKey.has(e.key)) union(e.ref, firstByKey.get(e.key));
 	else firstByKey.set(e.key, e.ref);

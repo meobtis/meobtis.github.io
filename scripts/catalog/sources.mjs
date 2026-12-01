@@ -270,6 +270,8 @@ const ADAPTERS = {
 						path,
 						originalUrl: data.source_repository,
 						note: data.original_collection ? `via ${data.original_collection}` : undefined,
+						// "dsbc: texts/…": the file of the DSBC repository whose text this copy was rebuilt from.
+						copyOf: data.rebuilt_from ? String(data.rebuilt_from).match(/^dsbc:\s*(.+)$/)?.[1].trim() : undefined,
 						...(romanizedFromDeva ? { transliterated: true, transliteratedFrom: `bdrc:${data.bdrc_id}` } : {}),
 					};
 				});

@@ -671,6 +671,17 @@ merge:
     - "bdrc:P4464A6F8"
     - "bdrc:P98A58F6F"
     - "bdrc:PF99896BF"
+  # Parts and further editions filed under other titles
+  - - "gretil:sa_bhaiSajyaguruvaidUryaprabharAjasUtra"
+    - "bdrc:PE2D2586F"
+  - - "gretil:sa_vasubandhu-trisvabhAvanirdeza"
+    - "iriab:trisvabhava"
+  - - "gretil:sa_mahAsaMnipAtaratnaketudhAraNIsUtra"
+    - "iriab:ratnaketuparivarta-saerji-part-xi"
+    - "iriab:ratnaketuparivarta-saerji-part-xiii"
+    - "iriab:ratnaketuparivarta-saerji-part-xiv"
+  - - "iriab:buddhapalita-vrtti-tibet-manuscripts-part-x"
+    - "iriab:buddhapalita-mulamadhyamakavrtti-part-xi"
 ---
 
 # Editions of the same work

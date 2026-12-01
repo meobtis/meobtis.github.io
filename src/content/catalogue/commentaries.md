@@ -59,7 +59,6 @@ commentaries:
   - text: "gretil:sa_nAgArjuna-mUlamadhyamakakArikA" # Mūlamadhyamakakārikā
     commentaries:
       - "iriab:buddhapalita-vrtti-tibet-manuscripts-part-x" # Buddhapālita's vṛtti
-      - "iriab:buddhapalita-mulamadhyamakavrtti-part-xi" # with Buddhapālita's commentary, chapters VII ff.
       - "gretil:sa_candrakIrti-prasannapada" # Prasannapadā
   - text: "gretil:sa_nAgArjuna-vigrahavyAvartanI-alt" # Vigrahavyāvartanī
     commentaries:

@@ -1,0 +1,24 @@
+---
+title: Phanigiri octagonal-pillar inscription of Rudrapuruṣadatta, Sanskrit part
+englishTitle: The Phanigiri Pillar Inscription of Rudrapuruṣadatta
+refs:
+  - iriab:phanigiri-rudrapurusadatta-inscription
+summary: "The Sanskrit portion of a pillar inscription from Phanigiri, dated in the reign of the Ikṣvāku king Rudrapuruṣadatta: a date and four verses on the raising of a Dharma wheel and the Buddha's victories achieved by means of it."
+editions:
+  - ref: iriab:phanigiri-rudrapurusadatta-inscription
+    history: >-
+      The text follows Peter Skilling and Oskar von Hinüber's edition of 2011 (pp. 7–8) and was given a second proofreading pass against page images on 15 November 2026. It reproduces the date and the four verses, without the introduction, translation, remarks, notes or Prakrit closing formula.[^iriab-record][^skilling2011] It therefore keeps readings of 2011, among them year 16, *sa dharmmajena* and *śakkyakuleddhva(j)ena*, which later work revises.[^iriab-record][^dharma104]
+updated: 2026-12-01
+---
+
+This inscription of ten lines is cut on an octagonal pillar from the Buddhist site of Phanigiri, which the 2011 publication places in Andhra Pradesh; in March 2005 the pillar was kept in a storage centre in the village. K. Munirathnam made a first attempt at reading it, and Peter Skilling and Oskar von Hinüber published a new edition and translation in 2011.[^skilling2011] The date and four verses are in Sanskrit and the closing record of the donation is in Prakrit.[^skilling2011] Only the Sanskrit part is given here.[^iriab-record]
+
+After an opening wish for success, a prose line dates the record to a regnal year, in the third fortnight of winter, on the third day. The first verse says that the chief physician of King Śrī Rudrapuruṣadatta raised a wheel of the Dharma. In the second, the proud banner of Kāma, which Śiva did not bring down, is felled by the Buddha, of the Śākya family, by means of this wheel. In the third, the demon Hatred, whom Kṛṣṇa did not destroy, is destroyed by the destroyer of passion with the same excellent wheel. The fourth describes the great forests of defilements burnt by a flame of knowledge fuelled by the highest mental disposition (*dhyāna*), again by means of the wheel.[^skilling2011][^dharma104] The metres are *āryā* for the first verse, *upajāti* for the next two and *indravajrā* for the last. Skilling and von Hinüber note that the Buddha is exalted over two major Hindu gods, perhaps echoing a struggle for supremacy between Buddhists and Hindus.[^skilling2011]
+
+Arlo Griffiths and Vincent Tournier's digital edition (EIAD 104), which draws on inspection of the stone, reads the year as 18, as Munirathnam had done and as von Hinüber accepted again in 2013. It also follows von Hinüber's later reading *sadharmmajena* as a single word, and reads *śakkyakuloddhvajena*.[^dharma104] The compound *māyāśarīra* in the fourth verse is debated. Skilling and von Hinüber asked whether it means the Buddha's illusory physical body, or even a magically created body (*nirmāṇakāya*).[^skilling2011] Griffiths and Tournier prefer to read the image as a fire-stick that is the body of Māyā, the Buddha's mother, while not ruling out an intended double meaning. In the Prakrit formula they identify the donor as Nandiṇṇaka, apparently the physician himself, where the 2011 edition had found a second donor, a great general.[^dharma104]
+
+Rudrapuruṣadatta was the last of four known kings of the Ikṣvāku dynasty, which ruled on the eastern coast of South India for roughly a century between about 225 and 325 CE. The inscription showed that he reigned longer than the fifteen years previously attributed to him, supporting the longer chronology of the dynasty. It was also the first inscription known to give his name in Sanskrit form. Skilling and von Hinüber, reading year 16, calculated a date of about 18 December in 306 or 316 CE. By 2011 only the pillar appeared to survive; they compared the complete monument to the wheel-topped columns shown in reliefs at Phanigiri and Kanaganahalli.[^skilling2011]
+
+[^skilling2011]: Skilling, P., & von Hinüber, O. (2011). An epigraphical Buddhist poem from Phanigiri (Andhrapradesh) from the time of Rudrapuruṣadatta. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 14*, 7–12.
+[^dharma104]: Griffiths, A., & Tournier, V. (2026). *EIAD 104. Octagonal pillar from Phanigiri — reign of Siri-Ruddapurisadatta, year 18* [Digital edition]. DHARMA. Retrieved December 1, 2026, from https://dharmalekha.info/texts/INSEIAD00104
+[^iriab-record]: MEOBTIS. (n.d.). *Phanigiri octagonal-pillar inscription of Rudrapuruṣadatta (Buddhist poem), Sanskrit part* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/phanigiri-rudrapurusadatta-inscription.md

@@ -50,6 +50,7 @@ titles:
   "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra": "Mahāyānasūtrālaṃkārabhāṣya"
   "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm": "Nyāyabinduṭīkā"
   "bdrc:P01118D5D": "Sāṃkhyakārikā with Māṭharavṛtti"
+  "iriab:buddhapalita-vrtti-tibet-manuscripts-part-x": "Buddhapālitamūlamadhyamakavṛtti"
   "gretil:sa_vasubandhu-triMzikAvijJaptikArikA-comm": "Triṃśikāvijñaptibhāṣya"
   "gretil:sa_nAgArjuna-vigrahavyAvartanI": "Vigrahavyāvartanīvṛtti"
   "gretil:sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi": "Viṃśikāvṛtti"

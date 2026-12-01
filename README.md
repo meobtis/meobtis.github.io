@@ -80,7 +80,8 @@ flowchart LR
    variants (ṃ ṁ ṅ ñ ṇ), strips diacritics, *ārya* / *śrī* / *nāma* and case endings
    (*-sūtram*, *-ḥ*). So `Abhisamayālaṅkāravṛttiḥ sphuṭārthā`,
    `Abhisamayālaṃkāravṛttiḥ sphuṭārthā` and `अभिसमयालङ्कारवृत्तिः स्फुटार्था` become one
-   work.
+   work. A copy that names the DSBC file it was rebuilt from (BDRC's `rebuilt_from`) joins that text instead, whatever
+   it is titled.
 3. **Classify.** Each work gets a category in the MEOBTIS taxonomy
    (listed in `src/content/categories/`; assigned by `scripts/catalog/taxonomy.mjs`), in this order of preference:
    1. a manual override;

@@ -11,6 +11,7 @@ order:
   - ajitasenavyakarana
   - salistambasutram
   - prajnaparamitahrdayasutram-samksiptamatrka
+  - mulamadhyamakakarika
 ---
 
 Selected Sanskrit-to-English interlinear translations (stored in the [meobtis-en](https://github.com/meobtis/meobtis-en) repository), listed in reading order. Each page displays the English translation and includes a switch to show the four-line interlinear view (Sanskrit, grammatical analysis, word-by-word gloss, and translation).

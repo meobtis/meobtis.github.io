@@ -6,7 +6,7 @@
 //   pnpm catalog --offline  # rebuild from the existing .cache/sources checkouts
 //   pnpm catalog --report   # also print merge and classification details
 
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { classifyGretil } from './classify.mjs';
@@ -272,6 +272,10 @@ const catalog = {
 };
 const out = join(root, 'src/data/catalog.json');
 mkdirSync(join(root, 'src/data'), { recursive: true });
+// The date changes only when the contents do: an unchanged catalogue stays the same file, so the deploy has nothing to save.
+const previous = existsSync(out) ? JSON.parse(readFileSync(out, 'utf8')) : undefined;
+const undated = (c) => JSON.stringify({ ...c, generated: '' });
+if (previous && undated(previous) === undated(catalog)) catalog.generated = previous.generated;
 writeFileSync(out, JSON.stringify(catalog, null, '\t') + '\n');
 
 console.log(`\n${works.length} works from ${editions.length} editions → src/data/catalog.json`);

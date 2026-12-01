@@ -51,9 +51,9 @@ Run several searches in one turn, e.g. `"<title>" sūtra`, `"<title>" Sanskrit m
 Tibetan/Chinese title if known. Prefer, in this order:
 
 1. Scholarly reference works and project introductions: Brill's Encyclopedia of Buddhism,
-   the Princeton Dictionary of Buddhism, 84000 (introductions to translations), SuttaCentral
-   (Āgama parallels), the Stanford Encyclopedia of Philosophy, the GRETIL and DSBC pages
-   themselves, publisher or library catalogue records for the printed edition.
+   the Princeton Dictionary of Buddhism, 84000 (introductions to translations), the Stanford
+   Encyclopedia of Philosophy, the GRETIL and DSBC pages themselves, publisher or library
+   catalogue records for the printed edition.
 2. Academic articles, theses and book chapters (abstracts and previews are fine).
 3. Wikipedia and other tertiary sources, **only as leads**: verify a claim elsewhere before
    using it, and cite the source you verified it in.

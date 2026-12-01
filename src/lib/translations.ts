@@ -9,6 +9,8 @@ export interface TranslationRecord {
 	slug: string;
 	title: string;
 	englishTitle?: string;
+	/** The translated edition, "<source>:<id>", where the front matter names it as `edition`. */
+	ref?: string;
 	book_id?: number | string;
 	gretil_id?: string;
 	source_url?: string;
@@ -31,6 +33,7 @@ for (const work of catalog.works) {
 }
 
 function editionRefOf(record: TranslationRecord): string | undefined {
+	if (record.ref) return record.ref;
 	if (record.book_id != null && record.book_id !== '') return `dsbc:${record.book_id}`;
 	if (typeof record.gretil_id === 'string' && record.gretil_id) return `gretil:${record.gretil_id}`;
 	return undefined;

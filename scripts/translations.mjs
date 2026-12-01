@@ -76,8 +76,12 @@ for (const enPath of enFiles) {
 	// Two translations with the same title get "-2", "-3", … so that each keeps a page of its own.
 	let slug = slugify(name);
 	for (let n = 2; items.some((i) => i.slug === slug); n++) slug = `${slugify(name)}-${n}`;
+	// `edition` names any edition ("<source>:<id>"); `book_id` (DSBC) and `gretil_id` are the older ways.
+	const named = typeof data.edition === 'string' ? data.edition.trim() : '';
 	const ref =
-		data.book_id != null && data.book_id !== '' ? `dsbc:${data.book_id}` : data.gretil_id ? `gretil:${data.gretil_id}` : undefined;
+		named ||
+		(data.book_id != null && data.book_id !== '' ? `dsbc:${data.book_id}` : data.gretil_id ? `gretil:${data.gretil_id}` : undefined);
+	if (ref && !workTitle.has(ref)) console.warn(`${rel}: no edition "${ref}" in the catalogue`);
 	const title = workTitle.get(ref) ?? name;
 	const englishTitle = String(data.english_title ?? headingTitle(raw) ?? '').trim();
 
@@ -87,6 +91,7 @@ for (const enPath of enFiles) {
 		slug,
 		title,
 		...(englishTitle ? { englishTitle } : {}),
+		...(named ? { ref: named } : {}),
 		...(data.book_id != null && data.book_id !== '' ? { book_id: data.book_id } : {}),
 		...(typeof data.gretil_id === 'string' && data.gretil_id ? { gretil_id: data.gretil_id } : {}),
 		...(typeof data.source_url === 'string' && data.source_url ? { source_url: data.source_url } : {}),

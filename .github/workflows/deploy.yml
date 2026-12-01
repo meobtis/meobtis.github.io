@@ -27,6 +27,9 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
+    # Writing is needed to save the rebuilt indexes (the last step).
+    permissions:
+      contents: write
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v7
@@ -34,6 +37,18 @@ jobs:
         uses: withastro/action@v6
         with:
           build-cmd: pnpm run catalog && pnpm run translations && pnpm run build
+      # Keeps src/data in step with the sources. A push made with the workflow's own token starts no new run.
+      - name: Save the rebuilt indexes in the repository
+        if: github.ref == 'refs/heads/main'
+        run: |
+          if git diff --quiet -- src/data; then
+            echo "The indexes are unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the generated indexes" -- src/data
+          git push || echo "::warning title=Indexes not saved::main has moved on; the next run saves them."
 
   deploy:
     needs: build

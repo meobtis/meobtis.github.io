@@ -47,25 +47,28 @@ indexes.
 **The source repositories are complete; this website decides what to show.** A repository has every text of its source,
 whatever the subject, with the metadata a site needs, for example `buddhist: true` or `false` in `meobtis/sarit`. The
 catalogue builder (`scripts/catalog`) then chooses what MEOBTIS indexes and merges editions of the same work. For SARIT it
-indexes the Buddhist texts (24 of 83), and for GRETIL the texts in its two Buddhist sections and five Buddhist editions that GRETIL files under poetry (351 of 766); the others stay in the
+indexes the Buddhist texts (23 of 83), and for GRETIL the texts in its two Buddhist sections and five Buddhist editions that GRETIL files under poetry (351 of 766); the others stay in the
 repository.
 
-Other collections that are not indexed (IRIAB and the Gilgit facsimiles, the Schøyen Collection, Nepalese manuscripts, DCS, BuddhaNexus and more) are described, with links, on the site's *Other collections* page: `src/content/docs/about/collections.mdx`, with one file per collection in `src/content/other-collections/`.
+Other collections that are not indexed (the rest of the Schøyen Collection, Nepalese manuscript images, DCS, BuddhaNexus and more) are described, with links, on the site's *Other collections* page: `src/content/docs/about/collections.mdx`, with one file per collection in `src/content/other-collections/`.
 
-The texts are subject to their sources' terms. GRETIL texts carry a licence in each file,
-mostly CC BY-NC-SA 4.0. SARIT texts are CC BY-SA 4.0 or 3.0. DSBC texts are for non-commercial educational and research use;
-see the [DSBC usage policy](https://www.dsbcproject.org/pages/usage-policy). The Schøyen text is transcribed from an edition in copyright (all rights reserved) and is offered for research and study only.
+The texts are subject to their sources' terms. Each source's terms and credit are in its file in
+[`src/content/sources`](src/content/sources), and the site shows them on the About page and on every reader page.
 
 ## How it works
 
 ```mermaid
 flowchart LR
-    G["meobtis/gretil<br/>Markdown + front matter"] --> B
-    D["meobtis/dsbc<br/>Markdown + front matter"] --> B
+    G["The source repositories<br/>(see Sources)<br/>Markdown + front matter"] --> B
     B["pnpm catalog<br/>scripts/catalog/build.mjs"] --> C["src/data/catalog.json"]
+    E["meobtis/meobtis-en<br/>translations"] --> T["pnpm translations<br/>scripts/translations.mjs"]
+    T --> J["src/data/translations.json"]
     C --> S["Starlight site<br/>category pages, A–Z, sidebar"]
+    J --> S
     C --> R["/read/&lt;source&gt;/&lt;id&gt;/<br/>one reader page per edition"]
-    R -. "fetch in browser" .-> RAW["raw.githubusercontent.com<br/>meobtis/gretil, meobtis/dsbc"]
+    J --> P["/translations/&lt;slug&gt;/<br/>one page per translation"]
+    R -. "fetch in browser" .-> RAW["raw.githubusercontent.com"]
+    P -. "fetch in browser" .-> RAW
 ```
 
 1. **Load.** `pnpm run catalog` clones or updates each source repository into `.cache/sources/`
@@ -84,7 +87,7 @@ flowchart LR
    2. DSBC's own category (Sūtrapiṭaka › Avadāna, Śāstrapiṭaka › Pramāṇa, …);
    3. title and author rules for GRETIL texts (`scripts/catalog/classify.mjs`), since
       GRETIL itself only distinguishes "religious literature" from "philosophy".
-4. **Write.** The result is written to `src/data/catalog.json`, which is committed. The
+4. **Write.** The result is written to `src/data/catalog.json`, which is committed (the deploy keeps it current). The
    site builds every page and the sidebar from it, so no texts are written into pages by
    hand.
 5. **Read.** Astro builds a static reader page for each edition at
@@ -190,8 +193,9 @@ Empty categories are hidden.
 ## Adding a translation
 
 Add `en/<name>.md` to `meobtis/meobtis-en`, and `interlinear/<name>.md` beside it if there is an interlinear version.
-Front matter gives the `title` and, to link the translation to its Sanskrit work, the DSBC `book_id` or the
-`gretil_id`; `source_url` and `english_title` are optional. After a push the site rebuilds and the page, the sidebar
+Front matter gives the `title` and, to link the translation to its Sanskrit work, the `edition` it translates
+(`"<source>:<id>"`, as in the reader address `/read/<source>/<id>/`); a DSBC `book_id` or a `gretil_id` also works.
+`source_url` and `english_title` are optional. After a push the site rebuilds and the page, the sidebar
 entry and the overview appear without any change here. The page address comes from the `title`. A new translation is
 listed after the others; place it with the `order` list in `src/content/pages/translations.md`.
 
@@ -257,8 +261,10 @@ Devanagari and Noto Sans Mono fonts.
 ## Deployment
 
 GitHub Actions builds and deploys the site (`.github/workflows/deploy.yml`). In the repository's **Settings → Pages**,
-set **Source** to **GitHub Actions**. Each run fetches the source repositories, regenerates both indexes and builds,
-so the committed `catalog.json` and `translations.json` serve local development only. A run starts:
+set **Source** to **GitHub Actions**. Each run fetches the source repositories, regenerates both indexes and builds. If an
+index changed, the run commits it to `main` as `github-actions[bot]` ("Update the generated indexes"), so run
+`git pull` before working here. Should a local index conflict with that commit, take either version and run
+`pnpm run catalog && pnpm run translations`. A run starts:
 
 - on every push to `main` here;
 - when a source repository or `meobtis-en` is pushed: its `notify-meobtis.yml` workflow sends a
@@ -278,19 +284,9 @@ notify workflows only warn, and changes appear at the daily run.
 
 ## Credits
 
-- **Texts:** all texts belong to their sources, and the reader shows each edition's source,
-  terms and contributors.
-  - [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html), the Göttingen Register of
-    Electronic Texts in Indian Languages, maintained by the Göttingen State and University
-    Library (SUB Göttingen), and its contributors. The licence is given in each text, mostly
-    CC BY-NC-SA 4.0.
-  - [SARIT](https://sarit.indology.info), Search and Retrieval of Indic Texts, developed with funding from the German
-    Research Foundation (DFG) and the US National Endowment for the Humanities (NEH), and its editors and contributors.
-    The texts are CC BY-SA 4.0 or 3.0.
-  - The [Digital Sanskrit Buddhist Canon](https://www.dsbcproject.org), a project of the
-    University of the West with the Nagarjuna Institute, Kathmandu, and its input and
-    proof-reading staff. For non-commercial educational and research use; see the
-    [usage policy](https://www.dsbcproject.org/pages/usage-policy).
+- **Texts:** all texts belong to their sources, the ten listed under [Sources](#sources). The credit and terms of each
+  are in [`src/content/sources`](src/content/sources); the About page lists them, and the reader shows each edition's
+  source, terms and contributors.
 - **Logo and share image:** detail of a Sanskrit manuscript of the
   *Prajñāpāramitāhṛdaya* (Heart Sūtra) in Siddhaṃ script, Bibliothèque nationale de France
   ([Gallica](https://gallica.bnf.fr/ark:/12148/btv1b8305799x)). Public domain, via

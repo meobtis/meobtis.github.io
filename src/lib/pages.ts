@@ -1,6 +1,7 @@
 // The text of the pages built in code, from src/content/pages: front matter and a Markdown body with {placeholders}.
 import { getEntry } from 'astro:content';
 import { Marked } from 'marked';
+import { sourceById, type Edition } from './catalog';
 
 const marked = new Marked();
 
@@ -31,5 +32,25 @@ export async function page(id: string, values: Values = {}) {
 		html: () => marked.parse(markdown()) as string,
 		/** The body as the inside of one paragraph. */
 		inline: () => marked.parseInline(markdown()) as string,
+	};
+}
+
+/**
+ * The link to an edition's original, worded as set for its source in src/content/pages/reader-terms.md (`links`), or
+ * undefined for a source whose texts have no page of their own to link to.
+ */
+export async function originalLink(edition: Edition) {
+	const links = (await getEntry('pages', 'reader-terms'))?.data.links;
+	if (!links?.default) throw new Error('src/content/pages/reader-terms.md: "links" needs a "default"');
+	for (const id of Object.keys(links))
+		if (id !== 'default' && !sourceById[id])
+			throw new Error(`src/content/pages/reader-terms.md: no source "${id}" (in "links")`);
+	const link = links[edition.source] ?? links.default;
+	if (!link) return undefined;
+	const values = { label: sourceById[edition.source].label, originalUrl: edition.originalUrl };
+	return {
+		url: edition.originalUrl,
+		sentence: fill('reader-terms', link.sentence, values),
+		short: fill('reader-terms', link.short, values),
 	};
 }

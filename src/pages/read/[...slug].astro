@@ -19,7 +19,7 @@ import {
 	type Edition,
 	type Work,
 } from '../../lib/catalog';
-import { page } from '../../lib/pages';
+import { originalLink, page } from '../../lib/pages';
 
 export function getStaticPaths() {
 	return catalog.works.flatMap((work) =>
@@ -63,10 +63,11 @@ const descriptions = await page('reader', {
 	script,
 	source: source.name,
 });
+const original = await originalLink(edition);
 const terms = await page('reader-terms', {
 	credit: source.credit,
 	label: source.label,
-	originalUrl: edition.originalUrl,
+	original: original?.sentence ?? '',
 	terms: source.terms,
 	termsUrl: source.termsUrl,
 });
@@ -93,7 +94,7 @@ const jsonLd = {
 	publisher: { '@type': 'Organization', name: edition.publisher ?? source.publisher },
 	creditText: source.credit,
 	usageInfo: source.termsUrl,
-	isBasedOn: edition.originalUrl,
+	isBasedOn: original?.url,
 	encoding: { '@type': 'MediaObject', contentUrl: edition.rawUrl, encodingFormat: 'text/markdown' },
 	isPartOf: { '@id': 'https://meobtis.github.io/#website' },
 	workExample: others.map((e) => ({ '@type': 'Book', name: e.title, url: new URL(readerUrl(e), Astro.site).href })),
@@ -172,12 +173,18 @@ const jsonLd = {
 			}
 			<dt>Links</dt>
 			<dd>
-				<a href={edition.url}>Markdown on GitHub</a> · <a href={edition.originalUrl}>Original on {source.label}</a>
+				<a href={edition.url}>Markdown on GitHub</a>
+				{original && (
+					<>
+						{' · '}
+						<a href={original.url}>{original.short}</a>
+					</>
+				)}
 			</dd>
 		</dl>
 		{
 			(sameScript.length > 1 || counterpart) && (
-				<div class="switches">
+				<div class="switches not-content">
 					{sameScript.length > 1 && (
 						<div class="switch">
 							<span class="switch-label" id="edition-label">Edition</span>
@@ -260,6 +267,7 @@ const jsonLd = {
 	.switches {
 		display: flex;
 		flex-wrap: wrap;
+		align-items: flex-start;
 		gap: 1rem 2rem;
 		margin-top: 1rem;
 	}
@@ -280,20 +288,24 @@ const jsonLd = {
 		padding: 0;
 		display: inline-flex;
 		flex-wrap: wrap;
+		gap: 1px;
 		border: 1px solid var(--sl-color-accent);
 		border-radius: 0.5rem;
 		overflow: hidden;
 		font-size: var(--sl-text-sm);
 	}
+	/* A line round every button separates neighbours and wrapped rows alike; the control clips it at the edges. */
 	.segmented li {
+		display: flex;
+		flex: auto;
 		margin: 0;
-	}
-	.segmented li + li {
-		border-inline-start: 1px solid var(--sl-color-accent);
+		box-shadow: 0 0 0 1px var(--sl-color-accent);
 	}
 	.segmented a {
 		display: inline-flex;
+		flex: auto;
 		align-items: center;
+		justify-content: center;
 		min-height: 2.5rem;
 		padding: 0 1rem;
 		text-decoration: none;
@@ -307,6 +319,11 @@ const jsonLd = {
 		background: var(--sl-color-accent);
 		color: var(--sl-color-black);
 		font-weight: 600;
+	}
+	/* Drawn inside the button: the control clips anything outside it. */
+	.segmented a:focus-visible {
+		outline: 2px solid var(--sl-color-white);
+		outline-offset: -4px;
 	}
 	@media (max-width: 30rem) {
 		.meta dl {

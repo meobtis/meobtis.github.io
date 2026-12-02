@@ -25,6 +25,12 @@ export const collections = {
 			descriptionWithIntroduction: z.string().optional(),
 			/** translations.md only: the reading order. */
 			order: z.array(z.string()).optional(),
+			/** category.md only: the order of the section headings within a category. */
+			sections: z.array(z.string()).optional(),
+			/** reader-terms.md only: the wording of the link to a source's original, by source id (`false`: no link). */
+			links: z
+				.record(z.string(), z.union([z.literal(false), z.strictObject({ sentence: z.string(), short: z.string() })]))
+				.optional(),
 		}),
 	}),
 
@@ -95,7 +101,8 @@ export const collections = {
 	 */
 	introductions: defineCollection({
 		loader: glob({ base: './src/content/introductions', pattern: '**/*.md' }),
-		schema: z.object({
+		// Strict, here and below: a misspelt key is an error, not silently dropped.
+		schema: z.strictObject({
 			/** Title of the work, for people reading the file; the catalogue's title is shown on the site. */
 			title: z.string(),
 			/** The best-known English translation of the title, e.g. "The Heart Sūtra". */
@@ -107,12 +114,12 @@ export const collections = {
 			/** History of particular editions: what each digital text is based on and how it came about.
 			 *  May cite the body's footnotes, e.g. "… (Darbhanga, 1961).[^vaidya1961]" */
 			editions: z
-				.array(z.object({ ref: editionRef, history: z.string().min(20) }))
+				.array(z.strictObject({ ref: editionRef, history: z.string().min(20) }))
 				.default([]),
 			/** Pāli and Chinese parallels (e.g. "DN 14", "DA 1 (T 1)"), each linking to the text itself. */
 			parallels: z
 				.array(
-					z.object({
+					z.strictObject({
 						tradition: z.enum(['pali', 'chinese']),
 						/** Conventional reference, e.g. "DN 14" or "SĀ 287 (T 99)". */
 						ref: z.string().min(2),

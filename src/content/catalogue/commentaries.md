@@ -12,7 +12,7 @@ commentaries:
   - text: "gretil:sa_vasubandhu-abhidharmakozabhASya" # Abhidharmakośabhāṣya
     commentaries:
       - "gretil:sa_yazomitra-sphuTArthA-abhidharmakozavyAkhyA" # Sphuṭārthā abhidharmakośavyākhyā
-      - "dsbc:872" # Abhidharmakośavyākhyā
+      - "iriab:dunhuang-nyayanusara-fragment-d0201" # Nyāyānusāra (Saṅghabhadra)
   - text: "gretil:sa_asaGga-abhidharmasamuccaya" # Abhidharmasamuccaya
     commentaries:
       - "gretil:sa_abhidharmasamuccayabhASya" # Abhidharmasamuccayabhāṣya
@@ -22,13 +22,13 @@ commentaries:
   - text: "gretil:sa_aSTasAhasrikA-prajJApAramitA" # Aṣṭasāhasrikā
     commentaries:
       - "dsbc:276" # Abhisamayālaṃkārāloka
-      - "gretil:sa_ratnAkarazAnti-sAratama" # Sāratama
-      - "dsbc:281" # Sāratamākhyā pañjikā
+      - "gretil:sa_ratnAkarazAnti-sAratama" # Sāratamā
+      - "gretil:sa_dignAga-prajJApAramitApiNDArtha" # Prajñāpāramitāpiṇḍārtha
+      - "gretil:sa_kambalapAda-navazlokI" # Navaślokī
   - text: "gretil:sa_abhisamayAlaMkAra" # Abhisamayālaṃkāra
     commentaries:
       - "gretil:sa_abhisamayAlaMkAravRttiH-sphuTArthA" # Sphuṭārthā vṛtti
       - "gretil:sa_abhisamayAlaMkAravivaraNa" # Abhisamayālaṃkāravivaraṇa
-      - "dsbc:277" # Abhisamayālaṅkāra, appendix on its topics
   - text: "gretil:sa_ratnaguNasaMcayagAthA" # Ratnaguṇasaṃcayagāthā
     commentaries:
       - "iriab:ratnagunasamcayagathavyakhya-fragment" # Ratnaguṇasaṃcayagāthāvyākhyā
@@ -36,7 +36,6 @@ commentaries:
     commentaries:
       - "gretil:sa_asaGga-trizatikAyAH-prajJApAramitAyAH-kArikAsaptatiH" # Kārikāsaptati
       - "gretil:sa_kamalazIla-vajracchedikATIkA" # Vajracchedikāṭīkā
-      - "dsbc:279" # Āryaprajñāpāramitāvajracchedikāṭīkā
   - text: "gretil:sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA" # Prajñāpāramitāhṛdaya
     commentaries:
       - "dsbc:904" # Prajñāhṛdayavyākhyā
@@ -45,7 +44,15 @@ commentaries:
   - text: "gretil:sa_zAlistambasUtra" # Śālistambasūtra
     commentaries:
       - "gretil:sa_nAgArjuna-zAlistambakakArikA" # Śālistambakakārikā
+  - text: "gretil:sa_nAgArjuna-zAlistambakakArikA" # Śālistambakakārikā
+    commentaries:
       - "gretil:sa_nAgArjuna-zAlistambakamahAyAnasUtraTIkA" # Śālistambakamahāyānasūtraṭīkā
+  - text: "gretil:sa_mahAkarmavibhaGga" # Karmavibhaṅga
+    commentaries:
+      - "gretil:sa_karmavibhaGgopadeza" # Karmavibhaṅgopadeśa
+  - text: "gretil:sa_triskandhasUtra" # Triskandhasūtra
+    commentaries:
+      - "dsbc:262" # Bodhyāpattideśanāvṛtti
 
   # Hymns
   - text: "gretil:sa_nAgArjuna-lokAtItastava" # Lokātītastava
@@ -139,7 +146,6 @@ commentaries:
   - text: "gretil:sa_dharmakIrti-saMtAnAntarasiddhi" # Saṃtānāntarasiddhi
     commentaries:
       - "gretil:sa_vinItadeva-saMtAnAntarasiddhiTIkA" # Saṃtānāntarasiddhiṭīkā
-      - "bdrc:PE57C5CC9" # Santānāntarasiddhi kārikā ṭīkā
   - text: "dsbc:77" # Nyāyapraveśa
     commentaries:
       - "gretil:sa_haribhadrasUri-nyAyapravezapravRtti" # Nyāyapraveśapravṛtti
@@ -148,9 +154,6 @@ commentaries:
       - "dsbc:323" # Tarkabhāṣāṭīkā
 
   # Other treatises and Vinaya
-  - text: "bdrc:P19D13FC9" # Sāṃkhyakārikā
-    commentaries:
-      - "bdrc:P01118D5D" # Sāṃkhyakārikā with Māṭharavṛtti
   - text: "gretil:sa_vinayasUtra" # Vinayasūtra
     commentaries:
       - "gretil:sa_vinayasUtra-1pravrajyAvastu" # Vinayasūtravṛtti
@@ -175,13 +178,11 @@ commentaries:
       - "dsbc:737" # Pradīpodyotanaṭīkā ṣaṭkoṭivyākhyā
   - text: "dsbc:953" # Hevajrasādhanopāyikā
     commentaries:
-      - "dsbc:950" # Vajrapradīpanāmaṭippaṇīviśuddhi
-      - "dsbc:957" # Vajrapradīpā
+      - "dsbc:950" # Vajrapradīpā
   - text: "gretil:sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi" # Tattvajñānasaṃsiddhi
     commentaries:
       - "dsbc:348" # Marmakālikā
-      - "dsbc:800" # Tattvajñānasaṃsiddhiṭīkā
-      - "dsbc:834" # Mahāsukharakāśikā ṭīkā
+      - "dsbc:800" # Tattvajñānasaṃsiddhiṭīkā (Mahāsukharakāśikā)
   - text: "gretil:sa_nAropa-sekoddeza" # Sekoddeśa
     commentaries:
       - "dsbc:106" # Sekoddeśapañjikā

@@ -1,10 +1,11 @@
 ---
 // A list of works. Each work shows its title (IAST, plus Devanāgarī where a source has it) and author,
 // one "Read" button for its first edition, and the sources it is available from as plain text.
-// Works with several editions list them all, with a link to the original, in a <details> disclosure.
+// Works with several editions list them all, with a link to the original where there is one, in a <details> disclosure.
 // With `nest`, the commentaries on a work are listed under it; otherwise a commentary names its text.
 import { commentariesOf, readerUrl, sourceById, textOf, type Work } from '../lib/catalog';
 import { introductions } from '../lib/introductions';
+import { originalLink } from '../lib/pages';
 
 interface Props {
 	works: Work[];
@@ -20,6 +21,10 @@ interface Props {
 
 const { works, categoryLabels, badges, nest, under } = Astro.props;
 const intros = await introductions();
+// The ↗ links to the originals, worded as set in src/content/pages/reader-terms.md.
+const originals = new Map(
+	await Promise.all(works.flatMap((w) => w.editions).map(async (e) => [e.ref, await originalLink(e)] as const)),
+);
 
 /** Sources of a work in order of first appearance, e.g. ["GRETIL", "DSBC"]. */
 const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.source]?.label ?? e.source))];
@@ -48,12 +53,7 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 						)}
 					</div>
 					{intros.get(w)?.data.englishTitle && <div class="english">{intros.get(w)!.data.englishTitle}</div>}
-					{intros.get(w) && (
-						<p class="summary">
-							{intros.get(w)!.data.summary}{' '}
-							<a href={`${readerUrl(w.editions[0])}#introduction`}>Introduction</a>
-						</p>
-					)}
+					{intros.get(w) && <p class="summary">{intros.get(w)!.data.summary}</p>}
 					<div class="work-meta">
 						{w.author && <span lang="sa-Latn">{w.author}</span>}
 						{categoryLabels && <span>{categoryLabels[w.category]}</span>}
@@ -71,14 +71,16 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 										<a class="edition" href={readerUrl(e)} title={`Read ${e.title} (${sourceById[e.source]?.name ?? e.source})`}>
 											{e.label}
 										</a>
-										<a
-											class="original"
-											href={e.originalUrl}
-											title={`Original on the ${sourceById[e.source]?.label ?? e.source} website`}
-											aria-label={`${e.label}: original on ${sourceById[e.source]?.label ?? e.source}`}
-										>
-											original ↗
-										</a>
+										{originals.get(e.ref) && (
+											<a
+												class="original"
+												href={e.originalUrl}
+												title={originals.get(e.ref)!.short}
+												aria-label={`${e.label}: ${originals.get(e.ref)!.short}`}
+											>
+												original ↗
+											</a>
+										)}
 									</li>
 								))}
 							</ul>

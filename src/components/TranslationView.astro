@@ -1,6 +1,7 @@
 ---
-// Renders the metadata header and TranslationReader for a translation page.
+// Renders the metadata header, work introduction, and TranslationReader for a translation page.
 // The translation text itself is fetched dynamically from meobtis/meobtis-en on GitHub.
+import Introduction from './Introduction.astro';
 import TranslationReader from './TranslationReader.astro';
 import { categoryOf, categoryUrl, readerUrl, sourceById } from '../lib/catalog';
 import { introductions } from '../lib/introductions';
@@ -61,6 +62,20 @@ const sourceUrl = item.source_url;
 		</dd>
 	</dl>
 </div>
+
+{
+	intro && (
+		<div data-pagefind-ignore>
+			<Introduction
+				intro={intro}
+				editionRef={item.edition?.ref ?? ''}
+				editionLabel={item.edition?.label ?? ''}
+			/>
+		</div>
+	)
+}
+
+{intro && <h2 id="text">Translation</h2>}
 
 <TranslationReader
 	enRawUrl={item.enRawUrl}

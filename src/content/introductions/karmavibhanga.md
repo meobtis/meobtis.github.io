@@ -2,14 +2,38 @@
 title: Karmavibhaṅga
 englishTitle: The Exposition of Actions
 refs:
+  - gretil:sa_mahAkarmavibhaGga
+  - iriab:mahakarmavibhanga-part-II
+  - iriab:mahakarmavibhanga-part-III
+  - iriab:mahakarmavibhanga-part-IV
+  - iriab:mahakarmavibhanga-part-V
+  - iriab:mahakarmavibhanga-part-vi
   - iriab:karmavibhanga-ms-b-first-folios-ix
   - iriab:karmavibhanga-ms-b-notebook-ix
   - iriab:karmavibhanga-ms-e-part-ix
   - iriab:karmavibhanga-ms-e-part-x
   - iriab:karmavibhanga-schoyen-fragments
   - iriab:karmavibhanga-cambridge-excerpts
-summary: A Buddhist discourse on how actions bear their results, addressed to the brahmin youth Śuka; these editions give Sanskrit witnesses from Nepal and from the Schøyen Collection.
+summary: A Buddhist discourse in which the Buddha explains to the brahmin youth Śuka how actions bear their results, given from Lévi's edition and from transliterations of Sanskrit manuscripts.
 editions:
+  - ref: gretil:sa_mahAkarmavibhaGga
+    history: >-
+      The GRETIL text, titled *Mahākarmavibhaṅga*, follows Sylvain Lévi's 1932 edition (Paris, pp. 21–105) and also refers to Noriyuki Kudo's 2004 transliteration of the Nepalese manuscripts. Klaus Wille keyed the text, Reinhold Grünendahl converted it to the older GRETIL formats, and Maximilian Mehner produced the TEI version, published in 2020.[^gretil-mkv]
+  - ref: iriab:mahakarmavibhanga-part-II
+    history: >-
+      Instalment II (1999) of the transliterations of the Nepalese palm-leaf manuscripts A (National Archives of Nepal no. 4-20) and B (no. 1-1697), by Takamichi Fukita, Seishi Karashima and Noriyuki Kudo, from the opening of the text.[^record-ii]
+  - ref: iriab:mahakarmavibhanga-part-III
+    history: >-
+      Instalment III (2000) of Kudo's transliterations of manuscripts A and B, beginning where Śuka approaches the Buddha.[^record-iii]
+  - ref: iriab:mahakarmavibhanga-part-IV
+    history: >-
+      Instalment IV (2001) of Kudo's transliterations of manuscripts A and B, beginning with the first topic, the actions that lead to a short life; the transliteration notes lost folios.[^record-iv]
+  - ref: iriab:mahakarmavibhanga-part-V
+    history: >-
+      Instalment V (2002) of Kudo's transliterations of manuscripts A and B, covering sections 6–31.[^record-v]
+  - ref: iriab:mahakarmavibhanga-part-vi
+    history: >-
+      Instalment VI (2003) of Kudo's transliterations, covering sections 32–36 in both manuscripts, with one extra folio found in the bundle of manuscript A on the ten evil acts with verses from the *Vajrasūcī*.[^record-vi]
   - ref: iriab:karmavibhanga-ms-b-first-folios-ix
     history: >-
       Diwakar Acharya and Noriyuki Kudo's transliteration of the first three palm leaves of manuscript B (to folio 4r.1), slightly damaged at the margins. Acharya identified them in the National Archives of Nepal (accession no. 5-141); they had been in Hemraj Sharman's collection without being recognised as part of the manuscript.[^acharyakudo2006]
@@ -33,9 +57,17 @@ parallels:
     ref: MN 135
     title: Cūḷakammavibhaṅgasutta
     url: https://tipitaka2500.github.io/tipitaka/11M/4/4.5.html
+  - tradition: pali
+    ref: MN 136
+    title: Mahākammavibhaṅgasutta
+    url: https://tipitaka2500.github.io/tipitaka/11M/4/4.6.html
   - tradition: chinese
     ref: MA 170 (T 26)
     title: 鸚鵡經
+    url: https://cbetaonline.dila.edu.tw/en/T0026_044
+  - tradition: chinese
+    ref: MA 171 (T 26)
+    title: 分別大業經
     url: https://cbetaonline.dila.edu.tw/en/T0026_044
   - tradition: chinese
     ref: T 80
@@ -45,18 +77,22 @@ parallels:
     ref: T 81
     title: 分別善惡報應經
     url: https://cbetaonline.dila.edu.tw/en/T0081_001
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
-The *Karmavibhaṅga*, the "Exposition of Actions" (published by 84000 as *The Exposition of Karma*),[^84000toh338] is a Buddhist discourse on actions and their results. It belongs to a family of texts named after its protagonist, the Śukasūtra class, transmitted in Pāli, Sanskrit, Chinese, Tibetan, Sogdian, Khotanese and Tocharian, and its motifs appear in reliefs at the base of Borobudur.[^kudo2021] Lévi's 1932 edition called it *Mahākarmavibhaṅga*, after a colophon in one Nepalese manuscript; Kudo prefers *Karmavibhaṅga*, which agrees with the colophon of a second manuscript (there with *sūtra*) and with the Tibetan translations.[^kudo2004]
+The *Karmavibhaṅga*, the "Exposition of Actions" (published by 84000 as *The Exposition of Karma*),[^84000toh338] is a Buddhist discourse on actions and their results. It belongs to a family of texts named after its protagonist, the Śukasūtra class, transmitted in Pāli, Sanskrit, Chinese, Tibetan, Sogdian, Khotanese and Tocharian, and its motifs appear in reliefs at the base of Borobudur.[^kudo2021] Lévi's 1932 edition called it *Mahākarmavibhaṅga*, after a colophon in one Nepalese manuscript; Kudo prefers *Karmavibhaṅga*, which agrees with the colophon of a second manuscript (there with *sūtra*) and with the Tibetan translations.[^kudo2004] Of the two nearly complete Sanskrit manuscripts only one has *mahā-* in its title, and only in an appendix; the Sanskrit text lacks a regular sūtra ending and in tone resembles a treatise (*śāstra*).[^84000toh338]
 
-The Buddha, on his alms round in Śrāvastī, comes to the house of Śuka Taudeyaputra, where a dog eating rice and meat barks at him and is rebuked.[^kudo2006e] Following the Buddha's instructions, Śuka learns from this white dog where wealth is hidden, and so discovers that it had been his father. He turns to the Buddha and asks why people differ, and the answer is that actions distinguish beings as low, middling or high.[^kudo2018] A list of topics follows. The first asks what actions lead to a short life, answers with killing and approval of killing, and illustrates this with a story from Kashmir and quotations from other discourses.[^kudo2007]
+The Buddha, on his alms round in Śrāvastī, comes to the house of Śuka Taudeyaputra, where a dog eating rice and meat barks at him and is rebuked.[^kudo2006e] Following the Buddha's instructions, Śuka learns from this white dog where wealth is hidden, and so discovers that it had been his father. He turns to the Buddha and asks why people differ, and the answer is that actions distinguish beings as low, middling or high; beings are "owners of their own actions".[^kudo2018][^84000toh338] The text proceeds through a list of topics as questions and answers: what causes a short or long life, illness or health, ugliness or beauty, poverty or wealth, low or high intelligence, which actions lead to appearing again among the hell beings, animals, ghosts, asuras, humans and gods, and what the ten unwholesome actions bring about. The first topic, the actions that lead to a short life, answers with killing and approval of killing and illustrates this with a story from Kashmir and quotations from other discourses; many points are illustrated with stories of past lives.[^kudo2007][^84000toh338]
 
-Kudo distinguishes an early group of versions with only fourteen sections, including the Pāli *Cūḷakammavibhaṅgasutta*, from an enlarged group with more than eighty, to which these Sanskrit witnesses belong. He proposes that sections were added to the fourteen in stages, ending with those on the merits of gifts and of homage at shrines. A Chinese translation of 582 CE (Taishō 80), with 74 sections and no quotations, probably reflects a very early stage of the enlarged text.[^kudo2021] The Tibetan canons preserve versions both with and without quotations.[^kudo2021]
+### Versions
 
-The Sanskrit witnesses fall into two traditions. Manuscripts A and B support many sections with quotations and stories from other Buddhist works; their text has been assigned to the Saṃmitīya school, a hypothesis put forward by Namikawa Takayoshi and strengthened by Okano Kiyoshi. Manuscript C (two leaves kept with B), the Schøyen fragments and a Cambridge manuscript lack such quotations and arrange or word the material differently. Kudo regards this second tradition as probably Sarvāstivādin. The fragments, from Afghanistan, are in a script of the 6th–7th century or later.[^kudo2021] Their order of sections matches no other known version.[^kudo2018]
+Kudo distinguishes an early group of versions with only fourteen sections, including the Pāli *Cūḷakammavibhaṅgasutta*, from an enlarged group with more than eighty, to which these Sanskrit witnesses belong. He proposes that sections were added to the fourteen in stages, ending with those on the merits of gifts and of homage at shrines. A Chinese translation of 582 CE (Taishō 80), with 74 sections and no quotations, probably reflects a very early stage of the enlarged text; the Tibetan canons preserve versions both with and without quotations.[^kudo2021] The earliest firm evidence is Chinese: Taishō 78, the first of six Chinese translations of this class of text, dates to the Western Jin (265–316 CE), and Taishō 80 corresponds to the Tibetan version.[^84000toh338] In the closest Pāli parallels, the *Cūḷakammavibhaṅgasutta* and *Mahākammavibhaṅgasutta* (Majjhima Nikāya 135 and 136), the interlocutor is Subha, the Pāli form of Śuka.[^84000toh338] The latter is set at Rājagaha and meets the objection that some who do evil appear again in good states and some who do good in bad ones, explaining that the results of action depend on earlier and later actions and on the state of mind at death.[^ati-mn136]
 
-Lévi worked from copies made for him in Nepal, having encountered the first manuscript in 1922. Kudo, who found that the originals often differ from Lévi's report, published transliterations of the Nepalese manuscripts, collected and revised in 2004.[^kudo2004] Manuscript A was copied in 1410/11 CE, while B is thought, without confirmation, to date from the 12th or 13th century. The Cambridge manuscript, eleven palm leaves bought by Cecil Bendall in 1898–1899, was recognised by Szántó in 2014 as related to this work.[^kudo2021]
+### Manuscripts
+
+The Sanskrit witnesses fall into two traditions. Manuscripts A and B support many sections with quotations and stories from other Buddhist works; their text has been assigned to the Saṃmitīya school, a hypothesis put forward by Namikawa Takayoshi and strengthened by Okano Kiyoshi. Manuscript C (two leaves kept with B), the Schøyen fragments and a Cambridge manuscript lack such quotations and arrange or word the material differently; Kudo regards this second tradition as probably Sarvāstivādin. The fragments, from Afghanistan, are in a script of the sixth to seventh century or later, and their order of sections matches no other known version.[^kudo2021][^kudo2018] Lévi worked from copies made for him in Nepal, having encountered the first manuscript in 1922. Kudo, who found that the originals often differ from Lévi's report, published transliterations of the Nepalese manuscripts, collected and revised in 2004.[^kudo2004] Manuscript A was copied in 1410/11 CE, while B is thought, without confirmation, to date from the twelfth or thirteenth century. The Cambridge manuscript, eleven palm leaves bought by Cecil Bendall in 1898–1899, was recognised by Szántó in 2014 as related to this work.[^kudo2021]
+
+In Tibetan the work is *Las rnam par 'byed pa* (Toh 338 and 339, in different Kangyur lines). Lévi's edition appeared together with a Nepalese Sanskrit commentary, the *Karmavibhaṅgopadeśa*; Choné Lama Drakpa Shedrup (1675–1748) wrote a Tibetan commentary, and the *Karmavibhaṅga* ascribed to Atiśa in the Tengyur (Toh 3959) is an independent work.[^84000toh338]
 
 [^84000toh338]: Galasek-Hul, B. (Trans.). (2023). *The exposition of karma* (Toh 338). 84000: Translating the Words of the Buddha. Retrieved December 1, 2026, from https://84000.co/translation/toh338
 [^kudo2021]: Kudo, N. (2021). A textual history of the Sanskrit manuscripts of the *Karmavibhaṅga*: With special reference to a newly identified Nepalese manuscript preserved in the Cambridge University Library. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 24*, 119–130.
@@ -67,3 +103,10 @@ Lévi worked from copies made for him in Nepal, having encountered the first man
 [^acharyakudo2006]: Acharya, D., & Kudo, N. (2006). The first three folios of manuscript B of the *Karmavibhaṅga*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 9*, 33–42.
 [^kudo2006nb]: Kudo, N. (2006a). A notebook transcribing manuscript B of the *Karmavibhaṅga* formerly belonging to the private collection of Hemraj Sharman. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 9*, 297–300.
 [^kudo2020]: Kudo, N. (2020). A newly identified Sanskrit manuscript of the *Karmavibhaṅga* in the Cambridge University Library. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 23*, 229–230.
+[^gretil-mkv]: Göttingen State and University Library. (n.d.). *Mahākarmavibhaṅga* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAkarmavibhaGga.xml
+[^ati-mn136]: Ñāṇamoli Thera (Trans.). (1993). *Mahā Kammavibhaṅga Sutta: The great exposition of kamma* (MN 136). Access to Insight. Retrieved November 13, 2026, from https://www.accesstoinsight.org/tipitaka/mn/mn.136.nymo.html
+[^record-ii]: MEOBTIS. (n.d.). *Mahākarmavibhaṅga and Karmavibhaṅgasūtra (transliterations of the Nepalese manuscripts, instalment II)* [Digital transcription, front matter]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mahakarmavibhanga-part-II.md
+[^record-iii]: MEOBTIS. (n.d.). *Mahākarmavibhaṅga and Karmavibhaṅgasūtra (transliterations of the Nepalese manuscripts, instalment III)* [Digital transcription, front matter]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mahakarmavibhanga-part-III.md
+[^record-iv]: MEOBTIS. (n.d.). *Mahākarmavibhaṅga and Karmavibhaṅgasūtra (transliterations of the Nepalese manuscripts, instalment IV)* [Digital transcription, front matter]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mahakarmavibhanga-part-IV.md
+[^record-v]: MEOBTIS. (n.d.). *Mahākarmavibhaṅga and Karmavibhaṅgasūtra (transliterations of the Nepalese manuscripts, instalment V)* [Digital transcription, front matter]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mahakarmavibhanga-part-V.md
+[^record-vi]: MEOBTIS. (n.d.). *Mahākarmavibhaṅga / Karmavibhaṅgasūtra, MS[B] and MS[A] transliterations* [Digital transcription, front matter]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mahakarmavibhanga-part-vi.md

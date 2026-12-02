@@ -2,7 +2,7 @@
 // Overview of the catalogue: every group and category with its number of texts.
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { Card, CardGrid } from '@astrojs/starlight/components';
-import { catalog, categoryUrl, slugify } from '../../lib/catalog';
+import { catalog, categoryUrl, plural, slugify } from '../../lib/catalog';
 import { page } from '../../lib/pages';
 
 const total = catalog.works.length;
@@ -23,7 +23,7 @@ const text = await page('texts', { total, editions, sources: catalog.sources.len
 	<CardGrid>
 		{
 			catalog.sources.map((s) => (
-				<Card title={`${s.label}: ${s.works} texts`} icon="open-book">
+				<Card title={`${s.label}: ${plural(s.works, 'text')}`} icon="open-book">
 					{s.name}. <a href={s.homepage}>Website</a> · <a href={s.url}>Markdown repository</a>
 				</Card>
 			))

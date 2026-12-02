@@ -27,7 +27,13 @@ const html = (await marked.parse(composeIntroduction(intro, editionRef, editionL
 	.replace(/<\/sup><sup>/g, '</sup><sup aria-hidden="true">,</sup><sup>')
 	// Back-links: "↑" (in Noto Sans) instead of "↩", which falls back to an emoji font.
 	.replace(/(data-ref-backref[^>]*>)↩/g, '$1↑');
-const date = intro.data.updated.toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: 'numeric' });
+const date = intro.data.updated.toLocaleDateString('en-GB', {
+	year: 'numeric',
+	month: 'long',
+	day: 'numeric',
+	// The date in the front matter is read as midnight UTC.
+	timeZone: 'UTC',
+});
 const editUrl = `https://github.com/meobtis/meobtis.github.io/blob/main/src/content/introductions/${intro.id}.md`;
 // The line under the introduction is src/content/pages/introduction-note.md.
 const status = (await page('introduction-note', { date, editUrl })).inline();

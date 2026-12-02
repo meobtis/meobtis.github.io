@@ -5,7 +5,7 @@ refs:
   - nagarjuna:yuktisastikavrtti-fragments-li-ye-2014
   - iriab:yuktisastikavrtti-folio-xvi
   - iriab:yuktisastikavrtti-folio-xvii
-summary: Candrakīrti’s commentary on Nāgārjuna’s Sixty Verses on Reasoning, complete in Tibetan translation; the Sanskrit here comprises its opening line and two palm-leaf folios covering verses 25–27 and 30–34.
+summary: Candrakīrti’s commentary on Nāgārjuna’s Sixty Verses on Reasoning, complete in Tibetan translation; the Sanskrit recovered comprises its opening line and two palm-leaf folios covering verses 25–27 and 30–34.
 editions:
   - ref: nagarjuna:yuktisastikavrtti-fragments-li-ye-2014
     history: >-
@@ -16,7 +16,7 @@ editions:
   - ref: iriab:yuktisastikavrtti-folio-xvii
     history: >-
       The edition by Li Xuezhu, Kano Kazuo and Ye Shaoyong (2014) of a folio from a bundle of loose leaves catalogued at the Potala Palace, known from images at the China Tibetology Research Center, with the commentary on verses 25–27.[^li2014b] The digital text gives the Sanskrit column only, without the parallel Tibetan, introduction or notes, and had a second pass against the page images.[^rec-xvii]
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 The *Yuktiṣaṣṭikāvṛtti* is the commentary of the seventh-century master Candrakīrti on the *Yuktiṣaṣṭikā*, or Sixty Verses on Reasoning, a Madhyamaka treatise of sixty verses and a verse of homage by Nāgārjuna. Li Xuezhu and Ye Shaoyong describe it as the only surviving commentary on the verses by an Indian master. In it Candrakīrti observes that, like the *Mūlamadhyamakakārikā*, the *Yuktiṣaṣṭikā* opens with homage and is an independent treatise.[^li2014] His own opening verse bows to the author of the Sixty Verses, which clear away the two extremes, and undertakes to explain them according to the Middle Way; the prose then begins by praising the teacher’s insight into contingent coarising.[^ye2013]

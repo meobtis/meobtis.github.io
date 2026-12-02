@@ -9,9 +9,11 @@ const categoryLabels = Object.fromEntries(
 	catalog.groups.flatMap((g) => g.categories.map((c) => [`${g.id}/${c.id}`, `${g.label} › ${c.label}`])),
 );
 
-// Group by initial letter, ignoring diacritics and the honorific "Ārya".
+// Group by initial letter, ignoring diacritics, signs before the first letter (the asterisk of a reconstructed title,
+// brackets, quotation marks) and the honorific "Ārya".
 const initial = (w: Work) =>
 	w.title
+		.replace(/^[^\p{L}\p{N}]+/u, '')
 		.replace(/^(ārya|arya)\s*/i, '')
 		.normalize('NFD')
 		.replace(/[̀-ͯ]/g, '')

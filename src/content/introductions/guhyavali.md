@@ -3,21 +3,22 @@ title: Guhyāvalī
 refs:
   - dsbc:343
   - dsbc:582
-summary: A short Sanskrit text in twenty-five verses, classed in the Digital Sanskrit Buddhist Canon as a Yoginītantra commentary and attributed in its colophon to Dauḍīpāda.
+summary: A Sanskrit tantric poem of twenty-five verses on innate joy, the union with a consort and the guru's empowerment, attributed in its colophon to Dauḍīpāda.
 editions:
   - ref: dsbc:343
     history: >-
-      The Digital Sanskrit Buddhist Canon lists this romanized text under the treatise (śāstra) section, among the Yoginītantra commentaries, but leaves its bibliographic and input fields blank, so the printed edition behind it is not recorded.[^dsbc343]
+      The romanised Digital Sanskrit Buddhist Canon text is listed in the treatise (*śāstra*) division among the Yoginī tantra commentaries. Its bibliographic and input fields are blank, so no printed edition is recorded.[^dsbc343]
   - ref: dsbc:582
     history: >-
-      The Devanagari counterpart of the same text in the Digital Sanskrit Buddhist Canon; the romanized version names it as its parallel version, and no source edition is given in the record.[^dsbc343]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, likewise with blank bibliographic and input fields.[^dsbc582]
+updated: 2026-12-02
 ---
 
-The *Guhyāvalī* ("Series of Secrets") is a short Sanskrit work in verse. The text as transmitted in the Digital Sanskrit Buddhist Canon consists of twenty-five numbered verses in ornate metres. It opens with the salutation "om namaḥ vajrayoginyai" (homage to Vajrayoginī) and ends with the colophon "iti dauḍīpādīyā guhyāvalī samāptā", that is, the *Guhyāvalī* of Dauḍīpāda is complete.[^dsbc343] The Canon classifies it under the Yoginītantra commentaries (*yoginītantraṭīkā*), which suggests a work attached to the Cakrasaṃvara or a related Yoginī tradition.[^dsbc343]
+The *Guhyāvalī* is a Sanskrit poem of twenty-five numbered verses. It opens with homage to Vajrayoginī and ends with the colophon *iti dauḍīpādīyā guhyāvalī samāptā*, which names it the *Guhyāvalī* of Dauḍīpāda. The Digital Sanskrit Buddhist Canon classes it among the commentaries on Yoginī tantras.[^dsbc343]
 
-The verses themselves speak of the experience of joy (*ānanda*) arising in union with a consort (*prajñā*, *mudrā*), of the guru's blessing or empowerment (*adhiṣṭhāna*) as the means by which the practitioner reaches the highest state (*anuttarapada*), and of the devotion to the wheel (*cakra*) that the author says inspires the work. These remarks are taken directly from the Sanskrit text and are not a scholarly analysis.[^dsbc343]
+Its subject is tantric practice with a consort. The verses discuss innate joy (*sahajānanda*), the brief moment between two of the joys, the entry into the joy of cessation, the union called *prajñāyoga* and an imperishable happiness, and they speak of one who experiences this directly as accomplished through the great seal (*mahāmudrā*).[^dsbc343]
 
-Little reliable information about the work could be found in the sources consulted. The attribution to Dauḍīpāda rests on the colophon alone, and it was not possible here to verify the author's identity, the work's date, any Tibetan or Chinese translation, the manuscripts on which the text is based, or any printed edition. The bibliographic fields for both digital versions in the Canon are empty, so no editor, publisher or year is recorded.[^dsbc343]
+Much weight is placed on the teacher. Through the guru's own empowerment (*svādhiṣṭhāna*) the practitioner's mind is seized and knowledge that one must know for oneself arises quickly, and the transmission from teacher to disciple is likened to one lamp lit from another. In the last verse the author disclaims learning in treatises and in the analysis of words, and says that if the *Guhyāvalī* nevertheless shines forth, it does so through devotion to the dust of the lotus feet of Cakra.[^dsbc343]
 
 [^dsbc343]: University of the West. (n.d.). *Guhyāvalī*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/343
+[^dsbc582]: University of the West. (n.d.). *गुह्यावली*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/582

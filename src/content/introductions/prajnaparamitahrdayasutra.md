@@ -9,48 +9,34 @@ refs:
   - dsbc:71
   - dsbc:400
   - dsbc:401
+  - bdrc:P9495C957
 summary: One of the shortest and best-known Perfection of Wisdom texts, in which Avalokiteśvara teaches that the five collections and all phenomena are empty, ending with a brief mantra; it survives in a short and a long version.
 editions:
   - ref: gretil:sa_prajJApAramitAhRdayasUtra
     history: >-
-      GRETIL's record does not name the printed edition this text was taken from, and its data
-      entry is credited to "n.n." It was normalised for GRETIL by Reinhold Grünendahl and converted
-      to TEI-conformant markup by Maximilian Mehner.[^gretil-hrdaya]
+      GRETIL's record does not name the printed edition this text was taken from, and its data entry is credited to "n.n." It was normalised for GRETIL by Reinhold Grünendahl and converted to TEI-conformant markup by Maximilian Mehner.[^gretil-hrdaya]
   - ref: gretil:sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA
     history: >-
-      The short version (*saṃkṣiptamātṛkā*), from P. L. Vaidya's edition in *Mahāyāna-sūtra-saṃgrahaḥ*,
-      Part 1 (Buddhist Sanskrit Texts 17; Darbhanga: Mithila Institute, 1961).[^vaidya1961] It was keyed
-      and contributed to GRETIL by the Digital Sanskrit Buddhist Canon Input Project, normalised by
-      Reinhold Grünendahl and converted to TEI by Maximilian Mehner.[^gretil-short]
+      The short version (*saṃkṣiptamātṛkā*), from P. L. Vaidya's edition in *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Buddhist Sanskrit Texts 17; Darbhanga: Mithila Institute, 1961).[^vaidya1961] It was keyed and contributed to GRETIL by the Digital Sanskrit Buddhist Canon Input Project, normalised by Reinhold Grünendahl and converted to TEI by Maximilian Mehner.[^gretil-short]
   - ref: gretil:sa_prajJApAramitAhRdayasUtravistaramAtRkA
     history: >-
-      The long version (*vistaramātṛkā*), from P. L. Vaidya's edition in *Mahāyāna-sūtra-saṃgrahaḥ*,
-      Part 1 (Buddhist Sanskrit Texts 17; Darbhanga: Mithila Institute, 1961).[^vaidya1961] It was keyed
-      and contributed to GRETIL by the Digital Sanskrit Buddhist Canon Input Project, normalised by
-      Reinhold Grünendahl and converted to TEI by Maximilian Mehner.[^gretil-long]
+      The long version (*vistaramātṛkā*), from P. L. Vaidya's edition in *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Buddhist Sanskrit Texts 17; Darbhanga: Mithila Institute, 1961).[^vaidya1961] It was keyed and contributed to GRETIL by the Digital Sanskrit Buddhist Canon Input Project, normalised by Reinhold Grünendahl and converted to TEI by Maximilian Mehner.[^gretil-long]
   - ref: dsbc:70
     history: >-
-      The short version (*saṃkṣiptamātṛkā*), based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1
-      (Darbhanga: Mithila Institute, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by
-      Miroj Shakya; supplied by the Nagarjuna Institute of Exact Methods with the sponsorship of the
-      University of the West.[^dsbc70]
+      The short version (*saṃkṣiptamātṛkā*), based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Darbhanga: Mithila Institute, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by Miroj Shakya; supplied by the Nagarjuna Institute of Exact Methods with the sponsorship of the University of the West.[^dsbc70]
   - ref: dsbc:71
     history: >-
-      The long version (*vistaramātṛkā*), based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1
-      (Darbhanga: Mithila Institute, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by
-      Miroj Shakya; supplied by the Nagarjuna Institute of Exact Methods with the sponsorship of the
-      University of the West.[^dsbc71]
+      The long version (*vistaramātṛkā*), based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Darbhanga: Mithila Institute, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by Miroj Shakya; supplied by the Nagarjuna Institute of Exact Methods with the sponsorship of the University of the West.[^dsbc71]
   - ref: dsbc:400
     history: >-
-      The long version in Devanāgarī, based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1
-      (Darbhanga, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by Miroj Shakya; DSBC
-      lists it as the parallel of its romanised long version.[^dsbc400]
+      The long version in Devanāgarī, based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Darbhanga, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by Miroj Shakya; DSBC lists it as the parallel of its romanised long version.[^dsbc400]
   - ref: dsbc:401
     history: >-
-      The short version in Devanāgarī. DSBC's bibliographic fields for this file are empty, but it
-      is recorded as the parallel of the romanised short version,[^dsbc401] which is based on Vaidya's
-      1961 edition.[^dsbc70] Input by DSBC staff in 2004 and proof-read by Miroj Shakya.[^dsbc401]
-updated: 2026-11-13
+      The short version in Devanāgarī. DSBC's bibliographic fields for this file are empty, but it is recorded as the parallel of the romanised short version,[^dsbc401] which is based on Vaidya's 1961 edition.[^dsbc70] Input by DSBC staff in 2004 and proof-read by Miroj Shakya.[^dsbc401]
+  - ref: bdrc:P9495C957
+    history: >-
+      A Buddhist Digital Resource Center e-text of the long version in Vaidya's edition (1961), rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p9495c957]
+updated: 2026-12-02
 ---
 
 The Heart of the Perfection of Wisdom (*Prajñāpāramitāhṛdaya*), widely known as the Heart Sūtra, is one of the
@@ -95,3 +81,4 @@ out problems in its readings and grammar.[^attwood2015] P. L. Vaidya's *Mahāyā
 [^dsbc71]: University of the West. (n.d.). *Prajñāpāramitāhṛdayasūtram [vistaramātṛkā]*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/71
 [^dsbc400]: University of the West. (n.d.). *प्रज्ञापारमिताहृदयसूत्रम् [विस्तरमातृका]*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/400
 [^dsbc401]: University of the West. (n.d.). *प्रज्ञापारमिताहृदयसूत्रम् [संक्षिप्तमातृका]*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/401
+[^bdrc-p9495c957]: Buddhist Digital Resource Center. (n.d.). *Prajñāpāramitāhṛdayasūtram [vistaramātṛkā]* (P9495C957) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9495C957.md

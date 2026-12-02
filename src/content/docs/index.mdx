@@ -34,19 +34,24 @@ hero:
       link: /about/
       icon: information
       variant: minimal
+# The "Start with" cards, in the order shown: each names a work by any edition reference ("<source>:<id>"), with its
+# English title. The card shows the work's title, author and number of editions, and opens the edition that Read opens.
+start:
+  - ref: gretil:sa_vajracchedikA-prajJApAramitA
+    english: The Diamond Sūtra
+  - ref: gretil:sa_nAgArjuna-mUlamadhyamakakArikA
+    english: Fundamental Verses on the Middle Way
+  - ref: gretil:sa_zAntideva-bodhicaryAvatAra
+    english: A Guide to the Bodhisattva Way of Life
 ---
 
 import catalog from '../../data/catalog.json';
 import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
-import { listOf, readerUrl } from '../../lib/catalog';
+import StartWith from '../../components/StartWith.astro';
+import { listOf, slugify } from '../../lib/catalog';
 
 export const editions = catalog.works.reduce((n, w) => n + w.editions.length, 0);
 export const groups = catalog.groups.filter((g) => g.count > 0);
-export const starters = [
-	['Vajracchedikā Prajñāpāramitā', 'The Diamond Sūtra'],
-	['Mūlamadhyamakakārikā', 'Fundamental Verses on the Middle Way'],
-	['Bodhicaryāvatāra', 'A Guide to the Bodhisattva Way of Life'],
-].map(([title, english]) => ({ work: catalog.works.find((w) => w.title === title), english })).filter((s) => s.work);
 
 ## Browse by category
 
@@ -55,18 +60,14 @@ export const starters = [
 		<LinkCard
 			title={`${g.label} (${g.count})`}
 			description={g.categories.filter((c) => c.count > 0).map((c) => c.label).join(' · ')}
-			href={`/texts/#${g.label.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()}`}
+			href={`/texts/#${slugify(g.label)}`}
 		/>
 	))}
 </CardGrid>
 
 ## Start with
 
-<CardGrid>
-	{starters.map((s) => (
-		<LinkCard title={s.work.title} description={`${s.english}. ${s.work.author ? s.work.author + ', ' : ''}${s.work.editions.length} editions.`} href={readerUrl(s.work.editions[0])} />
-	))}
-</CardGrid>
+<StartWith items={frontmatter.start} />
 
 <CardGrid stagger>
 	<Card title={`${catalog.works.length} texts`} icon="open-book">

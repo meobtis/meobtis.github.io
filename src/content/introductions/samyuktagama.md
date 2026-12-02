@@ -3,17 +3,17 @@ title: Saṃyuktāgama
 englishTitle: The Connected Discourses (Saṃyukta-āgama)
 refs:
   - gretil:sa_saMyuktAgama-966-972-according-to-the-chinese-canon
-summary: Sanskrit fragments of the Saṃyuktāgama, the "connected discourses" collection of the early Buddhist Āgamas, here the passages that correspond to Chinese Saṃyuktāgama sūtras 966–972, including a discourse on Pūrṇika.
+summary: Sanskrit fragments of the Saṃyuktāgama, the "connected discourses" collection of the early Buddhist Āgamas, here the passages that correspond to Chinese Saṃyuktāgama sūtras 966–972, seven discourses involving non-Buddhist renunciants, beginning with one on Pūrṇika.
 editions:
   - ref: gretil:sa_saMyuktAgama-966-972-according-to-the-chinese-canon
     history: >-
       The text is edited from Sanskrit fragments of the Parivrājakasaṃyukta published by Noriyuki Hosoda in three instalments (1989–1991), with reference to the xylograph fragments from Chinese Turkestan published by Richard Pischel in 1904. The GRETIL record credits Klaus Wille with the data entry, Reinhold Grünendahl with the initial normalisation, and Maximilian Mehner with the conversion to TEI markup.[^gretil-sa966]
-updated: 2026-11-13
+updated: 2026-12-02
 ---
 
-The Saṃyuktāgama ("Connected Discourses", Chinese *Zá ahánjīng* 雜阿含經) is one of the collections of early Buddhist discourses known as Āgamas, and corresponds in genre to the Pāli *Saṃyutta-nikāya*. It survives almost complete only in Chinese translation (Taishō 99), made by Baoyun from a Sanskrit text recited by Guṇabhadra in 435 CE; a shorter, partial translation (T 100) also exists. Scholars generally connect T 99 with the Sarvāstivāda tradition, though a Mūlasarvāstivāda attribution is also found, and the school of T 100 is disputed.[^wiki-sa] The Sanskrit original is not preserved as a whole, but fragments of it, together with Gāndhārī and Tibetan parallels, have survived, and these have been surveyed by Jin-il Chung.[^wiki-sa]
+The Saṃyuktāgama ("Connected Discourses", Chinese *Zá ahánjīng* 雜阿含經) is one of the collections of early Buddhist discourses known as Āgamas and has the same basic fivefold division as the Pāli *Saṃyutta-nikāya*, in which more than two thirds of its discourses have parallels. The Chinese translation Taishō 99 was begun by Baoyun in 435 on the basis of an original recited by Guṇabhadra, which appears to have been a Sanskrit text of a Mūlasarvāstivāda line of transmission. A second, partially preserved translation is Taishō 100. Discourses of the collection also survive in Sanskrit fragments and, mostly as quotations, in Tibetan.[^analayo2015]
 
-The digital text offered here is not the whole collection but a small group of Sanskrit fragments that correspond to sūtras 966–972 of the Chinese canon, from the section on the renunciants (*parivrājaka*). The passage that opens the text records the monk Pūrṇika reporting to the Buddha a conversation he had held with a group of non-Buddhist renunciants, and asking whether his account of the Buddha's teaching was faithful.[^gretil-sa966] Little further has been documented about these particular fragments beyond the scholarly editions named in the edition's own front matter, so nothing more is claimed here.
+The e-text here is not the whole collection but Sanskrit fragments of the section on the renunciants (*parivrājaka*) corresponding to discourses 966–972 of the Chinese canon.[^gretil-sa966] Seven discourses are headed by the names of Pūrṇika, Kokanada, Anāthapiṇḍada, Dīrghanakha, Śarabha and Pīṭha and by the truths of the brahmins (*brāhmaṇasatyāni*). Restored passages are marked with asterisks. The first has Pūrṇika coming to the Bhagavān after a conversation with a group of non-Buddhist renunciants; in the discourse on Anāthapiṇḍada the householder visits such wanderers, hears their views on whether the world is eternal and on other questions, and answers them.[^gretil-sa966]
 
 [^gretil-sa966]: Göttingen State and University Library. (n.d.). *Saṃyuktāgama (966-972 according to the Chinese canon)* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saMyuktAgama-966-972-according-to-the-chinese-canon.xml
-[^wiki-sa]: Wikipedia contributors. (n.d.). Saṃyukta Āgama. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Sa%E1%B9%83yukta_%C4%81gama
+[^analayo2015]: Anālayo. (2015). *Saṃyukta-āgama studies*. Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/sastudies.pdf

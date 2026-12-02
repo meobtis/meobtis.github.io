@@ -7,18 +7,18 @@ summary: A six-verse Sanskrit Buddhist stotra that praises the Buddha by explain
 editions:
   - ref: dsbc:148
     history: >-
-      The Romanized text in the Digital Sanskrit Buddhist Canon is based on Janardan Shastri Pandey's *Bauddha Stotra Saṃgraha* (Motilal Banarsidass, Varanasi, 1994), and was keyed in by DSBC staff in 2004 and proofread by Miroj Shakya.[^dsbc148]
+      The romanised text in the Digital Sanskrit Buddhist Canon is based on Janardan Shastri Pandey's *Bauddha Stotra Saṃgraha* (Motilal Banarsidass, Varanasi, 1994), and was keyed in by DSBC staff in 2004 and proofread by Miroj Shakya.[^dsbc148]
   - ref: dsbc:650
     history: >-
-      The Devanāgarī version is the parallel of the Romanized text. Its record gives no bibliographic details, but it was likewise input by DSBC staff in 2004 and proofread by Miroj Shakya.[^dsbc650]
-updated: 2026-11-13
+      The Devanāgarī version is the parallel of the romanised text. Its record gives no bibliographic details, but it was likewise input by DSBC staff in 2004 and proofread by Miroj Shakya.[^dsbc650]
+updated: 2026-12-02
 ---
 
-The *Pañcākṣarastotram* ("Hymn of the Five Syllables") is a short Sanskrit hymn of six verses. It opens with the salutation "namo buddhāya" and then takes up the syllables of the formula in turn: the first four verses each explain one syllable (the negation *na*, *mo*, *bu* and *dha*) and the fifth gives a further syllable, *ya*, so that each is read as an epithet or quality of the Buddha. The remaining verse states the merit of reciting the hymn by day and night, promising the highest destination to those who do so.[^dsbc148]
+The *Pañcākṣarastotram* ("Hymn of the Five Syllables") is a short Sanskrit hymn of six verses. It opens with the salutation *namo buddhāya* and then takes up the five syllables of the formula, one in each of the first five verses, ending the verse by saying what that syllable indicates.[^dsbc148]
 
-The verses play on sound: for instance, *na* is explained as pointing to one who is neither born nor dead and is found neither in the cycle of rebirth nor in extinguishment, while *dha* is linked to the way of the dharma-realm (*dharmadhātu*) borne by bodhisattvas.[^dsbc148] The Digital Sanskrit Buddhist Canon files the text among its *dharmadhātu* hymns.[^dsbc148]
+The syllable *na* indicates the one who is neither born nor dead, neither form nor possessed of form, found neither in the cycle of rebirth nor in extinguishment. *Mo* indicates the one who always destroys delusion, gives the happiness of release and bewilders all the Māras. *Bu* indicates the meditation proclaimed by the Buddhas, the meeting of the Buddhas and the awakened one who is free of defilements. *Dha* indicates what bodhisattvas always uphold, the way of the *dharmadhātu*, the highest of teachings. *Ya* indicates the one who is as he is not and as he is, who acts as he speaks.[^dsbc148]
 
-Little reliable information about the hymn could be found in the sources available for this entry. Its author, date and place of composition are not given in the DSBC records, and no English title, Tibetan or Chinese translation, or scholarly study of it was located. The only printed edition identified is the one named in the DSBC record, Pandey's anthology of Buddhist hymns.[^dsbc148]
+The sixth verse calls the five syllables meritorious, purifying and destructive of evil, and promises that those who recite them by day and night reach the highest destination.[^dsbc148] The Digital Sanskrit Buddhist Canon files the hymn among its *dharmadhātu* hymns and takes it from Pandey's anthology of Buddhist hymns. The colophon gives the title and names no author.[^dsbc148]
 
 [^dsbc148]: University of the West. (n.d.). *Pañcākṣarastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/148
 [^dsbc650]: University of the West. (n.d.). *Pañcākṣarastotram* [Devanāgarī version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/650

@@ -3,7 +3,7 @@ title: Vajravilāsinīsādhanāstavaḥ
 refs:
   - dsbc:213
   - dsbc:680
-summary: A Sanskrit hymn of praise (stotra) connected with the sādhana of Vajravilāsinī, a form of the Buddhist goddess Vajrayoginī, preserved in the Digital Sanskrit Buddhist Canon.
+summary: A short Sanskrit hymn of seven allusive verses on the yogic practice of Vajravilāsinī, a form of the goddess Vajrayoginī.
 editions:
   - ref: dsbc:213
     history: >-
@@ -11,12 +11,12 @@ editions:
   - ref: dsbc:680
     history: >-
       The Devanāgarī version is the parallel of the romanised text, with the same input date (2004), proofreader, supplier and sponsor; its record gives no separate bibliographic data.[^dsbc680]
-updated: 2026-11-13
+updated: 2026-12-02
 ---
 
-The *Vajravilāsinīsādhanāstava* ("Praise in connection with the sādhana of Vajravilāsinī") is a short Sanskrit stotra, a hymn in verse, that the Digital Sanskrit Buddhist Canon classifies under the stotras of Vajrayoginī.[^dsbc213] The text opens with ornate verses on the sun, the moon and a lotus, and is composed in the elaborate style typical of Sanskrit devotional poetry.[^dsbc213]
+The *Vajravilāsinīsādhanāstava* ("Praise Concerning the Practice of Vajravilāsinī") is a short Sanskrit hymn of seven verses, which the Digital Sanskrit Buddhist Canon places among the hymns to Vajrayoginī.[^dsbc213]
 
-Little reliable information about the work could be found: no author, date, place of composition or Tibetan or Chinese translation is documented in the sources consulted, and no established English title is known. The digital text is based on the printed anthology *Bauddha Stotra Saṃgraha*, edited by Janardan Shastri Pandey (Motilal Banarsidass, 1994).[^dsbc213] Readers should treat any attribution or dating with caution until a critical study is available.
+The verses are ornate and allusive. They begin with images of sun and moon, a lotus with its filaments and pericarp, and a bee drinking nectar at the midnight festival, pass to the rising and setting of the two luminaries, the submarine fire and Rāhu swallowing sun and moon, and then name stages of the yogic practice, the first member and those that follow it up to a fourth and to the innate (*sahaja*). The last verse says that whoever has received the well-taught Vajravilāsinī from the mouth of a teacher sees reality and can decide what is highest, middling and lowest.[^dsbc213] No author is named. The digital text is based on the anthology *Bauddha Stotra Saṃgraha*, edited by Janardan Shastri Pandey (Motilal Banarsidass, 1994).[^dsbc213]
 
 [^dsbc213]: University of the West. (n.d.). *Vajravilāsinīsādhanāstavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/213
 [^dsbc680]: University of the West. (n.d.). *वज्रविलासिनीसाधनास्तवः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/680

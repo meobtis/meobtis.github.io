@@ -2,41 +2,54 @@
 title: Mañjuśrīnāmasaṃgīti
 englishTitle: Chanting the Names of Mañjuśrī
 refs:
-  - gretil:sa_maJjuzrInAmasaMgIti
   - gretil:sa_maJjuzrInAmasaMgIti-alt
+  - gretil:sa_maJjuzrInAmasaMgIti
+  - dsbc:110
+  - dsbc:629
   - wikisource:an-92-namsangati
   - wikisource:an-92-namsangati-iast
-summary: A Buddhist tantric litany of the names of the bodhisattva Mañjuśrī, presented as a teaching of the Buddha to Vajrapāṇi and regarded as a concise summary of his teaching.
+  - bdrc:P1745E595
+summary: A Buddhist tantric litany of the names of Mañjuśrī, the embodiment of non-dual awakened knowledge, presented as a teaching of the Buddha to Vajrapāṇi and also titled Advayaparamārthā nāmasaṅgīti.
 editions:
+  - ref: gretil:sa_maJjuzrInAmasaMgIti-alt
+    history: >-
+      An alternative version based on Ronald M. Davidson's text and translation, "The Litany of Names of Manjusri", published in *Mélanges chinois et bouddhiques*, vol. 20 (Brussels, 1981), pp. 1–69. Klaus Wille entered the data, and Reinhold Grünendahl and Maximilian Mehner converted it.[^gretil-mns-alt]
   - ref: gretil:sa_maJjuzrInAmasaMgIti
     history: >-
       Keyed from Janardan Shastri Pandey's edition in the *Bauddhastotrasaṃgraha* (Sarnath, 1994, pp. 5–20) and checked against Raghu Vira's edition in the Śata-piṭaka series (vol. 18). Ian Sinclair entered the data (legacy header dated 2003); Reinhold Grünendahl and Maximilian Mehner converted it, the latter to TEI in 2020.[^gretil-mns]
-  - ref: gretil:sa_maJjuzrInAmasaMgIti-alt
+  - ref: dsbc:110
     history: >-
-      An alternative version based on Ronald M. Davidson's text and translation, "The Litany of Names of Manjusri", published in *Mélanges chinois et bouddhiques*, vol. 20 (Brussels, 1981), pp. 1–69. Klaus Wille entered the data, and Grünendahl and Mehner converted it.[^gretil-mns-alt]
+      Titled *Advayaparamārthā nāmasaṅgītiḥ*, keyed by DSBC staff in 2004 and proofread by Miroj Shakya from Janardan Shastri Pandey's edition in the *Bauddha Stotra Saṃgraha* (Varanasi: Motilal Banarsidass, 1994); supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc110]
+  - ref: dsbc:629
+    history: >-
+      The Devanāgarī counterpart of the romanised DSBC text, with the same input date (2004), proofreader, supplier and sponsor; its own bibliographic fields are empty.[^dsbc629]
   - ref: wikisource:an-92-namsangati
     history: >-
-      A Devanāgarī transcription of a manuscript (19 pages, all at proofreading level 3) listed as "Namasangati" in the Nepalbhasa manuscripts collection of Archive Nepal and dated on Wikimedia Commons to the 18th century; Archive Nepal stores the scan and the volunteer transcription on Wikisource. The language was assessed as Sanskrit by reading samples. The transcription is licensed CC BY-SA 4.0.[^an-an92][^commons-an92]
+      A Devanāgarī transcription of a manuscript (19 pages, all at proofreading level 3) listed as "Namasangati" in the Nepalbhasa manuscripts collection of Archive Nepal and dated on Wikimedia Commons to the 18th century; the scan is on Wikimedia Commons and the volunteer transcription on Wikisource. The language was assessed as Sanskrit by reading samples. The transcription is licensed CC BY-SA 4.0.[^an-an92][^commons-an92]
   - ref: wikisource:an-92-namsangati-iast
     history: >-
       A machine transliteration (Aksharamukha 2.3) of the Devanāgarī transcription into IAST; the Devanāgarī text remains the authoritative version.[^an-an92]
-updated: 2026-11-22
+  - ref: bdrc:P1745E595
+    history: >-
+      A Buddhist Digital Resource Center e-text of Pandey's text (1994), rebuilt from the romanised DSBC file.[^bdrc-p1745e595]
+updated: 2026-12-02
 ---
 
-The *Mañjuśrīnāmasaṃgīti* ("Chanting the Names of Mañjuśrī", also rendered as a litany or concert of names) is a Buddhist tantric text consisting of a litany of epithets of the bodhisattva Mañjuśrī, the embodiment of wisdom. It is presented as a teaching given by the Buddha to Vajrapāṇi and his wrathful retinue, and is regarded in the tradition as a concise summary of the Buddha's teaching. It is organised in about thirteen chapters of roughly 160 verses, with some prose, and the standard modern study and translation is Alex Wayman's *Chanting the Names of Mañjuśrī*.[^wiki-mns]
+The *Mañjuśrīnāmasaṃgīti* ("Chanting the Names of Mañjuśrī", also rendered as a litany or concert of names), also titled *Advayaparamārthā nāmasaṅgīti*, is a Buddhist tantric text consisting of a litany of epithets of Mañjuśrī, understood as the embodiment of non-dual awakened knowledge. It is presented as a teaching given by the Buddha to Vajrapāṇi and his wrathful retinue, is regarded in the tradition as a concise summary of the Buddha's teaching, and its names are used in meditative practice. It is a short verse text of some 160 to 170 verses with prose and mantra passages, usually divided into thirteen chapters; descriptions count its length slightly differently.[^wiki-mns][^tribe2016] The Sanskrit of the Digital Sanskrit Buddhist Canon opens with the salutation "om namaḥ śrīmahāmañjunāthāya" before the narrative frame introducing the recitation.[^dsbc110] The text moves from a request for instruction through the Vajradhātu maṇḍala and the five kinds of knowledge to the recitation of mantras.[^wiki-mns]
 
-Commentaries on the work in the Indian and Tibetan traditions include those of Vilāsavajra and Mañjuśrīmitra, and it is also cited in Kālacakra and Hevajra literature.[^wiki-mns] The Tibetan translation is said to have been made by Rin-chen-bzaṅ-po with the Indian paṇḍita Kamalagupta.[^wiki-mns] I could not consult a scholarly reference work for this introduction, so these details come from a tertiary source and should be checked. The date and place of composition, and its Chinese translation, are not documented in the sources I was able to read.
+Vilāsavajra's commentary, the *Nāmamantrārthāvalokinī*, reads the text through a visualisation framework based on the Vajradhātu maṇḍala; because he is dated to the eighth or ninth century, the text existed by then.[^tribe2016] Other commentators in the Indian and Tibetan traditions include Mañjuśrīmitra, Smṛti, Candrabhadrakīrti and Līlāvajra, and the work is also read and cited in the Kālacakra and Hevajra literature.[^wiki-mns] The Tibetan translation was made by Rin chen bzang po with the Indian paṇḍita Kamalagupta and later revised by Shong Blo gros brtan pa; it stands at the head of the tantra section of the Kangyur.[^wiki-mns] Modern editions and translations include Janardan Shastri Pandey's text, Ronald M. Davidson's text and translation of 1981 and Alex Wayman's *Chanting the Names of Mañjuśrī*, first published in 1985.[^wiki-mns][^wayman1999]
 
 ### A Newar manuscript
 
-The item listed as "Namasangati" in Archive Nepal's Nepalbhasa manuscripts collection is a Nepalese manuscript of the *Mañjuśrīnāmasaṃgīti* ("Chanting the Names of Mañjuśrī"), a Buddhist tantric litany of the names of Mañjuśrī, the embodiment of wisdom, presented as a teaching of the Buddha to Vajrapāṇi and his wrathful retinue.[^wiki-mns] The identification rests on the text itself: after opening verses of homage to the Buddha, Dharma, Saṅgha and Mañjunātha, the verses that begin the work proper describe Vajrapāṇi and his wrathful companions petitioning the Buddha for instruction in the *Māyājāla* ("net of illusion") and, in verse 10, for the *nāmasaṃgīti*; I did not collate the verses against a published edition. The colophon closes the work as the *Paramārthanāmasaṃgīti* of Mañjuśrījñānasattva, said there to be taught by the Buddha Śākyamuni and to belong to the end of the *Āryamāyājāla* of sixteen thousand (verses), a *mahāyogatantra*.[^an-an92]
+The item listed as "Namasangati" in Archive Nepal's Nepalbhasa manuscripts collection is a Nepalese manuscript of this work. After opening verses of homage to the Buddha, Dharma, Saṅgha and Mañjunātha, the work proper describes Vajrapāṇi and his wrathful companions petitioning the Buddha for instruction in the *Māyājāla* ("net of illusion") and, in verse 10, for the *nāmasaṃgīti*. The colophon closes the work as the *Paramārthanāmasaṃgīti* of Mañjuśrījñānasattva, said to be taught by the Buddha Śākyamuni and to belong to the end of the *Āryamāyājāla* of sixteen thousand (verses), a *mahāyogatantra*.[^an-an92] The manuscript's readings are frequently irregular, so it is best treated as a witness to a manuscript tradition rather than as a critical text.[^an-an92]
 
-According to Wikipedia, the *Mañjuśrīnāmasaṃgīti* has thirteen chapters and about 167 verses, and moves from a request for instruction through the Vajradhātu maṇḍala and the five wisdoms to mantra recitation. It names Vilāsavajra (eighth century) and Mañjuśrīmitra among its commentators, and gives the Tibetan translation as the work of Rin-chen-bzaṅ-po with the Indian paṇḍita Kamalagupta.[^wiki-mns] Modern editions and translations include Ronald M. Davidson's text and translation of 1981 and Alex Wayman's *Chanting the Names of Mañjuśrī* (1985).[^wiki-mns] The colophon's association with the *Māyājāla* is not discussed in the sources consulted here and could not be checked further.
-
-The manuscript's own readings are frequently irregular (for example in the opening verses), so it is best treated as a witness to a manuscript tradition rather than as a critical text. The scan Archive Nepal links to is dated "18th century" on Wikimedia Commons, with an unknown author.[^commons-an92]
-
-[^wiki-mns]: Wikipedia contributors. (n.d.). *Mañjuśrīnāmasaṃgīti*. Wikipedia. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Manjushri-nama-samgiti
+[^wiki-mns]: Wikipedia contributors. (n.d.). *Mañjuśrīnāmasaṃgīti*. Wikipedia. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Manjushri-nama-samgiti
+[^tribe2016]: Tribe, A. (2016). *Tantric Buddhist practice in India: Vilāsavajra's commentary on the Mañjuśrī-nāmasaṃgīti*. Routledge. Retrieved November 13, 2026, from https://www.routledge.com/Tantric-Buddhist-Practice-in-India-Vilasavajras-commentary-on-the/Tribe/p/book/9781138650930
+[^wayman1999]: Wayman, A. (1999). *Chanting the names of Mañjuśrī: The Mañjuśrī-nāma-saṃgīti, Sanskrit and Tibetan texts*. Motilal Banarsidass. Retrieved November 13, 2026, from https://www.appliedbuddhism.org.uk/node/29991
 [^gretil-mns]: Göttingen State and University Library. (n.d.). *Mañjuśrīnāmasaṃgīti* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maJjuzrInAmasaMgIti.xml
 [^gretil-mns-alt]: Göttingen State and University Library. (n.d.). *Mañjuśrīnāmasaṃgīti* [TEI XML, alternative version]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maJjuzrInAmasaMgIti-alt.xml
+[^dsbc110]: University of the West. (n.d.). *Advayaparamārthā nāmasaṅgītiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/110
+[^dsbc629]: University of the West. (n.d.). *अद्वयपरमार्था नामसङ्गीतिः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/629
 [^an-an92]: Archive Nepal. (n.d.). *Namasangati* [Manuscript, Nepalbhasa manuscripts collection]. Archive Nepal. Retrieved November 22, 2026, from https://www.archivenepal.org/search?q=Namasangati
 [^commons-an92]: Wikimedia Commons contributors. (n.d.). *File:AN 92 Namsangati.pdf*. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:AN_92_Namsangati.pdf
+[^bdrc-p1745e595]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P1745E595) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P1745E595.md

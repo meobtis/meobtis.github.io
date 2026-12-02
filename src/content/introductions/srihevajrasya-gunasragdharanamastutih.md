@@ -7,16 +7,18 @@ summary: A short Sanskrit hymn of praise in 34 verses addressed to the Buddhist 
 editions:
   - ref: dsbc:926
     history: >-
-      The Digital Sanskrit Buddhist Canon lists this romanised text without any printed edition, editor or publisher. Its technical details name Anjana Shakya as input person (2023), Miroj Shakya as proof-reader, the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor.[^dsbc926]
+      The Digital Sanskrit Buddhist Canon gives this romanised text without printed edition, editor or publisher. Anjana Shakya input it (2023) and Miroj Shakya proof-read it; the Nagarjuna Institute of Buddhist Studies supplied it and the University of the West sponsored it.[^dsbc926]
   - ref: dsbc:927
     history: >-
-      This is the Devanagari version of the same digital text, with the same input, proof-reading, supplier and sponsor details and likewise no printed source named.[^dsbc927]
-updated: 2026-11-13
+      The Devanāgarī version of the same digital text, with the same input, proof-reading, supplier and sponsor details and no printed source.[^dsbc927]
+updated: 2026-12-02
 ---
 
-The *Śrīhevajrasya Guṇasragdharanāmastutiḥ* is a short Sanskrit hymn in praise of Bhagavān Hevajra, a wrathful tantric deity (Heruka) of the Yoginī tantra class. The text consists of 34 verses in elaborate metres. The opening verses declare the inadequacy of any being to praise the deity fully, and the hymn goes on to extol his fearsome form as an expression of the union of wisdom and means (*prajñā* and *upāya*), his power over proud gods, and his ability to cut through the faults of beings and lead them from the cycle of rebirth to release. It closes with a dedication of the merit of composing the praise to the attainment of Heruka's state for the benefit of beings.[^dsbc926]
+The *Śrīhevajrasya Guṇasragdharanāmastutiḥ*, a praise of the lord Hevajra called a "garland of qualities" in the *sragdharā* metre, is a Sanskrit hymn of 34 verses. Its colophon ascribes it to the great scholar (*mahāpaṇḍita*) Śūnyasamādhivajra.[^dsbc926]
 
-The colophon calls the work the composition of the Mahāpaṇḍita Śūnyasamādhivajra and the heading names it as the praise "garland of qualities" of Hevajra.[^dsbc926] No further information about the author, date or place of composition, or about Tibetan or Chinese translations and manuscripts, could be verified for this entry, and no established English title was found. The Digital Sanskrit Buddhist Canon files it among its commentaries on Yoginī tantras (*yoginītantraṭīkā*), although the text itself is a devotional hymn (*stuti*) rather than a commentary in the strict sense.[^dsbc926]
+The author opens by saying that no being in heaven, in the underworld or among humans is able to praise the deity adequately, but that he will nevertheless offer a hymn prompted by devotion. The early verses describe Hevajra's terrifying form, assumed to overawe the wicked and to make manifest the single nature of wisdom and means (*prajñā* and *upāya*), and the submission of Brahmā and other proud gods. A group of verses then relates him to the five kinds of knowledge, among them mirror-like knowledge, the knowledge of equality, discerning knowledge, the knowledge that accomplishes what is to be done and the pure sphere of principles, and verses 9–11 praise his three bodies: the body of intrinsic nature, the body of enjoyment and the body of emanation.[^dsbc926]
+
+Later verses speak of the attainments that come from serving him and mention yogins who gained realisation through his favour, including one episode set near the Godāvarī river. Towards the end the speaker calls Hevajra mother, father, refuge and teacher, asks to be brought from wandering in *saṃsāra* to release, and dedicates the merit of the praise so that the people of the three worlds may become Heruka.[^dsbc926] The Digital Sanskrit Buddhist Canon files the hymn among its commentaries on the Yoginī tantras, although it is a hymn rather than a commentary.[^dsbc926]
 
 [^dsbc926]: University of the West. (n.d.). *Śrīhevajrasya Guṇasragdharanāmastutiḥ* [Romanized]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/926
 [^dsbc927]: University of the West. (n.d.). *श्रीहेवज्रस्य गुणस्रग्धरानामस्तुतिः* [Devanagari]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/927

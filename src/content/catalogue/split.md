@@ -71,8 +71,6 @@ split:
   # Nyāyabinduṭīkā (Vinītadeva and Dharmottara)
   - "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm"
   - "bdrc:PE6C8C44B"
-  # Sāṃkhyakārikā with the Māṭharavṛtti
-  - "bdrc:P01118D5D"
   # Sambandhaparīkṣāvyākhyā (Prabhācandra)
   - "dsbc:522"
   - "dsbc:302"
@@ -93,6 +91,25 @@ split:
   - "dsbc:93"
   - "dsbc:455"
   - "bdrc:P44AF562A"
+  # Hymn fragments from other editions; not Pandey's anthology of 108 stotras
+  - "gretil:sa_buddhist-stotras"
+  # A Sanskrit translation from the Chinese Dīrghāgama, not the Mahāvadānasūtra of the manuscripts
+  - "dsbc:49"
+  - "dsbc:435"
+  # The Caryāsaṃgraha preceded by the Upodghāta, titled like the Upodghāta alone
+  - "dsbc:579"
+  # The two Sukhāvatīvyūha sūtras, longer and shorter, titled alike
+  - "gretil:sa_sukhAvatIvyUhasaMkSiptamAtRkA"
+  - "gretil:sa_smaller-sukhAvatIvyUha"
+  - "dsbc:58"
+  - "dsbc:446"
+  - "dsbc:59"
+  - "dsbc:445"
+  # Two different Avalokiteśvara hymns
+  - "dsbc:123"
+  - "dsbc:609"
+  - "dsbc:124"
+  - "dsbc:610"
 ---
 
 # Editions kept apart

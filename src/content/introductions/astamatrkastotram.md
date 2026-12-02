@@ -3,20 +3,20 @@ title: Aṣṭamātṛkāstotram
 refs:
   - dsbc:118
   - dsbc:627
-summary: A short Sanskrit hymn of ten verses praising Gaṇeśa (Vighneśvara) and the eight Mātṛkā goddesses, each with her direction, mount, colour and attribute.
+summary: A short Sanskrit hymn of eleven verses praising Gaṇeśa (Vighneśvara) and the eight Mātṛkā goddesses, each with her direction, mount, colour and attribute.
 editions:
   - ref: dsbc:118
     history: >-
-      The romanized text was keyed from Janardan Shastri Pandey's edition of the Bauddha Stotra Saṃgraha (Varanasi: Motilal Banarsidass, 1994) by DSBC staff in 2004 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc118]
+      The romanised text was keyed from Janardan Shastri Pandey's edition of the Bauddha Stotra Saṃgraha (Varanasi: Motilal Banarsidass, 1994) by DSBC staff in 2004 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc118]
   - ref: dsbc:627
     history: >-
-      The Devanāgarī version is the parallel of the romanized DSBC text and is based on the same printed edition.[^dsbc627]
-updated: 2026-11-13
+      The Devanāgarī version is the parallel of the romanised DSBC text and is based on the same printed edition.[^dsbc627]
+updated: 2026-12-02
 ---
 
-The *Aṣṭamātṛkāstotram* ("Hymn to the Eight Mothers") is a very short Sanskrit stotra. In the Digital Sanskrit Buddhist Canon it is filed among the stotras and is taken from Pandey's anthology *Bauddha Stotra Saṃgraha*.[^dsbc118] The text opens with a salutation to Śrī Vighneśvara (Gaṇeśa) and the eight mothers, then gives one verse for each goddess in turn: Brahmāṇī, Vārāhī, Indrāṇī, Māheśvarī, Kaumārī, Vaiṣṇavī, Cāmuṇḍā and Caṇḍikā. Each verse places the goddess in one of the eight directions and names her mount, her colour and a characteristic attribute, and a closing verse salutes the eight mothers together with their eight sacred seats, trees and Bhairavas.[^dsbc118]
+The *Aṣṭamātṛkāstotram* ("Hymn to the Eight Mothers") is a very short Sanskrit stotra of eleven verses. The Digital Sanskrit Buddhist Canon takes it from Pandey's anthology *Bauddha Stotra Saṃgraha*.[^dsbc118] It opens with a salutation to Vighneśvara (Gaṇeśa) and the eight mothers and a verse to Gaṇeśa, then gives one verse to each goddess in turn: Brahmāṇī, Vārāhī, Indrāṇī, Māheśvarī, Kaumārī, Vaiṣṇavī, Cāmuṇḍā and Caṇḍikā, the last also addressed as Mahālakṣmī. Each of these verses places the goddess in one of the eight directions and describes her, naming such features as her mount, colour or attribute. A tenth verse salutes the eight mothers together with their eight sacred seats, trees and Bhairavas, and the eleventh pays homage to the planetary deities and Yama.[^dsbc118]
 
-Very little reliable information about this particular hymn could be found: no author, date or place of composition, and no Tibetan or Chinese translation could be identified. The eight Mātṛkās are, however, known in Buddhist ritual practice in the Kathmandu Valley. For example, an undated Nepālākṣara manuscript of an *Aṣṭamātṛkā Pūjā Vidhi*, a manual for worshipping the eight mothers, is catalogued as a Buddhist ritual text.[^samhita] That context suggests how a hymn of this kind may have been used, but it does not establish the origin of this stotra.
+The hymn names no author. The eight Mātṛkās have a place in Buddhist ritual in Nepal: a manuscript in Nepālākṣara script of an *Aṣṭamātṛkā Pūjā Vidhi*, a manual for their worship, is catalogued as a Buddhist ritual text.[^samhita] This suggests a setting in which such a hymn could be used, though it does not establish the origin of this one.
 
 [^dsbc118]: University of the West. (n.d.). *Aṣṭamātṛkāstotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/118
 [^dsbc627]: University of the West. (n.d.). *अष्टमातृकास्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/627

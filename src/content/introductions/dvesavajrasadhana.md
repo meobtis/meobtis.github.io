@@ -3,20 +3,24 @@ title: Dveśavajrasādhana
 refs:
   - dsbc:951
   - dsbc:952
-summary: A short Sanskrit sādhana (meditation manual) on the Hevajra tradition, composed according to its own opening by a descendant of Saroruha; little else about it is documented.
+summary: A short Sanskrit meditation manual of the Hevajra tradition for generating oneself as the deity, ascribed in its colophon to the teacher Bhadrapāda.
 editions:
   - ref: dsbc:951
     history: >-
       The record gives no editor, publisher, place or year for a printed source. The text was keyed in 2023 by Anjana Shakya and proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc951]
   - ref: dsbc:952
     history: >-
-      A Devanagari rendering of the same text, with identical input details (Anjana Shakya, 2023; proofreader Miroj Shakya).[^dsbc952]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, with the same input details (Anjana Shakya, 2023; proofreader Miroj Shakya).[^dsbc952]
+updated: 2026-12-02
 ---
 
-The *Dveśavajrasādhana* ("Sādhana of the Vajra of Hatred") is a short Sanskrit work of about 2,900 words, catalogued in the Digital Sanskrit Buddhist Canon among the commentaries on yoginī tantras.[^dsbc951] It opens with an introductory section (*upodghāta*) that pays homage to Hevajra and then sets out a *sādhana*, a ritual and meditative procedure.[^dsbc951] No established English title appears in the sources consulted, and little independent scholarship on the work could be found.
+The *Dveśavajrasādhana* ("Sādhana of the Vajra of Hatred") is a short Sanskrit work, a manual of meditation and ritual in the Hevajra tradition, which the Digital Sanskrit Buddhist Canon classes among the commentaries on yoginī tantras.[^dsbc951] Its colophon ascribes it to the accomplished teacher Bhadrapāda.[^dsbc951]
 
-By its own account the text is drawn from the *Hevajraḍākinījālamahātantrarāja*, and its author names himself as a descendant of Saroruha and a person known as Bhadra, who writes at the instruction of Vajraḍākinī. The practitioner is instructed to prepare under a teacher, to visualise Heruka, to make offerings to a circle of goddesses, and to perform a sevenfold offering, confession and the generation of the awakening mind.[^dsbc951] These details are taken from the opening of the digital text only; the author's identity, the date and place of composition, manuscripts and any Tibetan or Chinese translations could not be verified from the sources available.
+The introduction pays homage to Hevajra and says that the procedure is drawn from the *Hevajraḍākinījālamahātantrarāja*. The author calls himself Bhadra, a descendant in the line of Saroruhapāda, and writes at a request and at the command of Vajraḍākinī, to make the practice clear.[^dsbc951] The practitioner first serves a teacher, receives instruction and practises in secret, then goes to a charnel ground or forest. The sequence includes offerings by a circle of goddesses, a sevenfold worship with confession, refuge and the generation of the awakening mind, and the cultivation of goodwill, compassion, happiness for others and equanimity.[^dsbc951]
+
+There follow the visualisation of oneself as the deity from seed syllables, the placing of ten wrathful guardians in the directions, practices with a consort, consecration, the putting on of armour, an offering of food to the beings of the maṇḍala, mantra recitation and subtle yoga, and the dismissal of the deities. The closing verses say that the teaching had been carefully guarded by Rāhulapāda, a teacher in the author's line, and was set out for the ease of practitioners.[^dsbc951]
+
+The record of the digital text names no printed source or date of composition.[^dsbc951]
 
 [^dsbc951]: University of the West. (n.d.). *Dveśavajrasādhana*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/951
 [^dsbc952]: University of the West. (n.d.). *द्वेशवज्रसाधन*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/952

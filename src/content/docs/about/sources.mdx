@@ -20,12 +20,14 @@ offers standardised, machine-readable texts in Sanskrit and other Indian languag
 contributed by many scholars and projects. Most texts are encoded in TEI XML with full
 bibliographic headers.
 
-The Markdown repository has **all {src.gretil.editions + src.gretil.skipped} Sanskrit texts** that GRETIL serves, in folders that follow
-GRETIL's own sections, each marked as Buddhist or not. MEOBTIS lists the texts in GRETIL's two Buddhist sections, **Buddhist
+The Markdown repository has **{src.gretil.editions + src.gretil.skipped} Sanskrit texts** from GRETIL, not yet all of them (some further
+files that GRETIL’s index links to are still to be added), in folders that follow GRETIL's own sections, each marked as
+Buddhist or not. MEOBTIS lists the texts in GRETIL's two Buddhist sections, **Buddhist
 religious literature** (sūtras, Vinaya, avadānas, tantras, stotras) and **Buddhist philosophy** (Abhidharma, Madhyamaka,
 Yogācāra, Pramāṇa), and does not list the other {src.gretil.skipped}: the Veda, epics, Purāṇas, poetry, other philosophy,
 law, medicine and so on. GRETIL files a few Buddhist works under poetry, and MEOBTIS lists these too: Aśvaghoṣa's
-*Buddhacarita* and *Saundarananda* (two editions each) and the Buddhist dramatic fragments edited by Klaus Wille.
+*Buddhacarita* and *Saundarananda* (two editions each), the Buddhist dramatic fragments edited by Klaus Wille,
+Harṣadeva's *Nāgānanda* and Jñānaśrīmitra's *Vṛttamālāstuti*.
 
 - **{src.gretil.editions}** Markdown editions of **{src.gretil.works}** texts
 - Markdown repository: [meobtis/gretil](https://github.com/meobtis/gretil)
@@ -41,6 +43,10 @@ Institute in Kathmandu. It digitises Sanskrit Buddhist texts, many of them prese
 Nepal, and arranges them by the divisions of the canon: Sūtrapiṭaka, Vinayapiṭaka and
 Śāstrapiṭaka. Most texts are published in both Roman transliteration (IAST) and
 Devanāgarī.
+
+{src.dsbc.skipped > 0 && (
+<p>MEOBTIS does not list {src.dsbc.skipped} of the repository’s book files, which are marked as not Buddhist or as having no text.</p>
+)}
 
 - **{src.dsbc.editions}** Markdown editions of **{src.dsbc.works}** texts, in IAST
   (`DSBC`) and Devanāgarī (`DSBC देवनागरी`). Devanāgarī books that DSBC has no IAST edition of also have an IAST
@@ -100,18 +106,20 @@ Prachalit and Devanāgarī script, digitised with UNESCO and the Asha Archives. 
 on [Wikisource](https://wikisource.org/wiki/Wikisource:Main_Page/%E0%A4%AE%E0%A5%81%E0%A4%96%E0%A5%8D%E0%A4%AF_%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0/%E0%A4%A8%E0%A5%87%E0%A4%AA%E0%A4%BE%E0%A4%B2_%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A4%BE),
 where volunteers transcribed them (some by automatic transcription); each item's page on Archive Nepal links to its
 Wikisource Index page and scan. Each of the 57 transcribed manuscripts is converted to Markdown, one file per
-manuscript with page markers. Although the collection is labelled Nepalbhasa, the manuscripts are in several languages.
-Of the 16 Buddhist texts, eight are Sanskrit and three more mix Sanskrit with Newar; all eleven are indexed here, each in
-Devanāgarī as transcribed and in an IAST transliteration made with Aksharamukha. The eight Sanskrit texts are: the Tārā
+manuscript. Although the collection is labelled Nepalbhasa, the manuscripts are in several languages.
+Of the 20 Buddhist texts, ten are Sanskrit and two more mix Sanskrit with Newar; all twelve are indexed here, each in
+Devanāgarī as transcribed and in an IAST transliteration made with Aksharamukha. The ten Sanskrit texts are: the Tārā
 stotra, the Pañcarakṣā, the Amoghapāśahṛdaya, the Nāmasaṅgīti, the Mahāyāna sūtra on the Dharmarāja story, the
-Kāraṇḍavyūha, the story collection from the Divyāvadāna and the Uposadha vrata. The three mixed texts, with Newar glosses
-or songs, are the Caryāgīti, the Bali Rāja sambodhana and the Guṇakāruṇamaya. Five more are Newar prose with Sanskrit
-verses (the Svayambhū Purāṇa and four vrata and avadāna tales); these are in the repository but not indexed. The language
+Kāraṇḍavyūha, the story of Sudhana, the Uposadha vrata, the Guṇakāraṇḍavyūha and a manuscript of the Grahamātṛkā with
+other dhāraṇīs. The two mixed texts, with Newar glosses or songs, are the Caryāgīti and the Bali Rāja sambodhana. Eight
+more are Newar prose with Sanskrit verses or songs (the Svayambhū Purāṇa, vrata and avadāna tales, and a devotional song
+book); these are in the repository but not indexed. The language
 was assessed by reading samples, and the automatic Nepali and English machine translations that Wikisource adds to each
 page are removed. The pages that were unproofread OCR in the five texts that needed it were re-read against the scans
 (the errata are in the repository), though some readings of the difficult hands remain uncertain.
 
 - **{src.wikisource.editions}** Markdown editions of **{src.wikisource.works}** texts (`Archive Nepal`), in Devanāgarī as transcribed
+  and in IAST transliteration
 - Markdown repository: [meobtis/wikisource](https://github.com/meobtis/wikisource)
 - Terms: {src.wikisource.terms}
 - Credit: {src.wikisource.credit}
@@ -173,8 +181,9 @@ the Abhidharmasamuccayavyākhyā and the Karmavibhaṅga) appear one instalment 
 
 The [Buddhist Digital Resource Center](https://www.bdrc.io) (BDRC) publishes its e-texts as open data: one repository
 per e-text in the [OpenPecha-Data](https://github.com/Openpecha-Data) GitHub organisation. Of its 9,804 repositories,
-785 are mainly Sanskrit, in Devanāgarī or Roman transliteration, and are converted to Markdown here; MEOBTIS indexes the
-Buddhist ones. Many are copies of texts from GRETIL, DSBC and SARIT, which BDRC mirrors, and each file says which
+785 have a text predominantly in Devanāgarī or Roman-script Sanskrit and are converted to Markdown here; some of these
+turn out to be Tibetan, English or other layers of a multilingual edition. MEOBTIS indexes the Buddhist ones in Sanskrit,
+or Sanskrit mixed with another language, listing a text held twice with the same body only once. Many are copies of texts from GRETIL, DSBC and SARIT, which BDRC mirrors, and each file says which
 collection it came from. The repository also holds the Sanskrit that BDRC's Tibetan-language e-texts give in Tibetan-script transliteration, extracted from 1,328 e-texts (OCR-derived and unproofread); these extracts are not listed as works on this site.
 
 - **{src.bdrc.editions}** Markdown editions of **{src.bdrc.works}** texts (`BDRC`)

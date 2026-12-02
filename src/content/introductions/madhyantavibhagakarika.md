@@ -5,6 +5,8 @@ refs:
   - gretil:sa_maitreya-madhyAntavibhAgakArikA
   - dsbc:331
   - dsbc:571
+  - bdrc:PABC8F761
+  - bdrc:PE55079DD
 summary: The root verses of the Madhyāntavibhāga, a Yogācāra treatise in five chapters traditionally attributed to the bodhisattva Maitreya and commented on by Vasubandhu.
 editions:
   - ref: gretil:sa_maitreya-madhyAntavibhAgakArikA
@@ -12,19 +14,32 @@ editions:
       The text is based on Ramchandra Pandeya's printed edition, *Madhyantavibhagashastram* (Delhi: Motilal Banarsidass, 1971). Its front matter credits data entry and the contribution to GRETIL to members of the Digital Sanskrit Buddhist Canon Input Project, initial normalisation to Reinhold Grünendahl and conversion to TEI markup to Maximilian Mehner.[^gretil-mvk]
   - ref: dsbc:331
     history: >-
-      The Digital Sanskrit Buddhist Canon lists this romanised text with Ramchandra Pandeya's *Madhyantavibhagashastram* (Delhi: Motilal Banarsidass, 1971) as its bibliographic source, in five chapters.[^dsbc331]
+      The Digital Sanskrit Buddhist Canon names Ramchandra Pandeya's *Madhyantavibhagashastram* (Delhi: Motilal Banarsidass, 1971) as the source of this romanised text in five chapters, input by DSBC staff in 2004 and proofread by Miroj Shakya.[^dsbc331]
   - ref: dsbc:571
     history: >-
-      This is the Devanāgarī version of the same Digital Sanskrit Buddhist Canon text. Its page gives no bibliographic details of its own, but lists the same five chapters.[^dsbc571]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, also input in 2004 and proofread by Miroj Shakya; its record names no printed edition.[^dsbc571]
+  - ref: bdrc:PABC8F761
+    history: >-
+      Buddhist Digital Resource Center e-text PABC8F761, recorded as taken from the GRETIL collection, with data entry credited to members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-pabc8f761]
+  - ref: bdrc:PE55079DD
+    history: >-
+      Buddhist Digital Resource Center e-text PE55079DD, recorded as taken from the Digital Sanskrit Buddhist Canon. It records Ramchandra Pandeya as editor, Motilal Banarsidass as publisher and 1971 as the year. The text given here is rebuilt from the romanised file of that collection.[^bdrc-pe55079dd]
+updated: 2026-12-02
 ---
 
-The *Madhyāntavibhāgakārikā* is the set of root verses of the *Madhyāntavibhāga*, usually rendered "Distinguishing the Middle from the Extremes"; the Tibetan canon's title is translated by the 84000 project as "The Verses on Distinguishing the Middle from the Extremes" (Toh 4021).[^84000toh4021] In the editions indexed here the verses are divided into five chapters: on characteristics (*lakṣaṇa*), on obstructions (*āvaraṇa*), on reality (*tattva*), on the cultivation of the antidotes together with the stages and fruit, and on the unsurpassed vehicle.[^dsbc571] The opening verses state that "unreal imagination" (*abhūtaparikalpa*) exists while duality does not, and that emptiness exists within it, a formulation that frames the whole work as a middle way between existence and non-existence.[^gretil-mvk]
+The *Madhyāntavibhāgakārikā* consists of the root verses of the *Madhyāntavibhāga*, "Distinguishing the Middle from the Extremes", a Yogācāra treatise in five chapters. Their subjects are the characteristics (*lakṣaṇa*), the obstructions (*āvaraṇa*), reality (*tattva*), the cultivation of the antidotes together with its stages and fruit, and the unsurpassed vehicle.[^gretil-mvk][^wiki-mvk] In the numbering of the GRETIL text there are 111 verses.[^gretil-mvk]
 
-The text is presented in the tradition as one of the teachings of the future Buddha Maitreya, revealed to Asaṅga; Vasubandhu, Asaṅga's half-brother, is said to have written a commentary on it, the *Madhyāntavibhāgabhāṣya*.[^sep-vasubandhu] The editions' front matter attributes the verses to Maitreya, which should be read as the traditional attribution rather than an established historical fact. Little else about its date, translations or manuscripts could be verified from the sources consulted for this introduction, so these are left undocumented here.
+The first verse lists seven topics treated by the work. The second states that unreal imagination (*abhūtaparikalpa*) exists while duality does not, and that emptiness exists within it and it within emptiness. Everything is therefore said to be neither empty nor non-empty, and this is the middle way.[^gretil-mvk] The first chapter goes on to relate unreal imagination to the three natures, the imagined, the dependent and the perfected. The closing verse calls the treatise on distinguishing the middle one of hidden core and great meaning, which dispels every harm.[^gretil-mvk]
+
+The Tibetan tradition attributes the verses to Maitreyanātha, while other traditions attribute them to Asaṅga.[^wiki-mvk] Vasubandhu, Asaṅga's half-brother, wrote commentaries on three treatises said to have been revealed to Asaṅga by the bodhisattva Maitreya, one of them on this work.[^sep-vasubandhu] Sthiramati wrote a sub-commentary which also survives in Sanskrit and Tibetan.[^wiki-mvk]
+
+The Sanskrit is known from a single manuscript found in Tibet by Rāhula Sāṅkṛtyāyana. Gadjin M. Nagao prepared an edition in 1964,[^wiki-mvk] publishing the commentary from the manuscript for the first time.[^nagao1964] The work also survives in Chinese, Tibetan and Mongolian translations, and it has been translated into English many times.[^wiki-mvk]
 
 [^gretil-mvk]: Göttingen State and University Library. (n.d.). *Madhyāntavibhāgakārikā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maitreya-madhyAntavibhAgakArikA.xml
 [^dsbc331]: University of the West. (n.d.). *Madhyāntavibhāga kārikāḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/331
 [^dsbc571]: University of the West. (n.d.). *Madhyāntavibhāgakārikāḥ* [Devanagari]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/571
-[^84000toh4021]: 84000: Translating the Words of the Buddha. (n.d.). The verses on distinguishing the middle from the extremes (Toh 4021). Retrieved November 13, 2026, from https://84000.co/translation/toh4021.html
-[^sep-vasubandhu]: Stanford Encyclopedia of Philosophy. (2021). Vasubandhu. Retrieved November 13, 2026, from https://plato.stanford.edu/entries/vasubandhu/
+[^sep-vasubandhu]: Gold, J. C. (2021). Vasubandhu. In E. N. Zalta (Ed.), *The Stanford encyclopedia of philosophy* (Summer 2021 ed.). Stanford University. https://plato.stanford.edu/entries/vasubandhu/
+[^wiki-mvk]: Wikipedia contributors. (n.d.). Madhyanta-vibhaga-karika. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Madhyanta-vibhaga-karika
+[^nagao1964]: Nagao, G. M. (Ed.). (1964). *Madhyāntavibhāga-bhāṣya: A Buddhist philosophical treatise*. Suzuki Research Foundation. https://ci.nii.ac.jp/ncid/BA84411329
+[^bdrc-pabc8f761]: Buddhist Digital Resource Center. (n.d.). *Madhyāntavibhāgakārikā* (PABC8F761) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PABC8F761.md
+[^bdrc-pe55079dd]: Buddhist Digital Resource Center. (n.d.). *Madhyāntavibhāgaśāstra* (PE55079DD) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE55079DD.md

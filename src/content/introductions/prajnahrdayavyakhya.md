@@ -1,22 +1,26 @@
 ---
 title: Prajñāhṛdayavyākhyā
+englishTitle: Explanation of the Heart Sūtra
 refs:
   - dsbc:904
   - dsbc:905
-summary: A short Sanskrit commentary on the Heart Sūtra (Prajñāpāramitāhṛdaya), preserved in the Digital Sanskrit Buddhist Canon; little is documented about its authorship or origin.
+summary: A Sanskrit version of Atiśa's prose commentary on the Heart Sūtra, which reads the sūtra as a teaching of the Buddhist paths culminating in its mantra.
 editions:
   - ref: dsbc:904
     history: >-
-      The Romanized text in the Digital Sanskrit Buddhist Canon. The record gives no printed source (title, editor, publisher and year are all blank). Input is credited to Anjana Shakya in 2023, proof-read by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc904]
+      The romanised text in the Digital Sanskrit Buddhist Canon. The record gives no printed source (title, editor, publisher and year are all blank). Input is credited to Anjana Shakya in 2023, proof-reading to Miroj Shakya, supply to the Nagarjuna Institute of Buddhist Studies and sponsorship to the University of the West.[^dsbc904]
   - ref: dsbc:905
     history: >-
-      The Devanagari version of the same text, with the same input, proof-reading, supplier and sponsor details (2023), and likewise no printed source named.[^dsbc905]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, with the same input, proof-reading, supplier and sponsor details (2023), and likewise no printed source named.[^dsbc905]
+updated: 2026-12-02
 ---
 
-The *Prajñāhṛdayavyākhyā* ("Explanation of the Heart [of the Perfection of Wisdom]") is a short Sanskrit prose commentary on the Heart Sūtra (*Prajñāpāramitāhṛdaya*). It is held in the Digital Sanskrit Buddhist Canon among the *prajñāpāramitā* treatises of the *śāstrapiṭaka*, in Romanized and Devanagari forms.[^dsbc904][^dsbc905] The records name no author, editor or printed source, and no independent scholarly discussion of the work could be consulted in preparing this note, so its authorship, date and transmission remain undocumented here.
+The *Prajñāhṛdayavyākhyā* ("Explanation of the Heart of Wisdom") is a prose commentary on the Heart Sūtra (*Prajñāpāramitāhṛdaya*) by Atiśa Dīpaṃkaraśrījñāna. Its closing verses say that Dīpaṃkaraśrījñāna gave this explanation at the request of a monk called Sādhuprajña and that it was written down in Tibet, and a colophon records that the Indian preceptor Dīpaṃkaraśrījñāna and the monk Śīlajina translated, corrected and settled it.[^dsbc904] Eight Indian commentaries on the Heart Sūtra survive in Tibetan translation, all of them on the long version of the sūtra, and Atiśa's explanation is one of them (Peking 5222).[^wiki-heart] The wording of the colophon is that of a translation into Tibetan, so the Sanskrit presented here appears to be a rendering back from the Tibetan; the record does not say who made it.[^dsbc904]
 
-The text itself opens with a salutation to the Perfection of Wisdom and then sets out an introductory framework for reading the sūtra: it distinguishes the "introduction" (*upodghāta*) from the "occasion" (*nidāna*) of the sūtra, and refers to the views of the ācāryas Vimalamitra and Dignāga on how the sūtra's meaning is to be explained.[^dsbc904] It also cites verses attributed in the text to Dignāga (from a work it names as *Prajñāpāramitāpiṇḍārtha*) and discusses the setting, the assembly and the questions put to Avalokiteśvara. The DSBC records give no further information about the work's place in the commentarial literature.[^dsbc904]
+The commentary opens with a salutation to the Perfection of Wisdom and sets out a framework for reading the sūtra, distinguishing its "introduction" (*upodghāta*) from its "occasion" (*nidāna*). It discusses how Vimalamitra and Dignāga explain the opening of a sūtra, quoting two verses from Dignāga's *Prajñāpāramitāpiṇḍārtha*, and then comments on the assembly and on the exchange between Śāriputra and Avalokiteśvara.[^dsbc904]
+
+The sūtra is read as a course of training. For those of duller faculties it is said to teach the paths of accumulation, application, seeing and cultivation, followed by the immediate path and the stage of a buddha; for those of keen faculties its meaning is condensed in the secret mantra, which the commentary explains last.[^dsbc904]
 
 [^dsbc904]: University of the West. (n.d.). *prajñāhṛdayavyākhyā* [Romanized text]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/904
 [^dsbc905]: University of the West. (n.d.). *प्रज्ञाहृदयव्याख्या* [Devanagari text]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/905
+[^wiki-heart]: Wikipedia contributors. (n.d.). Heart Sutra. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Heart_Sutra

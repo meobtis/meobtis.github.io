@@ -4,21 +4,27 @@ refs:
   - dsbc:291
   - dsbc:507
   - sarit:jitari-jatinirakrti
-summary: A short Sanskrit treatise attributed to the Buddhist logician Jitāri, which opens by refuting the realist doctrine that a universal (jāti, sāmānya) exists apart from individual things.
+summary: A short Sanskrit treatise by the Buddhist logician Jitāri refuting the realist doctrine that a universal (jāti, sāmānya) exists over and above individual things.
 editions:
   - ref: sarit:jitari-jatinirakrti
     history: >-
-      The SARIT text is keyed from Gudrun Bühnemann's edition of Jitāri's short works (*Jitāri: Kleine Texte*, Vienna, 1982), with data entry in Auroville and preparation for SARIT by Liudmila Olalde under a DFG-funded project.[^sarit-jati]
+      The SARIT text follows Gudrun Bühnemann's edition in *Jitāri: Kleine Texte* (Vienna, 1982, pp. 30–38), with page references to the earlier editions of Giuseppe Tucci (1930) and H. R. Rangaswamy Iyengar. Aurorachana (Auroville) entered the data and Liudmila Olalde prepared the file for SARIT under a project funded by the German Research Foundation.[^sarit-jati]
   - ref: dsbc:291
     history: >-
-      The romanised DSBC text was input by DSBC staff in 2013 and proofread by Milan Shakya; the supplier is the Nagarjuna Institute of Exact Methods and the sponsor the University of the West. The record names no printed edition.[^dsbc291]
-updated: 2026-11-13
+      The romanised DSBC text was input by DSBC staff in 2013 and proofread by Milan Shakya. The record names no printed edition.[^dsbc291]
+  - ref: dsbc:507
+    history: >-
+      The Devanāgarī version of the same DSBC text, with the same input and proofreading credits and no printed edition.[^dsbc507]
+updated: 2026-12-02
 ---
 
-The *Jātinirākṛti* ("Refutation of Jāti") is a short Sanskrit work attributed to Jitāri (Tibetan Dgra las rnam rgyal), an Indian Buddhist philosopher of the later tenth century who followed Dharmakīrti's epistemological tradition and is also associated with Madhyamaka.[^wiki-jitari] The word *jāti* can mean both "universal" and "caste", and the work is listed in reference sources under the English title "Analysis of Caste", alongside separate works by Jitāri on universals and a critique of the twice-born castes.[^wiki-jitari] The digital texts, however, open with a salutation to Mañjuśrī and a statement that the author will set out some "topics of debate", and then begin by refuting the *jātivāda*, the theory of universals. The first argument holds that a universal can be described neither as different from nor as identical with the individuals in which it is supposed to reside, and so is not a real object.[^sarit-jati]
+The *Jātinirākṛti* ("Refutation of Jāti") is a short Sanskrit work by Jitāri (Tibetan *dgra las rnam rgyal*), an Indian Buddhist philosopher of the later tenth century who followed Dharmakīrti's epistemological tradition and the Madhyamaka.[^wiki-jitari] The word *jāti* can mean both "universal" and "caste", and a list of Jitāri's works gives the English title "Analysis of Caste", beside separate works on universals and a critique of the twice-born castes.[^wiki-jitari] The treatise itself is directed against the theory of universals (*jātivāda*).[^sarit-jati]
 
-Little else about this particular text could be established from the sources consulted. Jitāri is traditionally said to have been born in Varendra in Bengal, to have remained a lay follower, and to have been given the title of paṇḍita at Vikramaśīla; he is reported to have taught Atiśa and Ratnākaraśānti.[^wiki-jitari] Those details come from a tertiary source relaying later tradition and should be treated with caution. Its relation to Jitāri's other works on universals, and any Tibetan or Chinese translation, are not documented in the sources consulted here.
+It opens with a verse invoking Mañjuśrī in vajra form and another saying that, at the request of friends, the author will set down some "topics of debate" as far as he understands and remembers them. The theory of universals is the first to be refuted. Whatever cannot be described as either different or not different from a real thing is itself not real, like a lotus in the sky, and a universal cannot be described as either different or not different from the individuals, since on both counts it would lose the nature of a universal.[^sarit-jati]
 
+The author then answers objections, among them the claim that a single thing inhering in many could be their universal while distinct from them, and arguments drawn from recognition. He concludes that even Kumārila must unwillingly grant that inference can overturn an apparent perception, so that the reason he has given is not inconclusive.[^sarit-jati]
+
+[^wiki-jitari]: Wikipedia contributors. (n.d.). Jitāri. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Jitari
 [^sarit-jati]: SARIT. (n.d.). *Jātinirākṛti* (jitari-jatinirakrti) [TEI XML]. SARIT corpus. Retrieved November 13, 2026, from https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/jitari-jatinirakrti.xml
 [^dsbc291]: University of the West. (n.d.). *Jātinirākṛti*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/291
-[^wiki-jitari]: Wikipedia contributors. (n.d.). Jitari. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Jitari
+[^dsbc507]: University of the West. (n.d.). *जातिनिराकृति*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/507

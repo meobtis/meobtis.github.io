@@ -6,6 +6,7 @@ refs:
   - gretil:sa_samAdhirAjasUtratransliteration-1-111315-22
   - dsbc:56
   - dsbc:443
+  - bdrc:P08310F15
 summary: A long Mahāyāna sūtra on emptiness, bodhisattva conduct and a samādhi that is the "sameness" of all phenomena, widely quoted by Madhyamaka authors; also known as the Candrapradīpa-samādhi-sūtra.
 editions:
   - ref: gretil:sa_samAdhirAjasUtra
@@ -13,17 +14,20 @@ editions:
       The GRETIL text is based on the edition by P. L. Vaidya (Darbhanga, Mithila Institute, 1961, Buddhist Sanskrit Texts 2). It was keyed in by members of the Digital Sanskrit Buddhist Canon Input Project, who contributed it to GRETIL, and was converted to TEI markup by Maximilian Mehner.[^gretil-samadhiraja]
   - ref: gretil:sa_samAdhirAjasUtratransliteration-1-111315-22
     history: >-
-      A partial text covering chapters 1–11, 13 and 15–22, keyed in and contributed to GRETIL by Kazuhiro Shimizu; the record names no printed edition.[^gretil-samadhiraja-translit]
+      A partial text covering chapters 1–11, 13 and 15–22, a transliteration with signs for damaged and lost *akṣaras*, string holes and broken leaves, keyed in and contributed to GRETIL by Kazuhiro Shimizu; the record names no printed edition.[^gretil-samadhiraja-translit]
   - ref: dsbc:56
     history: >-
       The Digital Sanskrit Buddhist Canon text, in Roman transliteration and divided into forty chapters, is based on Vaidya's 1961 edition published by the Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning, Darbhanga.[^dsbc56]
   - ref: dsbc:443
     history: >-
-      The Devanagari version of the same Digital Sanskrit Buddhist Canon text is catalogued separately by the project.[^dsbc443]
-updated: 2026-11-14
+      The Devanāgarī version of the same Digital Sanskrit Buddhist Canon text, in forty chapters, input by DSBC staff in 2004 and proofread by Miroj Shakya; its record gives no bibliographic details.[^dsbc443]
+  - ref: bdrc:P08310F15
+    history: >-
+      A Buddhist Digital Resource Center e-text from the DSBC collection, with its text rebuilt from the romanised DSBC file of Vaidya's 1961 edition.[^bdrc-p08310f15]
+updated: 2026-12-02
 ---
 
-The King of Samādhis Sūtra (*Samādhirājasūtra*), also known as the *Candrapradīpa-samādhi-sūtra*, is a Mahāyāna sūtra that teaches emptiness, bodhisattva conduct and mendicancy, and includes stories of past lives and prophecies. Its title refers to a samādhi, and the sūtra lists over three hundred qualities of it.[^84000toh127]
+The King of Samādhis Sūtra (*Samādhirājasūtra*), also known as the *Candrapradīpa-samādhi-sūtra*, is a Mahāyāna sūtra that teaches emptiness and bodhisattva conduct, upholds an austere life of mendicancy, and includes stories of past lives and prophecies. Its title refers to a samādhi, and the sūtra lists over three hundred qualities of it.[^84000toh127]
 
 Its teaching on emptiness is widely quoted by Candrakīrti, Śāntideva and later writers, which has made it an important source for the Madhyamaka tradition.[^84000toh127] The Tibetan version, which is longer than the Chinese, is often described as having thirty-eight chapters plus two untitled final chapters, and the Roman-script DSBC text is divided into forty chapters.[^84000toh127][^dsbc56]
 
@@ -41,3 +45,4 @@ Andrew Skilton identified twenty-four pieces of the sūtra in the Schøyen Colle
 [^dsbc56]: University of the West. (n.d.). *Samādhirājasūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/56
 [^dsbc443]: University of the West. (n.d.). *समाधिराजसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/443
 [^skilton2002]: Skilton, A. (2002). Samādhirājasūtra. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 2, pp. 97–177). Hermes Publishing. https://hermesorder.no/docs/BMSC_2_2002.pdf
+[^bdrc-p08310f15]: Buddhist Digital Resource Center. (n.d.). *Samādhirājasūtra* (P08310F15) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P08310F15.md

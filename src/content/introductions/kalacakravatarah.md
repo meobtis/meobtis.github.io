@@ -3,23 +3,40 @@ title: Kālacakrāvatāraḥ
 refs:
   - dsbc:838
   - dsbc:839
-summary: A short Sanskrit text on astronomical calculation (jyotiḥśāstra), presented in the DSBC as a work of the paṇḍita Abhayākaragupta, giving procedures for computing weekdays, lunar days, lunar mansions and planetary positions.
+  - bdrc:PAECAFAEB
+  - bdrc:PF7071344
+  - bdrc:PF7071344-iast
+summary: A Sanskrit manual of astronomical calculation, headed as the work of the paṇḍita Abhayākaragupta, with rules for weekdays, lunar days, lunar mansions and planetary positions.
 editions:
   - ref: dsbc:838
     history: >-
-      The romanized text was input by Bibek Shakya in 2018 and proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West. The record gives no editor, publisher or printed source.[^dsbc838]
+      The romanised Digital Sanskrit Buddhist Canon text was input by Bibek Shakya in 2018 and proofread by Miroj Shakya. The record gives no editor, publisher or printed source.[^dsbc838]
   - ref: dsbc:839
     history: >-
-      The Devanagari version carries the same credits as the romanized one: input by Bibek Shakya in 2018, proofreading by Miroj Shakya, supply by the Nagarjuna Institute of Buddhist Studies and sponsorship by the University of the West. No printed source is named.[^dsbc839]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, with the same input and proofreading credits and no printed source.[^dsbc839]
+  - ref: bdrc:PAECAFAEB
+    history: >-
+      A Buddhist Digital Resource Center e-text recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-paecafaeb]
+  - ref: bdrc:PF7071344
+    history: >-
+      The Devanāgarī Buddhist Digital Resource Center e-text of the same work, with its text taken from the Devanāgarī DSBC file.[^bdrc-pf7071344]
+  - ref: bdrc:PF7071344-iast
+    history: >-
+      A machine transliteration into IAST (Aksharamukha 2.3) of the Devanāgarī e-text PF7071344, which remains the authoritative text.[^bdrc-pf7071344-iast]
+updated: 2026-12-02
 ---
 
-The *Kālacakrāvatāra* ("Introduction to the Wheel of Time") is a short Sanskrit work classed in the Digital Sanskrit Buddhist Canon under *jyotiḥśāstra*, the science of the heavenly bodies. The text is headed "paṇḍita abhayākaraguptapādānām", that is, it is presented as a work of the paṇḍita Abhayākaragupta.[^dsbc838] The record itself lists no author, editor, publisher or year.[^dsbc838]
+The *Kālacakrāvatāra* ("Introduction to the Wheel of Time") is a Sanskrit work on the science of the heavenly bodies (*jyotiḥśāstra*). Its heading presents it as the work of the paṇḍita Abhayākaragupta.[^dsbc838]
 
-The Sanskrit consists of a short invocation of Mañjuśrī followed by technical prose and verse on calculation. Its opening says that sectarian (*tīrthika*) astronomers had hidden the *siddhānta* behind elaborate procedures, and that a simpler computational method is therefore set out. It goes on to give rules for deriving the weekday, the lunar day, the lunar mansion (*nakṣatra*), the yoga and the *karaṇa*, and then for the positions of the sun, moon and other planets, with lists of the twenty-seven mansions, the twelve signs and the yogas.[^dsbc838]
+After homage to Mañjuśrī, a verse salutes the body of the Conqueror that unites wisdom and compassion without duality, and another praises the lights of the sky that make known good and bad fortune. The author then states that sectarian (*tīrthika*) astronomers, out of jealousy, have hidden the doctrine of astronomy behind elaborate abridged procedures that are no longer understood, and that he will therefore explain it.[^dsbc838]
 
-An Abhayākaragupta who was abbot of Vikramaśīla and a prolific author, active around the turn of the twelfth century, is listed in a general reference article as the author of a work of this title, but that article gives only the title and says nothing of its contents.[^wiki-abhaya] This introduction has not found independent scholarly discussion of the text, so its attribution, date and relationship to the astronomical system of the Kālacakra tradition are not established here, and the identification of the author named in the heading with the Vikramaśīla abbot should be treated as unconfirmed. No translations or printed editions have been traced.
+The rules that follow, in prose and verse, show how to derive the weekday, the lunar day, the lunar mansion (*nakṣatra*), the *yoga* and the *karaṇa*, and then the positions of the sun, the moon and the other planets, with the signs of the zodiac and their rulers. A verse near the end speaks of having entered the *Kālacakra* and set out its fruit.[^dsbc838]
+
+An Abhayākaragupta who was abbot of Vikramaśīla and a prolific author, active around the turn of the twelfth century, is credited with a work of this title in a list of his writings.[^wiki-abhaya]
 
 [^dsbc838]: University of the West. (n.d.). *Kālacakrāvatāraḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/838
 [^dsbc839]: University of the West. (n.d.). *कालचक्रावतारः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/839
 [^wiki-abhaya]: Wikipedia contributors. (n.d.). Abhayakaragupta. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Abhayakaragupta
+[^bdrc-paecafaeb]: Buddhist Digital Resource Center. (n.d.). *Kālacakrāvatāraḥ* (PAECAFAEB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PAECAFAEB.md
+[^bdrc-pf7071344]: Buddhist Digital Resource Center. (n.d.). *कालचक्रावतारः* (PF7071344) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PF7071344.md
+[^bdrc-pf7071344-iast]: Buddhist Digital Resource Center. (n.d.). *कालचक्रावतारः* (PF7071344) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF7071344.md

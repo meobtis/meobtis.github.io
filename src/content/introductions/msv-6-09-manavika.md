@@ -21,7 +21,7 @@ parallels:
     ref: "T 1441, fascicle 7 (605a9–607a25)"
     title: 薩婆多部毘尼摩得勒伽
     url: https://cbetaonline.dila.edu.tw/zh/T1441_007
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 The *Māṇavikā* is a chapter of the *Uttaragrantha*, the fourth and last part of the Vinaya (monastic code) of the Mūlasarvāstivāda school, following the two Vinayavibhaṅgas, the Vinayavastu and the Vinayakṣudraka. Gregory Schopen argued that the *Uttaragrantha* is no mere appendix but integral to this Vinaya, and possibly as early as its other parts or earlier. No Indic version survives complete. The full Tibetan translation, *'Dul ba gźuṅ dam pa*, has 53 *bam po* (fascicles) and is thought to date from the early ninth century; the *Māṇavikā* stands ninth among its sections.[^lee2024] A Tibetan e-text of the chapter places its opening in the 46th *bam po*.[^bdrc-tibetan]

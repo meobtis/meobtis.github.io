@@ -1,7 +1,7 @@
 // Optional reading orders for a category (src/content/orders): a curated sequence of works in groups, shown on its own
 // page beside the default A–Z list. Works are named by any edition reference, so the files stay valid when titles
 // change. Unplaced works follow, A–Z, under "Other works".
-import { getCollection } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
 import { marked } from 'marked';
 import { catalog, type Work } from './catalog';
 
@@ -23,9 +23,29 @@ export interface Order {
 const workByRef = new Map<string, Work>();
 for (const w of catalog.works) for (const e of w.editions) workByRef.set(e.ref, w);
 
+/**
+ * Every order must name a category that has a page, and its `id` (the last part of its address) must be its own within
+ * that category: an order that matched no page would otherwise vanish without a word.
+ */
+function checkOrders(entries: CollectionEntry<'orders'>[]) {
+	const categories = new Set(
+		catalog.groups.flatMap((g) => g.categories.filter((c) => c.count > 0).map((c) => `${g.id}/${c.id}`)),
+	);
+	const seen = new Set<string>();
+	for (const { id, data } of entries) {
+		const file = `src/content/orders/${id}.md`;
+		if (!categories.has(data.category)) throw new Error(`${file}: no category "${data.category}" with texts`);
+		const address = `${data.category}/${data.id}`;
+		if (seen.has(address)) throw new Error(`${file}: another order of ${data.category} has the id "${data.id}"`);
+		seen.add(address);
+	}
+}
+
 /** Orders defined for a category ("group/category"), with works resolved; fails the build on a bad reference. */
 export async function ordersOf(categoryKey: string, works: Work[]): Promise<Order[]> {
-	const defined = (await getCollection('orders'))
+	const all = await getCollection('orders');
+	checkOrders(all);
+	const defined = all
 		.filter((entry) => entry.data.category === categoryKey)
 		.sort((a, b) => a.data.order - b.data.order);
 	return defined.map((entry) => {

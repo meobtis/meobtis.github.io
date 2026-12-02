@@ -5,6 +5,9 @@ refs:
   - gretil:sa_AryazUra-pAramitAsamAsa
   - dsbc:280
   - dsbc:497
+  - iriab:paramitasamasa-gilgit-fol-57
+  - bdrc:P76772A64
+  - bdrc:PBF7B78C7
 summary: A Sanskrit verse work attributed to Āryaśūra, in six chapters, one for each of the six perfections (pāramitā) of the bodhisattva path, from giving to wisdom.
 editions:
   - ref: gretil:sa_AryazUra-pAramitAsamAsa
@@ -16,14 +19,29 @@ editions:
   - ref: dsbc:497
     history: >-
       This is the Devanāgarī version of the same text in the Digital Sanskrit Buddhist Canon.[^dsbc497]
-updated: 2026-11-13
+  - ref: iriab:paramitasamasa-gilgit-fol-57
+    history: >-
+      Noriyuki Kudo's transliteration (ARIRIAB XVI, 2013, pp. 255–266) of Gilgit manuscript serial no. 57, a single birch-bark folio held by the National Archives of India, covering chapter 1 from verse 6 to the third quarter of verse 46.[^iriab-ps]
+  - ref: bdrc:P76772A64
+    history: >-
+      A Buddhist Digital Resource Center e-text taken from the GRETIL collection; its metadata credit data entry to members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-p76772a64]
+  - ref: bdrc:PBF7B78C7
+    history: >-
+      A Buddhist Digital Resource Center e-text of Meadows's text (Bonn, 1986), rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pbf7b78c7]
+updated: 2026-12-02
 ---
 
-The *Pāramitāsamāsa*, known in English as the *Compendium of the Perfections*, is a Sanskrit verse work attributed to Āryaśūra. The digital text is divided into six chapters, one for each of the six perfections: giving (*dāna*), virtue (*śīla*), patience (*kṣānti*), vigour (*vīrya*), mental disposition (*dhyāna*) and wisdom (*prajñā*).[^dsbc280] It opens with a homage to the Buddha and verses on taking refuge in the Three Jewels and fixing the mind on awakening, and then turns to the practice of giving.[^gretil-ps]
+The *Pāramitāsamāsa*, known in English as the *Compendium of the Perfections*, is a Sanskrit verse work attributed to Āryaśūra. It has six chapters, one for each of the six perfections: giving (*dāna*), virtue (*śīla*), patience (*kṣānti*), vigour (*vīrya*), mental disposition (*dhyāna*) and wisdom (*prajñā*).[^dsbc280] It opens with a homage to the Buddha and verses on taking refuge in the Three Jewels and fixing the mind on awakening before turning to the practice of giving. In the GRETIL numbering the chapters have 61, 65, 40, 44, 79 and 74 verses.[^gretil-ps]
 
-Little reliable information on its date, author and transmission could be gathered in the sources consulted here. A catalogue record lists an edition and translation of the work by Carol Jean Meadows, *Ārya-śūra's Compendium of the Perfections* (1986), which is the source of the English title, and an earlier dissertation of 1976 on the text.[^googlebooks] The relationship of this Āryaśūra to other authors of the same name, and the work's Tibetan and Chinese versions, are not documented in the records consulted.
+An author named Āryaśūra wrote the *Jātakamālā* ("Garland of Birth Stories"), a celebrated work of Sanskrit poetry dated to the fourth century; it was translated into Chinese in 434.[^wiki-jataka] The Indian master Vairocanavajra, active in the twelfth century, is credited with a Tibetan translation of Āryaśūra's *Pāramitāsamāsa*.[^wiki-vairocanavajra]
+
+The text offered by the Digital Sanskrit Buddhist Canon follows an edition by Carol Meadows (spelt "Madows" in its record), published in Bonn in 1986.[^dsbc280] A part of the first chapter also survives on a single birch-bark folio from Gilgit, now in the National Archives of India, which preserves the text from verse 6 to part of verse 46 and has been transliterated by Noriyuki Kudo.[^iriab-ps]
 
 [^dsbc280]: University of the West. (n.d.). *Pāramitāsamāsaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/280
 [^dsbc497]: University of the West. (n.d.). *पारमितासमासः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/497
 [^gretil-ps]: Göttingen State and University Library. (n.d.). *Pāramitāsamāsa* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryazUra-pAramitAsamAsa.xml
-[^googlebooks]: Google. (n.d.). *Search results for "Meadows Aryasura Compendium of the Perfections"* [Catalogue records]. Google Books. Retrieved November 13, 2026, from https://www.google.com/books/feeds/volumes?q=Meadows+Aryasura+Compendium+of+the+Perfections
+[^wiki-jataka]: Wikipedia contributors. (n.d.). Jataka tales. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Jataka_tales
+[^wiki-vairocanavajra]: Wikipedia contributors. (n.d.). Vairocanavajra. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Vairocanavajra
+[^iriab-ps]: MEOBTIS. (n.d.). *Pāramitāsamāsa (Dānapāramitāsamāsa, chapter 1, verses 6–46)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/paramitasamasa-gilgit-fol-57.md
+[^bdrc-p76772a64]: Buddhist Digital Resource Center. (n.d.). *Pāramitāsamāsa* (P76772A64) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P76772A64.md
+[^bdrc-pbf7b78c7]: Buddhist Digital Resource Center. (n.d.). *Pāramitāsamāsaḥ* (PBF7B78C7) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PBF7B78C7.md

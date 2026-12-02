@@ -8,7 +8,9 @@ import { ordersOf } from '../lib/orders';
 import { page } from '../lib/pages';
 import {
 	catalog,
+	commentariesOf,
 	listOf,
+	plural,
 	readerUrl,
 	sectionsOf,
 	slugify,
@@ -16,6 +18,7 @@ import {
 	worksIn,
 	type Category,
 	type Group,
+	type Work,
 } from '../lib/catalog';
 
 interface Props {
@@ -29,22 +32,24 @@ const { group, category, orderId } = Astro.props;
 const works = worksIn(group, category);
 const orders = await ordersOf(`${group.id}/${category.id}`, works);
 const order = orders.find((o) => o.id === orderId);
-// A–Z, commentaries are listed under their texts; a reading order is shown as it is written.
-const sections = order ? order.groups : sectionsOf(withoutNested(works));
-// Works in display order, for the structured data.
-const listed = order ? order.groups.flatMap((g) => g.works) : works;
-const headings = sections
-	.filter((s) => s.heading)
-	.map((s) => ({ depth: 2, slug: slugify(s.heading!), text: `${s.heading} (${s.works.length})` }));
 const editions = works.reduce((n, w) => n + w.editions.length, 0);
-const count = (n: number, one: string) => `${n} ${one}${n === 1 ? '' : 's'}`;
+// Only the sources that have an edition of a work in this category, in the catalogue's order.
+const present = new Set(works.flatMap((w) => w.editions.map((e) => e.source)));
 const text = await page('category', {
 	about: category.description,
 	total: works.length,
-	texts: count(works.length, 'text'),
-	editions: count(editions, 'edition'),
-	sources: listOf(catalog.sources.map((s) => s.label)),
+	texts: plural(works.length, 'text'),
+	editions: plural(editions, 'edition'),
+	sources: listOf(catalog.sources.filter((s) => present.has(s.id)).map((s) => s.label)),
 });
+// A–Z, commentaries are listed under their texts; a reading order is shown as it is written.
+const sections = order ? order.groups : sectionsOf(withoutNested(works), text.data.sections);
+// Works as the page lists them (A–Z: each text followed by its commentaries), for the structured data.
+const nested = (w: Work): Work[] => [w, ...commentariesOf(w).flatMap(nested)];
+const listed = order ? order.groups.flatMap((g) => g.works) : [...new Set(sections.flatMap((s) => s.works.flatMap(nested)))];
+const headings = sections
+	.filter((s) => s.heading)
+	.map((s) => ({ depth: 2, slug: slugify(s.heading!), text: `${s.heading} (${s.works.length})` }));
 
 // SEO: a collection page with breadcrumbs (Texts › group › category) and its list of works.
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
@@ -60,7 +65,7 @@ const jsonLd = {
 			isPartOf: { '@id': 'https://meobtis.github.io/#website' },
 			mainEntity: {
 				'@type': 'ItemList',
-				numberOfItems: works.length,
+				numberOfItems: listed.length,
 				itemListElement: listed.map((w, i) => ({
 					'@type': 'ListItem',
 					position: i + 1,

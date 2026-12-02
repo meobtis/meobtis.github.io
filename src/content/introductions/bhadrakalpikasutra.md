@@ -3,7 +3,7 @@ title: Bhadrakalpikasūtra
 englishTitle: The Sūtra of the Fortunate Aeon
 refs:
   - iriab:bhadrakalpikasutra-or8212-1695
-summary: A long Mahāyāna sūtra on a focus (samādhi), the six perfections and the 1,004 Buddhas of our aeon; the Sanskrit here is one broken leaf, joined from fragments in the British Library and the National Library of China.
+summary: A long Mahāyāna sūtra on a focus (samādhi), the six perfections and the 1,004 Buddhas of our aeon; the Sanskrit edited is one broken leaf, joined from fragments in the British Library and the National Library of China.
 editions:
   - ref: iriab:bhadrakalpikasutra-or8212-1695
     history: >-
@@ -13,10 +13,10 @@ parallels:
     ref: T 425, fascicle 5
     title: 賢劫經
     url: https://cbetaonline.dila.edu.tw/en/T0425_005
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
-The Sūtra of the Fortunate Aeon (*Bhadrakalpikasūtra*), also translated as *The Good Eon*,[^84000toh94] is a long Mahāyāna scripture cast as a dialogue, set at Vaiśālī, between the Buddha Śākyamuni and the bodhisattva Prāmodyarāja.[^baums2016] It opens with a focus (*samādhi*), describes at length groups of six perfections attained through it, and then recounts the 1,004 Buddhas of the present aeon, from which it takes its name, before returning to the focus.[^baums2016] Baums, Glass and Matsuda reckon the perfections at 350 groups of six, or 2,100;[^baums2016] the Tibetan figure has also been understood as 121.[^skilling2010][^84000toh94] For each Buddha the sūtra gives particulars such as family and attendants, and it later tells how each first resolved on awakening under a Buddha of the past.[^baums2016] Peter Skilling has suggested that the opening section may once have been an independent text.[^skilling2010]
+The Sūtra of the Fortunate Aeon (*Bhadrakalpikasūtra*), also translated as *The Good Eon*,[^84000toh94] is a long Mahāyāna scripture cast as a dialogue, set at Vaiśālī, between the Buddha Śākyamuni and the bodhisattva Prāmodyarāja.[^baums2016] It opens with a focus (*samādhi*), describes at length groups of six perfections attained through it, and then recounts the 1,004 Buddhas of the present aeon, from which it takes its name, before returning to the focus.[^baums2016] Baums, Glass and Matsuda reckon the perfections at 350 groups of six, or 2,100, the figure given in the Chinese translation; the Tibetan wording is ambiguous and has also been understood as 121.[^baums2016][^skilling2010] For each Buddha the sūtra gives particulars such as family and attendants, and it later tells how each first resolved on awakening under a Buddha of the past.[^baums2016] Peter Skilling has suggested that the opening section may once have been an independent text.[^skilling2010]
 
 No complete Indian version survives. Fragments of a Gāndhārī manuscript from Bamiyan have a radiocarbon range of 210–417 CE, and their editors favour the third century. Where the sūtra originally arose remains unresolved.[^baums2016] Dharmarakṣa translated it into Chinese (*Xianjie jing*, T 425), most likely at Luoyang in 300 CE, in an abridged form that may rest on a Gāndhārī or similar Middle Indic original.[^baums2016] Kumārajīva's later translation is considered lost; Li Can regards two surviving fragments as probably belonging to it.[^li2015][^li2018] The complete Tibetan translation (Toh 94), by Vidyākarasiṃha and Dpal dbyangs and revised by Ska ba dpal brtsegs in the ninth century, is the best witness to the Indian text.[^baums2016] In most Kanjurs it heads the sūtra section, and it is also used ceremonially.[^skilling2010]
 

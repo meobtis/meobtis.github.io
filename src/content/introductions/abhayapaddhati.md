@@ -3,22 +3,40 @@ title: Abhayapaddhati
 refs:
   - dsbc:805
   - dsbc:806
-summary: A Sanskrit commentary by Abhayākaragupta on the Buddhakapālatantra, a Buddhist yoginītantra; the digital text begins at chapter 9.
+  - bdrc:PE4D2F309
+  - bdrc:PBD67401D-iast
+  - bdrc:PBD67401D
+summary: A Sanskrit commentary by Abhayākaragupta on the Buddhakapālatantra, a Buddhist yoginītantra; the digital text covers chapters 9 to 14.
 editions:
   - ref: dsbc:805
     history: >-
-      The record names Luo Hong as editor and a China Tibetology Publishing House edition (Hamburg Asien-Afrika-Institut given as place) as the source, without a year; it was keyed and proofread by Miroj Shakya in 2018, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc805] The text opens at chapter 9, which matches the chapter range of Luo Hong's published edition.[^oeaw]
+      The record names Luo Hong as editor and a China Tibetology Publishing House edition (Hamburg Asien-Afrika-Institut given as place) as the source, without a year; it was keyed and proofread by Miroj Shakya in 2018, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc805] The text covers chapters 9 to 14, the range of Luo Hong's published edition.[^oeaw]
   - ref: dsbc:806
     history: >-
-      A Devanagari rendering of the same text, with identical bibliographic and input details (Miroj Shakya, 2018).[^dsbc806]
-updated: 2026-11-13
+      A Devanāgarī rendering of the same text, with identical bibliographic and input details (Miroj Shakya, 2018).[^dsbc806]
+  - ref: bdrc:PE4D2F309
+    history: >-
+      A Buddhist Digital Resource Center e-text of chapters 9 to 14 whose record names Luo Hong's edition; its text was rebuilt from the romanised DSBC file.[^bdrc-pe4d2f309]
+  - ref: bdrc:PBD67401D-iast
+    history: >-
+      A machine transliteration into IAST (Aksharamukha) of the Buddhist Digital Resource Center's Devanāgarī e-text, which remains the authoritative version.[^bdrc-pbd67401d-iast]
+  - ref: bdrc:PBD67401D
+    history: >-
+      The Devanāgarī Buddhist Digital Resource Center e-text naming Luo Hong's edition, rebuilt from the DSBC Devanāgarī file.[^bdrc-pbd67401d]
+updated: 2026-12-02
 ---
 
-The *Abhayapaddhati* is a Sanskrit commentary by Abhayākaragupta, an influential Indian Buddhist master of the early second millennium, on the *Buddhakapālatantra*, a scripture of the yoginītantra class, which tantric Buddhists regarded as the highest category of esoteric scriptures.[^oeaw] No established English title for the commentary appears in the sources consulted, so it is usually cited by its Sanskrit name.
+The *Abhayapaddhati* is a Sanskrit commentary by Abhayākaragupta on the *Buddhakapālatantra*, a scripture of the yoginītantra class, which followers of tantric Buddhism regarded as the highest category of esoteric scriptures. The publisher of its modern edition describes the author as one of the most learned and influential Indian Buddhist masters of the early second millennium.[^oeaw] He is dated to about 1064–1125, worked in the reign of the Pāla king Rāmapāla and became abbot of the monastery of Vikramaśīla.[^wiki-abhaya]
 
-The text on this site begins with chapter 9 (*caryāpaṭala*) and consists of short glosses that quote a word or phrase of the root tantra and explain it. Little else about the work is documented in the sources consulted here, and no information on its date, manuscripts or Tibetan and Chinese translations could be verified. Its edition was published in the series Sanskrit Texts from the Tibetan Autonomous Region, which makes available Sanskrit manuscripts preserved in Tibet.[^oeaw] The volume's publication year is given as 2013 by the publisher and 2012 by a distributor's record.[^oeaw][^austriaca]
+The digital text covers chapters 9 to 14 of the commentary, beginning with the chapter on conduct (*caryāpaṭala*). It proceeds by short glosses that quote a word or phrase of the root tantra and explain it. The colophon of the fourteenth chapter names the work as Paṇḍita Abhayākaragupta's commentary on the great *Śrī Buddhakapāla* tantra, and the closing verses reckon its extent at sixteen and a quarter hundred ślokas.[^dsbc805]
 
-[^oeaw]: Austrian Academy of Sciences Press. (n.d.). *Abhayākaragupta's Abhayapaddhati, Chapters 9 to 14* (Hong, L., Ed.; Sanskrit Texts from the Tibetan Autonomous Region 14). Retrieved November 13, 2026, from https://verlag.oeaw.ac.at/en/product/abhay-karagupta-s-abhayapaddhati-chapters-9-to-14/600571
-[^austriaca]: Austrian Academy of Sciences Press. (n.d.). *Abhayākaragupta's Abhayapaddhati, Chapters 9-14* (Hong, L., Ed.). Austriaca. Retrieved November 13, 2026, from https://austriaca.at/978-7-80253-309-7
+Luo Hong edited and translated these chapters, with annotation and together with the corresponding text of the tantra, for the series Sanskrit Texts from the Tibetan Autonomous Region, which draws on Sanskrit manuscripts preserved in Tibet.[^oeaw] The volume's publication year is given as 2013 by the publisher and 2012 by a distributor's record.[^oeaw][^austriaca]
+
+[^oeaw]: Austrian Academy of Sciences Press. (n.d.). *Abhayākaragupta's Abhayapaddhati, Chapters 9 to 14* (Luo, H., Ed.; Sanskrit Texts from the Tibetan Autonomous Region 14). Retrieved November 13, 2026, from https://verlag.oeaw.ac.at/en/product/abhay-karagupta-s-abhayapaddhati-chapters-9-to-14/600571
+[^austriaca]: Austrian Academy of Sciences Press. (n.d.). *Abhayākaragupta's Abhayapaddhati, Chapters 9-14* (Luo, H., Ed.). Austriaca. Retrieved November 13, 2026, from https://austriaca.at/978-7-80253-309-7
 [^dsbc805]: University of the West. (n.d.). *Abhayapaddhati*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/805
 [^dsbc806]: University of the West. (n.d.). *अभयपद्धति*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/806
+[^wiki-abhaya]: Wikipedia contributors. (n.d.). *Abhayakaragupta*. Wikipedia. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Abhayakaragupta
+[^bdrc-pe4d2f309]: Buddhist Digital Resource Center. (n.d.). *Abhayapaddhati* (PE4D2F309) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE4D2F309.md
+[^bdrc-pbd67401d-iast]: Buddhist Digital Resource Center. (n.d.). *Abhayapaddhati* (PBD67401D) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PBD67401D.md
+[^bdrc-pbd67401d]: Buddhist Digital Resource Center. (n.d.). *Abhayapaddhati* (PBD67401D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PBD67401D.md

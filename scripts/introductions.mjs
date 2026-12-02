@@ -13,6 +13,7 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
+import { markersIn, splitReferences } from '../src/lib/footnotes.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const dir = join(root, 'src/content/introductions');
@@ -31,37 +32,47 @@ function loadIntroductions() {
 		.map((file) => {
 			const text = readFileSync(join(dir, file), 'utf8');
 			const m = text.match(/^---\r?\n([\s\S]*?)\r?\n---/);
-			return { file, data: m ? parseYaml(m[1]) : null, body: m ? text.slice(m[0].length).trim() : '' };
+			const body = m ? text.slice(m[0].length).trim() : '';
+			try {
+				return { file, data: m ? parseYaml(m[1]) : null, body };
+			} catch (error) {
+				return { file, data: null, body, invalid: error.message.split('\n')[0] };
+			}
 		});
 }
 
 /** Validate introductions; returns { errors, covered: Map<work, file> }. */
-const DEFINITION = /^\[\^([^\]\s]+)\]:[ \t]+(.+)$/gm;
-const MARKER = /\[\^([^\]\s]+)\](?!:)/g;
 const warnings = [];
 
 function check() {
 	const errors = [];
 	const covered = new Map();
-	for (const { file, data, body } of loadIntroductions()) {
+	for (const { file, data, body, invalid } of loadIntroductions()) {
 		const err = (msg) => errors.push(`${file}: ${msg}`);
 		const warn = (msg) => warnings.push(`${file}: ${msg}`);
 		if (!data) {
-			err('missing YAML front matter');
+			err(invalid ? `front matter is not valid YAML: ${invalid}` : 'missing YAML front matter');
 			continue;
 		}
 		for (const key of ['title', 'refs', 'summary', 'updated'])
 			if (data[key] == null) err(`missing "${key}"`);
 		if (!data.englishTitle) warn(`no "englishTitle" (add the best-known English title, if there is one)`);
 		if (data.sources) err('"sources" is no longer used: cite with Markdown footnotes in APA 7 format');
+		// As the schema of src/content.config.ts does: a misspelt key is an error.
+		const unknown = (object, keys) => Object.keys(object ?? {}).filter((k) => !keys.includes(k));
+		for (const k of unknown(data, ['title', 'englishTitle', 'refs', 'summary', 'editions', 'parallels', 'updated', 'sources']))
+			err(`unknown key "${k}"`);
+		for (const e of data.editions ?? []) for (const k of unknown(e, ['ref', 'history'])) err(`unknown key "${k}" in editions`);
+		for (const p of data.parallels ?? [])
+			for (const k of unknown(p, ['tradition', 'ref', 'title', 'url'])) err(`unknown key "${k}" in parallels`);
 
 		// Citations: Markdown footnotes whose definitions (APA 7 references) end the body.
-		const definitions = new Map([...body.matchAll(DEFINITION)].map((m) => [m[1], m[2].trim()]));
-		const text = body.replace(DEFINITION, '').trim();
-		const cited = new Set([...text.matchAll(MARKER)].map((m) => m[1]));
-		for (const e of data.editions ?? []) for (const m of String(e.history).matchAll(MARKER)) cited.add(m[1]);
+		const { text, references: definitions, problems } = splitReferences(body);
+		problems.forEach(err);
+		const cited = markersIn(text);
+		for (const e of data.editions ?? []) for (const k of markersIn(String(e.history))) cited.add(k);
 		if (text.split(/\s+/).length < 80) err('the description (body) should be at least a few paragraphs');
-		if ([...text.matchAll(MARKER)].length === 0) err('the description cites no sources: add footnotes like [^nattier1992]');
+		if (markersIn(text).size === 0) err('the description cites no sources: add footnotes like [^nattier1992]');
 		if (definitions.size === 0) err('no references: define footnotes at the end of the body, e.g. [^nattier1992]: Nattier, J. (1992). …');
 		for (const k of cited) if (!definitions.has(k)) err(`footnote [^${k}] is cited but has no reference`);
 		for (const [k, ref] of definitions) {

@@ -1,9 +1,13 @@
 ---
 title: Śrīsahajasiddhi
+englishTitle: Accomplishment of the Innate
 refs:
   - dsbc:786
   - dsbc:787
-summary: A short Sanskrit Buddhist tantric work on the "innate" (sahaja) accomplishment, preserved in the Digital Sanskrit Buddhist Canon from a 1967 edition by Malati J. Shendge.
+  - bdrc:PED1012D4
+  - bdrc:P44CD748F
+  - bdrc:P44CD748F-iast
+summary: A short Sanskrit tantric work in three chapters on the accomplishment of the innate (sahaja), ascribed in its colophons to Ḍombī Heruka and printed in an edition by Malati J. Shendge.
 editions:
   - ref: dsbc:786
     history: >-
@@ -11,13 +15,29 @@ editions:
   - ref: dsbc:787
     history: >-
       The Devanagari version is based on the same edition by Shendge and was keyed and proofread by Miroj Shakya in 2018, with the same supplier and sponsor.[^dsbc787]
-updated: 2026-11-13
+  - ref: bdrc:PED1012D4
+    history: >-
+      A Buddhist Digital Resource Center e-text of Shendge's text (1967), of DSBC origin; the text shown here is rebuilt from the romanised DSBC file.[^bdrc-ped1012d4]
+  - ref: bdrc:P44CD748F
+    history: >-
+      A Devanāgarī Buddhist Digital Resource Center e-text of the same edition, of DSBC origin; the text shown here is rebuilt from the Devanāgarī DSBC file.[^bdrc-p44cd748f]
+  - ref: bdrc:P44CD748F-iast
+    history: >-
+      A machine transliteration into Roman script, made with Aksharamukha, of the Devanāgarī BDRC e-text, which remains the authoritative form.[^bdrc-p44cd748f-iast]
+updated: 2026-12-02
 ---
 
-The *Śrīsahajasiddhi* is a short Sanskrit work in verse on the Buddhist tantric theme of the "innate" or "co-emergent" (*sahaja*) accomplishment. It opens with a salutation to Vajranātha and a declaration that its author will expound the *sahajasiddhi* for the benefit of beings, setting it apart from practices of fire offering and the like.[^dsbc786] The Digital Sanskrit Buddhist Canon files it under commentaries on the Yoginī tantras, although the text itself does not announce itself as a commentary.
+The *Śrīsahajasiddhi* is a short Sanskrit tantric work on the accomplishment of the "innate" or "co-emergent" (*sahaja*), written mostly in numbered verses. The colophons of its chapters and its final colophon ascribe it to the venerable Ḍombī Heruka (*Śrīḍombiherukapāda*).[^dsbc786]
 
-The opening verses define the *sahaja* in terms typical of Yoginī-tantra practice: the female principle is wisdom (*prajñā*), the male is skilful means (*upāya*), and the innate is described as fourfold, a teaching said to have been taught by the fully awakened Buddha.[^dsbc786] The Sanskrit text was edited by Malati J. Shendge and published in the *Indo-Iranian Journal* in 1967.[^shendge1967] Little reliable information on its authorship, date, Tibetan or Chinese translations and manuscript sources could be consulted for this introduction, and none is asserted here; readers should consult Shendge's edition and its introduction.
+It opens with a salutation to Vajranātha and a promise to explain the accomplishment of the innate for the benefit of beings, going beyond fire offerings, sacrifice and austerity and without the practices of beginners. The first chapter, the teaching on the innate, treats the female as wisdom (*prajñā*) and the male as means (*upāya*), distinguishes four joys, ending in the innate joy, which it says the fully awakened Buddha taught, describes the fire of *caṇḍālī* blazing at the navel, and says that the innate is not told by another but is known by oneself through serving the guru.[^dsbc786]
+
+The second chapter concerns the pledges (*samaya*). It teaches the single taste of all things, the five families of the buddhas with their emblems and colours, and refers to Hevajra. The third, on accomplishment through the pledges, refers to the *Hevajrayoginītantra*, explains purity and conduct as matters of self-awareness, warns the disciple who has gained success against failing to honour the guru, and ends with the successful practitioner's higher knowledges.[^dsbc786]
+
+Malati J. Shendge edited the Sanskrit text in the *Indo-Iranian Journal*, and the digital editions follow that publication.[^shendge1967][^dsbc786]
 
 [^dsbc786]: University of the West. (n.d.). *Śrīsahajasiddhi*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/786
 [^dsbc787]: University of the West. (n.d.). *श्रीसहजसिद्धि*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/787
 [^shendge1967]: Shendge, M. J. (1967). Śrīsahajasiddhi. *Indo-Iranian Journal, 10*(2–3), 126–149. https://doi.org/10.1007/BF00184178
+[^bdrc-ped1012d4]: Buddhist Digital Resource Center. (n.d.). *Śrīsahajasiddhi* (PED1012D4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PED1012D4.md
+[^bdrc-p44cd748f]: Buddhist Digital Resource Center. (n.d.). *Śrīsahajasiddhi* (P44CD748F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P44CD748F.md
+[^bdrc-p44cd748f-iast]: Buddhist Digital Resource Center. (n.d.). *Śrīsahajasiddhi* (P44CD748F) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P44CD748F.md

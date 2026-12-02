@@ -13,33 +13,52 @@ on:
   # Allows you to run this workflow manually from the Actions tab on GitHub.
   workflow_dispatch:
 
-# Cancel any in-progress deploy when a newer push or dispatch arrives
+# One run at a time. A run in progress finishes, so that a deployment is never cut off; of the runs that arrive meanwhile,
+# only the newest waits.
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
-# Allow this job to clone the repo and create a page deployment
+# Each job asks for what it needs beyond reading the repository.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 jobs:
+  # Installs and runs third-party packages, so it can only read the repository and keeps no token in the checkout.
   build:
     runs-on: ubuntu-latest
-    # Writing is needed to save the rebuilt indexes (the last step).
-    permissions:
-      contents: write
     steps:
       - name: Checkout your repository using git
         uses: actions/checkout@v7
+        with:
+          # The whole history: a page's "Last updated" is the date of the last commit that changed it.
+          fetch-depth: 0
+          persist-credentials: false
       - name: Rebuild indexes and build site
         uses: withastro/action@v6
         with:
           build-cmd: pnpm run catalog && pnpm run translations && pnpm run build
-      # Keeps src/data in step with the sources. A push made with the workflow's own token starts no new run.
-      - name: Save the rebuilt indexes in the repository
+      - name: Pass the rebuilt indexes on
         if: github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v7
+        with:
+          name: indexes
+          path: src/data
+
+  # Keeps src/data in step with the sources. A push made with the workflow's own token starts no new run.
+  save-indexes:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: indexes
+          path: src/data
+      - name: Save the rebuilt indexes in the repository
         run: |
           if git diff --quiet -- src/data; then
             echo "The indexes are unchanged."
@@ -53,6 +72,9 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

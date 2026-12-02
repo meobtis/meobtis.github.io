@@ -1,19 +1,21 @@
 ---
-title: Gaṇapatihṛdaydhāraṇī
+title: Gaṇapatihṛdayadhāraṇī
+englishTitle: The Heart Mantra of Gaṇapati
 refs:
   - gretil:sa_gaNapatihRdaydhAraNI
-summary: A short Sanskrit Buddhist dhāraṇī, titled in the text Āryamahāgaṇapatihṛdaya, in which the Buddha teaches Ānanda a set of Gaṇapati mantras and the benefits of reciting them.
+summary: A short Buddhist Sanskrit dhāraṇī in which the Buddha teaches Ānanda the heart mantras of Gaṇapati on Vulture Peak and describes the benefits of reciting them.
 editions:
   - ref: gretil:sa_gaNapatihRdaydhAraNI
     history: >-
-      The GRETIL text follows Yutaka Iwamoto's edition in *Kleinere Dhāraṇī Texte* (Kyoto, 1937; Beiträge zur Indologie 2, pp. 10–12). Klaus Wille keyed it, and it was normalised and converted to TEI markup by Reinhold Grünendahl and Maximilian Mehner, the latter in 2020.[^gretil-ganapati]
-updated: 2026-11-13
+      The GRETIL text, headed *Gaṇapatihṛdaydhāraṇī*, follows Yutaka Iwamoto's edition in *Kleinere Dhāraṇī Texte* (Kyoto, 1937; Beiträge zur Indologie 2, pp. 10–12). Klaus Wille keyed it, Reinhold Grünendahl normalised it and Maximilian Mehner converted it to TEI markup.[^gretil-ganapati]
+updated: 2026-12-02
 ---
 
-The *Gaṇapatihṛdaydhāraṇī* is a very short Buddhist Sanskrit text. In its own closing words it is the *Āryamahāgaṇapatihṛdaya*, the "heart" of the liberated Great Gaṇapati.[^gretil-ganapati] It opens with the usual salutation and the "Thus have I heard" formula, set at Rājagṛha on Vulture Peak, and then presents the Buddha addressing Ānanda.
+The *Gaṇapatihṛdayadhāraṇī* is a very short Buddhist Sanskrit text that calls itself, in its closing words, the *Āryamahāgaṇapatihṛdaya*, the "heart" of the liberated Great Gaṇapati. It opens with "Thus have I heard" and is set at Rājagṛha on Vulture Peak, where the Buddha addresses Ānanda in the presence of 1,250 monks and many bodhisattvas.[^gretil-ganapati][^84000toh665]
 
-The teaching consists of a sequence of mantras that invoke Gaṇapati, the "lord of the hosts", through repeated formulae ending in *svāhā*, followed by a promise of benefits: the success of undertakings such as mantra practice, worship of the Three Jewels or travel, and a favourable reception at court, among other benefits listed for those who recite it seven times.[^gretil-ganapati]
+The Buddha first says that all undertakings will succeed for whoever keeps, recites, studies and spreads these "hearts" of Gaṇapati. The incantations that follow salute Gaṇapati under several names, string together imperatives such as "strike", "seize" and "run", and ask for success in gaining wealth. The text then advises that someone beginning a task, such as the practice of a mantra, worship of the Three Jewels, a journey or a visit to the royal court, should worship the buddhas and recite the heart seven times. Among the further benefits it names are the calming of quarrels and conflict, good fortune, retentive memory, freedom from serious illness and recollection of former births.[^gretil-ganapati]
 
-Little reliable information on the origin, date or transmission of this text could be gathered for this introduction, so its authorship and date are left unstated. The GRETIL header refers readers to a translation by R. Duquenne, "Gaṇapati Rituals in Chinese" (*Bulletin de l'École française d'Extrême-Orient*, 77, 1988), which suggests that the text or related material also exists in Chinese; this has not been verified here.[^gretil-ganapati]
+The work was translated into Tibetan by the early ninth century, since its title appears in the imperial catalogues of translations; the Tibetan version is Toh 665 in the Kangyur. No independent work of this title is found in the Chinese canon, although the canon contains other texts on Gaṇapati, the earliest of them translated in 654. Many Sanskrit manuscripts survive because the text is still used in the Newar tradition of the *Saptavāra*. Iwamoto's Sanskrit edition, which Robert Duquenne later translated, records differences among its witnesses and diverges considerably from the Tibetan.[^84000toh665]
 
 [^gretil-ganapati]: Göttingen State and University Library. (n.d.). *Gaṇapatihṛdaydhāraṇī* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gaNapatihRdaydhAraNI.xml
+[^84000toh665]: Dharmachakra Translation Committee (Trans.). (2023). *The heart mantra of Gaṇapati* (Toh 665). 84000: Translating the Words of the Buddha. Retrieved December 2, 2026, from https://www.84000.co/translation/toh665

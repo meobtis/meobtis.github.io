@@ -1,23 +1,29 @@
 ---
 title: Pīṭhastavaḥ
+englishTitle: Praise of the Seats
 refs:
   - dsbc:144
   - dsbc:643
-summary: A Sanskrit hymn of praise (stotra) filed in the Cakrasaṃvara section of the Digital Sanskrit Buddhist Canon, addressing the Mothers and other deities of the directional seats (pīṭha).
+  - bdrc:P978A26FD
+summary: A Sanskrit hymn of sixty-seven verses that salutes the Mother goddesses at their sacred seats (pīṭha), together with Gaṇapati, the Bhairavas, field guardians and adepts.
 editions:
   - ref: dsbc:144
     history: >-
-      Romanized text based on Janardan Shastri Pandey's edition of the Bauddha Stotra Saṃgraha (Varanasi: Motilal Banarsidass, 1994), keyed by DSBC staff in 2004 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc144]
+      Romanised text based on Janardan Shastri Pandey's edition of the Bauddha Stotra Saṃgraha (Varanasi: Motilal Banarsidass, 1994), keyed by DSBC staff in 2004 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc144]
   - ref: dsbc:643
     history: >-
-      The Devanāgarī counterpart of the same DSBC text, listed in the front matter of the romanized version as its parallel version.[^dsbc144]
-updated: 2026-11-13
+      The Devanāgarī counterpart of the same DSBC text, listed in the front matter of the romanised version as its parallel version.[^dsbc144]
+  - ref: bdrc:P978A26FD
+    history: >-
+      A Buddhist Digital Resource Center e-text of Pandey's text (1994), rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p978a26fd]
+updated: 2026-12-02
 ---
 
-The *Pīṭhastavaḥ* ("Praise of the Seats") is a short Sanskrit hymn (*stotra*) preserved in the Digital Sanskrit Buddhist Canon, where it is classified under the *stotra* literature of the Cakrasaṃvara cycle.[^dsbc144] The romanized text runs to some fifty-odd numbered verses and closes with the colophon "śrīpīṭhastavastotraṃ samāptam", that is, the hymn of the glorious seats is complete.[^dsbc144]
+The *Pīṭhastava* ("Praise of the Seats") is a Sanskrit hymn (*stotra*) which the Digital Sanskrit Buddhist Canon classes among the hymns of the Cakrasaṃvara cycle. The romanised text runs to sixty-seven numbered verses and ends with a colophon declaring the hymn of the glorious seats complete.[^dsbc144]
 
-Judging from the text itself, the hymn opens with a verse invoking the Mothers (*mātaraḥ*), including Brāhmaṇī, Kaumārī, Vaiṣṇavī, Vārāhī, Aindrī and Cāmuṇḍā, and then salutes Gaṇapati. It goes on to pay homage to a series of goddesses, each tied to a seat (*pīṭha*) in a particular direction or region, such as the eastern, northern, south-western and north-eastern seats, in the refrain "namo 'stu te" ("homage to you").[^dsbc144] This pattern of directional seats and attendant goddesses is characteristic of tantric mandala-based worship, which is consistent with its placement in the Cakrasaṃvara section, but the present account rests on the edition alone.
+It opens with a verse asking the Mothers (*mātaraḥ*) to purify the hearers, naming Brahmāṇī, Raudrī, Kaumārī, Vaiṣṇavī, Vārāhī, Aindrī, Cāmuṇḍā and Lakṣmī, and then salutes Gaṇapati, the elephant-faced remover of obstacles. The central verses visit the goddesses one by one, each with her seat (*pīṭha*), sacred field (*kṣetra*) and tree: Brahmā's power at the eastern seat in Prayāga, under a fig tree; Māheśvarī in the north at Vārāṇasī, with a palm; Kaumārī at the south-eastern seat in Kolāpura, with a banyan; Nārāyaṇī in the south-west at Aṭṭahāsa; the boar-formed goddess in the south at Jayantī; and the other Mothers down to Mahālakṣmī at the north-eastern seat in Devīkoṭa. Each salutation uses the refrain "homage to you".[^dsbc144]
 
-Little reliable information about the work could be found. Its author, date, place of composition, and any Tibetan or Chinese translation are not documented in the sources consulted, and no established English title or scholarly study was located, so none is asserted here. The only bibliographic information available comes from the DSBC record, which names the printed source as the *Bauddha Stotra Saṃgraha*, edited by Janardan Shastri Pandey and published by Motilal Banarsidass at Varanasi in 1994.[^dsbc144]
+The later verses pay homage to the Bhairavas, to the guardians of the sacred fields and to lords such as Siddhanātha and Mīnanātha. The closing verses promise those who recite the hymn longevity, health, wealth, the four aims of life, protection from untimely death and the calming of disease.[^dsbc144]
 
 [^dsbc144]: University of the West. (n.d.). *Pīṭhastavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/144
+[^bdrc-p978a26fd]: Buddhist Digital Resource Center. (n.d.). *Pīṭhastavaḥ* (P978A26FD) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P978A26FD.md

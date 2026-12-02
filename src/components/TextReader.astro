@@ -13,7 +13,7 @@ interface Props {
 const { rawUrl, githubUrl, lang } = Astro.props;
 ---
 
-<meobtis-text data-raw-url={rawUrl} data-github-url={githubUrl} data-lang={lang}>
+<meobtis-text data-raw-url={rawUrl} data-github-url={githubUrl} data-lang={lang} data-pagefind-ignore>
 	<details class="source-meta" hidden>
 		<summary>Edition details</summary>
 		<dl></dl>
@@ -21,10 +21,11 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 	<nav class="text-toc" aria-label="Contents" hidden>
 		<details>
 			<summary>Contents</summary>
-			<ol></ol>
+			<ul></ul>
 		</details>
 	</nav>
-	<p class="status" role="status">Loading the text from GitHub…</p>
+	<!-- Shown by the script, so that it never appears where JavaScript is off. -->
+	<p class="status" role="status" hidden>Loading the text from GitHub…</p>
 	<article class="text-body sl-markdown-content" lang={lang}></article>
 	<noscript>
 		<p>JavaScript is needed to show the text here. <a href={githubUrl}>Read it on GitHub</a> instead.</p>
@@ -36,6 +37,7 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 	import { Marked } from 'marked';
 	import markedFootnote from 'marked-footnote';
 	import { parse as parseYaml } from 'yaml';
+	import { scrollToAnchor } from '../lib/reader';
 
 	// Labels for the front-matter fields worth showing; others are listed under their own names.
 	const FIELDS: Record<string, string> = {
@@ -79,6 +81,14 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 		book_id: 'DSBC book',
 		source_url: 'Source file',
 		chapter: 'Chapter',
+		rebuilt_from: 'Rebuilt from',
+		language_note: 'Language',
+		machine_translations_removed: 'Machine translations removed',
+		script_note: 'Script',
+		content_note: 'About the file',
+		chapter_title: 'Chapter title',
+		part_of_book_id: 'Part of DSBC book',
+		series_code: 'Series code',
 	};
 	const isEmpty = (v: unknown): boolean =>
 		v == null ||
@@ -87,7 +97,18 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 		v === 'N/A' ||
 		(Array.isArray(v) && v.every(isEmpty)) ||
 		(typeof v === 'object' && !Array.isArray(v) && Object.values(v as object).every(isEmpty));
-	const SKIP = new Set(['title', 'category', 'category_path', 'script', 'chapters_count', 'plain']);
+	// Fields for the catalogue and the reader itself.
+	const SKIP = new Set([
+		'title',
+		'category',
+		'category_path',
+		'section',
+		'script',
+		'language',
+		'buddhist',
+		'chapters_count',
+		'plain',
+	]);
 
 	const marked = new Marked({
 		gfm: true,
@@ -169,7 +190,12 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 	function renderValue(value: unknown): Node {
 		if (Array.isArray(value)) {
 			const ul = document.createElement('ul');
-			for (const v of value) ul.append(Object.assign(document.createElement('li'), { textContent: String(v) }));
+			for (const v of value) {
+				if (isEmpty(v)) continue;
+				const li = document.createElement('li');
+				li.append(renderValue(v));
+				ul.append(li);
+			}
 			return ul;
 		}
 		if (value && typeof value === 'object') {
@@ -177,7 +203,9 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 			for (const [k, v] of Object.entries(value)) {
 				if (isEmpty(v)) continue;
 				dl.append(Object.assign(document.createElement('dt'), { textContent: k }));
-				dl.append(Object.assign(document.createElement('dd'), { textContent: String(v) }));
+				const dd = document.createElement('dd');
+				dd.append(renderValue(v));
+				dl.append(dd);
 			}
 			return dl;
 		}
@@ -190,6 +218,7 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 		async connectedCallback() {
 			const status = this.querySelector<HTMLElement>('.status')!;
 			const body = this.querySelector<HTMLElement>('.text-body')!;
+			status.hidden = false;
 			try {
 				const res = await fetch(this.dataset.rawUrl!);
 				if (!res.ok) throw new Error(`GitHub returned ${res.status}`);
@@ -209,6 +238,7 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 				body.append(inSections(DOMPurify.sanitize(html, { RETURN_DOM_FRAGMENT: true })));
 				this.buildToc(body);
 				status.remove();
+				scrollToAnchor(body);
 			} catch (err) {
 				status.textContent = '';
 				status.append(
@@ -232,16 +262,25 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 			details.hidden = entries.length === 0;
 		}
 
+		/** Contents: every heading of the text, indented by its level below the highest one, and the Notes. */
 		buildToc(body: HTMLElement) {
-			const headings = [...body.querySelectorAll<HTMLElement>('h2, h3')];
+			const headings = [...body.querySelectorAll<HTMLElement>('h2, h3, h4, h5, h6')];
 			if (headings.length < 2) return;
-			const ol = this.querySelector('.text-toc ol')!;
+			const isNotes = (h: HTMLElement) => h.classList.contains('notes-heading');
+			const level = (h: HTMLElement) => Number(h.tagName[1]);
+			const top = Math.min(...headings.filter((h) => !isNotes(h)).map(level));
+			const list = this.querySelector('.text-toc ul')!;
 			headings.forEach((h, i) => {
-				h.id ||= slug(h.textContent ?? '', i);
+				// The heading without its footnote markers, whose numbers would stick to the words.
+				const copy = h.cloneNode(true) as HTMLElement;
+				for (const a of copy.querySelectorAll('a[data-note-ref]')) (a.closest('sup') ?? a).remove();
+				const label = copy.textContent?.trim() ?? '';
+				h.id ||= slug(label, i);
 				const li = document.createElement('li');
-				if (h.tagName === 'H3') li.className = 'sub';
-				li.append(Object.assign(document.createElement('a'), { href: `#${h.id}`, textContent: h.textContent }));
-				ol.append(li);
+				const depth = isNotes(h) ? 0 : level(h) - top;
+				if (depth > 0) li.style.setProperty('--depth', String(depth));
+				li.append(Object.assign(document.createElement('a'), { href: `#${h.id}`, textContent: label }));
+				list.append(li);
 			});
 			this.querySelector<HTMLElement>('.text-toc')!.hidden = false;
 		}
@@ -291,15 +330,18 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 		margin: 0;
 		padding-inline-start: 1rem;
 	}
-	.text-toc ol {
+	/* No list markers: texts number their own headings. */
+	.text-toc ul {
+		list-style: none;
 		margin: 0.75rem 0 0.25rem;
-		padding-inline-start: 1.25rem;
+		padding-inline-start: 0;
 		max-height: 50vh;
 		overflow-y: auto;
 	}
-	.text-toc :global(li.sub) {
-		margin-inline-start: 1rem;
-		list-style-type: circle;
+	.text-toc :global(li) {
+		margin: 0;
+		padding-block: 0.125rem;
+		padding-inline-start: calc(var(--depth, 0) * 1.25rem);
 	}
 	.status {
 		color: var(--sl-color-gray-3);

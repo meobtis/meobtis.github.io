@@ -4,26 +4,29 @@ refs:
   - gretil:sa_garbhasaMgrahaH
   - dsbc:265
   - dsbc:549
-summary: A short Sanskrit work of fourteen verses on dissatisfaction, the mind of awakening (bodhicitta) and the path, whose colophon attributes it to the Indian master Dīpaṅkaraśrījñāna (Atiśa).
+summary: A Sanskrit work of fourteen verses on dissatisfaction, the mind of awakening (bodhicitta) and the path, which its colophon attributes to Dīpaṃkaraśrījñāna (Atiśa).
 editions:
   - ref: gretil:sa_garbhasaMgrahaH
     history: >-
-      Keyed from Ramesh Chandra Negi's edition in *Atishaviracita ekadasha granthah* (Central Institute of Higher Tibetan Studies, Varanasi, 1992, pp. 79–80). Data entry was by the Digital Sanskrit Buddhist Canon Input Project; Reinhold Grünendahl normalised it and Maximilian Mehner converted it to TEI markup.[^gretil-gs]
+      Keyed from Ramesh Chandra Negi's edition in *Atishaviracita ekadasha granthah* (Varanasi: Central Institute of Higher Tibetan Studies, 1992, pp. 79–80). Data entry was by the Digital Sanskrit Buddhist Canon Input Project; Reinhold Grünendahl normalised the text and Maximilian Mehner converted it to TEI markup.[^gretil-gs]
   - ref: dsbc:265
     history: >-
-      Romanised text based on Negi's edition of the eleven works of Atiśa (Sarnath: Central Institute of Higher Tibetan Studies, 1992), input by DSBC staff in 2004 and proofread by Milan Shakya; supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc265]
+      Romanised text from Negi's edition of the eleven works of Atiśa (Sarnath: Central Institute of Higher Tibetan Studies, 1992), input by DSBC staff in 2004 and proofread by Milan Shakya; supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc265]
   - ref: dsbc:549
     history: >-
-      The Devanāgarī version of the same DSBC text, listed as the parallel of the romanised file.[^dsbc265]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, input by DSBC staff in 2004 and proofread by Miroj Shakya; its record names no printed source.[^dsbc549]
+updated: 2026-12-02
 ---
 
-The *Garbhasaṃgraha* is a very short Sanskrit work in verse. In the digitised text it consists of fourteen numbered verses, an opening salutation to the greatly compassionate one, and a colophon naming the work.[^gretil-gs] Little documentation about the text could be found beyond the edition records, and no established English title was identified.
+The *Garbhasaṃgraha* is a very short Sanskrit work of fourteen numbered verses, preceded by a salutation to the greatly compassionate one and followed by a colophon. It calls itself the "heart of all buddhas".[^gretil-gs]
 
-The opening verses describe the dissatisfaction of the three worlds, which they trace to actions, defilements such as passion and hatred, and wrong ways of grasping at things. The later verses turn to training in the path, the cultivation of compassion and the mind of awakening (*bodhicitta*), and end with an exhortation to rely on a good spiritual friend and to take up the "garbha" so as to release oneself and others.[^gretil-gs] The text calls itself the "heart of all buddhas".
+The opening verses describe waves rising on the ocean of dissatisfaction of the three worlds out of contaminated actions, wholesome and unwholesome, and trace passion, hatred and the other states to the defilements and to a dualistic grasping at things. One who seeks release for self and others should counter this by training in sound reasoning and by regarding all outer and inner phenomena as being, like space, without characteristics.[^gretil-gs]
 
-The colophon attributes the work to the master Dīpaṅkaraśrījñāna, that is, Atiśa, and the printed edition from which both digital texts derive is a collection of eleven works ascribed to him.[^gretil-gs][^dsbc265] Atiśa is usually dated to about 982–1054 and is remembered as a teacher from Bengal who taught at Vikramaśīla and later in Tibet.[^wiki-atisa] Whether the attribution is secure, and whether Tibetan translations of the text exist, was not established from the sources consulted.
+The text then turns to the path. Moved first by great compassion for a world overcome by grasping at objects, one should cultivate the mind of awakening (*bodhicitta*), practise the six perfections, advance through the five paths, cut the two obscurations and complete the two accumulations, so as to attain the fruit of the three bodies, from which compassion acts without effort. Because life is short and illness and obstacles are many, the reader is urged to rely on a good friend. The final verse dedicates the merit of the compilation so that all beings may become the mind of awakening and take up its essence.[^gretil-gs]
+
+The colophon names the master Dīpaṃkaraśrījñāna, that is, Atiśa, as author, and the DSBC text is taken from a printed collection of eleven works ascribed to him.[^gretil-gs][^dsbc265] Atiśa is usually dated to about 982–1054 and is remembered as a teacher from Bengal who taught at Vikramaśīla and later in Tibet.[^wiki-atisa]
 
 [^gretil-gs]: Göttingen State and University Library. (n.d.). *Garbhasaṃgrahaḥ* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_garbhasaMgrahaH.xml
 [^dsbc265]: University of the West. (n.d.). *Garbha-saṅgrahaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/265
+[^dsbc549]: University of the West. (n.d.). *गर्भ-सङ्ग्रहः*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/549
 [^wiki-atisa]: Wikipedia contributors. (n.d.). Atiśa. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Atiśa

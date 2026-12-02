@@ -7,7 +7,7 @@ summary: A three-line Sanskrit inscription on a statue of Avalokiteśvara at Hem
 editions:
   - ref: iriab:hemis-avalokitesvara-ye-dharma-inscription
     history: >-
-      The text is transcribed from page 3 of Oskar von Hinüber's article of 2015, with the three lines run together; the introduction, translation, classification of the verse's recensions, notes and bibliography are not reproduced.[^iriab-record][^hinuber2015] Unlike the printed page, it joins *puṇyaṃ tad* and *satvāṇāṃ buddhāyas*, and drops the mark under the final *t* of *avadat* that shows the *virāma*.[^iriab-record][^hinuber2015]
+      The text is transcribed from page 3 of Oskar von Hinüber's article of 2015, with the three lines run together; the introduction, translation, classification of the verse's recensions, notes and bibliography are not reproduced.[^iriab-record][^hinuber2015] An underlined *t* in *avadaṯ* keeps the printed mark that shows the *virāma*.[^iriab-record][^hinuber2015]
 parallels:
   - tradition: pali
     ref: Vin Mv 1, section 14 (the verse only)
@@ -17,7 +17,7 @@ parallels:
     ref: Vin Mv 1, section 14 (the verse only)
     title: Sāriputtamoggallānapabbajjākathā, translated by Chris Tham
     url: https://tidipa.github.io/khandhaka/1-14/
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 This three-line Sanskrit inscription is written on the pedestal of a statue of the bodhisattva Avalokiteśvara in the museum of the Hemis Monastery, about 45 km south of Leh in Ladakh. The figure is about 45 cm high, or almost 90 cm with its halo. Christian Luczanits and Amy Heller drew Oskar von Hinüber's attention to the inscription at the end of 2012, and he published it in 2015. The museum's catalogue had illustrated the statue without reading the text.[^hinuber2015]

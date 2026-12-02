@@ -15,7 +15,7 @@ const { group, category, orders, current } = Astro.props;
 const base = categoryUrl(group, category);
 ---
 
-<div class="switch">
+<div class="switch not-content">
 	<span class="switch-label" id="order-label">Order</span>
 	<ul class="segmented" aria-labelledby="order-label">
 		<li><a href={base} aria-current={current ? undefined : 'page'}>A–Z</a></li>
@@ -50,21 +50,25 @@ const base = categoryUrl(group, category);
 		padding: 0;
 		display: inline-flex;
 		flex-wrap: wrap;
+		gap: 1px;
 		width: fit-content;
 		border: 1px solid var(--sl-color-accent);
 		border-radius: 0.5rem;
 		overflow: hidden;
 		font-size: var(--sl-text-sm);
 	}
+	/* A line round every button separates neighbours and wrapped rows alike; the control clips it at the edges. */
 	.segmented li {
+		display: flex;
+		flex: auto;
 		margin: 0;
-	}
-	.segmented li + li {
-		border-inline-start: 1px solid var(--sl-color-accent);
+		box-shadow: 0 0 0 1px var(--sl-color-accent);
 	}
 	.segmented a {
 		display: inline-flex;
+		flex: auto;
 		align-items: center;
+		justify-content: center;
 		min-height: 2.5rem;
 		padding: 0 1rem;
 		text-decoration: none;
@@ -78,5 +82,10 @@ const base = categoryUrl(group, category);
 		background: var(--sl-color-accent);
 		color: var(--sl-color-black);
 		font-weight: 600;
+	}
+	/* Drawn inside the button: the control clips anything outside it. */
+	.segmented a:focus-visible {
+		outline: 2px solid var(--sl-color-white);
+		outline-offset: -4px;
 	}
 </style>

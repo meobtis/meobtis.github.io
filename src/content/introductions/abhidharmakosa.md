@@ -5,6 +5,8 @@ refs:
   - gretil:sa_vasubandhu-abhidharmakoza
   - dsbc:96
   - dsbc:460
+  - bdrc:P046BC64C
+  - bdrc:P954ECCAF
 summary: Vasubandhu's Abhidharmakośa (Treasury of Abhidharma), a verse summary of Sarvāstivāda–Vaibhāṣika Abhidharma in about 600 verses and eight chapters.
 editions:
   - ref: gretil:sa_vasubandhu-abhidharmakoza
@@ -12,17 +14,23 @@ editions:
       The GRETIL file contains the verses (kārikā) only, in the eight chapters, with the commentary kept in a separate file. Its header does not identify the source precisely and refers to P. Pradhan's edition of the Bhāṣya (revised by A. Haldar, Patna 1975) and to G. V. Gokhale's 1946 article on the text of the kārikā. The text was keyed by members of the Digital Sanskrit Buddhist Canon Input Project and converted to TEI by Maximilian Mehner in 2020.[^gretil-akk]
   - ref: dsbc:96
     history: >-
-      The romanized text carries the bibliographic note of Prahlad Pradhan's edition of the
+      The romanised text carries the bibliographic note of Prahlad Pradhan's edition of the
       Abhidharmakoṣabhāṣya (Patna: K. P. Jayaswal Research Institute, 1975), the revised
       second edition of the Sanskrit text of the commentary first published in 1967, in which the verses are embedded.[^dsbc96][^mejor2024]
   - ref: dsbc:460
     history: >-
-      A Devanagari version of the same eight-chapter text. Its front matter gives no
+      A Devanāgarī version of the same eight-chapter text. Its front matter gives no
       bibliographic information of its own.[^dsbc460]
-updated: 2026-11-30
+  - ref: bdrc:P046BC64C
+    history: >-
+      A Buddhist Digital Resource Center e-text of the verses, rebuilt from the romanised DSBC file; its record carries the title of Pradhan's edition of the *Bhāṣya* (1975).[^bdrc-p046bc64c]
+  - ref: bdrc:P954ECCAF
+    history: >-
+      A Buddhist Digital Resource Center e-text of the verses from the GRETIL collection, crediting data entry to members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-p954eccaf]
+updated: 2026-12-02
 ---
 
-The *Abhidharmakośakārikā*, the "Treasury of Abhidharma", is the root text in verse on which Vasubandhu wrote his own prose commentary, the *Abhidharmakośabhāṣya*, listed here as a separate work.[^gold2021] It sets out the doctrines of the Kashmiri Vaibhāṣika branch of the Sarvāstivāda school in about 600 verses arranged in eight chapters.[^tbe]
+The *Abhidharmakośakārikā*, the "Treasury of Abhidharma", is the root text in verse on which Vasubandhu wrote his own prose commentary, the *Abhidharmakośabhāṣya*.[^gold2021] It sets out the doctrines of the Kashmiri Vaibhāṣika branch of the Sarvāstivāda school in about 600 verses arranged in eight chapters.[^tbe]
 
 The eight chapters of the verses treat the components (*dhātu*), the faculties (*indriya*), the world (*loka*), action (*karma*), the latent tendencies (*anuśaya*), the path and the persons who follow it (*mārga*, *pudgala*), knowledge (*jñāna*) and meditative attainments (*samāpatti*).[^gretil-akk] In the commentary Vasubandhu frequently argues from a Sautrāntika standpoint against positions summarised in the verses, so that the commentary often disagrees with the verses it explains, although it sometimes leaves Vaibhāṣika views unchallenged.[^gold2021]
 
@@ -36,3 +44,5 @@ The work was translated into Chinese twice, by Paramārtha in the sixth century 
 [^mejor2024]: Mejor, M. (2024). Rāhula Sāṃkṛtyāyana's edition of Vasubandhu's *Abhidharmakośa* [Bibliography]. *Acta Asiatica Varsoviensia, 37*, 123–152. https://doi.org/10.60018/AcAsVa.ngyv2208
 [^dsbc96]: University of the West. (n.d.). *Abhidharmakoṣakārikā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/96
 [^dsbc460]: University of the West. (n.d.). *अभिधर्मकोशकारिका*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/460
+[^bdrc-p046bc64c]: Buddhist Digital Resource Center. (n.d.). *Abhidharmakoṣabhāṣyam* (P046BC64C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P046BC64C.md
+[^bdrc-p954eccaf]: Buddhist Digital Resource Center. (n.d.). *Abhidharmakośa* (P954ECCAF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P954ECCAF.md

@@ -3,12 +3,12 @@ title: Sūtrasamuccaya
 englishTitle: The Compendium of Sūtras
 refs:
   - iriab:sutrasamuccaya
-summary: An anthology of scriptural passages, chiefly from Mahāyāna sūtras, traditionally attributed to Nāgārjuna; its Sanskrit is represented here by the first published leaves of a palm-leaf manuscript in Tibet.
+summary: An anthology of scriptural passages, chiefly from Mahāyāna sūtras, traditionally attributed to Nāgārjuna, with Sanskrit from the first published leaves of a palm-leaf manuscript in Tibet.
 editions:
   - ref: iriab:sutrasamuccaya
     history: >-
       Diplomatic transcription by Saerji and bShad sgrub rgya mtsho of folios 77 to 83 (verso, line 6) of the Rtse gdong manuscript, published with photographs in 2026; folio 80 is missing, and the transcription breaks off within the fifth of the work's themes.[^saerji2026] The digital text keeps the editorial signs but omits the introduction, notes and apparatus.[^record]
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 The Compendium of Sūtras (*Sūtrasamuccaya*) is an anthology of passages from Buddhist scriptures, especially Mahāyāna sūtras. In Bhikkhu Pāsādika's division it falls into eleven themes. The first five concern the appearance of a Buddha, obtaining a human birth, being born at the opportune moment, confidence in the Tathāgata's teaching, and the beings who generate the aspiration to awakening.[^saerji2026]

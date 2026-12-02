@@ -4,17 +4,21 @@ refs:
   - gretil:sa_mahAparinirvANasUtra
   - dsbc:48
   - dsbc:433
-summary: The Sanskrit Mahāparinirvāṇasūtra as reconstructed by Ernst Waldschmidt from fragmentary manuscripts, an account of the Buddha's last journey and death that parallels the Pāli Mahāparinibbāna Sutta.
+  - bdrc:P8A802645
+summary: The Sanskrit account of the Buddha's last journey and death, edited by Ernst Waldschmidt from fragmentary Central Asian manuscripts, parallel to the Pāli Mahāparinibbāna Sutta.
 editions:
   - ref: gretil:sa_mahAparinirvANasUtra
     history: >-
       The text follows Ernst Waldschmidt's three-part edition, *Das Mahaparinirvanasutra* (Berlin, 1950–1951), with a few sections taken from other publications by Waldschmidt and Matsumura. The data were entered by Klaus Wille and converted for GRETIL by Reinhold Grünendahl and, to TEI markup in 2020, by Maximilian Mehner.[^gretil-mps]
   - ref: dsbc:48
     history: >-
-      Listed in the Digital Sanskrit Buddhist Canon as an edition by Ernst Waldschmidt, published by Akademie-Verlag in Berlin in 1950; it was keyed by DSBC staff in 2008 and proofread by Milan Shakya.[^dsbc48]
+      Listed in the Digital Sanskrit Buddhist Canon as Ernst Waldschmidt's edition (Berlin: Akademie-Verlag, 1950); it was keyed by DSBC staff in 2008 and proofread by Milan Shakya.[^dsbc48]
   - ref: dsbc:433
     history: >-
-      The Devanāgarī version of the same DSBC text.[^dsbc433]
+      The Devanāgarī version of the same text, keyed by DSBC staff in 2008 and proofread by Milan Shakya; its record names no printed edition.[^dsbc433]
+  - ref: bdrc:P8A802645
+    history: >-
+      Buddhist Digital Resource Center e-text P8A802645, recorded as taken from the Digital Sanskrit Buddhist Canon. It records Ernst Waldschmidt (spelt "Waldsmidt") as editor, Academie Verlag as publisher and 1950 as the year. The text given here is rebuilt from the romanised file of that collection.[^bdrc-p8a802645]
 parallels:
   - tradition: pali
     ref: DN 16
@@ -36,20 +40,16 @@ parallels:
     ref: T 7
     title: 大般涅槃經
     url: https://cbetaonline.dila.edu.tw/en/T0007_001
-updated: 2026-11-14
+updated: 2026-12-02
 ---
 
-The Mahāparinirvāṇasūtra in these editions is the Sanskrit version of the account of the Buddha's last journey, illness and death, and not the later Mahāyāna *Mahāparinirvāṇa Sūtra* with its teaching on buddha-nature, even though the DSBC files it among the Mahāyāna sūtras.[^wiki-mahayana] It opens in Rājagṛha, where King Ajātaśatru, who is at odds with the Vṛjis, sends his minister Varṣākāra to ask the Buddha about the prospects of his campaign; the surviving text is full of lacunae, marked by brackets in the digital editions.[^gretil-mps] This is the framework of the Pāli *Mahāparinibbāna Sutta* (Dīghanikāya 16), the best-known version of the narrative.[^wiki-pali]
+The *Mahāparinirvāṇasūtra* given here is the Sanskrit account of the Buddha's last journey, illness and death. It is not the Mahāyāna *Mahāparinirvāṇa Sūtra* with its teaching on buddha-nature, although the Digital Sanskrit Buddhist Canon files it among the Mahāyāna sūtras.[^wiki-mahayana][^dsbc48] It opens at Rājagṛha, where King Ajātaśatru, who is at odds with the Vṛjis, sends the brahmin minister Varṣākāra to the Buddha, and the Buddha speaks of the conditions under which the Vṛjis, and then the monks, will prosper and not decline.[^gretil-mps] In the numbering of the edition the narrative runs to fifty-one sections and ends with the sharing out of the relics and the monuments raised over them. The text has many gaps and restorations, marked by brackets, and German notes record passages found only in the Tibetan or Chinese versions.[^gretil-mps] It is the counterpart of the Pāli *Mahāparinibbāna Sutta* (Dīghanikāya 16).[^wiki-pali]
 
-The Sanskrit text survives only in fragments, and the edition is a reconstruction. Anālayo treats the Chinese counterparts of DN 16 as DĀ 2 (within the Dīrgha-āgama, T 1) and the separately translated T 5, T 6 and T 7, alongside Waldschmidt's Sanskrit edition.[^analayo2017a] The GRETIL text marks passages found only in the Tibetan or only in the Chinese version, which shows that Waldschmidt drew on those translations to complete the Sanskrit.[^gretil-mps]
-
-Little more is documented in the sources consulted here: they do not settle the school affiliation, date or place of composition of the Sanskrit recension, and these points are left open.
-
-In the Sanskrit *Dīrgha-āgama* of the (Mūla-)Sarvāstivādins this is the sixth discourse, the last of the opening *Ṣaṭsūtraka-nipāta*, placed after the *Mahāvadāna-sūtra* (fifth) and the *Catuṣpariṣat-sūtra* (fourth); Bucknell pairs it with the Pali *Mahāparinibbāna* (DN 16).[^bucknell2014] Hartmann describes the *Catuṣpariṣat*, *Mahāvadāna* and *Mahāparinirvāṇa* as a deliberately arranged consecutive biography of the Buddha, ending with this account of his last days.[^hartmann2014] Anālayo notes that it may originally have been a Vinaya narrative later moved into the discourse collection.[^analayo2017a]
+In the Sanskrit *Dīrgha-āgama* of the (Mūla-)Sarvāstivādins it is the sixth discourse, the last of the opening *Ṣaṭsūtraka-nipāta*, placed after the *Catuṣpariṣat-sūtra* and the *Mahāvadāna-sūtra*.[^analayo2017a] Bucknell pairs it with DN 16 in his comparison of the two collections.[^bucknell2014] Hartmann describes the *Catuṣpariṣat*, *Mahāvadāna* and *Mahāparinirvāṇa* as a deliberately arranged consecutive biography of the Buddha, ending with this account of his last days.[^hartmann2014] Anālayo notes that it may originally have been a Vinaya narrative that was later moved into the discourse collection. Among its Chinese counterparts is the second discourse of the Chinese *Dīrgha-āgama* (DĀ 2, T 1), and there are separate translations in the Taishō canon (T 5, T 6 and T 7).[^analayo2017a]
 
 ### Manuscripts in the Schøyen Collection
 
-The Schøyen Collection has added two kinds of witness. Six Kharoṣṭhī fragments of a palm-leaf manuscript, with a seventh from outside the collection, preserve a previously unknown Gāndhārī version of the sūtra, which Allon and Salomon edited and compared chiefly with the Sanskrit and Pali texts.[^allonsalomon2000] Wille published further fragments of the Sanskrit text, noting that Waldschmidt's edition rests on numerous fragmentary Central Asian manuscripts whose gaps he filled from the Pali and from the Tibetan *Kṣudrakavastu*, and that many new fragments have been identified since.[^wille2002]
+Waldschmidt's edition rests on numerous fragmentary Central Asian manuscripts, whose gaps he filled with the help of the Pāli and of the Tibetan *Kṣudrakavastu*; many new fragments have been identified since, among them pieces in the Schøyen Collection published by Wille.[^wille2002] Six Kharoṣṭhī fragments of a palm-leaf manuscript in the same collection, with a seventh from outside it, preserve a previously unknown Gāndhārī version of the sūtra, which Allon and Salomon edited and compared chiefly with the Sanskrit and Pāli texts.[^allonsalomon2000]
 
 [^gretil-mps]: Göttingen State and University Library. (n.d.). *Mahāparinirvāṇasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAparinirvANasUtra.xml
 [^dsbc48]: University of the West. (n.d.). *Mahāparinirvāṇa sūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/48
@@ -61,3 +61,4 @@ The Schøyen Collection has added two kinds of witness. Six Kharoṣṭhī fragm
 [^hartmann2014]: Hartmann, J.-U. (2014). The Dīrgha-āgama of the (Mūla-)Sarvāstivādins: What was the purpose of this collection? In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 135–166). Dharma Drum Publishing Corporation.
 [^allonsalomon2000]: Allon, M., & Salomon, R. (2000). Kharoṣṭhī fragments of a Gāndhārī version of the Mahāparinirvāṇasūtra. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 1, pp. 243–273). Hermes Publishing. http://hermesorder.no/docs/bmsc1.pdf
 [^wille2002]: Wille, K. (2002). Fragments of the Mahāparinirvāṇasūtra. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 2, pp. 17–24). Hermes Publishing. https://hermesorder.no/docs/BMSC_2_2002.pdf
+[^bdrc-p8a802645]: Buddhist Digital Resource Center. (n.d.). *Mahāparinirvāṇa Sūtra* (P8A802645) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P8A802645.md

@@ -8,7 +8,7 @@ groups:
     note: The root verses first, then the shorter treatises, then works attributed to him whose authorship is less certain.
     works:
       - ref: gretil:sa_nAgArjuna-mUlamadhyamakakArikA
-      - ref: gretil:sa_nAgArjuna-vigrahavyAvartanI
+      - ref: gretil:sa_nAgArjuna-vigrahavyAvartanI-alt
       - ref: gretil:sa_nAgArjuna-zUnyatAsaptati
       - ref: gretil:sa_nAgArjuna-yuktiSaSTikakArikA
       - ref: gretil:sa_nAgArjuna-pratItyasamutpAdahRdayakArikA
@@ -17,6 +17,7 @@ groups:
       - ref: gretil:sa_nAgArjuna-zAlistambakamahAyAnasUtraTIkA
       - ref: gretil:sa_nAgArjuna-bodhicittavivaraNa-fragments
       - ref: gretil:sa_nAgArjuna-mahAyAnaviMzikA
+      - ref: gretil:sa_nAgArjuna-bhavasaGkrAntiparikathA
   - heading: Āryadeva
     note: The Catuḥśatikā, followed by the Hastavālaprakaraṇa, whose authorship is disputed between Āryadeva and Dignāga.
     works:
@@ -31,7 +32,7 @@ groups:
     note: The Prasannapadā is a commentary on Nāgārjuna's root verses and is best read with them; the Madhyamakāvatāra then presents the same view as part of the bodhisattva path.
     works:
       - ref: gretil:sa_candrakIrti-prasannapada
-      - ref: gretil:sa_madhyamakAvatAra-1-5
+      - ref: dsbc:852
   - heading: Kamalaśīla and Atīśa
     note: "Later Indian Madhyamaka: Kamalaśīla in the eighth century, and Atīśa (Dīpaṃkaraśrījñāna), who carried the tradition to Tibet."
     works:

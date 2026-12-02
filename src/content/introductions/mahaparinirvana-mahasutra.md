@@ -3,7 +3,7 @@ title: Mahāparinirvāṇa-mahāsūtra
 englishTitle: The Mahāyāna Mahāparinirvāṇa Sūtra
 refs:
   - iriab:mahaparinirvana-mahasutra-petrovsky
-summary: A Mahāyāna sūtra on the Buddha's final extinguishment, his enduring nature and the tathāgatagarbha, represented here by five Sanskrit fragments from the Khotan region, held in the Petrovsky Collection in St Petersburg.
+summary: A Mahāyāna sūtra on the Buddha's final extinguishment, his enduring nature and the tathāgatagarbha, with Sanskrit from five fragments of the Khotan region, held in the Petrovsky Collection in St Petersburg.
 editions:
   - ref: iriab:mahaparinirvana-mahasutra-petrovsky
     history: >-
@@ -17,7 +17,7 @@ parallels:
     ref: T 374
     title: 大般涅槃經
     url: https://cbetaonline.dila.edu.tw/en/T0374_001
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 The *Mahāparinirvāṇa-mahāsūtra*, often called the Mahāyāna *Mahāparinirvāṇa Sūtra*, is a different work from the mainstream *Mahāparinirvāṇa-sūtra* (Pāli *Mahāparinibbāna-sutta*), despite the nearly identical names; the title with *mahāsūtra* is attested in the surviving Sanskrit.[^radich2015] Its main independent witnesses are those Sanskrit fragments; a Chinese translation of about 416–418 ascribed to Buddhabhadra and Faxian (T 376); Dharmakṣema's of about 421–432 (T 374); and a ninth-century Tibetan translation by Jinamitra, Jñānagarbha and Devacandra. The Tibetan and T 376 cover roughly the same material, which spans the range of the fragments and corresponds to about the first quarter of Dharmakṣema's much longer version.[^radich2015]

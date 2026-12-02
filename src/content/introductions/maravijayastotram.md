@@ -7,17 +7,18 @@ summary: A short Sanskrit Buddhist hymn of praise (stotra) to the Buddha as conq
 editions:
   - ref: dsbc:208
     history: >-
-      The romanised DSBC text gives as its source the anthology *Bauddha Stotra Saṃgraha*, edited by Janardan Shastri Pandey (Motilal Banarsidass, Varanasi, 1994). It was keyed in by DSBC staff in 2004 and proof-read by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc208]
+      The romanised DSBC text gives as its source the anthology *Bauddha Stotra Saṃgraha*, edited by Janardan Shastri Pandey (Motilal Banarsidass, Varanasi, 1994). It was keyed in by DSBC staff in 2004 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc208]
   - ref: dsbc:686
     history: >-
-      The Devanāgarī version is listed by the DSBC as the parallel of the romanised text, and so rests on the same printed anthology.[^dsbc208]
-updated: 2026-11-13
+      The Devanāgarī version, listed by the DSBC as the parallel of the romanised text, with the same 2004 input, proofreader, supplier and sponsor; its record names no printed source.[^dsbc686]
+updated: 2026-12-02
 ---
 
-The *Māravijayastotram* ("Hymn on the Victory over Māra") is a short Sanskrit hymn of praise to the Buddha, composed in verse. The Digital Sanskrit Buddhist Canon (DSBC) files it in its section of stotra (hymns) under the heading *vajrāsana*, and presents it as a single chapter.[^dsbc208]
+The *Māravijayastotram* ("Hymn on the Victory over Māra") is a Sanskrit hymn of praise to the Buddha in twelve verses. The Digital Sanskrit Buddhist Canon files it among its hymns under the heading *vajrāsana*, the seat of awakening.[^dsbc208]
 
-The opening verses, as they appear in the DSBC text, address the Buddha as one who has defeated the evil one (Māra), as the sole teacher of the world, to whom gods, *yakṣa*s, great serpents and *daitya*s bow, and as the one who taught the path of the four realisations. Later verses praise his physical beauty and his compassion towards beings caught in the dangerous ocean of existence.[^dsbc208] The title evidently refers to the Buddha's victory over Māra at the seat of awakening, which fits the DSBC's *vajrāsana* classification.
+The opening verses address the Buddha as one who has defeated the strife of Māra, the sole teacher of the world, bowed to by gods, *yakṣa*s, great serpents and *daitya*s, who taught the path of the four realisations. He is praised as the one who vowed to free the wretched people he saw crying out in the middle of the fearful ocean of existence. Further verses describe his beauty, his golden radiance, his voice, deep as a drum or a rain cloud, and his gait, like that of an elephant or a goose. Neither the weapons of Namuci, that is, Māra, nor the daughters of the nāgas could shake him. His virtues delight the good more than flowering trees or jewelled mountains, his speech is pleasing to hear, and those who take refuge in him overcome the enemies that are their faults and reach the city of release.[^dsbc208]
 
-Little reliable information about the hymn could be gathered. The edition front matter names no author, and no date, place of composition or school is given there. No scholarly discussion, Tibetan or Chinese translation, or manuscript description of this particular work was found, so none is asserted here; it may be related to other works in the collections of Buddhist stotras, but that is not established. The only documented history is that of the digital text, which derives from Pandey's 1994 anthology of Buddhist stotras.[^dsbc208]
+Near the end the gentleness of his appearance is said to eclipse the moon and its golden light the sun, and the eyes of men are likened to bees settling on the lotus of his face. The last verse says that these peerless verses in the *toṭaka* metre have told only a fraction of his praises, and dedicates the merit so gained to the welfare of gods and humans. The colophon gives the title and names no author.[^dsbc208]
 
 [^dsbc208]: University of the West. (n.d.). *Māravijayastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/208
+[^dsbc686]: University of the West. (n.d.). *मारविजयस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/686

@@ -3,19 +3,21 @@ title: Ratnakaraṇḍodghāṭa - madhyamanāmopadeśaḥ
 refs:
   - dsbc:892-iast
   - dsbc:892
-summary: A short Sanskrit instructional text on the Madhyamaka, introduced as an oral instruction of the lineage of Ācārya Nāgārjuna, edited in Varanasi in 2018.
+summary: An instruction on the Middle Way by Atiśa (Dīpaṃkaraśrījñāna), presented as the oral teaching of Nāgārjuna’s lineage, in a Sanskrit text published at Varanasi in 2018.
 editions:
-  - ref: dsbc:892
-    history: >-
-      The Devanāgarī text is based on the edition by Dr. Penpā Dorje published by the Central Institute of Higher Tibetan Studies, Varanasi, in 2018.[^dsbc892] It was keyed in by Song Wang in 2023 and proofread by Miroj Shakya, with the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor.[^dsbc892]
   - ref: dsbc:892-iast
     history: >-
       This is a machine transliteration into IAST of the Devanāgarī edition, which remains the authoritative text.[^dsbc892]
-updated: 2026-11-13
+  - ref: dsbc:892
+    history: >-
+      The Devanāgarī text is based on the edition by Dr. Penpā Dorje published by the Central Institute of Higher Tibetan Studies, Varanasi, in 2018. It was keyed in by Song Wang in 2023 and proof-read by Miroj Shakya, with the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor.[^dsbc892]
+updated: 2026-12-02
 ---
 
-The *Ratnakaraṇḍodghāṭa*, subtitled *Madhyamanāmopadeśa* ("instruction called the Middle"), is a short Sanskrit work classed in the Digital Sanskrit Buddhist Canon among the Madhyamaka-Yogācāra treatises (*śāstrapiṭaka*).[^dsbc892] The text opens with a homage to Bhaṭṭāraka Mañjuvajra and announces itself as an oral instruction (*avavāda*) of the lineage of Ācārya Nāgārjuna. It then describes the practitioner who, remembering the beginningless dissatisfaction of the world, renounces worldly activity, keeps the threefold vow of discipline, and seeks out a qualified teacher of that lineage; it cites verses attributed in the text to Nāgārjuna.[^dsbc892]
+The *Ratnakaraṇḍodghāṭa*, subtitled *Madhyamanāmopadeśa* ("instruction called the Middle"), is a short instruction on practice by Atiśa, whom its colophon calls Dīpaṃkaraśrījñāna and names as its author. Closing verses say that he wrote it, as his teachers had taught him, at the request of a Śākya monk, and mention the great monastery of Vikramaśīla and Devapāla.[^dsbc892] A further colophon records that the Indian preceptor Dīpaṃkaraśrījñāna, the Tibetan translator and lay follower Vīryasiṃha and the monk Śīlajit translated, corrected and settled the text. This is the form of a Tibetan translator's colophon, which suggests that the Sanskrit printed in 2018 has been rendered back from the Tibetan.[^dsbc892]
 
-Little reliable scholarship on this work could be located in the sources consulted, so its author, date, place of composition, Tibetan or Chinese translations and manuscript tradition are not described here. The only edition on which this digital text rests is the 2018 printed edition by Dr. Penpā Dorje, issued by the Central Institute of Higher Tibetan Studies in Varanasi; the attribution of the teaching to a Nāgārjuna lineage is the text's own claim and should not be taken as an established attribution of authorship.[^dsbc892]
+The text opens with a homage to Bhaṭṭāraka Mañjuvajra and announces itself as an oral instruction (*avavāda*) of the lineage of Ācārya Nāgārjuna. The practitioner, recalling the beginningless dissatisfaction of himself and the whole world, is to give up worldly activity, keep the threefold discipline, seek out a good teacher of that lineage and settle where a living is easy to obtain. He is to regard all beings as his mothers, arouse the thought of awakening and gather the two accumulations through homage, offering, confession and the related practices.[^dsbc892]
+
+Meditation then examines all outer and inner phenomena as appearances of one's own mind, and the mind itself as without colour or shape, luminous and unarisen, leaving it in a focus like the clear autumn sky. The text goes on to regulate the sessions of the day and night, food and sleep, and combines the ultimate with the conventional thought of awakening, supporting its advice with quotations ascribed to Nāgārjuna and others.[^dsbc892]
 
 [^dsbc892]: University of the West. (n.d.). *Ratnakaraṇḍodghāṭa - madhyamanāmopadeśaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/892

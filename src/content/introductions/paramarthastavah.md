@@ -1,23 +1,27 @@
 ---
 title: Paramārthastavaḥ
+englishTitle: Hymn to the Ultimate
 refs:
   - dsbc:156
   - dsbc:668
-summary: A short Sanskrit hymn of eleven verses praising the Buddha as beyond arising, extremes and description, classed among the Madhyamaka stotras.
+summary: A Sanskrit hymn of eleven verses, one of the hymns associated with Nāgārjuna, which praises the Buddha as unarisen, beyond extremes and beyond description.
 editions:
   - ref: dsbc:156
     history: >-
-      The romanized text is drawn from the volume Bauddha Stotra Saṃgraha edited by Janardan Shastri Pandey (Motilal Banarsidass, Varanasi, 1994). It was input by DSBC staff in 2004, proof-read by Miroj Shakya, and supplied by the Nagarjuna Institute of Exact Methods with sponsorship from the University of the West.[^dsbc156]
+      The romanised text is drawn from the volume Bauddha Stotra Saṃgraha edited by Janardan Shastri Pandey (Motilal Banarsidass, Varanasi, 1994). It was input by DSBC staff in 2004, proof-read by Miroj Shakya, and supplied by the Nagarjuna Institute of Exact Methods with sponsorship from the University of the West.[^dsbc156]
   - ref: dsbc:668
     history: >-
-      The Devanāgarī version is the parallel of the romanized text, with the same input date (2004), proof-reader, supplier and sponsor recorded in its front matter; it does not name a printed edition of its own.[^dsbc668]
-updated: 2026-11-13
+      The Devanāgarī version is the parallel of the romanised text, with the same input date (2004), proof-reader, supplier and sponsor recorded in its front matter; it does not name a printed edition of its own.[^dsbc668]
+updated: 2026-12-02
 ---
 
-The *Paramārthastava* ("Hymn on the Ultimate") is a short stotra of eleven verses addressed to the Buddha. The text in this index opens by asking how one can praise a lord who is unproduced, without foundation, and beyond the reach of speech, and then proceeds by negation: the Buddha is neither existent nor non-existent, neither permanent nor impermanent, neither far nor near, and abides in neither the cycle of rebirth nor extinguishment. Towards the end the hymn questions the act of praise itself, since all things are empty and there is no one who praises and nothing praised, and it closes by dedicating the merit so that the world may appear again in a good state.[^dsbc156]
+The *Paramārthastava* ("Hymn to the Ultimate") is a Sanskrit *stotra* of eleven verses addressed to the Buddha. It is one of the hymns associated with Nāgārjuna under the name *Catuḥstava* ("Four Hymns"), and has been translated into English as one of two hymns from that group.[^shakya1988] Which of the hymns ascribed to Nāgārjuna make up the set of four is debated.[^westerhoff]
 
-The hymn is classed here among the Madhyamaka stotras. Hymns of this kind are commonly associated with Nāgārjuna and with the "four hymns" (*Catuḥstava*), but the Stanford Encyclopedia of Philosophy notes that it is debated which of the hymns ascribed to him make up that group, and it does not discuss the *Paramārthastava* individually.[^westerhoff] Little reliable information on this hymn's date, authorship, manuscript transmission, or Tibetan and Chinese translations could be found in the sources consulted, so those matters are left open here.
+The poet begins by asking how he can praise a protector who is unarisen, without foundation, beyond comparison with anything in the world and out of the reach of speech, and then proceeds out of devotion, relying on worldly designations. The Buddha is praised by negation: he has no arising and no going or coming; he is neither existent nor non-existent, neither annihilated nor eternal, neither permanent nor impermanent; and he has no colour or size. Near the end the hymn turns on the act of praise itself, asking who is praised and by whom when all phenomena are empty. It closes by wishing that, through the merit of praising the Sugata, who is free of all going, this world may go the way of the Sugata.[^dsbc156]
+
+The romanised text of the Digital Sanskrit Buddhist Canon is taken from Janardan Shastri Pandey's anthology of Buddhist hymns, the *Bauddha Stotra Saṃgraha* (1994).[^dsbc156]
 
 [^dsbc156]: University of the West. (n.d.). *Paramārthastavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/156
 [^dsbc668]: University of the West. (n.d.). *परमार्थस्तवः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/668
 [^westerhoff]: Westerhoff, J. C. (2026). Nāgārjuna. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy*. Retrieved November 13, 2026, from https://plato.stanford.edu/entries/nagarjuna/
+[^shakya1988]: Shakya, M. B. (Trans.). (1988). Two hymns of Catuhstava of Nagarjuna. *Buddhist Himalaya, 1*(2). https://dlbs.liberal.ntu.edu.tw/FULLTEXT/JR-BH/bh117478.htm

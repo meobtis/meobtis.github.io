@@ -7,17 +7,20 @@ summary: A short Sanskrit hymn of eight verses in praise of the Buddha, each end
 editions:
   - ref: dsbc:207
     history: >-
-      The romanized text was keyed in 2004 by DSBC staff and proof-read by Miroj Shakya, from the edition of Janardan Shastri Pandey (Ed.), Bauddha Stotra Saṃgraha (Varanasi: Motilal Banarsidass, 1994); the file was supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc207]
+      The romanised text was keyed in 2004 by DSBC staff and proofread by Miroj Shakya, from the edition of Janardan Shastri Pandey (Ed.), Bauddha Stotra Saṃgraha (Varanasi: Motilal Banarsidass, 1994); the file was supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc207]
   - ref: dsbc:685
     history: >-
-      The Devanāgarī version is listed by the Digital Sanskrit Buddhist Canon as the parallel of the romanized text, which is based on Pandey's 1994 *Bauddha Stotra Saṃgraha*.[^dsbc207]
-updated: 2026-11-13
+      The Devanāgarī version of the same hymn, input in 2004 and proofread by Miroj Shakya; its record names no printed edition.[^dsbc685]
+updated: 2026-12-02
 ---
 
-The *Mahābodhivandanāṣṭaka* ("Eight Verses of Homage to the Great Awakening") is a short Sanskrit hymn of eight verses, followed by a closing colophon stating that the hymn is complete. It opens with the salutation "om namo buddhāya", and every verse ends with the same refrain, "śrīmanmahābodhimahaṃ namāmi" ("I bow to the illustrious Mahābodhi"). The Digital Sanskrit Buddhist Canon files it among the *stotra* (hymns of praise) under a group labelled *vajrāsana*.[^dsbc207]
+The *Mahābodhivandanāṣṭaka* ("Eight Verses of Homage to the Great Awakening") is a short Sanskrit hymn to the Buddha. It opens with the salutation *oṃ namo buddhāya*, and each of its first seven verses ends with the refrain *śrīmanmahābodhimahaṃ namāmi* ("I bow to the glorious great awakening").[^dsbc207] The Digital Sanskrit Buddhist Canon files it among the hymns of praise in a group labelled *vajrāsana*, after the seat of awakening.[^dsbc207]
 
-The verses praise the Buddha through a series of epithets and images: a body of golden hue and a voice like that of the kalaviṅka bird and of Brahmā; a descendant of the Śākya lineage who cut through craving and defeated Māra; a physician and a guide who serves as a bridge across the ocean of existence; and one who sends down the rain of the Dharma on beings scorched by passion. The last verse states that he became a refuge for those who take refuge, as Buddha, Dharma and Saṃgha alike.[^dsbc207]
+The hymn addresses the great awakening in the person of the Buddha. He is golden in colour, with a voice like that of the *kalaviṅka* bird and of Brahmā, compassionate, the best of men and pure in virtue and body. He was born in the line of the Śākyas, cut off craving, broke Māra and destroyed the defilements; he is a seat of knowledge and a sun, bears the excellent characteristics and has a mind set only on the welfare of beings.[^dsbc207] Like a rain cloud of awakening he released in compassion the water of the Dharma for the happiness of persons scorched by the fire of passion. He is a bridge for crossing the ocean of existence, the Tathāgata who knows reality, a lion among men and lord of the three worlds.[^dsbc207]
 
-Little reliable information about the hymn's author, date, place of composition or transmission could be found. It does not appear to have an established English title or a documented Tibetan or Chinese translation in the sources consulted, and the only source for the text identified here is the printed anthology and the digital records described above.[^dsbc207]
+The seventh verse piles up titles of sovereignty, calling him the lord even of the lords of the world, of beings, of the gods, of death and of men. The last verse says that for those to be trained he is the form of the Buddha, of the Dharma and of the Saṃgha, and that he became a refuge for those who go for refuge.[^dsbc207]
+
+The text names no author or date. It is taken from Janardan Shastri Pandey's printed anthology of Buddhist hymns.[^dsbc207]
 
 [^dsbc207]: University of the West. (n.d.). *Mahābodhivandanāṣṭakam*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/207
+[^dsbc685]: University of the West. (n.d.). *महाबोधिवन्दनाष्टकम्*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/685

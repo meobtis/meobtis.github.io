@@ -1,6 +1,6 @@
 ---
 title: Prajñāpāramitāratnaguṇasaṃcayagāthāvyākhyā
-englishTitle: Commentary on the Verses that Summarize the Perfection of Wisdom
+englishTitle: Commentary on the Verses that Summarise the Perfection of Wisdom
 refs:
   - iriab:ratnagunasamcayagathavyakhya-fragment
 summary: A Sanskrit commentary ascribed to Haribhadra on the Ratnaguṇasaṃcayagāthā, the verse Perfection of Wisdom, published from one palm leaf, probably the last, that covers the end of the work.
@@ -8,7 +8,7 @@ editions:
   - ref: iriab:ratnagunasamcayagathavyakhya-fragment
     history: >-
       Zhongxin Jiang's romanised text of the leaf in the China Ethnic Library, Beijing, published in *ARIRIAB* III (2000), pp. 119–123, and prepared from photographs given to him in the summer of 1986; Seishi Karashima translated the article from Jiang's Chinese.[^jiang2000] The digital text omits the article's introduction and apparatus; its record notes a second proofreading against page images on 15 November 2026.[^record]
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 The *Prajñāpāramitāratnaguṇasaṃcayagāthāvyākhyā* is a prose commentary on the *Ratnaguṇasaṃcayagāthā*, the verse text of the Perfection of Wisdom. The final colophon of the Sanskrit leaf calls it the work of the teacher Haribhadra.[^record] It is written in classical Sanskrit and takes up the verses, which are in Buddhist Sanskrit, by quoting their opening words and explaining them.[^jiang2000][^record] According to Tāranātha's history, as quoted by Conze, King Dharmapāla (c. 770–815) made Haribhadra one of his priests and honoured him as a teacher of the Perfection of Wisdom.[^conze1978]

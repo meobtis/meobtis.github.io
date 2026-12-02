@@ -4,23 +4,31 @@ englishTitle: The Heart of the Middle Way
 refs:
   - dsbc:240
   - dsbc:535
-summary: The Madhyamakahṛdaya(kārikā), an eleven-chapter verse treatise attributed to Bhāviveka (Bhavya) that sets out a Madhyamaka view and examines rival Buddhist and non-Buddhist doctrines.
+  - bdrc:PAE4EE59E
+summary: Bhāviveka's verse treatise in eleven chapters, which sets out a Madhyamaka path to knowledge of reality and examines the doctrines of other Buddhist and non-Buddhist schools.
 editions:
   - ref: dsbc:240
     history: >-
-      The romanised text is catalogued by the Digital Sanskrit Buddhist Canon as edited by Christian Lindtner and published by the Adyar Library and Research Centre, Chennai, in 2001.[^dsbc240] The record names no input personnel, proof-reader or sponsor.[^dsbc240]
+      The Digital Sanskrit Buddhist Canon names Christian Lindtner's edition (Chennai: The Adyar Library and Research Centre, 2001) as the source of the romanised text; the record names no input personnel, proofreader or sponsor.[^dsbc240]
   - ref: dsbc:535
     history: >-
-      This is the Devanagari version of the same Digital Sanskrit Buddhist Canon text, which is a separate record from the romanised one.[^dsbc535]
-updated: 2026-11-13
+      The Devanāgarī version of the same work in eleven chapters; its record gives neither a printed source nor input details.[^dsbc535]
+  - ref: bdrc:PAE4EE59E
+    history: >-
+      Buddhist Digital Resource Center e-text PAE4EE59E, in the Latin alphabet, whose record names Christian Lindtner's edition (The Adyar Library and Research Center, 2001).[^bdrc-pae4ee59e]
+updated: 2026-12-02
 ---
 
-The *Madhyamakahṛdaya* (more fully *Madhyamakahṛdayakārikā*, "Verses on the Heart of the Middle Way") is a verse treatise in eleven chapters attributed to the Madhyamaka master Bhāviveka, also called Bhavya. Bhāviveka also wrote an auto-commentary on it, the *Tarkajvālā* ("Blaze of Reasoning"). The first three chapters present his own Madhyamaka position, beginning with the aspiration to awakening and the ascetic's vow and turning to the search for knowledge of reality. The remaining chapters survey and criticise other doctrines: those of the Śrāvakas, the Yogācāras, the Sāṃkhyas, the Vaiśeṣikas, the Vedānta and the Mīmāṃsā, followed by a chapter on being All Knowing (which touches on Jain views) and a closing chapter of praise and characteristics.[^wiki-bhaviveka]
+The *Madhyamakahṛdaya*, or *Madhyamakahṛdayakārikā* ("Verses on the Heart of the Middle Way"), is a verse treatise by the Madhyamaka master Bhāviveka (also Bhāvaviveka or Bhavya), who lived perhaps from about 500 to 570. It has an auto-commentary, the *Tarkajvālā* ("Blaze of Reasoning"), which has been described as an early encyclopaedia of Indian philosophy. Bhāviveka is also the author of the *Prajñāpradīpa*, a commentary on Nāgārjuna, and his attack on Buddhapālita's interpretation of Madhyamaka led later Tibetans to regard him as the founder of the Svātantrika branch of the school.[^williams-bhavaviveka]
 
-Bhāviveka is generally dated to roughly the sixth century; one scholar's estimate, cited in a reference work, is about 500–560 CE, and parts of the *Tarkajvālā* may be the work of a later author.[^wiki-bhaviveka] These details come from a tertiary source only, and no further scholarly confirmation could be consulted for this introduction, so they should be treated with caution.
+The treatise opens by honouring the teacher who, out of compassion, taught in words a reality that is beyond words. It then names a threefold conduct for the accomplishment of all aims: not abandoning the aspiration to awakening, relying on the vow of a sage, and seeking knowledge of reality. These give the first three chapters their titles.[^dsbc240] The following chapters examine in turn the account of reality of the Śrāvakas, the Yogācāras, the Sāṃkhyas, the Vaiśeṣikas, the Vedānta and the Mīmāṃsā. The tenth chapter sets out the establishment of the All Knowing (*sarvajñasiddhi*), and the eleventh is on praise and characteristics.[^dsbc240]
 
-The work does not survive complete in Sanskrit. An incomplete Sanskrit manuscript exists, and a Tibetan translation by Atiśa and the translator Jayaśīla has allowed a full Sanskrit text to be reconstructed.[^wiki-bhaviveka] English translations are partial and appear in studies of individual chapters, including Malcolm David Eckel's rendering of chapters 4 and 5 with the *Tarkajvālā*, and Christian Lindtner's edition and study of the Mīmāṃsā chapter.[^wiki-bhaviveka] The text offered here is the one catalogued as edited by Lindtner and published at Adyar in 2001.[^dsbc240] Little else about this particular digital edition is documented.
+The Sanskrit survives incompletely. A palm-leaf manuscript in an eastern Indian script, perhaps of the eleventh century, seen by Rāhula Sāṅkṛtyāyana at Zhalu monastery and later kept in Lhasa, lacks one folio, covering verses 6.49–64 and 7.1–26, and also lacks verses that the Tibetan translation has at the end of the ninth chapter and the start of the tenth.[^ye2009] A second, paper manuscript with burnt edges has been reported from the Potala Palace. At the time of that survey, all Sanskrit editions rested on the first manuscript or on V. V. Gokhale's hand copy of it.[^ye2009] The digital text marks the same gaps with bracketed notes referring to the Tibetan, so that chapters seven and ten are very brief in it.[^dsbc240][^ye2009]
 
-[^wiki-bhaviveka]: Wikipedia contributors. (n.d.). Bhāviveka. *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Bh%C4%81viveka
+Individual chapters have been edited and studied by, among others, Gokhale, Annette Heitmann (chapters 1–3), Olle Qvarnström (the Vedānta chapter) and Malcolm David Eckel (chapters 4 and 5), and Christian Lindtner edited all eleven chapters in 2001.[^ye2009]
+
+[^williams-bhavaviveka]: Williams, P. (n.d.). Bhāvaviveka. In *Encyclopedia of Buddhism*. Encyclopedia.com. Retrieved December 2, 2026, from https://encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/bhavaviveka
+[^ye2009]: Ye, S. (2009). A preliminary survey of Sanskrit manuscripts of Madhyamaka texts preserved in the Tibet Autonomous Region. In E. Steinkellner, Q. Duan, & H. Krasser (Eds.), *Sanskrit manuscripts in China: Proceedings of a panel at the 2008 Beijing Seminar on Tibetan Studies, October 13 to 17* (pp. 307–336). China Tibetology Publishing House.
 [^dsbc240]: University of the West. (n.d.). *Madhyamakahṛdayaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/240
 [^dsbc535]: University of the West. (n.d.). *मध्यमकहृदयः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/535
+[^bdrc-pae4ee59e]: Buddhist Digital Resource Center. (n.d.). *Madhyamakahṛdayaḥ* (PAE4EE59E) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PAE4EE59E.md

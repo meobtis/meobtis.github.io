@@ -4,20 +4,28 @@ englishTitle: Commentary on the Analysis of Relations
 refs:
   - dsbc:522
   - bdrc:P7170188A
-summary: A Sanskrit commentary accompanying Dharmakīrti's short treatise Sambandhaparīkṣā, "Analysis of Relations", which argues that relations between existents have no real existence.
+  - dsbc:302
+summary: Prabhācandra's Sanskrit commentary on twenty-two verses of Dharmakīrti's Sambandhaparīkṣā, "Examination of Relations", which argues that relations between existents are not real.
 editions:
   - ref: dsbc:522
     history: >-
       The Digital Sanskrit Buddhist Canon text was keyed in Devanāgarī in 2007 by DSBC staff and proof-read by Milan Shakya, with the text supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West. The record leaves the printed source (editor, publisher, place, year) blank.[^dsbc522]
   - ref: bdrc:P7170188A
     history: >-
-      A copy held by the Buddhist Digital Resource Center, whose record gives the Digital Sanskrit Buddhist Canon as the original collection and names Svami Dwarikadas Shastri as editor and Bauddha Bharati as publisher, 1972.
-updated: 2026-11-27
+      A Buddhist Digital Resource Center e-text from the DSBC collection, rebuilt from the romanised DSBC file; its record names Svami Dwarikadas Shastri as editor and Bauddha Bharati as publisher, 1972.[^bdrc-p7170188a]
+  - ref: dsbc:302
+    history: >-
+      The romanised Digital Sanskrit Buddhist Canon text of the verses with Prabhācandra's commentary, based on Svami Dwarikadas Shastri's edition (Bauddha Bharati, 1972); input by DSBC staff in 2007 and proofread by Milan Shakya.[^dsbc302]
+updated: 2026-12-02
 ---
 
-The *Sambandhaparīkṣāvyākhyā* is a commentary on the *Sambandhaparīkṣā* ("Analysis of Relations"), a short work attributed to the Buddhist logician Dharmakīrti. The Stanford Encyclopedia of Philosophy counts it, with the *Saṃtānāntarasiddhi*, among his minor works and notes that its criticism of the Nyāya doctrine of inherence turns in part on the unreality of relations. It also lists Frauwallner's 1934 German edition and translation of the root text.[^tillemans2026] The Sanskrit text opens by testing proposed accounts of a relation (for example, as mutual dependence or as a fusing of forms) and argues, in verse and prose, that none holds up. The opening of the Digital Sanskrit Buddhist Canon text presents it as Dharmakīrti's work "accompanied by a commentary composed by Prabhācandra", but the DSBC record itself names neither author nor commentator.[^dsbc522]
+The *Sambandhaparīkṣāvyākhyā* is a commentary on the *Sambandhaparīkṣā* ("Examination of Relations"), a short work of the Buddhist logician Dharmakīrti that is counted among his minor writings.[^tillemans2026] The heading of the romanised e-text presents Dharmakīrti's work "accompanied by the commentary composed by Prabhācandra" (*prabhācandrakṛtavyākhyopetā*), and the closing line likewise names the commentary as Prabhācandra's.[^dsbc302]
 
-Little else could be verified about this particular commentary from the sources available: its date, its place in the commentarial tradition, any Tibetan or Chinese translation, and the printed edition used are not documented in the DSBC record, and further independent confirmation of the attribution to Prabhācandra was not found. The record of the Buddhist Digital Resource Center's copy names Svami Dwarikadas Shastri's edition (Bauddha Bharati, 1972).
+The commentary opens with an objection that, since atoms have no connection with one another, any perception of a coarse object resting on such connection would be mistaken, and goes on to ask whether a relation among things would consist in dependence or in a merging of their natures, and quotes Dharmakīrti's verses in the course of rejecting each account, in a mixture of prose argument and verse. It ends after explaining the twenty-second verse.[^dsbc302] The root text has twenty-five verses: the last three were identified in Sanskrit by Hideomi Yaita, which made a complete new edition possible.[^steinkellner2022] V. N. Jha published the Sanskrit text with Prabhācandra's commentary and an English translation in 1990.[^east-sp]
 
 [^dsbc522]: University of the West. (n.d.). *Sambandhaparīkṣāvyākhyā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/522
-[^tillemans2026]: Tillemans, T. (2026). Dharmakīrti. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy* (Summer 2026 ed.). https://plato.stanford.edu/archives/sum2026/entries/dharmakiirti/
+[^tillemans2026]: Tillemans, T. (2026). Dharmakīrti. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy*. Stanford University. Retrieved December 2, 2026, from https://plato.stanford.edu/entries/dharmakiirti/
+[^dsbc302]: University of the West. (n.d.). *Sambandhaparīkṣā*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/302
+[^bdrc-p7170188a]: Buddhist Digital Resource Center. (n.d.). *Sambandhaparīkṣā of Dharmakirti* (P7170188A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P7170188A.md
+[^steinkellner2022]: Steinkellner, E. (Ed.). (2022). *Dharmakīrti's Sambandhaparīkṣā and Devendrabuddhi's Sambandhaparīkṣāvṛtti*. Austrian Academy of Sciences Press. https://doi.org/10.1553/978OEAW88407
+[^east-sp]: Institute for the Cultural and Intellectual History of Asia. (n.d.). *Sambandhaparīkṣā by Dharmakīrti*. EAST: Epistemology and Argumentation in South Asia and Tibet. Retrieved December 2, 2026, from https://east.ikga.oeaw.ac.at/data/7/21/

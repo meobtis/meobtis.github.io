@@ -26,7 +26,8 @@ const NUKTA = '़';
 
 /** Transliterate Devanāgarī to IAST. Non-Devanāgarī characters pass through unchanged. */
 export function devaToIast(input) {
-	const s = input.normalize('NFC');
+	// Zero-width (non-)joiners only shape the Devanāgarī letters: IAST has no use for them.
+	const s = input.normalize('NFC').replace(/[\u200C\u200D]/g, '');
 	let out = '';
 	for (let i = 0; i < s.length; i++) {
 		const ch = s[i];
@@ -55,20 +56,25 @@ export const capitalise = (s) => (s ? s[0].toLocaleUpperCase() + s.slice(1) : s)
 
 /**
  * Normalise a Sanskrit title (IAST or Devanāgarī) to a loose ASCII key for matching
- * the same work across sources, e.g. "Āryaśālistambakasūtram" → "salistambakasutra".
+ * the same work across sources, e.g. "Āryaśālistambakasūtram" → "salistambaka". A title with fewer than four letters
+ * (a number, a catalogue code, a title in another script) has no key, '', and matches nothing.
  */
 export function titleKey(title) {
 	let s = hasDevanagari(title) ? devaToIast(title) : title;
 	s = s
 		.normalize('NFC')
 		.toLowerCase()
+		.replace(/\(.*?\)|\[.*?\]/g, ' ') // parenthetical notes
+		// A part number at the end ("Madhyamakāvatāra 1-5"); other numbers belong to the title ("108 Buddhist stotras").
+		.replace(/(?<![+\/\d])\s+\d+(\s*[-–]\s*\d+)?\s*$/, '')
+		// "ārya" in sandhi with the next word: ārya + a- = āryā-, + u- = āryo-, + i- = ārye-. Give the word its vowel back.
+		.replace(/^([^\p{L}\p{N}]*)āry([āoe])(?=\p{L})/u, (_, before, vowel) => before + { ā: 'a', o: 'u', e: 'i' }[vowel])
 		// Nasal variants (ṃ ṁ ṅ ñ ṇ, m̐) all collapse to "m"/"n" before diacritics are stripped.
 		.replace(/[ṃṁ]|m̐/g, 'm')
 		.replace(/[ṅñṇ]/g, 'n')
-		.replace(/\(.*?\)|\[.*?\]/g, ' ') // parenthetical notes
 		.normalize('NFD')
 		.replace(/[̀-ͯ]/g, '')
-		.replace(/[^a-z\s-]/g, ' ')
+		.replace(/[^a-z0-9\s-]/g, ' ')
 		.replace(/[-\s]+/g, ' ')
 		.trim();
 	const words = s
@@ -84,5 +90,6 @@ export function titleKey(title) {
 	s = s.replace(/n(?=[kg])|m(?=[kg])/g, 'm').replace(/nc|mc/g, 'mc').replace(/m(?=[td])/g, 'n');
 	// "X nāma mahāyānasūtram" and "X" name the same work.
 	// … and "X sūtra" and "X" (e.g. "Advayaśatikā prajñāpāramitā [sūtra]").
-	return s.replace(/(.{6,})mahayanasutra$/, '$1').replace(/(.{8,})sutra$/, '$1');
+	s = s.replace(/(.{6,})mahayanasutra$/, '$1').replace(/(.{8,})sutra$/, '$1');
+	return s.replace(/[^a-z]/g, '').length < 4 ? '' : s;
 }

@@ -4,24 +4,27 @@ refs:
   - gretil:sa_dIpaMkarazrIjJAna-mahAyAnapathasAdhanasaMgraha
   - dsbc:266
   - dsbc:558
-summary: A very short Sanskrit verse summary of the practices of the Mahāyāna path, attributed to Dīpaṃkaraśrījñāna (Atiśa).
+summary: A very short Sanskrit verse summary of the practice of the Mahāyāna path, from going for refuge to Buddhahood, ascribed to Dīpaṃkaraśrījñāna (Atiśa).
 editions:
   - ref: gretil:sa_dIpaMkarazrIjJAna-mahAyAnapathasAdhanasaMgraha
     history: >-
-      The GRETIL text was keyed in by members of the Digital Sanskrit Buddhist Canon Input Project, who contributed it to GRETIL; its legacy-format normalisation was by Reinhold Grünendahl and its TEI conversion by Maximilian Mehner.[^gretil-mps] The record names no printed source edition.
+      The GRETIL text was keyed by members of the Digital Sanskrit Buddhist Canon Input Project, with legacy-format normalisation by Reinhold Grünendahl and TEI conversion by Maximilian Mehner. The record names no printed source edition.[^gretil-mps]
   - ref: dsbc:266
     history: >-
-      The DSBC romanised text is based on Negi's edition of Atiśa's *Ekādaśagrantha* (Sarnath: Central Institute of Higher Tibetan Studies, 1992); it was input by DSBC staff in 2006, proofread by Milan Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc266]
+      The romanised DSBC text is based on R. C. Negi's edition of Atiśa's *Ekādaśagrantha* ("Eleven Works"; Sarnath: Central Institute of Higher Tibetan Studies, 1992); it was input by DSBC staff in 2006, proofread by Milan Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc266]
   - ref: dsbc:558
     history: >-
-      The Devanāgarī version is the parallel of the romanised DSBC text (book 266) and shares its source and input details.[^dsbc266]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, input in 2006 and proofread by Milan Shakya; its record names no printed edition.[^dsbc558]
+updated: 2026-12-02
 ---
 
-The *Mahāyānapathasādhanasaṃgraha* ("Compendium of the Practices of the Mahāyāna Path") is a very short Sanskrit poem of about ten verses, attributed in the colophon of the digital texts to the master Dīpaṃkaraśrījñāna, that is, Atiśa.[^dsbc266] The same colophon gives the title in a longer form, *Atisaṃkṣiptamahāyānapathasādhana*, and states that the Sanskrit was translated and settled together with the Tibetan translator Dge ba'i blo gros.[^dsbc266] The work is listed among the writings attributed to Atiśa (c. 982–1054), the Bengali scholar of Vikramaśīla who later taught in Tibet and is best known for the *Bodhipathapradīpa*.[^wiki-atisha] The DSBC edition is drawn from a printed collection of eleven works by Atiśa.[^dsbc266]
+The *Mahāyānapathasādhanasaṃgraha* ("Compendium of the Practice of the Mahāyāna Path") is a very short Sanskrit poem of nine and a half numbered verses. Its closing line gives the title in the form *Atisaṃkṣiptamahāyānapathasādhana*, "the very concise practice of the Mahāyāna path", and names the great teacher Dīpaṃkaraśrījñāna as its author.[^dsbc266] This is Atiśa (c. 982–1054), the scholar of Vikramaśīla who went to Tibet and wrote the *Bodhipathapradīpa*; the present work is listed among his writings.[^wiki-atisha] A further note says that the Indian preceptor himself and the monk Kalyāṇamati (*dGe ba'i blo gros*) translated and finalised it, a translator's note of the kind that accompanies Tibetan translations.[^dsbc266]
 
-The verses themselves, which open with homage to all buddhas and bodhisattvas, outline in compressed form a path to awakening. They move from going for refuge and abandoning harmful action, through training in virtue as the basis of the awakening mind (*bodhicitta*), to the vow to benefit beings, the six perfections and the union of wisdom and skilful means, and close with a dedication of merit and an aspiration to become a guide of the world. This account is drawn from the text itself.[^dsbc266] Little else about the work, such as its date, Tibetan translation or reception, could be established from reliable sources consulted here, and it has no established English title.
+After homage to all Buddhas and bodhisattvas, the poem advises whoever wishes to obtain the inconceivable, unsurpassed great awakening to hold to practice as the essential thing, since awakening depends on it. One goes for the threefold refuge, wards off everything unwholesome and follows pure higher virtue, which carries the awakening mind (*bodhicitta*). Urged on by the whip of awareness of death, one should quickly cross the great fear of the path of existence.[^dsbc266]
+
+Established in the aspiration and taking on the restraint for the sake of beings, the practitioner then follows the six perfections and the other practices of a bodhisattva and trains in the union of wisdom and skilful means. Cultivation is to be unceasing, like that of one who seeks fire and keeps working the fire stick, and so Buddhahood is soon reached, from which one acts effortlessly for others like a wish-fulfilling gem.[^dsbc266] The verses close by dedicating the merit of the compendium, that the world may travel the great path and that the author may reach the stage of a Buddha and become a guide of the world.[^dsbc266]
 
 [^gretil-mps]: Göttingen State and University Library. (n.d.). *Mahāyānapathasādhanasaṃgraha* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarazrIjJAna-mahAyAnapathasAdhanasaMgraha.xml
 [^dsbc266]: University of the West. (n.d.). *Mahāyānapathasādhanasaṅgrahaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/266
-[^wiki-atisha]: Atisha. (n.d.). In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Atisha
+[^dsbc558]: University of the West. (n.d.). *महायानपथसाधनसङ्ग्रहः*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/558
+[^wiki-atisha]: Wikipedia contributors. (n.d.). Atisha. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Atisha

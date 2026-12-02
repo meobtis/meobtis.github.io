@@ -5,8 +5,7 @@ titles:
   "gretil:sa_dharmakIrti-pramANavArttikakArikA": "Pramāṇavārttika"
   "gretil:sa_prAtimokSasUtra-of-the-lokottaravAdimahAsaGghika": "Prātimokṣasūtra of the Mahāsāṃghikas"
   "gretil:sa_pratyakSalakSaNa-of-the-tarkarahasya": "Tarkarahasya"
-  "iriab:sakyasimhajataka-straube-xxi": "Sarvārthasiddhajātaka"
-  "iriab:karmavibhanga-cambridge-excerpts": "Karmavibhaṅga"
+  "gretil:sa_mahAkarmavibhaGga": "Karmavibhaṅga"
   "dsbc:522": "Sambandhaparīkṣāvyākhyā"
   "gretil:sa_gopadatta-jAtakamAlA": "Jātakamālā (Gopadatta)"
   "gretil:sa_haribhaTTa-jAtakamAlA1-8--11-12--19-20--22--24--26--32--35": "Jātakamālā (Haribhaṭṭa)"
@@ -15,15 +14,15 @@ titles:
   "gretil:sa_dharmakIrti-pramANavArttisvavRtti": "Pramāṇavārttikasvavṛtti"
   "gretil:sa_dharmakIrti-subandhaparIkSA-1-25": "Sambandhaparīkṣā"
   "gretil:sa_vajracchedikA-prajJApAramitA": "Vajracchedikā Prajñāpāramitā"
-  "gretil:sa_sukhAvatIvyUhasaMkSiptamAtRkA": "Sukhāvatīvyūha"
+  "gretil:sa_sukhAvatIvyUhasaMkSiptamAtRkA": "Sukhāvatīvyūha (saṃkṣiptamātṛkā)"
+  "dsbc:59": "Sukhāvatīvyūha (vistaramātṛkā)"
   "dsbc:915": "Niṣpannakrama of the Vajrācāryanayottama"
   "dsbc:896": "Pratītyasamutpādastutisubhāṣitahṛdaya"
   "dsbc:792": "Amoghapāśakalparāja"
-  "dsbc:749": "Bauddhapāribhāṣikaśabdāḥ"
+  "dsbc:229": "Bauddhatantrakośa"
   "dsbc:191": "Bhadracarīpraṇidhāna"
   "dsbc:152": "Hārītīstotra"
   "dsbc:953": "Hevajrasādhanopāyikā"
-  "dsbc:102": "Jñānaprasthāna"
   "dsbc:131": "Rakṣākarastava"
   "dsbc:751": "Samāhitā Bhūmi"
   "dsbc:876": "Bauddhatantrokta Siddhauṣadhisaṅgraha"
@@ -49,7 +48,6 @@ titles:
   "gretil:sa_madhyamakAvatAra-1-5": "Madhyamakāvatārabhāṣya"
   "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra": "Mahāyānasūtrālaṃkārabhāṣya"
   "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm": "Nyāyabinduṭīkā"
-  "bdrc:P01118D5D": "Sāṃkhyakārikā with Māṭharavṛtti"
   "iriab:buddhapalita-vrtti-tibet-manuscripts-part-x": "Buddhapālitamūlamadhyamakavṛtti"
   "gretil:sa_vasubandhu-triMzikAvijJaptikArikA-comm": "Triṃśikāvijñaptibhāṣya"
   "gretil:sa_nAgArjuna-vigrahavyAvartanI": "Vigrahavyāvartanīvṛtti"
@@ -59,12 +57,71 @@ titles:
   "dsbc:852": "Madhyamakāvatāra"
   "gretil:sa_nAgArjuna-vigrahavyAvartanI-alt": "Vigrahavyāvartanī"
   "gretil:sa_viMzikAvRtti": "Viṃśatikā vijñaptimātratāsiddhi"
+  # Works that gather editions filed under other titles
+  "gretil:sa_buddhaghoSa-siddhArthacaritrakAvya": "Padyacūḍāmaṇi (Siddhārthacarita)"
+  "gretil:sa_ratnAkarazAnti-sAratama": "Sāratamā"
+  "gretil:sa_ratnakIrti-vAdarahasya": "Udayananirākaraṇa (Vādarahasya)"
+  "gretil:sa_vinayavinizcayaupAliparipRcchA": "Vinayaviniścaya-Upāliparipṛcchā"
+  "gretil:sa_anityatAsUtra": "Anityatāsūtra"
+  "dsbc:47": "Mahāmeghasūtra"
+  "dsbc:950": "Vajrapradīpā"
+  "dsbc:800": "Tattvajñānasaṃsiddhiṭīkā"
+  "iriab:sudhanakumara-avadana-gilgit-fe3300": "Sudhanakumārāvadāna"
+  # Works kept apart from others of the same title
+  "gretil:sa_buddhist-stotras": "Anaparāddhastotra, Praṇāmastava and other stotras"
+  "dsbc:49": "Mahāvadānasūtra (Sanskrit translation from the Chinese Dīrghāgama)"
+  "gretil:sa_ekAdazamukha": "Ekādaśamukhahṛdaya"
+  "dsbc:353": "Caryāgītikoṣa: Upodghāta"
+  "dsbc:123": "Avalokiteśvarastotra (vāsukināgarājakṛtam)"
+  "dsbc:124": "Avalokiteśvarastotra (carapatipādaviracitam)"
+  # Misspellings, editorial marks and book or journal titles in the sources
+  "iriab:sambadhavakasasutra-schoyen-fragment": "*Saṃbādhāvakāśasūtra"
+  "dsbc:276": "Abhisamayālaṃkārāloka"
+  "dsbc:889": "Abhiṣekavidhi"
+  "dsbc:893": "Ālavakasūtra"
+  "dsbc:910": "Ālokamālā"
+  "dsbc:719": "Bauddha manīṣā: Bauddheṣu pramāṇamīmāṃsā"
+  "titus:cps": "Catuṣpariṣatsūtra"
+  "dsbc:329": "Cittatattvasaṃgraha"
+  "gretil:sa_gaNapatihRdaydhAraNI": "Gaṇapatihṛdayadhāraṇī"
+  "dsbc:737": "Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā"
+  "dsbc:739": "Lupta bauddhavacana saṃgraha"
+  "gretil:sa_nAgArjuna-mahAyAnaviMzikA": "Mahāyānaviṃśikā"
+  "dsbc:772": "Mañjuśrīpārājikā"
+  "bdrc:P7ADD2815": "Varṇārhavarṇastotra"
+  "dsbc:836": "Āryamāyājālamahātantroddhṛtamaṇḍalagāthāṭippaṇī"
+  "bdrc:P80484769": "Māṇavikā (Mūlasarvāstivāda Vinaya)"
+  "dsbc:846": "Munimatālaṃkāra"
+  "gretil:sa_abhayAkaragupta-niSpaNNayogAvali": "Niṣpannayogāvalī"
+  "dsbc:971": "Paramādyatantra"
+  "dsbc:732": "Sarvaśabdābhāvacarcā"
+  "dsbc:902": "Upāsakasaṃvarāṣṭakavivaraṇam"
+  "dsbc:351": "Vajravārāhīsādhana"
+  "dsbc:818": "Vajrasattvaniṣpādanasūtra"
+  "dsbc:828": "Kriyāsaṃgrahapañjikā"
+  "dsbc:832": "Vajrayāna darśana mīmāṃsā"
+  "dsbc:82": "Advayavajrasaṅgrahaḥ"
+  # Newar manuscripts catalogued under Latin labels, named from their own text
+  "wikisource:an-88-carya-git": "Caryāgīti (Newar)"
+  "wikisource:an-89-pancharakshya-path": "Pañcarakṣā"
+  "wikisource:an-93-mahayan-sutra": "Adbhutakuladīpadharmarājakathā"
+  "wikisource:an-95-bali-raja-sambodan-katha": "Balirājasaṃbodhanakathā"
+  "wikisource:an-97-uposadh-badhan": "Upoṣadhāvadāna"
 
-# The author shown, where a source gives the root text's author for a commentary.
+# The author shown, where a source gives the root text's author for a commentary, or none.
 authors:
   "gretil:sa_vasubandhu-triMzikAvijJaptikArikA-comm": "Sthiramati"
   "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm": "Vinītadeva, Dharmottara"
   "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra": "Vasubandhu"
+  "iriab:abhidharmasamuccayavyakhya-fols-2v4-8v4": "Sthiramati or Jinaputra"
+  "dsbc:276": "Haribhadra"
+  "bdrc:P7ADD2815": "Mātṛceṭa"
+  "dsbc:846": "Abhayākaragupta"
+  "dsbc:188": "Śrīharṣadeva"
+  "dsbc:950": "Suratavajra"
+  "dsbc:353": "Śānti Bhikṣu Śāstrī"
+  # Named in the colophon of the DSBC text (its front matter gives none)
+  "dsbc:818": "Candrakīrti"
 
 # The Devanāgarī title, where the first Devanāgarī edition names a variant of it; "" shows none.
 devanagari:
@@ -77,10 +134,51 @@ devanagari:
   "dsbc:573": "महायानसूत्रालंकारः"
   "dsbc:572": ""  # DSBC titles the Bhāṣya like the root text
   "dsbc:455": ""  # DSBC titles the Vṛtti like the root text
+  # Works that gather editions filed under other titles
+  "gretil:sa_buddhaghoSa-siddhArthacaritrakAvya": "पद्यचूडामणिः (सिद्धार्थचरितम्)"
+  "gretil:sa_ratnAkarazAnti-sAratama": "सारतमा"
+  "gretil:sa_mAtRceTa-zatapaJcAzatka": "शतपञ्चाशत्कम्"
+  "gretil:sa_maJjuzrInAmasaMgIti": "मञ्जुश्रीनामसङ्गीतिः"
+  "titus:cps": "चतुष्परिषत्सूत्रम्"
+  "gretil:sa_pratItyasamutpAdavibhaGgasUtra": "प्रतीत्यसमुत्पादविभङ्गसूत्रम्"
+  "gretil:sa_anityatAsUtra": "अनित्यतासूत्रम्"
+  "dsbc:950": "वज्रप्रदीपा"
+  "gretil:sa_abhisamayAlaMkAravivaraNa": "अभिसमयालङ्कारविवरणम्"
+  "dsbc:856": "चर्यासंग्रहः"
+  "gretil:sa_ekAdazamukha": "एकादशमुखहृदयम्"
+  "gretil:sa_sukhAvatIvyUhasaMkSiptamAtRkA": "सुखावतीव्यूहः (संक्षिप्तमातृका)"
+  "dsbc:59": "सुखावतीव्यूहः (विस्तरमातृका)"
+  "dsbc:870": "स्फुटार्था अभिधर्मकोशव्याख्या"
+  "dsbc:229": "बौद्धतन्त्रकोशः"
+  "iriab:sudhanakumara-avadana-gilgit-fe3300": "सुधनकुमारावदानम्"
+  "dsbc:353": "चर्यागीतिकोषः उपोद्घातः"
+  # Garbled or misspelt Devanāgarī titles in the sources
+  "dsbc:876": "बौद्धतन्त्रोक्तसिद्धौषधिसङ्ग्रहः"
+  "dsbc:915": "निष्पन्नक्रमः (वज्राचार्यनयोत्तमः)"
+  "dsbc:910": "आलोकमाला"
+  "dsbc:719": "बौद्ध मनीषा: बौद्धेषु प्रमाणमीमांसा"
+  "dsbc:329": "चित्ततत्त्वसङ्ग्रहः"
+  "dsbc:737": "गुह्यसमाजतन्त्रप्रदीपोद्योतनटीका षट्कोटिव्याख्या"
+  "dsbc:772": "मञ्जुश्रीपाराजिका"
+  "dsbc:836": "आर्यमायाजालमहातन्त्रोद्धृतमण्डलगाथाटिप्पणी"
+  "dsbc:896": "प्रतीत्यसमुत्पादस्तुतिसुभाषितहृदयम्"
+  "dsbc:732": "सर्वशब्दाभावचर्चा"
+  "dsbc:818": "वज्रसत्त्वनिष्पादनसूत्रम्"
+  # Newar manuscripts catalogued under Latin labels
+  "wikisource:an-88-carya-git": "चर्यागीति"
+  "wikisource:an-89-pancharakshya-path": "पञ्चरक्षा"
+  "wikisource:an-93-mahayan-sutra": "अद्भुतकुलदीपधर्मराजकथा"
+  "wikisource:an-95-bali-raja-sambodan-katha": "बलिराजसंबोधनकथा"
+  "wikisource:an-97-uposadh-badhan": "उपोषधावदानम्"
+# The title of a single edition, where the source's own title is damaged.
+editionTitles:
+  "dsbc:877": "बौद्धतन्त्रोक्तसिद्धौषधिसङ्ग्रहः"
+  "gretil:sa_vimalamitra-abhidharmadIpa-comm": "Abhidharmadīpa with autocommentary Vibhāṣāprabhāvṛtti"
+  "bdrc:P2C4DE236": "Abhidharmadīpa with autocommentary Vibhāṣāprabhāvṛtti"
 ---
 
 # Titles
 
-The title shown for an edition's work (`titles`), its Devanāgarī title (`devanagari`) and, for some commentaries, its author (`authors`).
+The title shown for an edition's work (`titles`), its Devanāgarī title (`devanagari`) and, for some commentaries, its author (`authors`). `editionTitles` replaces a damaged title of one edition.
 
 An edition is named "<source>:<id>", as in its reader address /read/<source>/<id>/. After editing, run `pnpm run catalog` (add `--offline` to use the sources already fetched); the deployed site rebuilds the catalogue on every push.

@@ -4,25 +4,34 @@ refs:
   - gretil:sa_vinayasUtra-1pravrajyAvastu
   - dsbc:93
   - dsbc:455
-summary: Guṇaprabha's Vinayasūtra with its auto-commentary, on monastic discipline in the Mūlasarvāstivāda tradition; the texts here give the section on going forth (pravrajyāvastu).
+  - bdrc:P44AF562A
+summary: Guṇaprabha's own commentary on his Vinayasūtra, here for the first section, on going forth as a novice and ordination (pravrajyāvastu).
 editions:
   - ref: gretil:sa_vinayasUtra-1pravrajyAvastu
     history: >-
-      Keyed from P. V. Bapat and V. V. Gokhale's edition of the Vinayasūtra with Guṇaprabha's auto-commentary (Patna, 1982, Tibetan Sanskrit Works Series 22) by members of the Digital Sanskrit Buddhist Canon Input Project.[^gretil-vinayasutra-1]
+      Keyed from P. V. Bapat and V. V. Gokhale's edition of the *Vinayasūtra* with Guṇaprabha's auto-commentary (Patna, 1982, Tibetan Sanskrit Works Series 22) by members of the Digital Sanskrit Buddhist Canon Input Project.[^gretil-vinayasutra-1]
   - ref: dsbc:93
     history: >-
-      Romanized text based on the 1982 Patna edition by P. V. Bapat and V. V. Gokhale (K. P. Jayaswal Research Institute), input by DSBC staff in 2006 and proof-read by Miroj Shakya, with Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc93]
+      The text in Latin script based on the 1982 Patna edition by P. V. Bapat and V. V. Gokhale (K. P. Jayaswal Research Institute), input by DSBC staff in 2006 and proof-read by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc93]
   - ref: dsbc:455
     history: >-
-      The Devanāgarī version of the same DSBC text; its own catalogue record gives no editor, publisher or date.[^dsbc455]
-updated: 2026-11-30
+      The Devanāgarī version of the same DSBC text, also entered in 2006; its own catalogue record gives no editor, publisher or date.[^dsbc455]
+  - ref: bdrc:P44AF562A
+    history: >-
+      A Buddhist Digital Resource Center e-text naming Bapat and Gokhale's 1982 edition; its text was rebuilt from the DSBC file in Latin script.[^bdrc-p44af562a]
+updated: 2026-12-02
 ---
 
-These texts present the aphorisms (*sūtra*) of the *Vinayasūtra*, a work on monastic discipline (*vinaya*), together with an auto-commentary in Sanskrit. They are organised by the sections (*vastu*) of the Vinaya, beginning with the *pravrajyāvastu*, which treats going forth as a novice (*śrāmaṇera*) and ordination.[^gretil-vinayasutra-1][^dsbc93]
+The *Vinayasūtravṛtti* is the commentary that Guṇaprabha wrote on his own *Vinayasūtra*; the edition's title calls it his own explanation (*svavyākhyāna*).[^gretil-vinayasutra-1] An opening verse, with its first words restored by the editors, says that Guṇaprabha made these sūtras of the Vinaya and that a commentary on them is now to be spoken.[^gretil-vinayasutra-1]
 
-The Mūlasarvāstivāda Vinaya is the monastic code followed in Tibetan Buddhism and in the Himalayan regions that share its tradition; it survives in full in Tibetan, in a Chinese translation, and in an incomplete Sanskrit manuscript.[^wikivinaya] Beyond these editorial facts, little reliable information on the *Vinayasūtra* could be verified here: its date, the dates of Guṇaprabha, its Tibetan translation and its commentarial reception are not documented in the sources consulted, and so are not stated.
+The digital texts cover the first of the work's sections, on going forth (*pravrajyā*), which begins with admission as a novice (*śrāmaṇera*) and goes on to higher ordination.[^gretil-vinayasutra-1][^dsbc93] The commentary quotes the sūtras in turn and explains them word by word. On the very first, which introduces the "conduct of deliverance" (*niryāṇavṛtta*), it explains that the opening particle marks the topic that governs everything up to the end of the collection, and discusses what is meant by the going out from which there is no return, in relation to extinguishment. The section closes by naming itself the *pravrajyāvastu* in the author's commentary on the Vinaya.[^gretil-vinayasutra-1]
+
+Guṇaprabha's work is a digest connected with the Mūlasarvāstivāda Vinaya,[^luo2021] the code followed in Tibetan Buddhism.[^wikivinaya] Traditional accounts that make him a brahmin-born monk of Mathurā, a pupil of Vasubandhu and a teacher of King Harṣa are regarded by Paul Nietupski as uncertain.[^nietupski]
 
 [^gretil-vinayasutra-1]: Göttingen State and University Library. (n.d.). *Vinayasūtra 1, pravrajyāvastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vinayasUtra-1pravrajyAvastu.xml
 [^dsbc93]: University of the West. (n.d.). *Vinaya sūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/93
-[^wikivinaya]: Wikipedia contributors. (n.d.). Vinaya. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Vinaya
 [^dsbc455]: University of the West. (n.d.). *विनयसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/455
+[^bdrc-p44af562a]: Buddhist Digital Resource Center. (n.d.). *Vinaya Sutra* (P44AF562A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P44AF562A.md
+[^luo2021]: Luo, H. (2021). The Karmabhedavastu of Guṇaprabha's Vinayasūtra. *Acta Asiatica Varsoviensia, 34*, 97–143. https://doi.org/10.60018/AcAsVa.zueo9805
+[^wikivinaya]: Wikipedia contributors. (n.d.). Vinaya. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Vinaya
+[^nietupski]: Nietupski, P. K. (n.d.). Who was Guṇaprabha? In *Tibetan Buddhist Encyclopedia*. Retrieved December 2, 2026, from https://www.tibetanbuddhistencyclopedia.com/en/wiki/Who_Was_Gu%E1%B9%87aprabha%3F

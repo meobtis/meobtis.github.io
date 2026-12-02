@@ -8,7 +8,7 @@ editions:
   - ref: iriab:dhyani-buddhas-yasodeva-inscriptions
     history: >-
       The Sanskrit is transcribed from pages 47–51 of the 2023 article by Luo Wenhua, Oskar von Hinüber and Ruan Li, with von Hinüber's readings as printed, engraver's errors included. As in the article, the shared formula is given once, before the five verses; translations, commentary and notes, including proposed corrections, are not reproduced.[^iriab-record][^luo2023]
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 These short Sanskrit donative inscriptions are engraved on the lower rims of the pedestals of five bronze images in the Palace Museum, Beijing: Vairocana, Akṣobhya, Ratnasambhava, Amitābha and Amoghasiddhi. Luo Wenhua, Oskar von Hinüber and Ruan Li discussed the complete set in 2023. Their article gives the first reading and interpretation of the inscriptions, which is von Hinüber's part of it.[^luo2023]
@@ -21,5 +21,5 @@ The language shows Middle Indic influence, as in *śrāvaṇera* for *śrāmaṇ
 
 The statues, each 24.2 cm high, are crowned and richly inlaid, and are distinguished by their hand gestures and by pairs of animal mounts: lions, elephants, horses, peacocks and Garuḍas, in the order of the names above. Luo and Ruan conclude, provisionally since some deities remain unidentified, that the figures on the pedestals show the set to represent the Vajradhātu maṇḍala, ultimately based on the *Sarvatathāgatatattvasaṃgraha*. They also infer that the images reached the Qing court as gifts from Tibet before 1747, when they were to be installed in a chapel of the Hall of Mental Cultivation. As for the label "Dhyāni-Buddha", von Hinüber traces its first European use to Brian Hodgson in 1828 and notes that Buddhists themselves speak of the five Tathāgatas or Jinas.[^luo2023]
 
-[^luo2023]: Luo, W., Hinüber, O. von, & Ruan, L. (2023). An inscribed set of five “Dhyāni”-Buddhas from the Palace Museum, Peking. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 41–56.
+[^luo2023]: Luo, W., von Hinüber, O., & Ruan, L. (2023). An inscribed set of five “Dhyāni”-Buddhas from the Palace Museum, Peking. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 41–56.
 [^iriab-record]: MEOBTIS. (n.d.). *Inscriptions on the five Dhyāni-Buddhas (Vairocana, Akṣobhya, Ratnasambhava, Amitābha, Amoghasiddhi) donated by Yaśodeva* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/dhyani-buddhas-yasodeva-inscriptions.md

@@ -4,6 +4,8 @@ refs:
   - gretil:sa_nAgArjuna-pratItyasamutpAdahRdayavyAkhyAna
   - dsbc:249
   - dsbc:532
+  - bdrc:PC216F458
+  - bdrc:PF0542CFB
 summary: A short Sanskrit prose commentary, attributed to Nāgārjuna, on the verses of the Pratītyasamutpādahṛdaya, which gather the twelve links of contingent coarising under three headings.
 editions:
   - ref: gretil:sa_nAgArjuna-pratItyasamutpAdahRdayavyAkhyAna
@@ -15,13 +17,21 @@ editions:
   - ref: dsbc:532
     history: >-
       This is the Devanāgarī version of the DSBC text, which the romanised record lists as its parallel version.[^dsbc249]
-updated: 2026-11-13
+  - ref: bdrc:PC216F458
+    history: >-
+      A Buddhist Digital Resource Center e-text of Namdrol's text (1997), rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pc216f458]
+  - ref: bdrc:PF0542CFB
+    history: >-
+      A Buddhist Digital Resource Center e-text taken from the GRETIL collection; its metadata credit data entry to members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-pf0542cfb]
+updated: 2026-12-02
 ---
 
-The *Pratītyasamutpādahṛdayavyākhyāna* is a brief Sanskrit commentary in prose on a set of verses, the *Pratītyasamutpādahṛdaya*, which are attributed to Nāgārjuna. The text opens with a student asking where the twelve links of contingent coarising taught by the sage are to be gathered, and the first verse answers that they are comprised, without remainder, in three: the defilements, action and dissatisfaction.[^gretil-phv] The commentary then explains each term in turn, and argues that these factors arise from one another in mutual dependence, like a bundle of reeds leaning together, and not from a single cause such as nature, a creator, time or chance.[^gretil-phv]
+The *Pratītyasamutpādahṛdayavyākhyāna* is a brief Sanskrit commentary in prose on a set of verses, the *Pratītyasamutpādahṛdaya*, which are attributed to Nāgārjuna. The text opens with a student asking where the twelve links of contingent coarising taught by the sage are to be gathered, and the first verse answers that they are comprised, without remainder, in three: the defilements, action and dissatisfaction.[^gretil-phv] The commentary then explains each term in turn, and argues that these factors arise from one another in mutual dependence, like a bundle of reeds leaning together, and not from a single cause such as nature, a creator, time or chance.[^gretil-phv] From the three defilements come the two actions, from these the seven forms of dissatisfaction, and from the seven the three again, so that the wheel of existence turns, with no being apart from its designation. Asked how another world is reached if nothing at all passes over to it, the teacher offers the comparisons of recitation, a lamp, a seal, a mirror, an echo, a sun crystal, a seed and a sour taste, and concludes that the collections are linked in a new birth without anything transferring.[^gretil-phv]
 
-Both the verses and the commentary are traditionally assigned to Nāgārjuna. Modern opinion is not uniform: according to a general survey of his attributed works, Christian Lindtner counts this text among those he regards as authentically Nāgārjuna's, and T. R. V. Murti is said to accept it as well because Candrakīrti quotes it extensively.[^wikinagarjuna] That survey is a tertiary source and these scholarly judgements have not been independently verified. The date, the Tibetan and Chinese translations and the manuscript history of the work are not documented in the sources consulted, and so are not described here.
+Both the verses and the commentary are traditionally assigned to Nāgārjuna. Modern opinion is not uniform: according to a general survey of his attributed works, Christian Lindtner counts this text among those he regards as authentically Nāgārjuna's, and T. R. V. Murti is said to accept it as well because Candrakīrti quotes it extensively.[^wikinagarjuna]
 
 [^gretil-phv]: Göttingen State and University Library. (n.d.). *Pratītyasamutpādahṛdayavyākhyāna* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-pratItyasamutpAdahRdayavyAkhyAna.xml
 [^dsbc249]: University of the West. (n.d.). *Pratītyasamutpādahṛdayavyākhyānam*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/249
-[^wikinagarjuna]: Wikipedia contributors. (n.d.). Nagarjuna. Wikipedia. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Nagarjuna
+[^wikinagarjuna]: Wikipedia contributors. (n.d.). Nagarjuna. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Nagarjuna
+[^bdrc-pc216f458]: Buddhist Digital Resource Center. (n.d.). *Pratītyasamutpādahṛdayavyākhyānam* (PC216F458) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC216F458.md
+[^bdrc-pf0542cfb]: Buddhist Digital Resource Center. (n.d.). *Pratītyasamutpādahṛdayavyākhyāna* (PF0542CFB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF0542CFB.md

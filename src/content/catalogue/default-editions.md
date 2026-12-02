@@ -26,8 +26,8 @@ best:
   - "schoyen:sarvadharmapravrttinirdesa"
   # Santānāntarasiddhiṭīkā: Vinītadeva's commentary in full
   - "bdrc:PE57C5CC9"
-  # Upodghātaḥ: with the songs that follow the introduction (Devanāgarī only)
-  - "dsbc:579"
+  # Maitreyavyākaraṇa: all the verses from the first (the other GRETIL file opens at verse 31)
+  - "gretil:sa_maitreyavyAkaraNa-alt"
   # A newer critical edition of the same extent
   - "nagarjuna:mulamadhyamakakarika-ye-2011"
   # Yaita 2005
@@ -51,14 +51,14 @@ best:
 
 # Editions put first before anything else is decided (this can also change the work’s title, author and labels).
 primary:
+  # Ekādaśamukhahṛdaya: the readable text, not the re-edition with its markup and notes
+  - "gretil:sa_ekAdazamukha"
+  # Hidas 2012, rather than the older Pañcarakṣā edition
+  - "gretil:sa_mahApratisarAmahAvidyArAjJI"
   # not the Pratyakṣalakṣaṇa chapter
   - "gretil:sa_tarkarahasya"
   # all four chapters
   - "gretil:sa_pramANavArttika"
-  # the whole Jātaka, not stanzas 36–53
-  - "iriab:sarvarthasiddhajataka"
-  # the opening of the text, not two short excerpts
-  - "iriab:karmavibhanga-ms-e-part-ix"
 ---
 
 # Default editions

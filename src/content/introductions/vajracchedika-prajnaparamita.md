@@ -7,6 +7,7 @@ refs:
   - gretil:sa_vajracchedikA-prajJApAramitA-gilgit
   - dsbc:76
   - dsbc:403
+  - bdrc:P85C88B88
 summary: The Vajracchedikā Prajñāpāramitā, the Diamond Sūtra, is a short Mahāyāna perfection-of-wisdom sūtra in the form of a dialogue between the Buddha and the elder Subhūti.
 editions:
   - ref: gretil:sa_vajracchedikA-prajJApAramitA
@@ -24,14 +25,17 @@ editions:
   - ref: dsbc:403
     history: >-
       The Devanāgarī version of the same DSBC input, produced in 2004 by the DSBC staff and proof-read by Miroj Shakya. Its record gives no separate bibliographic data and pairs it with the romanised text.[^dsbc403]
-updated: 2026-11-14
+  - ref: bdrc:P85C88B88
+    history: >-
+      A Buddhist Digital Resource Center e-text of the complete sūtra, with sections numbered to 32; BDRC records no printed edition for it.[^bdrc-p85c88b88]
+updated: 2026-12-02
 ---
 
-The Vajracchedikā Prajñāpāramitā, usually called the Diamond Sūtra in English, is a short Mahāyāna sūtra of the perfection-of-wisdom (*prajñāpāramitā*) literature. Its Sanskrit title is often given in full as *Vajracchedikā nāma triśatikā prajñāpāramitā*, "the Perfection of Wisdom in Three Hundred Lines", and the text is set at Śrāvastī in the Jeta Grove, as the opening of the Sanskrit editions shows.[^dsbc76] It is a dialogue in which the Buddha answers the elder Subhūti's question about how a bodhisattva should practise and how the mind should be settled.[^wiki-diamond]
+The *Vajracchedikā Prajñāpāramitā*, usually called the Diamond Sūtra in English, is a short Mahāyāna sūtra of the perfection-of-wisdom (*prajñāpāramitā*) literature. Its Sanskrit title is often given in full as *Vajracchedikā nāma triśatikā prajñāpāramitā*, "the Perfection of Wisdom in Three Hundred Lines", and the text is set at Śrāvastī in the Jeta Grove, as the opening of the Sanskrit editions shows.[^dsbc76] It is a dialogue in which the Buddha answers the elder Subhūti's question about how a bodhisattva should practise and how the mind should be settled.[^wiki-diamond]
 
-Its teaching proceeds largely by negation: beings, characteristics, qualities and even the teachings themselves are said to be named as such only by convention, so that a bodhisattva leads countless beings to extinguishment without taking any being, or the self, to be real. The text also stresses the great merit of receiving, retaining and teaching even a four-line verse of the discourse.[^wiki-diamond] The Gilgit and Schøyen manuscripts preserve passages of this kind, such as the request for the teaching and the comparison of the merit of giving with that of expounding the text.[^gretil-gilgit]
+Its teaching proceeds largely by negation: beings, characteristics, qualities and even the teachings themselves are said to be named as such only by convention, so that a bodhisattva leads countless beings to extinguishment without taking any being, or the self, to be real. The text also stresses the great merit of receiving, retaining and teaching even a four-line verse of the discourse.[^wiki-diamond] The comparison of the merit of immense gifts, even of one's own bodies, with that of learning and teaching a verse of the discourse can be read in the Gilgit manuscript.[^gretil-gilgit]
 
-The date of composition is uncertain. Reference works summarised on Wikipedia place it between the first and fifth centuries CE, and the first Chinese translation is traditionally attributed to Kumārajīva in 401 CE; several later Chinese translations followed, and the text was also translated into Tibetan (Toh 16 in the Kangyur).[^wiki-diamond] I could not consult the primary scholarship on these points, so they should be checked against specialist sources. Sanskrit witnesses include the Gilgit manuscript edited by Schopen (1989) and fragments in the Schøyen Collection edited by Harrison and Watanabe (2006).[^gretil-gilgit][^gretil-frag] The most widely used printed Sanskrit text is Vaidya's 1961 edition.[^gretil-vajra]
+The date of composition is uncertain. The first Chinese translation is attributed to Kumārajīva in 401 CE; several later Chinese translations followed, and the text was also translated into Tibetan (Toh 16 in the Kangyur).[^wiki-diamond] Sanskrit witnesses include the Gilgit manuscript edited by Schopen (1989), of which the digital transcription begins at folio 5 and runs to the final colophon, and the Schøyen Collection manuscript edited by Harrison and Watanabe (2006), whose transcription begins with the opening of the sūtra and breaks off in section 16.[^gretil-gilgit][^gretil-frag] The most widely used printed Sanskrit text is Vaidya's 1961 edition.[^gretil-vajra]
 
 ### Manuscripts in the Schøyen Collection
 
@@ -44,3 +48,4 @@ A manuscript in the Schøyen Collection (MS 2385) contains two sūtras: the *Bha
 [^dsbc403]: University of the West. (n.d.). *Vajracchedikā nāma triśatikā prajñāpāramitā* [Devanāgarī]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/403
 [^wiki-diamond]: Wikipedia contributors. (n.d.). Diamond Sutra. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Diamond_Sutra
 [^harrisonwatanabe2006]: Harrison, P., & Watanabe, S. (2006). Vajracchedikā Prajñāpāramitā. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 3, pp. 89–132). Hermes Publishing. https://hermesorder.no/docs/BMSC_3_2006.pdf
+[^bdrc-p85c88b88]: Buddhist Digital Resource Center. (n.d.). *Vajracchedikā Prajñāpāramitā* (P85C88B88) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P85C88B88.md

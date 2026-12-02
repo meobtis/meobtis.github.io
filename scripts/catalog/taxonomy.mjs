@@ -1,7 +1,8 @@
 // MEOBTIS taxonomy: group → category (one page each) → optional section (heading within a page).
-// Groups and categories are listed in display order.
+// Groups and categories are listed in display order. How the sources' own categories map to them is set in
+// src/content/catalogue/source-categories.md, and the title rules in src/content/catalogue/classification.md.
 
-import { listContent } from '../../src/lib/content.mjs';
+import { field, listContent } from '../../src/lib/content.mjs';
 
 /** Groups and their categories, in the order shown: edit them in src/content/categories (one file per group). */
 export const TAXONOMY = listContent('categories').map(({ id, data, body }) => ({
@@ -13,75 +14,29 @@ export const TAXONOMY = listContent('categories').map(({ id, data, body }) => ({
 
 export const CATEGORY_IDS = new Set(TAXONOMY.flatMap((g) => g.categories.map((c) => `${g.id}/${c.id}`)));
 
+/** A category named in a file of src/content, checked against src/content/categories. */
+export function checkCategory(category, file) {
+	if (!CATEGORY_IDS.has(category)) throw new Error(`src/content/${file}: unknown category "${category}"`);
+	return category;
+}
+
+const MAPPING = 'catalogue/source-categories.md';
+const DSBC = field(MAPPING, 'dsbc', 'map');
+for (const name of ['sutrapitaka', 'sastrapitaka', 'tantraClasses'])
+	if (!DSBC[name] || typeof DSBC[name] !== 'object') throw new Error(`src/content/${MAPPING}: "dsbc.${name}" must be a map`);
+for (const name of ['buddhaHymns', 'bodhisattvaHymns'])
+	if (!Array.isArray(DSBC[name])) throw new Error(`src/content/${MAPPING}: "dsbc.${name}" must be a list`);
+if (!DSBC.otherTantras) throw new Error(`src/content/${MAPPING}: "dsbc.otherTantras" is missing`);
+const SARIT = field(MAPPING, 'sarit', 'map');
+for (const table of [DSBC.sutrapitaka, DSBC.sastrapitaka, SARIT])
+	for (const category of Object.values(table)) checkCategory(category, MAPPING);
+
 /** ASCII key for a DSBC category name: "yoginītantraṭīkā" / "yoginītantraṭikā" → "yoginitantratika". */
 const fold = (s) =>
-	s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z]/g, '');
-
-const TANTRA_CLASSES = {
-	kriyatantra: 'Kriyā tantra',
-	kriyatantratika: 'Kriyā tantra',
-	yogatantra: 'Yoga tantra',
-	yogottaratantra: 'Yogottara tantra',
-	yogottaratantratika: 'Yogottara tantra',
-	mahayogatantratika: 'Mahāyoga tantra',
-	yoginitantra: 'Yoginī tantra',
-	yoginitantratika: 'Yoginī tantra',
-	anuttarayogatantra: 'Anuttarayoga tantra',
-	advayatantratika: 'Advaya tantra',
-	sahajayana: 'Sahajayāna',
-	tantradarsana: 'Tantric thought',
-};
-
-const BUDDHA_HYMNS = ['sakyamuni', 'bhagavatstutih', 'saptabuddha', 'pancabuddha', 'adibuddha', 'sarvatathagata', 'triratna', 'svayambhu', 'caityabhattaraka', 'vajrasana', 'dharmadhatu', 'madhyamaka', 'pandita'];
-const BODHISATTVA_HYMNS = ['avalokitesvara', 'manjusri', 'vagisvara', 'vajrapani', 'akasagarbha', 'astamahabodhisattva', 'bodhisattvacarya'];
+	s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z]/g, '');
 
 /** Section heading for a DSBC stotra sub-category, e.g. "avalokiteśvara" → "Avalokiteśvara". */
 const stotraSection = (s) => s[0].toUpperCase() + s.slice(1).replace(/ṁ/g, 'ṃ');
-
-const SUTRA_PITAKA = {
-	agama: 'sutra/agama',
-	caturagama: 'sutra/agama',
-	nirdesa: 'sutra/mahayana-sutra',
-	mahayanasutra: 'sutra/mahayana-sutra',
-	prajnaparamita: 'sutra/prajnaparamita',
-	dharani: 'sutra/dharani',
-	avadana: 'sutra/avadana',
-	jataka: 'sutra/jataka',
-	pramana: 'sastra/pramana',
-};
-
-const SASTRA_PITAKA = {
-	abhidharma: 'sastra/abhidharma',
-	kosa: 'sastra/abhidharma',
-	sautrantika: 'sastra/abhidharma',
-	madhyamaka: 'sastra/madhyamaka',
-	yogacara: 'sastra/yogacara',
-	madhyamakayogacara: 'sastra/madhyamaka-yogacara',
-	pramana: 'sastra/pramana',
-	hetuvidya: 'sastra/pramana',
-	prajnaparamita: 'sastra/prajnaparamita-sastra',
-	lekha: 'sastra/lekha',
-	vinaya: 'vinaya/vinaya-other',
-	vividha: 'other/miscellaneous',
-	darsana: 'tantra/sadhana',
-	svestadevata: 'tantra/sadhana',
-	yogottaratantra: 'tantra/tantras',
-	advayatantratika: 'tantra/tantra-commentary',
-	mahayogatantratika: 'tantra/tantra-commentary',
-	yogottaratantratika: 'tantra/tantra-commentary',
-	yoginitantratika: 'tantra/tantra-commentary',
-	dharmadhatudarsanagitih: 'tantra/giti',
-	kavya: 'literature/kavya',
-	nataka: 'literature/nataka',
-	niti: 'literature/niti',
-	vyakarana: 'sciences/vyakarana',
-	alamkara: 'sciences/alamkara',
-	alankara: 'sciences/alamkara',
-	jyotihsastra: 'sciences/jyotisa',
-	cikitsavidya: 'sciences/cikitsa',
-	silpasastra: 'sciences/silpa',
-	adhunatana: 'other/modern',
-};
 
 /**
  * Map a DSBC category path (romanised, e.g. ["sūtrapiṭaka", "tantra", "yoga tantra"])
@@ -91,48 +46,24 @@ const SASTRA_PITAKA = {
 export function mapDsbcCategory(parts) {
 	const [pitaka, cat = '', sub = ''] = parts.map(fold);
 	if (pitaka === 'sutrapitaka') {
-		if (cat === 'tantra') return { category: 'tantra/tantras', section: TANTRA_CLASSES[fold(sub)] ?? 'Other tantras' };
-		return SUTRA_PITAKA[cat] ? { category: SUTRA_PITAKA[cat] } : null;
+		if (cat === 'tantra') return { category: 'tantra/tantras', section: DSBC.tantraClasses[sub] ?? DSBC.otherTantras };
+		return DSBC.sutrapitaka[cat] ? { category: DSBC.sutrapitaka[cat] } : null;
 	}
 	if (pitaka === 'sastrapitaka') {
 		if (cat === 'stotra') {
 			const section = sub ? stotraSection(parts[2].normalize('NFC')) : undefined;
-			if (BUDDHA_HYMNS.includes(sub)) return { category: 'stotra/stotra-buddha', section };
-			if (BODHISATTVA_HYMNS.includes(sub)) return { category: 'stotra/stotra-bodhisattva', section };
+			if (DSBC.buddhaHymns.includes(sub)) return { category: 'stotra/stotra-buddha', section };
+			if (DSBC.bodhisattvaHymns.includes(sub)) return { category: 'stotra/stotra-bodhisattva', section };
 			return { category: 'stotra/stotra-deity', section };
 		}
-		const category = SASTRA_PITAKA[cat];
+		const category = DSBC.sastrapitaka[cat];
 		if (!category) return null;
-		return TANTRA_CLASSES[cat] ? { category, section: TANTRA_CLASSES[cat] } : { category };
+		return DSBC.tantraClasses[cat] ? { category, section: DSBC.tantraClasses[cat] } : { category };
 	}
 	return null;
 }
 
 export const isVinayaPitaka = (parts) => fold(parts[0] ?? '') === 'vinayapitaka';
 
-/** Vinaya sub-category from a title. */
-export function classifyVinaya(title) {
-	const t = title.toLowerCase();
-	if (/vastu/.test(t)) return { category: 'vinaya/vinayavastu' };
-	if (/prātimokṣa|pratimoksa|karmavāc|karmavāk|upasampad|poṣadha|posadha|pravāraṇā/.test(t))
-		return { category: 'vinaya/pratimoksa' };
-	return { category: 'vinaya/vinaya-other' };
-}
-
 /** Map the category a SARIT text carries in its front matter to the MEOBTIS taxonomy. */
-export function mapSaritCategory(category) {
-	switch (category) {
-		case 'Buddhist Epistemology and Logic':
-			return { category: 'sastra/pramana' };
-		case 'Buddhist Philosophy':
-			return { category: 'sastra/madhyamaka-yogacara' };
-		case 'Buddhist Tantra':
-			return { category: 'tantra/sadhana' };
-		case 'Poetics':
-			return { category: 'sciences/alamkara' };
-		case 'Buddhist Literature':
-			return { category: 'literature/kavya' };
-		default:
-			return null;
-	}
-}
+export const mapSaritCategory = (category) => (SARIT[category] ? { category: SARIT[category] } : null);

@@ -3,22 +3,25 @@ title: Mahābodhibhaṭṭārakastotram
 refs:
   - dsbc:206
   - dsbc:684
-summary: A short Sanskrit hymn of eight verses praising the Buddha as Śākyasiṃha, listed in the Digital Sanskrit Buddhist Canon among the stotras of the Vajrāsana (Bodh Gayā) group.
+summary: A short Sanskrit hymn of eight verses praising the Buddha as Śākyasiṃha, the lion of the Śākyas, listed among the hymns of the Vajrāsana group.
 editions:
   - ref: dsbc:206
     history: >-
-      Romanized text taken from the anthology Bauddha Stotra Saṃgraha, edited by Janardan Shastri Pandey (Varanasi: Motilal Banarsidass, 1994), where it is the first item listed.[^dsbc206] The DSBC front matter records input by DSBC staff in 2004, proof-reading by Miroj Shakya, supply by the Nagarjuna Institute of Exact Methods and sponsorship by the University of the West.[^dsbc206]
+      Romanised text taken from Janardan Shastri Pandey's *Bauddha Stotra Saṃgraha* (Varanasi: Motilal Banarsidass, 1994), input by DSBC staff in 2004 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc206]
   - ref: dsbc:684
     history: >-
-      The parallel Devanāgarī version of the same text. Its front matter gives the same input details (DSBC staff, 2004; proof-reader Miroj Shakya; supplier Nagarjuna Institute of Exact Methods) but no bibliographic record of its own.[^dsbc684]
-updated: 2026-11-13
+      The Devanāgarī version of the same hymn, input in 2004 and proofread by Miroj Shakya; its record names no printed edition.[^dsbc684]
+updated: 2026-12-02
 ---
 
-The *Mahābodhibhaṭṭārakastotram* is a short Sanskrit hymn of praise (*stotra*). In the Digital Sanskrit Buddhist Canon it is catalogued among the stotras of the "vajrāsana" group, a heading that evokes the Vajrāsana, the seat of the Buddha's awakening at Bodh Gayā; the title itself names the "great awakening" (*mahābodhi*) and the venerable lord (*bhaṭṭāraka*).[^dsbc206] The digital text consists of eight verses, each ending with the same refrain, *śrīśākyasiṃhaṃ praṇamāmi nityam* ("I always bow to the glorious Śākyasiṃha"), preceded by the salutation *oṃ namaḥ śākyasiṃhāya*.[^dsbc206]
+The *Mahābodhibhaṭṭārakastotram* is a short Sanskrit hymn of praise (*stotra*). The Digital Sanskrit Buddhist Canon places it among the hymns of the *vajrāsana* group; the *Vajrāsana* is the name of the seat of the Buddha's awakening, and the title speaks of the venerable lord (*bhaṭṭāraka*) of the great awakening (*mahābodhi*).[^dsbc206] After the salutation *oṃ namaḥ śākyasiṃhāya* come eight verses, of which the first seven end with the refrain *śrīśākyasiṃhaṃ praṇamāmi nityam* ("I always bow to glorious Śākyasiṃha").[^dsbc206]
 
-The verses praise the Buddha under the epithet Śākyasiṃha, the "lion of the Śākyas". They dwell on his physical characteristics and beauty, such as his hair, forehead, eyes, arms and the "eighty minor marks", and on his epithets, including teacher, son of Māyā, compassionate victor and son of Śuddhodana. The final verse refers to his bringing the world beyond the three kinds of dissatisfaction.[^dsbc206]
+The first verse hails him as accomplished and renowned, victorious over the gods, peaceful, free from passion and of perfectly pure virtue, lord of all and mine of every good quality. The following verses are a portrait of his body: a head like a parasol, dark blue hair, the tuft between the brows on a broad forehead, large eyes like blue lotuses, a high nose, full cheeks, lips like the *bimba* fruit, the chest of a lion, a golden complexion, fine ears and arms reaching to the knees.[^dsbc206] Many of these belong to the traditional lists of the thirty-two characteristics of a great man and the eighty secondary ones, which the fifth verse mentions.[^wiki-marks][^dsbc206]
 
-Little reliable information about the hymn could be found. The DSBC catalogue entry gives no summary, and no author, date, place of composition, manuscript source or translation was identified in the sources consulted, so these remain unknown here.[^dsbc206] The Devanāgarī and romanized files are two renderings of one digital text.[^dsbc684]
+The hymn goes on to call him the foremost teacher, hero among heroes, son of Māyā, compassionate lord of conquerors, son of Śuddhodana, knower of the world and chief of sages, whose hands bear the wheel, who moves with the grace of an elephant and whose feet are honoured by gods and *asura*s. The last verse speaks of bringing to safety, through excellent awakening, the world that knows fear from the three kinds of dissatisfaction.[^dsbc206]
+
+The text names no author or date. It is known here from Pandey's anthology of Buddhist hymns.[^dsbc206]
 
 [^dsbc206]: University of the West. (n.d.). *Mahābodhibhaṭṭārakastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/206
 [^dsbc684]: University of the West. (n.d.). *महाबोधिभट्टारकस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/684
+[^wiki-marks]: Wikipedia contributors. (n.d.). Physical characteristics of the Buddha. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Physical_characteristics_of_the_Buddha

@@ -8,29 +8,20 @@
 //
 // Edition histories (front matter) may cite the same references with the same markers.
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { Marked } from 'marked';
 import { catalog, type Work } from './catalog';
+import { markersIn, splitReferences } from './footnotes.mjs';
 
 export type Introduction = CollectionEntry<'introductions'>;
+
+const marked = new Marked();
 
 const workByRef = new Map<string, Work>();
 for (const w of catalog.works) for (const e of w.editions) workByRef.set(e.ref, w);
 
-const DEFINITION = /^\[\^([^\]\s]+)\]:[ \t]+(.+)$/gm;
-const MARKER = /\[\^([^\]\s]+)\](?!:)/g;
-
-/** Split a body into its text and its reference definitions (key → APA 7 reference). */
-export function splitReferences(body: string): { text: string; references: Map<string, string> } {
-	const references = new Map<string, string>();
-	for (const [, key, ref] of body.matchAll(DEFINITION)) references.set(key, ref.trim());
-	return { text: body.replace(DEFINITION, '').trim(), references };
-}
-
-const markersIn = (s: string) => new Set([...s.matchAll(MARKER)].map((m) => m[1]));
-
 /** Check that every citation has a reference and every reference is cited; returns problems. */
 export function citationProblems(intro: Pick<Introduction, 'body' | 'data'>): string[] {
-	const { text, references } = splitReferences(intro.body ?? '');
-	const problems: string[] = [];
+	const { text, references, problems } = splitReferences(intro.body ?? '');
 	const cited = markersIn(text);
 	for (const e of intro.data.editions) for (const k of markersIn(e.history)) cited.add(k);
 	if (references.size === 0) problems.push('no references: cite sources as Markdown footnotes ([^key]) in APA 7 format');
@@ -87,5 +78,14 @@ export function composeIntroduction(intro: Introduction, editionRef: string, edi
 	return `${md}\n\n${used.map((k) => `[^${k}]: ${references.get(k)}`).join('\n')}\n`;
 }
 
-/** All references of an introduction, in the order they are defined (for structured data). */
-export const referencesOf = (intro: Introduction) => [...splitReferences(intro.body ?? '').references.values()];
+const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'" };
+
+/** A line of Markdown as plain text: emphasis, link syntax and escapes removed. */
+const plainText = (markdown: string) =>
+	(marked.parseInline(markdown) as string)
+		.replace(/<[^>]+>/g, '')
+		.replace(/&(amp|lt|gt|quot|#39);/g, (_, name: string) => ENTITIES[name]);
+
+/** All references of an introduction as plain text, in the order they are defined (for structured data). */
+export const referencesOf = (intro: Introduction) =>
+	[...splitReferences(intro.body ?? '').references.values()].map(plainText);

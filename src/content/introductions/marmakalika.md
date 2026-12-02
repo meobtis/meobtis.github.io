@@ -3,20 +3,27 @@ title: Marmakālikā
 refs:
   - dsbc:348
   - dsbc:585
-summary: A Sanskrit commentary on a Vajravārāhī practice text, divided into nine sections on blessing, worship, meditation, initiation, mantra, offerings, recitation and the keeping of vows.
+  - bdrc:P54856EDB
+summary: Vīryaśrīmitra's Sanskrit commentary, the Marmakalikā, on the Tattvajñānasaṃsiddhi, Samādhivajra's practice of the goddess Vajravārāhī, in nine sections.
 editions:
   - ref: dsbc:348
     history: >-
       The romanised text is based on an edition edited by Janardan Shastri and published at Sarnath, Varanasi, in 2000; the record gives the volume as one including the Tattvajñānasiddhi together with the Marmakālikāpañjikā.[^dsbc348]
   - ref: dsbc:585
     history: >-
-      This is the Devanagari version of the same DSBC text, derived from the same printed edition as the romanised record.[^dsbc585]
-updated: 2026-11-13
+      The Devanāgarī version of the same DSBC text; its record gives no bibliographic details or input credits of its own.[^dsbc585]
+  - ref: bdrc:P54856EDB
+    history: >-
+      A Buddhist Digital Resource Center e-text naming Janardan Shastri's edition (Sarnath, 2000) as its source.[^bdrc-p54856edb]
+updated: 2026-12-02
 ---
 
-The *Marmakālikā* is a Sanskrit work of the Buddhist tantric tradition, classed in the Digital Sanskrit Buddhist Canon among the commentaries on Yoginī tantras (*yoginītantraṭīkā*). In the digital text it is divided into nine sections, headed respectively the statement of benediction (*āśīrvādābhidhānam*), outer worship (*bāhyārcanavidhiḥ*), meditation (*bhāvanāvidhiḥ*), favouring the disciple (*śiṣyānugrahavidhiḥ*), the extraction of the mantra (*mantroddhāravidhiḥ*), worship (*pūjāvidhiḥ*), offerings (*balividhiḥ*), recitation (*japavidhiḥ*) and the keeping of the pledges (*samayaparipālanavidhiḥ*).[^dsbc348]
+The *Marmakalikā* (spelled *Marmakālikā* in the Digital Sanskrit Buddhist Canon's title) is a Sanskrit commentary of the *pañjikā* type, a gloss on words and passages, on the *Tattvajñānasaṃsiddhi*, a work on the practice of the goddess Vajravārāhī. Its colophon names it the *Marmakalikā*, a *pañjikā* on the *Tattvajñānasaṃsiddhi*, composed by the monk and great paṇḍita Vīryaśrīmitra of the Vikramaśīla monastery.[^dsbc348] The Canon files it among the commentaries on Yoginī tantras.[^dsbc348]
 
-The opening verses of the text invoke the goddess Vajravārāhī, and the commentary introduces itself as a *pañjikā* (a word-by-word gloss) that speaks of a teacher named Samādhivajra and of the practice (*sādhana*) of Vajravārāhī.[^dsbc348] The arrangement of the sections suggests a practice manual, but the sources consulted do not describe the work's contents, date, author or place of composition, and no Tibetan or Chinese translation or manuscript tradition could be documented here. Little reliable information about the text was found beyond the edition's own front matter, so these matters are left open.
+The commentator explains that after the *Saṃvarārṇava* had disappeared, the teacher Samādhivajra, favoured by the goddess, drew the instruction from his own teacher and composed the practice (*sādhana*) of Vajravārāhī.[^dsbc348] The commentary takes up the root verses phrase by phrase, often giving a second explanation that reads the outer image in terms of the yoga of the inner body, with its wheels, winds, drops and the inner fire *caṇḍālī*.[^dsbc348]
+
+The nine sections treat the benediction, outer worship, meditation, the favouring of disciples, the drawing out of the mantra, worship, food offerings (*bali*), recitation and the keeping of the pledges.[^dsbc348] After the final colophon, notes record that a student named Vijayarakṣita wrote out the book in five days, and that it was heard by Raṇamegha Pāla.[^dsbc348]
 
 [^dsbc348]: University of the West. (n.d.). *Marmakālikā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/348
 [^dsbc585]: University of the West. (n.d.). *मर्मकालिका*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/585
+[^bdrc-p54856edb]: Buddhist Digital Resource Center. (n.d.). *Marmakālikā* (P54856EDB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P54856EDB.md

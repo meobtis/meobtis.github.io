@@ -10,14 +10,15 @@ editions:
       The romanised text is based on Janardan Shastri Pandey's edition of the Bauddha Stotra Saṃgraha (Varanasi: Motilal Banarsidass, 1994). The DSBC record gives its input as 2004 by DSBC staff, proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc134]
   - ref: dsbc:622
     history: >-
-      The Devanāgarī version of the same text; the romanised record names it as the parallel Devanāgarī version of the work.[^dsbc134]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, input by DSBC staff in 2004 and proofread by Miroj Shakya, with the same supplier and sponsor; its record gives no bibliographic details.[^dsbc622]
+updated: 2026-12-02
 ---
 
-The *Ṣaḍgatistotram* is a short Sanskrit hymn (*stotra*) of six verses, followed by a colophon that calls it the "Ṣaḍgatistotra" of the venerable Āryāvalokiteśvara.[^dsbc134] The Digital Sanskrit Buddhist Canon files it under the *stotra* category in its list of hymns to Avalokiteśvara, and it is taken from the anthology *Bauddha Stotra Saṃgraha* edited by Janardan Shastri Pandey (Varanasi, 1994).[^dsbc134] The title can be read as "hymn of the six destinies", but the verses themselves do not discuss the six realms in which beings appear again in any detail.
+The *Ṣaḍgatistotram* is a short Sanskrit hymn (*stotra*) of six verses, followed by a colophon that calls it the *Ṣaḍgatistotra* of the venerable Āryāvalokiteśvara.[^dsbc134] The Digital Sanskrit Buddhist Canon files it among its hymns to Avalokiteśvara and takes the text from the anthology *Bauddha Stotra Saṃgraha* edited by Janardan Shastri Pandey (Varanasi, 1994).[^dsbc134] The title means "hymn of the six destinies", but the verses do not name or describe the six destinies in which beings appear again.[^dsbc134]
 
-The first five verses are salutations, each ending with the same refrain, "homage to him, the one made of compassion". They praise a compassionate figure who stands on a lotus, holds a lotus in the hand, wears matted hair, a crown jewel and a golden necklace, and who is called a Tathāgata and a Jina-lord who carries beings across the ocean of dissatisfaction in the cycle of rebirth.[^dsbc134] The sixth verse is a concluding statement: it names the author of the hymn as a wise man called Yacchata (or Yaccha-) and promises that those who recite it diligently will reach a splendid heavenly abode.[^dsbc134] The reading of this name and of the place name in the first verses is uncertain in the digital text.
+The first five verses are salutations, each ending with the same refrain, "homage to him, the one made of compassion". They praise a figure who stands on a lotus, holds a lotus in his hand and wears matted hair, a crest jewel and a golden necklace. He is called a Tathāgata, one who has the form of a lord of the Victors, and one who has reached the far shore of the ocean of dissatisfaction in the cycle of rebirth.[^dsbc134] The sixth verse closes the hymn: it says that a wise man made it on earth for the sake of merit and promises that those who recite it diligently will reach a splendid heavenly mansion.[^dsbc134] The words in this verse that seem to give the author's name (*yacchatarājadhīmān*) are hard to construe, as is the place name in the second verse.
 
-Little reliable information on the hymn's author, date or place of composition could be found in the sources consulted, and no Tibetan or Chinese translation or manuscript was identified. Statements about its origin should therefore be treated as unknown; only the features of the text as printed in the anthology are documented here.
+The hymn gives no date or place of composition.[^dsbc134]
 
 [^dsbc134]: University of the West. (n.d.). *Ṣaḍgatistotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/134
+[^dsbc622]: University of the West. (n.d.). *षड्गतिस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/622

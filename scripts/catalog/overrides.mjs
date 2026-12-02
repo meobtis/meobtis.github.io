@@ -13,6 +13,8 @@ export const CATEGORY_OVERRIDES = field('catalogue/categories.md', 'categories',
 export const TITLE_OVERRIDES = field('catalogue/titles.md', 'titles', 'map');
 /** Author shown for an edition's work. */
 export const AUTHOR_OVERRIDES = field('catalogue/titles.md', 'authors', 'map');
+/** The title of one edition, replacing a damaged title of the source. */
+export const EDITION_TITLES = field('catalogue/titles.md', 'editionTitles', 'map');
 /** Devanāgarī title for an edition's work; an empty string shows none. */
 export const TITLE_DEVA_OVERRIDES = field('catalogue/titles.md', 'devanagari', 'map');
 /** Edition notes shown in link labels where one source has several editions of a work. */

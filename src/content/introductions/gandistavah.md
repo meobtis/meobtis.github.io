@@ -3,20 +3,27 @@ title: Gaṇḍīstavaḥ
 refs:
   - dsbc:150
   - dsbc:639
-summary: A short Sanskrit Buddhist hymn of praise (stotra), headed as the work of Āryadeva, that invokes beings of all realms to listen to the sounding of the gaṇḍī and praises the Buddha.
+  - bdrc:PA4E64485
+summary: A Sanskrit Buddhist hymn of thirty-four verses, ascribed in its colophon to Āryadeva, on the sounding of the monastic gaṇḍī and in praise of the Buddha.
 editions:
   - ref: dsbc:150
     history: >-
-      Romanized text in the Digital Sanskrit Buddhist Canon, based on Janardan Shastri Pandey's edition of the *Bauddha Stotra Saṃgraha* (Motilal Banarsidass, Varanasi, 1994); input by DSBC staff in 2004 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc150]
+      Romanised text in the Digital Sanskrit Buddhist Canon, from Janardan Shastri Pandey's edition of the *Bauddha Stotra Saṃgraha* (Varanasi: Motilal Banarsidass, 1994). It was input by DSBC staff in 2004 and proofread by Miroj Shakya.[^dsbc150]
   - ref: dsbc:639
     history: >-
-      The Devanāgarī counterpart of the same text in the Digital Sanskrit Buddhist Canon.[^dsbc639]
-updated: 2026-11-13
+      The Devanāgarī version of the same Digital Sanskrit Buddhist Canon text; its record gives the same input date and proofreader but no printed source.[^dsbc639]
+  - ref: bdrc:PA4E64485
+    history: >-
+      A Buddhist Digital Resource Center e-text of the hymn in Pandey's 1994 anthology, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-pa4e64485]
+updated: 2026-12-02
 ---
 
-The *Gaṇḍīstava* ("Hymn of the Gaṇḍī") is a short Sanskrit verse text of the stotra (praise-poem) genre. It is catalogued in the Digital Sanskrit Buddhist Canon under the stotra section of the śāstrapiṭaka, in a sub-category named for the "gaṇḍībhaṭṭāraka", and it is a single unit without chapter divisions.[^dsbc150] The gaṇḍī is a percussion instrument used in Buddhist monasteries to call the community together; the hymn's opening verses refer to its sound as the signal for all beings to assemble and listen.[^dsbc150]
+The *Gaṇḍīstava* ("Hymn of the Gaṇḍī") is a Sanskrit hymn (*stotra*) of thirty-four numbered verses. Both its heading and its colophon ascribe it to the teacher (*ācārya*) Āryadeva. The Digital Sanskrit Buddhist Canon files it among the hymns in a group named for the *gaṇḍī*.[^dsbc150]
 
-In the text as keyed, the heading ascribes the work to the teacher (ācārya) Āryadeva.[^dsbc150] The opening verses address gods, humans, garuḍas, demons, gandharvas, yakṣas, siddhas, vidyādharas and nāgas, who are invited to hear the sound of the gaṇḍī, and later verses praise the Buddha, lord of the three worlds, and the Śākya lion.[^dsbc150] The text also includes onomatopoeic syllables imitating the instrument's sound.[^dsbc150] Beyond this front matter and the text itself, little reliable scholarly information on its date, the identity of its author, or any Tibetan or Chinese translations could be found, so the attribution is reported here as given in the edition and not independently verified.
+The *gaṇḍī* of the hymn is struck with a stick, and its sound calls living beings to come and listen. The first verse invites the gods of every level, humans, garuḍas, demons, gandharvas, yakṣas, siddhas, vidyādharas and nāgas to hear it, and later verses speak of it as the Dharma-*gaṇḍī* of the Śākya lion, which wakes beings and drives off wrongdoing. Some verses imitate its beats and the accompanying drums in strings of syllables.[^dsbc150]
+
+Much of the hymn is praise of the Buddha, in particular of his victory over Māra's armies and of his mind unmoved by Māra's daughters. One verse recalls that he attained buddhahood after giving his own body to a tigress, and another refers to his birth from Queen Māyā. Towards the middle a verse prays for a king whose realm is free of trouble, for timely rain, for the removal of every obstacle in the monastery and for mutual goodwill in the community.[^dsbc150]
 
 [^dsbc150]: University of the West. (n.d.). *Gaṇḍīstavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/150
 [^dsbc639]: University of the West. (n.d.). *गण्डीस्तवः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/639
+[^bdrc-pa4e64485]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (PA4E64485) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA4E64485.md

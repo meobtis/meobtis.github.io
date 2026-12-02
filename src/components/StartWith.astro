@@ -1,0 +1,25 @@
+---
+// The home page's "Start with" cards. The works and their order are the `start` list in the front matter of
+// src/content/docs/index.mdx.
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+import { catalog, plural, readerUrl } from '../lib/catalog';
+
+interface Props {
+	items: { ref: string; english: string }[];
+}
+
+const starters = Astro.props.items.map(({ ref, english }) => {
+	const work = catalog.works.find((w) => w.editions.some((e) => e.ref === ref));
+	if (!work) throw new Error(`src/content/docs/index.mdx: unknown edition "${ref}" (in "start")`);
+	const author = work.author ? `${work.author}, ` : '';
+	return {
+		title: work.title,
+		description: `${english}. ${author}${plural(work.editions.length, 'edition')}.`,
+		href: readerUrl(work.editions[0]),
+	};
+});
+---
+
+<CardGrid>
+	{starters.map((s) => <LinkCard {...s} />)}
+</CardGrid>

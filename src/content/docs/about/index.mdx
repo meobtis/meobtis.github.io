@@ -76,8 +76,8 @@ or [open an issue](https://github.com/meobtis/meobtis.github.io/issues).
 Each text is listed **once**, however many sources provide it. Its entry links to every
 available edition, and each link names its source. For example, a text in both
 collections might link to `GRETIL`, `DSBC` and `DSBC देवनागरी` (the Devanāgarī edition
-of the Digital Sanskrit Buddhist Canon). The ↗ link next to each edition opens the text
-on the source's own website.
+of the Digital Sanskrit Buddhist Canon). Where the source has the individual text online,
+the ↗ link next to the edition opens that original. For ARIRIAB it opens the publisher’s page for the series.
 
 ## Scripts and transliteration
 
@@ -95,9 +95,11 @@ Each edition link opens a reader page on this site. The page loads the edition's
 file directly from its source repository on GitHub and displays it. The page also shows:
 
 - the edition details from the file: source edition, contributors and licence;
-- a table of contents for texts with chapters;
-- links to the file on GitHub, to the original website, and to the other editions of the
-  same text.
+- a table of contents for texts with headings;
+- links to the file on GitHub and, where the source has the individual text online, to the
+  original;
+- switches to the other editions of the text in the same script and to the same text in the
+  other script, where there is one (another volume or recension is not offered).
 
 Many texts also have an [introduction](#introductions) above the text.
 
@@ -108,18 +110,17 @@ straight away.
 Texts are arranged in groups, broadly following the divisions of the Sanskrit canon used
 by the Digital Sanskrit Buddhist Canon:
 
-- **Sūtra:** Āgama, Mahāyāna sūtras, Prajñāpāramitā, Dhāraṇī, Avadāna and Jātaka
-- **Vinaya:** Prātimokṣa and karmavācanā, the Vinayavastu, and other Vinaya texts
-- **Śāstra:** Abhidharma, Madhyamaka, Yogācāra, Pramāṇa, Prajñāpāramitā commentaries and
-  epistles
-- **Tantra:** the tantras by class, their commentaries, sādhana and ritual texts, and
-  songs of realisation
-- **Stotra:** hymns to the Buddha, to bodhisattvas, and to goddesses and other deities
-- **Literature** and **Sciences:** kāvya, drama, gnomic verse, grammar, poetics,
-  astronomy, medicine and the arts
+<ul>
+	{catalog.groups.filter((g) => g.count > 0).map((g) => (
+		<li>
+			<strong>{g.label}:</strong> {listOf(g.categories.filter((c) => c.count > 0).map((c) => c.label))}
+		</li>
+	))}
+</ul>
 
-Where a source assigns a text to a category, that classification is used. Texts that the
-source does not classify are assigned to a category by the MEOBTIS editors. A
+Where a source assigns a text to a category, that classification is generally used. The
+MEOBTIS editors correct it where needed, and assign a category to the texts that their
+source does not classify. A
 classification is a finding aid, not a scholarly judgement on a text's date, school or
 authenticity.
 
@@ -129,8 +130,8 @@ The index is generated, not written by hand. A build script reads the metadata o
 Markdown file in each source repository and merges editions of the same work. It matches
 titles after normalising transliteration, so that `Abhisamayālaṅkāra` and
 `Abhisamayālaṃkāraḥ` are recognised as the same title, and Devanāgarī titles are
-transliterated so that they can be matched too. A small file of manual corrections
-handles the cases the rules miss. The details are in the
+transliterated so that they can be matched too. Manual corrections handle the cases
+the rules miss. The details are in the
 [README](https://github.com/meobtis/meobtis.github.io#readme).
 
 New sources will be added over time. Each new collection gets its own repository and is

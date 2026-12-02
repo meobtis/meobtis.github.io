@@ -3,20 +3,24 @@ title: Pramāṇavārttikālaṅkārabhāṣya
 refs:
   - sarit:pramanavarttikalankarabhasya-iast
   - sarit:pramanavarttikalankarabhasya
-summary: A Sanskrit commentary by Prajñākaragupta on Dharmakīrti's Pramāṇavārttika, also known as the Vārttikālaṅkāra, preserved in a manuscript and available here from a facsimile-based digital edition.
+summary: Prajñākaragupta's Sanskrit commentary on Dharmakīrti's Pramāṇavārttika, also known as the Vārttikālaṅkāra, in Rāhula Sāṅkṛtyāyana's edition of 1953.
 editions:
   - ref: sarit:pramanavarttikalankarabhasya-iast
     history: >-
-      A machine transliteration into IAST of the Devanāgarī SARIT text, which is based on the facsimile edition of the Sanskrit manuscripts of Prajñākaragupta's *Pramāṇavārttikabhāṣya* (Patna/Narita, 1998), with Rāhula Sāṅkṛtyāyana named as editor.[^sarit-pvab]
+      A machine transliteration into IAST of the Devanāgarī SARIT text, resting on the same 1953 edition.[^sarit-pvab]
   - ref: sarit:pramanavarttikalankarabhasya
     history: >-
-      The authoritative Devanāgarī text. According to its front matter, the e-text was created by SWIFT Information Technologies (Mumbai) within the DFG/NEH project SARIT and prepared for SARIT by Patrick McAllister.[^sarit-pvab]
-updated: 2026-11-13
+      The Devanāgarī text, which is authoritative. It was keyed from Rāhula Sāṅkṛtyāyana's edition (Patna: Kashi Prasad Jayaswal Research Institute, 1953; Tibetan Sanskrit Works Series 1) by SWIFT Information Technologies, Mumbai, within the DFG/NEH SARIT project, and prepared for SARIT by Patrick McAllister.[^sarit-pvab]
+updated: 2026-12-02
 ---
 
-The *Pramāṇavārttikālaṅkārabhāṣya* is a Sanskrit commentary by Prajñākaragupta on the *Pramāṇavārttika* of Dharmakīrti, the central work of Buddhist epistemology and logic. It is also known as the *Pramāṇavārttikabhāṣya* or the *Vārttikālaṅkāra*, and is counted among the principal commentaries on Dharmakīrti's text.[^sep-dharmakirti][^sarit-pvab] The digital text begins with an invocation and a verse announcing that the establishment of the means of valid knowledge (*pramāṇasiddhi*) will be set out in due order, and it follows the chapter structure of the root work, beginning with the chapter on *pramāṇasiddhi*.[^sarit-pvab]
+The *Pramāṇavārttikālaṅkārabhāṣya* is a Sanskrit commentary by Prajñākaragupta on the *Pramāṇavārttika* of Dharmakīrti, the central work of Buddhist epistemology and logic. It is also known as the *Vārttikālaṅkāra* or *Pramāṇavārttikālaṅkāra*.[^sarit-pvab] The EAST database of epistemological literature places Prajñākaragupta between about 750 and 810.[^east-persons] A later commentary on his work, the *Pramāṇavārttikālaṅkāranibandha* of Yamāri, a scholar active about 1000–1060, is the second and last to have been written on it.[^franco2026]
 
-Little reliable information on the work's date, transmission and reception could be verified for this introduction. The Stanford Encyclopedia of Philosophy notes only that Prajñākaragupta is a commentator on the *Pramāṇavārttika*, and that part of the second chapter (II.34–72) with his commentary has been translated into English by Franco (1997).[^sep-dharmakirti] The digital edition is based on a facsimile of Sanskrit manuscripts of the work published in 1998, and names Rāhula Sāṅkṛtyāyana as editor.[^sarit-pvab]
+The digital text begins with a homage to the Buddha and a verse undertaking to set out in due order the establishment of the means of valid knowledge (*pramāṇasiddhi*). Its three chapters are headed as the establishment of the means of knowledge, perception and inference for others, and are numbered in the edition's headings from two to four.[^sarit-pvab]
 
-[^sep-dharmakirti]: Dharmakīrti. (2026). In *Stanford Encyclopedia of Philosophy*. Retrieved November 13, 2026, from https://plato.stanford.edu/entries/dharmakiirti/
+Parts of the commentary have been studied in translation; Franco's study of 1997 translates verses II.34–72 of Dharmakīrti's text together with Prajñākaragupta's explanation.[^tillemans2026] The SARIT file was keyed from Sāṅkṛtyāyana's edition of 1953, and its header also records Shigeaki Watanabe's facsimile of the Sanskrit manuscripts (Patna and Narita, 1998) and the Tibetan translation in the Degé canon (no. 4221).[^sarit-pvab]
+
 [^sarit-pvab]: SARIT Project. (n.d.). *Pramāṇavārttikālaṅkārabhāṣya* [TEI XML]. SARIT: Search and Retrieval of Indic Texts. Retrieved November 13, 2026, from https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/pramanavarttikalankarabhasya.xml
+[^tillemans2026]: Tillemans, T. (2026). Dharmakīrti. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy*. Stanford University. https://plato.stanford.edu/entries/dharmakiirti/
+[^east-persons]: Epistemology and Argumentation in South Asia and Tibet. (n.d.). *Persons*. Austrian Academy of Sciences. Retrieved December 2, 2026, from https://east.ikga.oeaw.ac.at/data/persons/
+[^franco2026]: Franco, E., Matsuoka, H., Chu, J., & Li, X. (2026). *Yamāri’s Pramāṇavārttikālaṅkāranibandha: Pramāṇasiddhi chapter. Diplomatic edition with critical notes. Part 1* (Sanskrit Texts from the Tibetan Autonomous Region 28). Austrian Academy of Sciences Press. https://doi.org/10.1553/978OEAW96020

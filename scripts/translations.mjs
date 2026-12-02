@@ -7,15 +7,17 @@
 //
 //   pnpm run translations            # fetch meobtis/meobtis-en into .cache/sources and rebuild index
 //   pnpm run translations --offline  # rebuild from the existing .cache/sources/meobtis-en checkout
-//   MEOBTIS_EN_DIR=../meobtis-en pnpm run translations  # rebuild from a local checkout
+//   MEOBTIS_EN_DIR=../meobtis-en pnpm run translations  # rebuild from a local checkout, as it is
+//   MEOBTIS_SOURCES_DIR=.. pnpm run translations        # the same, from <dir>/meobtis-en (as for the catalogue)
 //
 // A page's English title is the `english_title` of the translation's front matter, else the title in
-// parentheses in its "# Title (English Title)" heading, else the one in the work's introduction.
+// parentheses in its "# Title (English Title)" heading. The run fails, keeping the old index, if it finds no
+// translations.
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
-import { checkout } from './catalog/sources.mjs';
+import { sourceDir } from './catalog/sources.mjs';
 
 const REPO = 'meobtis/meobtis-en';
 const root = fileURLToPath(new URL('..', import.meta.url));
@@ -44,38 +46,41 @@ function walkMarkdown(dir) {
 	return out.sort();
 }
 
-let sourceDir;
-if (process.env.MEOBTIS_EN_DIR) {
-	sourceDir = resolve(process.env.MEOBTIS_EN_DIR);
-} else if (args.has('--offline')) {
-	sourceDir = join(cacheDir, 'meobtis-en');
-} else {
-	mkdirSync(cacheDir, { recursive: true });
-	sourceDir = checkout(REPO, cacheDir);
-}
+if (!process.env.MEOBTIS_EN_DIR) mkdirSync(cacheDir, { recursive: true });
+const checkoutDir = process.env.MEOBTIS_EN_DIR
+	? resolve(process.env.MEOBTIS_EN_DIR)
+	: sourceDir(REPO, cacheDir, args.has('--offline'));
 
 // The site shows a translation under the same title as the work it translates.
 const catalog = JSON.parse(readFileSync(join(root, 'src/data/catalog.json'), 'utf8'));
 const workTitle = new Map(catalog.works.flatMap((w) => w.editions.map((e) => [e.ref, w.title])));
 
-/** The English title in "# Title (English Title)"; a bracketed IAST note does not count. */
+/** The English title in the "# Title (English Title)" heading that opens a translation. */
 const headingTitle = (markdown) =>
-	markdown.replace(/^---\r?\n[\s\S]*?\r?\n---/, '').match(/^\s*#\s+[^\n]*?\(([^()\n]+)\)\s*$/m)?.[1].trim();
+	markdown
+		.replace(/^\uFEFF?---\r?\n[\s\S]*?\r?\n---/, '')
+		.match(/^# [^\n]*$/m)?.[0]
+		.match(/\(([^()]+)\)\s*$/)?.[1]
+		.trim();
 
-const enRoot = join(sourceDir, 'en');
-const ilRoot = join(sourceDir, 'interlinear');
+const enRoot = join(checkoutDir, 'en');
+const ilRoot = join(checkoutDir, 'interlinear');
 const enFiles = walkMarkdown(enRoot);
+if (!enFiles.length) throw new Error(`No translations in ${enRoot}: ${targetFile} is left as it is`);
 
 const items = [];
 for (const enPath of enFiles) {
 	const rel = enPath.slice(enRoot.length + 1).split('\\').join('/');
 	const raw = readFileSync(enPath, 'utf8');
-	const fm = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
+	const fm = raw.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/);
 	const data = fm ? (parseYaml(fm[1]) ?? {}) : {};
 	const name = String(data.title ?? rel.replace(/\.md$/, '')).trim();
 	// Two translations with the same title get "-2", "-3", … so that each keeps a page of its own.
-	let slug = slugify(name);
-	for (let n = 2; items.some((i) => i.slug === slug); n++) slug = `${slugify(name)}-${n}`;
+	// A title in another script has no letters for an address: the file name then gives it.
+	const stem = slugify(name) || slugify(rel.replace(/\.md$/, ''));
+	if (!stem) throw new Error(`${rel}: neither the title nor the file name gives a page address`);
+	let slug = stem;
+	for (let n = 2; items.some((i) => i.slug === slug); n++) slug = `${stem}-${n}`;
 	// `edition` names any edition ("<source>:<id>"); `book_id` (DSBC) and `gretil_id` are the older ways.
 	const named = typeof data.edition === 'string' ? data.edition.trim() : '';
 	const ref =

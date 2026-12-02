@@ -38,7 +38,7 @@ editions:
       Folios 40r6–46v5 (2021), on the past, future and present, the wholesome, unwholesome and neutral, what is associated, and dispassion.[^li2021]
   - ref: iriab:abhidharmasamuccayavyakhya-part-xxv
     history: >-
-      Folios 46v5–51r4 (2022), on those in training, beyond training and neither, on what is abandoned by seeing, by cultivation or not at all, and on the contingently coarisen.[^li2022]
+      Folios 46v5–51r4 (2022), on those in training, beyond training and neither, on what is to be given up by seeing, by cultivation or not at all, and on the contingently coarisen.[^li2022]
   - ref: iriab:abhidharmasamuccayavyakhya-part-xxvi
     history: >-
       Folios 51r4–57v1 (2023), on the depth, classification, forward and reverse order of contingent coarising, and on causes, including the primary cause and the immediate antecedent.[^li2023]
@@ -56,7 +56,7 @@ parallels:
     ref: T 1606
     title: 大乘阿毘達磨雜集論
     url: https://cbetaonline.dila.edu.tw/en/T1606_001
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 The *Abhidharmasamuccayavyākhyā* is a commentary that combines Asaṅga's *Abhidharmasamuccaya* with the commentary on it, the *Abhidharmasamuccayabhāṣya*, placing the sentences of the latter at the corresponding points of the root text.[^li2019ibk] It therefore contains the whole root text, which was previously available in Sanskrit only in fragments. This makes it valuable for filling gaps in the *Abhidharmasamuccaya* and improving portions already published.[^li2015] Text for several missing leaves of the root manuscript has been recovered from it.[^li2018][^li2019ibk]

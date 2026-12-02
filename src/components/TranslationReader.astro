@@ -17,6 +17,7 @@ const switchId = 'interlinear-switch';
 	data-en-github-url={enGithubUrl}
 	data-il-raw-url={interlinearRawUrl}
 	data-il-github-url={interlinearGithubUrl}
+	data-pagefind-ignore
 >
 	{
 		interlinearRawUrl && (
@@ -29,7 +30,8 @@ const switchId = 'interlinear-switch';
 		)
 	}
 
-	<p class="status" role="status">Loading translation from GitHub…</p>
+	<!-- Shown by the script, so that it never appears where JavaScript is off. -->
+	<p class="status" role="status" hidden></p>
 	<article class="translation-en sl-markdown-content" lang="en"></article>
 
 	{
@@ -47,15 +49,25 @@ const switchId = 'interlinear-switch';
 
 <script>
 	import DOMPurify from 'dompurify';
-	import { Marked } from 'marked';
+	import { Marked, type MarkedExtension } from 'marked';
 	import markedFootnote from 'marked-footnote';
+	import { scrollToAnchor } from '../lib/reader';
 
-	const marked = new Marked({
+	const headings: MarkedExtension = {
 		gfm: true,
+		// The page title is the <h1>; shift the translation's own headings down a level.
 		walkTokens(token) {
 			if (token.type === 'heading') token.depth = Math.min(token.depth + 1, 6);
 		},
-	}).use(markedFootnote({ description: 'Notes', headingClass: 'notes-heading', prefixId: 'note-' }));
+	};
+	const footnotes = (prefixId: string) =>
+		markedFootnote({ description: 'Notes', headingClass: 'notes-heading', prefixId });
+	const marked = new Marked(headings).use(footnotes('note-'));
+	// For the introduction repeated in the interlinear view: its note ids must differ from the English view's.
+	const introMarked = new Marked(headings).use(footnotes('il-note-'));
+	// For single lines of the interlinear view. The footnote extension cannot be used here: its inline part fails
+	// outside a whole document.
+	const lineMarked = new Marked({ gfm: true });
 
 	function stripFrontmatterAndTitle(markdown: string): string {
 		const fm = markdown.match(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/);
@@ -71,24 +83,48 @@ const switchId = 'interlinear-switch';
 			.replace(/"/g, '&quot;');
 	}
 
+	/** Back-links: "↑" (in Noto Sans) instead of "↩", which falls back to an emoji font. */
+	const upArrows = (html: string) => html.replace(/(data-(?:il-)?note-backref[^>]*>)↩/g, '$1↑');
+
 	async function renderTranslationHtml(markdown: string): Promise<string> {
-		const body = stripFrontmatterAndTitle(markdown);
-		return (await marked.parse(body)).replace(/(data-note-backref[^>]*>)↩/g, '$1↑');
+		return upArrows(await marked.parse(stripFrontmatterAndTitle(markdown)));
 	}
 
-	async function renderInterlinearHtml(markdown: string): Promise<string> {
+	const INTRODUCTION = /^(#{2,6})[ \t]+Introduction[ \t]*$/m;
+
+	/**
+	 * The "Introduction" section of the English translation, if it has one: from its heading to the next heading of the
+	 * same or a higher level, followed by the file's footnote definitions (only those it cites are shown).
+	 */
+	function introductionOf(markdown: string): string {
 		const body = stripFrontmatterAndTitle(markdown);
+		const start = body.match(INTRODUCTION);
+		if (!start) return '';
+		const rest = body.slice(start.index! + start[0].length);
+		const next = rest.search(new RegExp(`^#{1,${start[1].length}}[ \\t]`, 'm'));
+		const section = `${start[0]}${next < 0 ? rest : rest.slice(0, next)}`;
+		const definitions = body.match(/^\[\^[^\]\n]+\]:.*(?:\n(?: {4}|\t).*)*/gm) ?? [];
+		return `${section.replace(/^\[\^[^\]\n]+\]:.*(?:\n(?: {4}|\t).*)*/gm, '').trim()}\n\n${definitions.join('\n')}\n`;
+	}
+
+	/** The interlinear view, opening with the English translation's introduction unless the file has its own. */
+	async function renderInterlinearHtml(markdown: string, english: string): Promise<string> {
+		const body = stripFrontmatterAndTitle(markdown);
+		// Blocks are separated by empty lines. Within a segment, a line holding only spaces is an empty analysis line.
 		const blocks = body
-			.split(/\r?\n\s*\r?\n/)
+			.split(/(?:\r?\n){2,}/)
+			.flatMap((b) => (/^\s*\d+\.\d+\b/.test(b) ? [b] : b.split(/\r?\n\s*\r?\n/)))
 			.map((b) => b.trim())
 			.filter(Boolean);
 
 		const parts: string[] = [];
+		const introduction = INTRODUCTION.test(body) ? '' : introductionOf(english);
+		if (introduction) parts.push(upArrows(await introMarked.parse(introduction)));
 		for (const block of blocks) {
 			const headingMatch = block.match(/^(#{1,6})\s+(.+)$/);
 			if (headingMatch && !block.includes('\n')) {
 				const depth = Math.min(headingMatch[1].length + 1, 6);
-				parts.push(`<h${depth}>${await marked.parseInline(headingMatch[2])}</h${depth}>`);
+				parts.push(`<h${depth}>${await lineMarked.parseInline(headingMatch[2])}</h${depth}>`);
 				continue;
 			}
 
@@ -96,15 +132,15 @@ const switchId = 'interlinear-switch';
 			const isSegment = /^\d+\.\d+\b/.test(lines[0]);
 
 			if (!isSegment) {
-				const htmlLines = await Promise.all(lines.map((l) => marked.parseInline(l)));
+				const htmlLines = await Promise.all(lines.map((l) => lineMarked.parseInline(l)));
 				parts.push(`<p class="il-prose">${htmlLines.join('<br>')}</p>`);
 				continue;
 			}
 
-			const saHtml = await marked.parseInline(lines[0]);
+			const saHtml = await lineMarked.parseInline(lines[0]);
 			const morphLine = lines[1];
 			const glossLine = lines[2];
-			const enLines = lines.slice(3);
+			const enLines = lines.slice(3).filter(Boolean);
 
 			const blockHtml: string[] = [`<div class="il-block">`];
 			blockHtml.push(`<p class="il-sa" lang="sa-Latn">${saHtml}</p>`);
@@ -115,7 +151,7 @@ const switchId = 'interlinear-switch';
 				blockHtml.push(`<p class="il-gloss">${escapeHtml(glossLine)}</p>`);
 			}
 			if (enLines.length > 0) {
-				const renderedEn = await Promise.all(enLines.map((l) => marked.parseInline(l)));
+				const renderedEn = await Promise.all(enLines.map((l) => lineMarked.parseInline(l)));
 				blockHtml.push(`<p class="il-en">${renderedEn.join('<br>')}</p>`);
 			}
 			blockHtml.push(`</div>`);
@@ -125,12 +161,18 @@ const switchId = 'interlinear-switch';
 		return parts.join('\n');
 	}
 
-	class MeobtisTranslation extends HTMLElement {
-		enLoaded = false;
-		ilLoaded = false;
-		enLoading?: Promise<void>;
-		ilLoading?: Promise<void>;
+	/** One of the two views: where it comes from, and how far its loading has got. */
+	interface View {
+		element: HTMLElement;
+		githubUrl: string;
+		loadingMessage: string;
+		html: () => Promise<string>;
+		loaded?: boolean;
+		loading?: boolean;
+		error?: Error;
+	}
 
+	class MeobtisTranslation extends HTMLElement {
 		connectedCallback() {
 			const input = this.querySelector<HTMLInputElement>('input[type="checkbox"][switch]');
 			const en = this.querySelector<HTMLElement>('.translation-en')!;
@@ -142,61 +184,83 @@ const switchId = 'interlinear-switch';
 				input.setAttribute('role', 'switch');
 			}
 
-			const showError = (err: unknown, githubUrl: string) => {
-				status.hidden = false;
+			const fetchText = async (url: string) => {
+				const res = await fetch(url);
+				if (!res.ok) throw new Error(`GitHub returned ${res.status}`);
+				return res.text();
+			};
+			// Both views use the English file (the interlinear view for its introduction), so it is fetched once.
+			let englishFile: Promise<string> | undefined;
+			const english = () =>
+				(englishFile ??= fetchText(this.dataset.enRawUrl!).catch((err) => {
+					englishFile = undefined;
+					throw err;
+				}));
+
+			const enView: View = {
+				element: en,
+				githubUrl: this.dataset.enGithubUrl!,
+				loadingMessage: 'Loading translation from GitHub…',
+				html: async () => renderTranslationHtml(await english()),
+			};
+			const ilView: View | undefined =
+				il && this.dataset.ilRawUrl
+					? {
+							element: il,
+							githubUrl: this.dataset.ilGithubUrl || this.dataset.enGithubUrl!,
+							loadingMessage: 'Loading interlinear translation from GitHub…',
+							html: async () => {
+								const [markdown, englishMarkdown] = await Promise.all([
+									fetchText(this.dataset.ilRawUrl!),
+									// Without the English file the view lacks only the introduction.
+									english().catch(() => ''),
+								]);
+								return renderInterlinearHtml(markdown, englishMarkdown);
+							},
+						}
+					: undefined;
+
+			let selected = enView;
+
+			/** The status line speaks for the view on screen only. */
+			const showStatus = () => {
+				const view = selected;
+				status.hidden = Boolean(view.loaded);
 				status.textContent = '';
+				if (view.loaded) return;
+				if (!view.error) {
+					status.textContent = view.loadingMessage;
+					return;
+				}
 				status.append(
-					`The translation could not be loaded (${(err as Error).message}). `,
-					Object.assign(document.createElement('a'), { href: githubUrl, textContent: 'Read it on GitHub' }),
+					`The translation could not be loaded (${view.error.message}). `,
+					Object.assign(document.createElement('a'), { href: view.githubUrl, textContent: 'Read it on GitHub' }),
 					' instead.',
 				);
 			};
 
-			const loadEn = () => {
-				if (this.enLoaded) return Promise.resolve();
-				if (this.enLoading) return this.enLoading;
-				status.hidden = false;
-				status.textContent = 'Loading translation from GitHub…';
-				this.enLoading = (async () => {
-					try {
-						const res = await fetch(this.dataset.enRawUrl!);
-						if (!res.ok) throw new Error(`GitHub returned ${res.status}`);
-						const html = await renderTranslationHtml(await res.text());
-						en.replaceChildren(DOMPurify.sanitize(html, { RETURN_DOM_FRAGMENT: true }));
-						this.enLoaded = true;
-						if (!en.hidden) status.hidden = true;
-					} catch (err) {
-						this.enLoading = undefined;
-						showError(err, this.dataset.enGithubUrl!);
-					}
-				})();
-				return this.enLoading;
-			};
-
-			const loadIl = () => {
-				if (!il || !this.dataset.ilRawUrl) return Promise.resolve();
-				if (this.ilLoaded) return Promise.resolve();
-				if (this.ilLoading) return this.ilLoading;
-				status.hidden = false;
-				status.textContent = 'Loading interlinear translation from GitHub…';
-				this.ilLoading = (async () => {
-					try {
-						const res = await fetch(this.dataset.ilRawUrl!);
-						if (!res.ok) throw new Error(`GitHub returned ${res.status}`);
-						const html = await renderInterlinearHtml(await res.text());
-						il.replaceChildren(DOMPurify.sanitize(html, { RETURN_DOM_FRAGMENT: true }));
-						this.ilLoaded = true;
-						if (!il.hidden) status.hidden = true;
-					} catch (err) {
-						this.ilLoading = undefined;
-						showError(err, this.dataset.ilGithubUrl || this.dataset.enGithubUrl!);
-					}
-				})();
-				return this.ilLoading;
+			const load = async (view: View) => {
+				if (view.loaded || view.loading) return;
+				view.loading = true;
+				view.error = undefined;
+				showStatus();
+				try {
+					const content = DOMPurify.sanitize(await view.html(), { RETURN_DOM_FRAGMENT: true });
+					// The introduction's notes go to the end of the interlinear view.
+					const notes = view === ilView ? content.querySelector('section.footnotes') : null;
+					if (notes) content.append(notes);
+					view.element.replaceChildren(content);
+					view.loaded = true;
+				} catch (err) {
+					view.error = err as Error;
+				}
+				view.loading = false;
+				showStatus();
+				if (view.loaded && view === selected) scrollToAnchor(view.element);
 			};
 
 			const apply = (showInterlinear: boolean, syncUrl: boolean) => {
-				const useIl = showInterlinear && Boolean(il);
+				const useIl = showInterlinear && Boolean(ilView);
 				if (input) {
 					input.checked = useIl;
 					if (input.hasAttribute('role')) {
@@ -206,13 +270,9 @@ const switchId = 'interlinear-switch';
 				en.hidden = useIl;
 				if (il) il.hidden = !useIl;
 
-				if (useIl) {
-					if (this.ilLoaded) status.hidden = true;
-					else void loadIl();
-				} else {
-					if (this.enLoaded) status.hidden = true;
-					else void loadEn();
-				}
+				selected = useIl ? ilView! : enView;
+				void load(selected);
+				showStatus();
 
 				if (syncUrl && input) {
 					const url = new URL(window.location.href);
@@ -222,7 +282,7 @@ const switchId = 'interlinear-switch';
 				}
 			};
 
-			const initial = Boolean(il) && new URLSearchParams(window.location.search).get('view') === 'interlinear';
+			const initial = new URLSearchParams(window.location.search).get('view') === 'interlinear';
 			apply(initial, false);
 
 			input?.addEventListener('change', () => {
@@ -332,6 +392,11 @@ const switchId = 'interlinear-switch';
 		font-size: var(--sl-text-sm);
 		color: var(--sl-color-gray-2);
 		font-style: italic;
+	}
+	.translation-interlinear :global(.footnotes),
+	.translation-en :global(.footnotes) {
+		margin-top: 2rem;
+		font-size: var(--sl-text-sm);
 	}
 	.translation-interlinear :global(.il-en) {
 		margin-top: 0.5rem;

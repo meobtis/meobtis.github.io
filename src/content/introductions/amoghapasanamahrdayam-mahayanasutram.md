@@ -20,28 +20,28 @@ editions:
       The Devanāgarī counterpart of the DSBC romanised text, listed there as its parallel version.[^dsbc384]
   - ref: bdrc:PC5447014
     history: >-
-      A romanised text in the BDRC/Openpecha collection whose front matter gives it as originating in the DSBC collection and names the same edition as DSBC (M. B. Shakya, Nepal: Nagarjuna Institute of Exact Methods, 1988).[^bdrc-pc5447014]
+      A Buddhist Digital Resource Center (OpenPecha) e-text from the DSBC collection, naming the same edition (M. B. Shakya, Nepal: Nagarjuna Institute of Exact Methods, 1988); its text here is rebuilt from the romanised DSBC file.[^bdrc-pc5447014]
   - ref: wikisource:an-91-amoha-paas-lokeshwor-path
     history: >-
-      A transcription in Devanāgarī of a Nepalese manuscript in Archive Nepal's Nepalbhasa manuscripts collection (Archive Nepal stores the scan and the volunteer transcription on Wikisource), 36 pages, all at proofreading level 3, from the scan on Wikimedia Commons to which Archive Nepal links, dated there to the 18th century; the language was assessed as Sanskrit by reading samples. The manuscript text opens with an invocation of Lokanātha and ends with a colophon naming the work as an Āryāmoghapāśanāmahṛdaya mahāyānasūtra. The text is licensed CC BY-SA 4.0.[^archive-an91][^commons-an91]
+      A transcription in Devanāgarī of a Nepalese manuscript in Archive Nepal's Nepalbhasa manuscripts collection (Archive Nepal stores the scan and the volunteer transcription on Wikisource), 36 pages, all at proofreading level 3, from the scan on Wikimedia Commons to which Archive Nepal links, dated there to the 18th century. The manuscript text opens with an invocation of Lokanātha and ends with a colophon naming the work as an Āryāmoghapāśanāmahṛdaya mahāyānasūtra. The text is licensed CC BY-SA 4.0.[^archive-an91][^commons-an91]
   - ref: wikisource:an-91-amoha-paas-lokeshwor-path-iast
     history: >-
       A machine transliteration (Aksharamukha 2.3) of the Archive Nepal Devanāgarī transcription into IAST; the Devanāgarī text remains the authoritative version.[^archive-an91]
-updated: 2026-11-22
+updated: 2026-12-02
 ---
 
 The *Amoghapāśahṛdaya* ("Heart of Amoghapāśa") is a short Sanskrit Mahāyāna sūtra of the dhāraṇī type. In the opening lines of the GRETIL text the Buddha is staying on Mount Potalaka, in the dwelling of Avalokiteśvara, when the bodhisattva rises and announces a "heart" (*hṛdaya*) named Amoghapāśarāja, which he says he received in a distant past age from a buddha, and which he offers for the benefit of beings.[^gretil-amogha]
 
 The text then describes what recitation of this heart-mantra is said to achieve: the purification of grave misdeeds, relief from a long list of fevers, pains and afflictions, protection by deities where the text circulates, and a set of twenty benefits for those who fast on the bright eighth day of the lunar month and recite it seven times.[^gretil-amogha] Its subject is the bodhisattva form of Avalokiteśvara known as Amoghapāśa, "Unfailing Noose".
 
-The work is closely tied to a much larger compendium, the *Amoghapāśakalparāja* ("Sovereign Ritual of Amoghapāśa"; Toh 686), which has been translated into English by Wiesiek Mical for 84000. Its first part also exists as a separate, slightly different text in the Tibetan canon (Toh 682, *Āryāmoghapāśahṛdaya-nāma-mahāyāna-sūtra*), which suggests that it may once have circulated independently. The same introduction reports that Chinese translations place part 1 in the second half of the sixth century CE, and the rest of the compendium about a century later; only one complete Sanskrit manuscript of the larger work is known.[^84000toh686] Little is documented in accessible sources about the short sūtra as an independent work.
+The work is closely tied to a much larger compendium, the *Amoghapāśakalparāja* ("Sovereign Ritual of Amoghapāśa"; Toh 686), which has been translated into English by Wiesiek Mical for 84000. Its first part also exists as a separate, slightly different text in the Tibetan canon (Toh 682, *Āryāmoghapāśahṛdaya-nāma-mahāyāna-sūtra*), which suggests that it may once have circulated independently. That first part was translated into Chinese by Jñānagupta in 587 (Taishō 1093), Xuanzang in 659 (T 1094), Bodhiruci in 693 (T 1095) and, in the tenth century, Dānapāla (T 1099). The same introduction reports that the Chinese translations date part 1 no later than the second half of the sixth century CE and the rest of the compendium about a century later; only one complete Sanskrit manuscript of the larger work is known.[^84000toh686]
 
 The text also survives in a Nepalese manuscript, in Archive Nepal's Nepalbhasa manuscripts collection. It begins with an invocation of Lokanātha (Avalokiteśvara) and, like the GRETIL text, places the Buddha on Mount Potalaka, and its colophon names it as an *Āryāmoghapāśanāmahṛdaya mahāyānasūtra*, so it appears to be the same short sūtra. The scan is dated "18th century" on Wikimedia Commons, and the opening of the sūtra in this manuscript agrees closely with the BDRC romanisation of M. B. Shakya's edition.[^archive-an91][^commons-an91][^bdrc-pc5447014]
 
 [^gretil-amogha]: Göttingen State and University Library. (n.d.). *Amoghapāśanāmahṛdayaṃ mahāyānasūtram* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amoghapAzahRdayasUtra-mz.xml
 [^dsbc9]: University of the West. (n.d.). *Ārya amoghapāśahṛdaya nāma mahāyānasūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/9
 [^dsbc384]: University of the West. (n.d.). *आर्यामोघपाशहृदय नाम महायानसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/384
-[^84000toh686]: Mical, W. (Trans.). (n.d.). *The sovereign ritual of Amoghapāśa* (Toh 686). 84000: Translating the Words of the Buddha. Retrieved November 13, 2026, from https://www.84000.co/translation/toh686
+[^84000toh686]: Mical, W. (Trans.). (n.d.). *The sovereign ritual of Amoghapāśa* (Toh 686): Introduction. 84000: Translating the Words of the Buddha. Retrieved December 2, 2026, from https://84000.co/translation/toh686/UT22084-092-001-introduction
 
 [^bdrc-pc5447014]: Openpecha. (n.d.). *Arya Amoghpash hrdaya nama Mahayana Sutra* (PC5447014) [Text collection record]. Buddhist Digital Resource Center. Retrieved November 22, 2026, from https://github.com/Openpecha-Data/PC5447014
 [^archive-an91]: Archive Nepal. (n.d.). *Amoha Paas Lokeshwor Path* [Manuscript, Nepalbhasa manuscripts collection]. Archive Nepal. Retrieved November 22, 2026, from https://www.archivenepal.org/search?q=Amoha%20Paas%20Lokeshwor%20Path

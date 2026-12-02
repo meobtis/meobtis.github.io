@@ -40,6 +40,13 @@ Fetch each edition's Markdown URL and read only its YAML front matter (stop at t
   (input personnel and date, proof-reader, supplier, sponsor).
 - SARIT: `source_edition` (the printed edition the text was keyed from), `contributors`
   (data entry and encoding), `funder`, `licence`.
+- ARIRIAB, Mahāvastu, Nāgārjuna, Schøyen: `source_edition`, `editor`, `manuscript`,
+  `conventions` and `omitted` (ARIRIAB also `source_pdf`).
+- BDRC: `editor`, `publisher`, `year`, `data_entry`, `original_collection`, `rebuilt_from`
+  (the DSBC file the text was rebuilt from) and any `…_note`.
+- Archive Nepal (Wikisource): `wikisource_index`, `pages`, `proofreading`, `language_note`,
+  `note`.
+- TITUS: `source_edition`, `contributors`, `copyright`.
 
 These are the facts for each edition's history. Also look at the first lines of the text
 to confirm which work it is.
@@ -48,15 +55,22 @@ to confirm which work it is.
 
 Run several searches in one turn, e.g. `"<title>" sūtra`, `"<title>" Sanskrit manuscript`,
 `"<title>" edition <editor from front matter>`, the English title, and the
-Tibetan/Chinese title if known. Prefer, in this order:
+Tibetan/Chinese title if known. The owner's library (`/Volumes/Cloud/ChrisTham/Buddhism`:
+Anālayo's books, the Gāndhārī papers, ARIRIAB, Schøyen) holds primary sources; read the
+actual text before citing it, and say so where a PDF has no text layer.
+
+**Prefer recent scholarship** to older surveys and textbooks. For comparative studies and
+for the origins and dating of the Mahāyāna, check claims against Anālayo, Harrison, Drewes,
+Silk, Falk and Strauch, not against older surveys such as Skilton (1994). Among kinds of
+source, prefer, in this order:
 
 1. Scholarly reference works and project introductions: Brill's Encyclopedia of Buddhism,
    the Princeton Dictionary of Buddhism, 84000 (introductions to translations), the Stanford
    Encyclopedia of Philosophy, the GRETIL and DSBC pages themselves, publisher or library
    catalogue records for the printed edition.
 2. Academic articles, theses and book chapters (abstracts and previews are fine).
-3. Wikipedia and other tertiary sources, **only as leads**: verify a claim elsewhere before
-   using it, and cite the source you verified it in.
+3. Wikipedia, which may be used as a source; where scholarship covers the same point, cite
+   the scholarship.
 
 Gather: the **best-known English title** of the work (the name used in English-language
 scholarship and translations, e.g. "The Heart Sūtra", "The Lotus Sūtra", "The Root Verses on
@@ -96,6 +110,11 @@ Create `src/content/introductions/<suggestedFile>` from [template.md](template.m
   partial text). 1–3 sentences each, from step 2 plus research. Leave out an edition rather
   than guess. Cite with the same footnote markers as the body (e.g. the GRETIL or DSBC
   record of that edition); every reference must still be defined at the end of the body.
+- **`parallels`** (optional): Pāli and Chinese parallels, each with `tradition` (`pali` or
+  `chinese`), `ref` (e.g. `DN 14`, `SĀ 287 (T 99)`), `title` (optional) and `url`. Add one only
+  where a scholarly source confirms the parallel. Link only to `tipitaka2500.github.io` (Pāli),
+  `tidipa.github.io` (the owner's translations of selected Pāli texts) and
+  `cbetaonline.dila.edu.tw` (Chinese); the build rejects other hosts.
 - **`updated`**: today's date (YYYY-MM-DD).
 
 ### Citations: APA 7 references as Markdown footnotes
@@ -168,9 +187,9 @@ pnpm build
 ```
 
 `check` validates refs (all must exist and belong to one work), required fields, length,
-footnotes (every marker defined, every reference cited) and the APA 7 shape of each
-reference (a date in parentheses, ending with a DOI or URL); it warns if `englishTitle` is
-missing. `pnpm build` validates the schema and fails on bad refs or footnotes. Fix any
+footnotes (every marker defined, every reference cited, each reference on one line), unknown
+front matter keys and the APA 7 shape of each reference (a date in parentheses); it warns if
+`englishTitle` is missing or a reference does not end with a DOI or URL. `pnpm build` validates the schema and fails on bad refs or footnotes. Fix any
 errors. Then preview a reader page of the work (`pnpm dev`, open `/read/<source>/<id>/`)
 and confirm the English title, Introduction, edition history and numbered References
 render.

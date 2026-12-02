@@ -3,20 +3,30 @@ title: Mahāprātihāryasūtra
 refs:
   - dsbc:967
   - dsbc:968
-summary: A short Sanskrit sūtra, in a fragmentary state, on a contest of miraculous powers between the Buddha and rival teachers, set at Rājagṛha and involving King Prasenajit.
+  - iriab:mahapratiharyasutra
+summary: A fragmentary Sanskrit sūtra, known from Gilgit birch-bark folios, on the Buddha's great display of miraculous power against six rival teachers.
 editions:
   - ref: dsbc:967
     history: >-
-      The DSBC record gives no printed source for this romanized text: its bibliography fields are empty. It lists Miroj as input personnel (2025), Miroj Shakya as proof-reader, the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor.[^dsbc967]
+      Romanised text input by Miroj in 2025 and proofread by Miroj Shakya, with the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor. Its bibliography fields are empty.[^dsbc967] Its wording agrees with Sirisawad's transliteration, down to the editorial brackets.[^dsbc967][^iriab-mph]
   - ref: dsbc:968
     history: >-
-      The Devanagari version of the same text, with the same technical details (input 2025 by Miroj, proof-reading by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies, sponsored by the University of the West) and, likewise, no bibliographic source recorded.[^dsbc968]
-updated: 2026-11-13
+      The Devanāgarī version of the same text, with the same input and proofreading details (2025) and no printed source.[^dsbc968]
+  - ref: iriab:mahapratiharyasutra
+    history: >-
+      Natchapol Sirisawad's transliteration from the Gilgit Buddhist Manuscripts, New Delhi Collection, serial nos. 21 (folios 36, 37, 39, 41 and 46) and 56h (folio 143), on birch bark in Gilgit/Bamiyan type II script of the seventh to eighth century (*ARIRIAB* 24, 2021, pp. 65–98; Sanskrit text pp. 71–93).[^iriab-mph]
+updated: 2026-12-02
 ---
 
-The *Mahāprātihāryasūtra* ("Sūtra of the Great Miracle") is a short Sanskrit text of the sūtra (āgama) class, preserved in a state that the editors' angle brackets and parentheses mark as incomplete or conjecturally restored. In the digital edition it consists of a single chapter of roughly 380 lines.[^dsbc967] No established English title was found in the sources consulted.
+The *Mahāprātihāryasūtra* ("Sūtra of the Great Miracle") tells of the contest of miraculous powers between the Buddha and six rival teachers. The Sanskrit text given here survives incompletely on a few birch-bark folios from Gilgit, with gaps and restorations marked, and breaks off in the middle of the display.[^iriab-mph]
 
-The text opens with the Buddha staying at the Veṇuvana in Rājagṛha, honoured by kings, brahmins and householders and well supplied with the requisites, while the rival teachers (*tīrthika*) receive no such honour. Māra then decides to trouble the Buddha by troubling these teachers, and the text names six teachers, beginning with Pūraṇa and Maskarin Gośālīputra, who claim to be All Knowing. The teachers resolve to match the Buddha's superhuman displays of miraculous power (*uttaramanuṣyadharma-ṛddhiprātihārya*), doubling or tripling whatever he shows. Later passages involve King Prasenajit of Kosala, a pavilion built for the display, and a request that the Buddha show such a miracle to humble the rival teachers and delight gods and humans.[^dsbc967] This summary rests on a reading of the Sanskrit text itself; no scholarly study of this particular work was available to the author of this note, and little about its date, provenance, manuscript source or translations is documented in the sources consulted.
+It begins at the Bamboo Grove in Rājagṛha, where the Buddha is honoured and well supplied while the other teachers are neglected. Māra, having failed to trouble the Buddha, decides to trouble them instead. In the guise of one of them he performs wonders of fire, heat, rain and lightning before the others, so that each of the six, Pūraṇa and Maskarin Gośālīputra among them, comes to think that all the rest have great powers and only he is lacking.[^iriab-mph] Meeting in a debating hall and lamenting their lost honour, they resolve to challenge the wanderer Gautama and to show two miracles for each of his.[^iriab-mph]
+
+They approach King Bimbisāra and later King Prasenajit of Kosala. When Prasenajit asks the Buddha to display his powers, the Buddha replies that this is not how he teaches his disciples to behave, but the king repeats the request. Further episodes concern the teachers' search for allies, among whom is the aged wanderer Subhadra of Kuśinagarī, and the mutilation of Prince Kāla, the king's half-brother, with Ānanda's arrival on the scene.[^iriab-mph] In the surviving conclusion the Buddha sends the young brahmin Uttara ahead; empowered by the Buddha, Uttara flies like a king of geese into the pavilion built for the display. The teachers, invited to begin, ask the king to wait, and the gardener Gaṇḍaka brings a great tree from Mount Gandhamādana by miraculous power, where the text ends.[^iriab-mph]
+
+The same story, with much shared wording in its opening, is told as the twelfth tale of the *Divyāvadāna*, also entitled *Prātihāryasūtra*.[^gretil-divy]
 
 [^dsbc967]: University of the West. (n.d.). *Mahāprātihāryasūtra*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/967
 [^dsbc968]: University of the West. (n.d.). *महाप्रतिहार्यसूत्र*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/968
+[^iriab-mph]: Sirisawad, N. (Ed.). (2021). *Mahāprātihāryasūtra* (Gilgit manuscripts, New Delhi Collection nos. 21 and 56h) [Digital edition record, from *ARIRIAB* 24, 65–98]. MEOBTIS ARIRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mahapratiharyasutra.md
+[^gretil-divy]: Göttingen State and University Library. (n.d.). *Divyāvadāna* [TEI XML]. GRETIL. Retrieved December 2, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_divyAvadAna.xml

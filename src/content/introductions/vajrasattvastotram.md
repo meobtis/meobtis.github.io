@@ -3,22 +3,20 @@ title: Vajrasattvastotram
 refs:
   - dsbc:209
   - dsbc:683
-summary: A short Sanskrit hymn of eight verses in praise of Vajrasattva, with homage to other Buddhist figures, edited in the Bauddha Stotra Saṃgraha.
+summary: A short Sanskrit hymn of eight verses honouring Vajrasattva, Lokanātha, Śākyamuni, Tārā and other female deities.
 editions:
   - ref: dsbc:209
     history: >-
-      The romanized text is based on Janardan Shastri Pandey's edition in the *Bauddha Stotra Saṃgraha* (Motilal Banarsidass, Varanasi, 1994). The DSBC record gives its input as the work of DSBC staff in 2004, proof-read by Miroj Shakya, with the text supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc209]
+      The romanised text is based on Janardan Shastri Pandey's edition in the *Bauddha Stotra Saṃgraha* (Motilal Banarsidass, Varanasi, 1994). The DSBC record gives its input as the work of DSBC staff in 2004, proof-read by Miroj Shakya, with the text supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc209]
   - ref: dsbc:683
     history: >-
-      The Devanāgarī version is the parallel of the romanized text, with the same input details (DSBC staff, 2004; proof-reader Miroj Shakya; supplier Nagarjuna Institute of Exact Methods; sponsor University of the West). Its record gives no bibliographic details of its own.[^dsbc683]
-updated: 2026-11-13
+      The Devanāgarī form of the same DSBC text, input by DSBC staff in 2004 and proofread by Miroj Shakya, with the same supplier and sponsor; its record gives no bibliographic details of its own.[^dsbc683]
+updated: 2026-12-02
 ---
 
-The *Vajrasattvastotram* ("Hymn to Vajrasattva") is a short Sanskrit devotional poem in the Buddhist stotra genre. In the Digital Sanskrit Buddhist Canon (DSBC) it is classified among the *stotra* in the *śāstrapiṭaka* division, under a Vajrasattva heading, and it is taken from Janardan Shastri Pandey's anthology *Bauddha Stotra Saṃgraha*.[^dsbc209]
+The *Vajrasattvastotra* ("Hymn to Vajrasattva") is a short Sanskrit devotional poem of eight verses. The Digital Sanskrit Buddhist Canon places it among the hymns to Vajrasattva and takes it from Janardan Shastri Pandey's anthology, the *Bauddha Stotra Saṃgraha*.[^dsbc209]
 
-The text comprises eight verses and ends with a colophon calling it the "Śrīvajrasattvastotra". It opens with homage to Vajrasattva as a teacher of the world and a buddha, and goes on to praise him as a dispeller of ignorance and delusion. Later verses pay homage to Lokanātha (Avalokiteśvara), to the female figures Māmakī, Locanā, Tārā and Padminī, to Tārā by name, and finally to Śākyasiṃha, the Buddha Śākyamuni. The content is drawn from the text itself as given in the DSBC edition.[^dsbc209]
-
-Little reliable information about the hymn's author, date, place of composition, manuscripts or translations could be found in the sources consulted, and none is asserted here. Its title and verses are known here only from the DSBC edition and the bibliographic record of the printed anthology it reproduces.[^dsbc209]
+The first two verses praise Vajrasattva as teacher of the world, embodiment of all buddhas and of great happiness, and as a moonbeam that dispels the darkness of delusion for beings sunk in the ocean of ignorance. The third takes refuge at the feet of Lokanātha, to which gods and asuras bow, and the fourth salutes the Buddha Śākyasiṃha, who has crossed to the far shore of the cycle of rebirth. The fifth honours Lokanātha under the name Amoghapāśa; the sixth bows to Māmakī, Locanā, Tārā and Padminī and to the shrine (*caitya*) that is the abode of all buddhas and the sphere of the Dharma; the seventh salutes Tārā with her mantra; and the last returns to Śākyasiṃha, the ocean of the qualities of the All Knowing. A closing line names the work the hymn to the glorious Vajrasattva.[^dsbc209]
 
 [^dsbc209]: University of the West. (n.d.). *Vajrasattvastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/209
 [^dsbc683]: University of the West. (n.d.). *वज्रसत्त्वस्तोत्रम्* [Devanāgarī version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/683

@@ -2,18 +2,20 @@
 // Build src/data/catalog.json: a single index of Buddhist Sanskrit texts merged from all
 // source repositories in SOURCES, organised by the MEOBTIS taxonomy.
 //
-//   pnpm catalog            # fetch sources into .cache/sources and rebuild the catalog
-//   pnpm catalog --offline  # rebuild from the existing .cache/sources checkouts
-//   pnpm catalog --report   # also print merge and classification details
+//   pnpm run catalog            # fetch sources into .cache/sources and rebuild the catalog
+//   pnpm run catalog --offline  # rebuild from the existing .cache/sources checkouts
+//   pnpm run catalog --report   # also print merge and classification details
+//   MEOBTIS_SOURCES_DIR=.. pnpm run catalog  # rebuild from local checkouts <dir>/<source>, as they are
 
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { classifyGretil } from './classify.mjs';
-import { AUTHOR_OVERRIDES, BEST, CATEGORY_OVERRIDES, COMMENTARIES, EDITION_NOTES, MERGE, PRIMARY, SPLIT, TITLE_DEVA_OVERRIDES, TITLE_OVERRIDES } from './overrides.mjs';
-import { SOURCES, checkout } from './sources.mjs';
-import { CATEGORY_IDS, TAXONOMY, classifyVinaya, isVinayaPitaka, mapDsbcCategory, mapSaritCategory } from './taxonomy.mjs';
-import { capitalise, devaToIast, titleKey } from './text.mjs';
+import { classifyGretil, classifyVinaya } from './classify.mjs';
+import { counterparts } from './counterparts.mjs';
+import { AUTHOR_OVERRIDES, BEST, CATEGORY_OVERRIDES, COMMENTARIES, EDITION_NOTES, EDITION_TITLES, MERGE, PRIMARY, SPLIT, TITLE_DEVA_OVERRIDES, TITLE_OVERRIDES } from './overrides.mjs';
+import { SOURCES, sourceDir } from './sources.mjs';
+import { TAXONOMY, checkCategory, isVinayaPitaka, mapDsbcCategory, mapSaritCategory } from './taxonomy.mjs';
+import { capitalise, devaToIast, hasDevanagari, titleKey } from './text.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
 const args = new Set(process.argv.slice(2));
@@ -24,8 +26,8 @@ mkdirSync(cacheDir, { recursive: true });
 const editions = [];
 const sourceInfo = [];
 for (const source of SOURCES) {
-	const dir = args.has('--offline') ? join(cacheDir, source.repo.split('/')[1]) : checkout(source.repo, cacheDir);
-	const records = source.load(dir);
+	const dir = sourceDir(source.repo, cacheDir, args.has('--offline'));
+	const { records, skipped } = source.load(dir);
 	const refs = new Set();
 	for (const r of records) {
 		// A source may repeat an ID across files; keep references unique ("…#2").
@@ -33,15 +35,24 @@ for (const source of SOURCES) {
 		for (let n = 2; refs.has(r.ref); n++) r.ref = `${r.source}:${r.sourceId}#${n}`;
 		refs.add(r.ref);
 		const encodedPath = r.path.split('/').map(encodeURIComponent).join('/');
+		r.file = join(dir, r.path);
 		r.url = `https://github.com/${source.repo}/blob/main/${encodedPath}`;
 		r.rawUrl = `https://raw.githubusercontent.com/${source.repo}/main/${encodedPath}`;
 		// Reader page on this site: /read/<source>/<sourceId>/ (a repeated ID gets "-2", "-3", …).
 		r.slug = r.ref.replace(':', '/').replace('#', '-');
+		r.title = EDITION_TITLES[r.ref] ?? r.title;
+		// The title that groups editions and names the work: without the source's catalogue prefix.
+		r.name = EDITION_TITLES[r.ref] ?? r.name ?? r.title;
 		editions.push(r);
 	}
 	const { load, ...info } = source;
-	sourceInfo.push({ ...info, url: `https://github.com/${source.repo}`, editions: records.length });
-	console.log(`${source.label}: ${records.length} editions` + (source.skipped ? ` (${source.skipped} texts in the repository are not indexed: not Buddhist, or excluded)` : ''));
+	sourceInfo.push({
+		...info,
+		...(skipped !== undefined && { skipped }),
+		url: `https://github.com/${source.repo}`,
+		editions: records.length,
+	});
+	console.log(`${source.label}: ${records.length} editions` + (skipped ? ` (${skipped} texts in the repository are not indexed: not Buddhist, empty or excluded)` : ''));
 }
 
 // 2. Group editions into works by normalised title, then apply manual merges and splits.
@@ -60,15 +71,32 @@ for (const e of editions) {
 	const original = originalOf(e);
 	if (original) union(e.ref, original.ref);
 	if (original || SPLIT.has(e.ref)) continue;
-	e.key = titleKey(e.title);
-	if (firstByKey.has(e.key)) union(e.ref, firstByKey.get(e.key));
-	else firstByKey.set(e.key, e.ref);
+	const key = titleKey(e.name);
+	// A title with no key (a number, a catalogue code) matches nothing.
+	if (!key) continue;
+	if (firstByKey.has(key)) union(e.ref, firstByKey.get(key));
+	else firstByKey.set(key, e.ref);
 }
-for (const ref of PRIMARY) if (!byRef.has(ref)) console.warn(`overrides: unknown edition ${ref} in PRIMARY`);
-for (const ref of BEST) if (!byRef.has(ref)) console.warn(`overrides: unknown edition ${ref} in BEST`);
+// Every edition named in src/content/catalogue should exist (COMMENTARIES are checked below).
+const NAMED = {
+	'catalogue/merge.md (merge)': MERGE.flat(),
+	'catalogue/split.md (split)': [...SPLIT],
+	'catalogue/categories.md (categories)': Object.keys(CATEGORY_OVERRIDES),
+	'catalogue/titles.md (titles)': Object.keys(TITLE_OVERRIDES),
+	'catalogue/titles.md (authors)': Object.keys(AUTHOR_OVERRIDES),
+	'catalogue/titles.md (devanagari)': Object.keys(TITLE_DEVA_OVERRIDES),
+	'catalogue/titles.md (editionTitles)': Object.keys(EDITION_TITLES),
+	'catalogue/edition-notes.md (notes)': Object.keys(EDITION_NOTES),
+	'catalogue/default-editions.md (best)': [...BEST],
+	'catalogue/default-editions.md (primary)': [...PRIMARY],
+};
+for (const [file, refs] of Object.entries(NAMED))
+	for (const ref of refs) if (!byRef.has(ref)) console.warn(`src/content/${file}: unknown edition ${ref}`);
+for (const value of Object.values(CATEGORY_OVERRIDES))
+	checkCategory(typeof value === 'string' ? value : value.category, 'catalogue/categories.md');
 for (const group of MERGE) {
-	for (const ref of group) if (!byRef.has(ref)) console.warn(`overrides: unknown edition ${ref} in MERGE`);
-	group.slice(1).forEach((ref) => byRef.has(ref) && union(ref, group[0]));
+	const [first, ...rest] = group.filter((ref) => byRef.has(ref));
+	for (const ref of rest) union(ref, first);
 }
 const groups = new Map();
 for (const e of editions) {
@@ -85,64 +113,39 @@ const editionOrder = (a, b) =>
 	(a.script === b.script ? 0 : a.script === 'iast' ? -1 : 1) ||
 	(a.transliterated ? 1 : 0) - (b.transliterated ? 1 : 0) ||
 	(a.note ? 1 : 0) - (b.note ? 1 : 0) ||
+	(a.seq ?? '').localeCompare(b.seq ?? '') ||
 	a.sourceId.localeCompare(b.sourceId);
 
-/** Bracketed notes in a title, e.g. "Mahāvastu Avadāna (Vol 2)" → "Vol 2". */
-const titleNote = (t) => t.match(/[([]([^)\]]+)[)\]]/)?.[1].trim();
+/** Bracketed notes in a title, e.g. "Mahāvastu Avadāna (Vol 2)" → "Vol 2". A siglum ("(= RKP)") is not a note. */
+const titleNote = (t) =>
+	[...t.matchAll(/[([]([^)\]]+)[)\]]/g)].map((m) => m[1].trim()).find((note) => !note.startsWith('='));
 const stripNotes = (t) =>
 	t
 		.replace(/\s*[([][^)\]]*[)\]]/g, '')
-		.replace(/\s+\d+(-\d+)?$/, '') // "Madhyamakāvatāra 1-5"
+		// A part number ("Madhyamakāvatāra 1-5"), but not the end of a manuscript signature ("MS 2380/1/1 + 2").
+		.replace(/(?<![+\/])\s+\d+(-\d+)?$/, '')
 		.trim();
 
 /** Placeholders such as "unknown (dhāraṇī)", "Anonymous" or a description of the work in an author field. */
 const NOT_AN_AUTHOR = /^(?:unknown|anonymous|various|commentary on)\b/i;
 
-/** A title as bare letters in either script, to compare a Devanāgarī title with an IAST one. */
-const bare = (t) =>
-	devaToIast(t).normalize('NFC').toLowerCase().replace(/[ṃṁṅñṇ]|m̐/g, 'n').normalize('NFD').replace(/[^a-z0-9]/g, '').replace(/m/g, 'n');
-const bigrams = (t) => new Set(Array.from({ length: Math.max(0, t.length - 1) }, (_, i) => t.slice(i, i + 2)));
-/** Share of letter pairs two titles have in common: 1 = the same, 0 = nothing shared. */
-function similarity(a, b) {
-	const [x, y] = [bigrams(bare(a.title)), bigrams(bare(b.title))];
-	const shared = [...x].filter((p) => y.has(p)).length;
-	return shared / (x.size + y.size - shared || 1);
+/**
+ * The note that tells an edition from the others of its source: the one set in catalogue/edition-notes.md, else the
+ * source's own or a bracketed note in the title. A copy rebuilt from a DSBC file also takes that file's note, which
+ * names its volume, part or recension.
+ */
+function noteOf(e) {
+	if (EDITION_NOTES[e.ref]) return EDITION_NOTES[e.ref];
+	// A citation used as a note ("XVI (2013), pp. 241–253 (…)") is cut after its page range.
+	const own = (e.note ?? titleNote(e.title))?.replace(/(pp\. \d+[–-]\d+).*$/, '$1');
+	const original = originalOf(e);
+	const theirs = original && noteOf(original);
+	return theirs && own?.startsWith('via ') ? `${own}, ${theirs}` : own;
 }
 
-/**
- * For each edition of a work, the edition the reader's script switch opens: a transliteration and its original; then
- * the same source's two scripts paired one to one by closest title (DSBC gives each script its own book ID), then
- * category; and for an edition left over, the closest title in the other script (its own source first among equals).
- */
-function counterparts(eds) {
-	const out = new Map();
-	const link = (a, b) => out.set(a.ref, b.ref).set(b.ref, a.ref);
-	const free = (e) => !out.has(e.ref);
-	for (const e of eds) {
-		const original = eds.find((o) => o.ref === e.transliteratedFrom);
-		if (original) link(original, e);
-	}
-	const category = (e) => bare((e.dsbcCategory ?? []).join('/'));
-	const apart = ({ d, i }) => Math.abs(Number(d.sourceId) - Number(i.sourceId)) || 0;
-	eds
-		.filter((d) => d.script === 'deva')
-		.flatMap((d) =>
-			eds
-				.filter((i) => i.script === 'iast' && i.source === d.source)
-				.map((i) => ({ d, i, title: similarity(d, i), same: Number(category(d) === category(i)) })),
-		)
-		// Between equals, DSBC's two scripts of one book have neighbouring IDs.
-		.sort((a, b) => b.title - a.title || b.same - a.same || apart(a) - apart(b))
-		.forEach(({ d, i }) => free(d) && free(i) && link(d, i));
-	for (const e of eds.filter(free)) {
-		const [best] = eds
-			.filter((o) => o.script !== e.script)
-			.map((o) => ({ o, title: similarity(e, o), own: Number(o.source === e.source) }))
-			.sort((a, b) => b.title - a.title || b.own - a.own);
-		if (best) out.set(e.ref, best.o.ref);
-	}
-	return out;
-}
+/** A title without diacritics or case, and the number of its diacritics. */
+const ascii = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const diacritics = (t) => t.normalize('NFD').match(/[\u0300-\u036f]/g)?.length ?? 0;
 
 const unclassified = [];
 const works = [];
@@ -152,22 +155,34 @@ for (const eds of groups.values()) {
 	const deva = eds.find((e) => e.script === 'deva');
 	const override = (table) => eds.map((e) => table[e.ref]).find(Boolean);
 
-	// Display title: the first IAST title with diacritics (GRETIL's stem forms read best),
-	// without editorial notes in brackets.
-	const ascii = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-	const best =
-		iast && eds.find((e) => e.script === 'iast' && e.title !== iast.title && ascii(e.title) === ascii(iast.title))
-			? eds.find((e) => e.script === 'iast' && e.title !== iast.title && ascii(e.title) === ascii(iast.title))
-			: iast;
+	// Display title: the first IAST title (GRETIL's stem forms read best), unless another spells the same title with more
+	// diacritics; without editorial notes in brackets.
+	const [best = iast] = iast
+		? eds
+				.filter((e) => e.script === 'iast' && ascii(stripNotes(e.name)) === ascii(stripNotes(iast.name)))
+				.filter((e) => diacritics(stripNotes(e.name)) > diacritics(stripNotes(iast.name)))
+				.sort((a, b) => diacritics(stripNotes(b.name)) - diacritics(stripNotes(a.name)))
+		: [];
 	const title =
 		override(TITLE_OVERRIDES) ??
-		capitalise(best ? stripNotes(best.title) : devaToIast(stripNotes(deva.title))).replace(/\s+/g, ' ');
+		// (Some titles are in Devanāgarī although the edition is in Latin script.)
+		capitalise(devaToIast(stripNotes((best ?? deva).name))).replace(/\s+/g, ' ');
+	for (const [file, table] of [['categories.md', CATEGORY_OVERRIDES], ['titles.md', TITLE_OVERRIDES]]) {
+		const values = new Set(eds.filter((e) => table[e.ref]).map((e) => JSON.stringify(table[e.ref])));
+		if (values.size > 1) console.warn(`src/content/catalogue/${file}: "${title}" is given ${[...values].join(' and ')}`);
+	}
 	// A fragment's placeholder does not speak for a work with several editions.
 	const author =
 		override(AUTHOR_OVERRIDES) ??
 		eds.find((e) => e.author && (eds.length === 1 || !NOT_AN_AUTHOR.test(e.author)))?.author;
 	const devaOverride = eds.map((e) => TITLE_DEVA_OVERRIDES[e.ref]).find((v) => v !== undefined);
-	const titleDeva = devaOverride ?? (deva && stripNotes(deva.title));
+	// The first title in Devanāgarī letters, from a Devanāgarī edition if one has it: some of those are titled in Latin
+	// letters, and some files in Latin script are titled in Devanāgarī.
+	const titleDeva =
+		devaOverride ??
+		[...eds.filter((e) => e.script === 'deva'), ...eds.filter((e) => e.script !== 'deva')]
+			.map((e) => stripNotes(e.name))
+			.find(hasDevanagari);
 
 	// Category: manual override › DSBC (IAST, then Devanāgarī) › SARIT › GRETIL rules › DSBC "vividha".
 	let placement = override(CATEGORY_OVERRIDES);
@@ -175,25 +190,24 @@ for (const eds of groups.values()) {
 	for (const e of eds) {
 		if (placement || !e.dsbcCategory) continue;
 		const p = isVinayaPitaka(e.dsbcCategory)
-			? classifyVinaya(iast?.title ?? devaToIast(e.title))
+			? classifyVinaya(devaToIast((iast ?? e).name))
 			: mapDsbcCategory(e.dsbcCategory);
 		if (p?.category === 'other/miscellaneous') fallback ??= p;
 		else if (p) placement = p;
 	}
 	for (const e of eds) if (!placement && e.saritCategory) placement = mapSaritCategory(e.saritCategory);
-	for (const e of eds) if (!placement && e.source === 'gretil') placement = classifyGretil(e);
+	for (const e of eds) if (!placement && e.source === 'gretil') placement = classifyGretil({ ...e, title: e.name });
 	placement ??= fallback;
 	if (typeof placement === 'string') placement = { category: placement };
 	if (!placement) {
 		unclassified.push(title);
 		placement = { category: 'other/miscellaneous' };
 	}
-	if (!CATEGORY_IDS.has(placement.category)) throw new Error(`Unknown category ${placement.category} for ${title}`);
 
 	// Link labels name the source and script ("GRETIL", "DSBC", "DSBC देवनागरी"). Where one
 	// source has several editions of a work, they are told apart by a note or a number.
 	const counts = {};
-	const counterpart = counterparts(eds);
+	const counterpart = counterparts(eds, noteOf);
 	const editionsOut = eds.map((e) => {
 		const source = SOURCES.find((s) => s.id === e.source);
 		const base = e.transliterated ? `${source.label} (transliterated)` : source.label + (e.script === 'deva' ? ' देवनागरी' : '');
@@ -205,8 +219,7 @@ for (const eds of groups.values()) {
 			label: base,
 			script: e.script,
 			title: e.title,
-			// A citation used as a note ("XVI (2013), pp. 241–253 (…)") is cut after its page range.
-			note: EDITION_NOTES[e.ref] ?? (e.note ?? titleNote(e.title))?.replace(/(pp\. \d+[–-]\d+).*$/, '$1'),
+			note: noteOf(e),
 			n: counts[base],
 			...(e.transliterated && { transliterated: true, transliteratedFrom: e.transliteratedFrom }),
 			...(counterpart.has(e.ref) && { counterpart: counterpart.get(e.ref) }),
@@ -242,7 +255,15 @@ for (const eds of groups.values()) {
 }
 
 const collator = new Intl.Collator('en', { sensitivity: 'base' });
-const sortKey = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/^(ārya|arya)\s*/i, '');
+// As the A–Z page files titles (src/pages/texts/all.astro): without the signs before the first letter (the asterisk of
+// a reconstructed title) and the honorific "Ārya" as written ("Āryānityatā…" is a sandhi form and stays under A).
+const sortKey = (t) =>
+	t
+		.normalize('NFC')
+		.replace(/^[^\p{L}\p{N}]+/u, '')
+		.replace(/^(ārya|arya)\s*/i, '')
+		.normalize('NFD')
+		.replace(/[\u0300-\u036f]/g, '');
 works.sort((a, b) => collator.compare(sortKey(a.title), sortKey(b.title)));
 
 // 4. Tie each commentary to its text: `commentaryOn` and `commentaries` name works by their first edition.

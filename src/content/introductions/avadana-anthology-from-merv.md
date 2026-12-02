@@ -7,13 +7,13 @@ summary: A birch-bark anthology from the Merv oasis that outlines avadānas and 
 editions:
   - ref: iriab:merv-avadana-anthology
     history: >-
-      Transliteration of folios 1–70 from Karashima and Vorobyova-Desyatovskaya's publication of 2015 (pp. 152–324), with story titles in bold and numbered, and without the introduction, translation, notes, glossary or grammar; its record dates the manuscript to about the sixth century.[^record] Vorobyova-Desyatovskaya had published part of the manuscript earlier, and Karashima wrote the 2015 study himself, starting from her preliminary transliteration.[^karashima2015]
+      Transliteration of folios 1–70 (the last two numbered by the editors) from Karashima and Vorobyova-Desyatovskaya's publication of 2015 (pp. 152–324), with story titles in bold and numbered, and without the introduction, translation, notes, glossary or grammar.[^record] Vorobyova-Desyatovskaya had published part of the manuscript earlier, and Karashima wrote the 2015 study himself, starting from her preliminary transliteration.[^karashima2015]
 parallels:
   - tradition: chinese
     ref: Zabaozang jing (T 203)
     title: 雜寶藏經
     url: https://cbetaonline.dila.edu.tw/en/T0203_001
-updated: 2026-12-01
+updated: 2026-12-02
 ---
 
 The Avadāna Anthology from Merv is a Sanskrit collection of narrative outlines belonging to the avadāna and jātaka genres, preserved on birch bark. The manuscript was found in 1966 in the Merv oasis, near Bairam-Ali in Turkmenistan, when a field was being levelled with a bulldozer. A broken jar held it together with a ceramic Buddha figurine and copper coins bearing a date equivalent to 549 CE. It is now in the Institute of Oriental Manuscripts in St Petersburg.[^karashima2015][^vorobyova2015]

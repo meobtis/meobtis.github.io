@@ -8,7 +8,7 @@ editions:
   - ref: iriab:gilgit-bronze-inscriptions-x
     history: >-
       The Sanskrit is transcribed from Oskar von Hinüber's article on pages 39–43 of the tenth *Annual Report* (2007).[^hinuber2007] The introduction, translations, discussion and notes are not reproduced, and the transcription had a second proofreading pass against the page images on 15 November 2026.[^iriab-record]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 Oskar von Hinüber published these four inscriptions in 2007 as additions to *Die Palola Ṣāhis*, his book of late 2004 on the inscriptions, manuscript colophons and protective spells of that dynasty.[^hinuber2007][^hinuber2018] The three bronzes are a standing Prajñāpāramitā, which carries two of the texts, a seated Buddha, and an inscribed pedestal whose statue is lost.[^hinuber2007] Although such Gilgit images are customarily called bronzes, Nicolas Revire has pointed out that they are rather brass.[^hinuber2018]
@@ -21,9 +21,9 @@ The third inscription, on a pedestal in the Rubin Museum of Art, New York, recor
 
 In 2011 von Hinüber returned to the queen. A better photograph of a damaged manuscript colophon allowed him to restore her name there and to rule out his earlier suggestion that *-haṃsikā* might belong to a title. With a newly reported third image, she was known for three bronzes and a share in one manuscript, more than any other Palola queen. He cautiously placed her husband's reign around AD 585–605.[^hinuber2011] That article repeats the two dedications naming her, reading *paramadevī* where the 2007 text has *paramde | vī* across a line break.[^hinuber2007][^hinuber2011]
 
-[^hinuber2007]: von Hinüber, O. (2007). Three new bronzes from Gilgit. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 10*, 39–43.
-[^hinuber2011]: von Hinüber, O. (2011). Four donations made by Maṅgalahaṃsikā, queen of Palola (Gilgit). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 14*, 3–6.
-[^hinuber2018]: von Hinüber, O. (2018). The bronze of Pekapharṇa. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 21*, 3–5.
-[^huluo2023]: Hu-von Hinüber, H., & Luo, W. (2023). The Śākyamuni statue donated by the monk Vīryaśanti: A brief note on an inscribed Kashmir bronze kept in the Palace Museum, Peking. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 57–65.
-[^hinuber2024]: von Hinüber, O. (2024). Iconographic notes: Addenda et corrigenda to "An inscribed set of five 'Dhyāni'-Buddhas from the Palace Museum, Peking". *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 27*, 3–15.
+[^hinuber2007]: von Hinüber, O. (2007). Three new bronzes from Gilgit. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 10*, 39–43. https://cir.nii.ac.jp/crid/1520009408452611968
+[^hinuber2011]: von Hinüber, O. (2011). Four donations made by Maṅgalahaṃsikā, queen of Palola (Gilgit). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 14*, 3–6. https://cir.nii.ac.jp/crid/1520572359297910272
+[^hinuber2018]: von Hinüber, O. (2018). The bronze of Pekapharṇa. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 21*, 3–5. https://cir.nii.ac.jp/crid/1520853833822057472
+[^huluo2023]: Hu-von Hinüber, H., & Luo, W. (2023). The Śākyamuni statue donated by the monk Vīryaśanti: A brief note on an inscribed Kashmir bronze kept in the Palace Museum, Peking. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 57–65. https://cir.nii.ac.jp/crid/1520296343320682752
+[^hinuber2024]: von Hinüber, O. (2024). Iconographic notes: Addenda et corrigenda to "An inscribed set of five 'Dhyāni'-Buddhas from the Palace Museum, Peking". *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 27*, 3–15. https://cir.nii.ac.jp/crid/1520581766245566592
 [^iriab-record]: MEOBTIS. (n.d.). *Inscriptions on three new bronzes from Gilgit (Prajñāpāramitā; Buddha Viśvabhū; Rubin Museum pedestal)* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/gilgit-bronze-inscriptions-x.md

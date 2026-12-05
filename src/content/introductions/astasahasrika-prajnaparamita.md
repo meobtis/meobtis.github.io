@@ -28,7 +28,7 @@ editions:
   - ref: bdrc:P329666C5
     history: >-
       A Buddhist Digital Resource Center e-text from the DSBC collection, recorded as Vaidya's edition of 1960; the text is rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p329666c5]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Aṣṭasāhasrikā prajñāpāramitā*, usually rendered in English as "The Perfection of Wisdom in Eight Thousand Lines" (the Padmakara Translation Group's 84000 version is titled *The Transcendent State of Wisdom in Eight Thousand Lines*), is a Mahāyāna sūtra in 32 chapters.[^84000toh12] It is counted among the Prajñāpāramitā ("perfection of wisdom") scriptures, and the 84000 introduction calls it a keystone of that literature and one of its "mother" texts.[^84000toh12] The Sanskrit opens, like many sūtras, in Rājagṛha on the Vulture Peak, where the Buddha asks Subhūti to speak on the perfection of wisdom, and the exposition unfolds mostly as a dialogue between Subhūti, Śāriputra and the Buddha.[^gretil-asp][^dsbc68]
@@ -49,7 +49,7 @@ Fragments of a palm-leaf manuscript of the *Aṣṭasāhasrikā* from the Kuṣ�
 [^wiki-asp]: Wikipedia contributors. (n.d.). Aṣṭasāhasrikā Prajñāpāramitā Sūtra. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/A%E1%B9%A3%E1%B9%ADas%C4%81hasrik%C4%81_Praj%C3%B1%C4%81p%C4%81ramit%C4%81_S%C5%ABtra
 [^falk2012]: Falk, H., & Karashima, S. (2012). A first-century Prajñāpāramitā manuscript from Gandhāra: Parivarta 1 (Texts from the Split Collection 1). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 15*, 19–61. https://www.en.gandhara.indologie.uni-muenchen.de/publications/index.html
 [^falk2013]: Falk, H., & Karashima, S. (2013). A first-century Prajñāpāramitā manuscript from Gandhāra: Parivarta 5 (Texts from the Split Collection 2). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 16*, 97–169. https://www.en.gandhara.indologie.uni-muenchen.de/publications/index.html
-[^karashima2013]: Karashima, S. (2013). On the "missing" portion in the *Aṣṭasāhasrikā Prajñāpāramitā*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 16*, 189–192.
+[^karashima2013]: Karashima, S. (2013). On the "missing" portion in the *Aṣṭasāhasrikā Prajñāpāramitā*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 16*, 189–192. https://cir.nii.ac.jp/crid/1520290883830460672
 [^karashima2011]: Karashima, S. (2011). *A critical edition of Lokakṣema's translation of the Aṣṭasāhasrikā Prajñāpāramitā* (Bibliotheca Philologica et Philosophica Buddhica 12). International Research Institute for Advanced Buddhology, Soka University. https://ci.nii.ac.jp/ncid/BB05587972
 [^gretil-asp]: Göttingen State and University Library. (n.d.). *Aṣṭasāhasrikā Prajñāpāramitā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aSTasAhasrikA-prajJApAramitA.xml
 [^dsbc68]: University of the West. (n.d.). *Aṣṭasāhasrikā prajñāpāramitā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/68

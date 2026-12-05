@@ -8,14 +8,14 @@ summary: A Sanskrit treatise on Abhidharma doctrine attributed to Ghoṣaka, who
 editions:
   - ref: dsbc:97
     history: >-
-      Romanised text of Shantibhikshu Shastri's Sanskrit translation from the Chinese, published by Visva-Bharati at Santiniketan in 1953.[^dsbc97][^nii1953]
+      Romanised text of Shantibhikshu Shastri's Sanskrit translation from the Chinese, published by Visva-Bharati at Santiniketan in 1953.[^dsbc97][^nii1953] The text has no eleventh *bindu* (the tenth is followed by the twelfth).[^nii1953]
   - ref: dsbc:465
     history: >-
       The Devanāgarī version of the same work in the Digital Sanskrit Buddhist Canon; its record gives no bibliographic details of its own.[^dsbc465]
   - ref: bdrc:PEA241C92
     history: >-
-      A Buddhist Digital Resource Center e-text in roman script whose record names Shantibhiksu Shastri as editor and Visvabharati, 1953, as the publication.[^bdrc-pea241c92]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text in roman script whose record names Shantibhiksu Shastri as editor and Visvabharati, 1953, as the publication.[^bdrc-pea241c92] It too has no eleventh *bindu*.[^bdrc-pea241c92]
+updated: 2026-12-05
 ---
 
 The *Abhidharmāmṛta* ("The Deathless of Abhidharma") is a treatise on Abhidharma whose text names the venerable Ghoṣaka as its author.[^dsbc97] A library catalogue describes it as a treatise on the doctrine of release and on psychology from the point of view of the Sarvāstivāda.[^nii1953]

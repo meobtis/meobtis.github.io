@@ -17,7 +17,7 @@ parallels:
     ref: Vin Mv 1, section 14 (the verse only)
     title: Sāriputtamoggallānapabbajjākathā, translated by Chris Tham
     url: https://tidipa.github.io/khandhaka/1-14/
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 This three-line Sanskrit inscription is written on the pedestal of a statue of the bodhisattva Avalokiteśvara in the museum of the Hemis Monastery, about 45 km south of Leh in Ladakh. The figure is about 45 cm high, or almost 90 cm with its halo. Christian Luczanits and Amy Heller drew Oskar von Hinüber's attention to the inscription at the end of 2012, and he published it in 2015. The museum's catalogue had illustrated the statue without reading the text.[^hinuber2015]
@@ -30,7 +30,7 @@ Von Hinüber judged that script and image do not contradict Luczanits's date of 
 
 In 2025 von Hinüber edited two further inscriptions from the Tashigang (Zhaxigang) Monastery in western Tibet that share the verse, direct the merit to Vasantarāja and end with the same wish, now including *sarva*. In them Puṇyajaya is an elder (*sthavira*) and apparently head of a great monastery, the Vasantabhavanamahāvihāra, so the Hemis gift is the earlier one, by perhaps no more than about fifty years. Who Vasantarāja was remains unknown; von Hinüber takes him to have been probably a minor local ruler. He now treats the eleventh-century date with some reserve. It might indicate when the two men lived if the figure stands on its original pedestal, but the script would also allow an earlier date, most likely in the last quarter of the first millennium, for lost images that these pedestals, including that at Hemis, may first have supported.[^hinuber2025]
 
-[^hinuber2015]: von Hinüber, O. (2015). An inscribed Avalokiteśvara from the Hemis Monastery, Ladakh. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 18*, 3–9.
+[^hinuber2015]: von Hinüber, O. (2015). An inscribed Avalokiteśvara from the Hemis Monastery, Ladakh. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 18*, 3–9. https://cir.nii.ac.jp/crid/1520853833229943424
 [^linrothe2023]: Linrothe, R. (2023). *Avalokiteshvara at Khartse: Kashmir's visual legacy in the western Himalayas*. Project Himalayan Art, Rubin Museum of Art. https://rubinmuseum.org/projecthimalayanart/essays/avalokiteshvara-at-khatse/
-[^hinuber2025]: von Hinüber, O. (2025). The elusive "King of Spring": Three donations dedicated to the merit of Vasantarāja (with an introduction and images by Luo Wenhua). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 28*, 7–14.
+[^hinuber2025]: von Hinüber, O. (2025). The elusive "King of Spring": Three donations dedicated to the merit of Vasantarāja (with an introduction and images by Luo Wenhua). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 28*, 7–14. https://cir.nii.ac.jp/crid/1520023186223776000
 [^iriab-record]: MEOBTIS. (n.d.). *Hemis Avalokiteśvara inscription (ye dharmā formula with donation)* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/hemis-avalokitesvara-ye-dharma-inscription.md

@@ -23,17 +23,18 @@ editions:
   - ref: bdrc:PC5DEE364
     history: >-
       A Buddhist Digital Resource Center e-text taken from the GRETIL collection, whose record credits data entry to members of the Digital Sanskrit Buddhist Canon Input Project and names no printed edition.[^bdrc-pc5dee364]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Abhisamayālaṃkāravivaraṇa* is a short Sanskrit prose text headed *pariśiṣṭam* 1, "appendix 1". It opens with a salutation to all buddhas and bodhisattvas and calls itself a brief explanation of the topics contained in the *Abhisamayālaṅkāra*: it sets out in summary the eight subjects (*padārtha*) beginning with the knowledge of all aspects, and the seventy topics beginning with the arousing of the mind of awakening.[^gretil-vivarana][^dsbc277]
 
 The *Abhisamayālaṅkāra* is the verse treatise, traditionally ascribed to Maitreya, that organises the content of the Perfection of Wisdom (*Prajñāpāramitā*) sūtras. Its eight subjects are the knowledge of all aspects, the knowledge of the paths, the knowledge of the basis, the complete application, the culminating application, the serial application, the single-instant application and the *dharmakāya*, which are elaborated into seventy points; in the Tibetan scholastic presentation these have 10, 11, 9, 11, 8, 13, 4 and 4 topics respectively.[^lotsawa] In that scheme the first three subjects are kinds of knowledge, the next four are applications of practice and the last is the fruit.[^lotsawa] The text follows it, quoting the two opening verses that list the eight subjects and then giving, for each, its definition (*lakṣaṇa*), its divisions (*bheda*) and its scope (*avadhi*), beginning with the knowledge of all aspects (*sarvākārajñatā*).[^gretil-vivarana][^dsbc277]
 
-The edition records present it as part of Ram Shankar Tripathi's edition of 1977 published at Sarnath, and give no author or date for it.[^gretil-vivarana][^dsbc277] Its place as an appendix suggests a modern editorial aid to the study of Haribhadra's commentary, though the records do not say so.
+The edition records present it as part of Ram Shankar Tripathi's edition of 1977 published at Sarnath, and give no author or date for it.[^gretil-vivarana][^dsbc277] A library record of the 1977 volume describes it as giving the Tibetan text and a restored Sanskrit version of Haribhadra's commentary, and names Tripathi as editor and as the maker of the Sanskrit rendering.[^k10-tripathi] The Sanskrit of the volume is therefore a modern one; the record does not describe the appendix separately.
 
 [^gretil-vivarana]: Göttingen State and University Library. (n.d.). *Abhisamayālaṃkāravivaraṇa* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhisamayAlaMkAravivaraNa.xml
 [^dsbc277]: University of the West. (n.d.). *Abhisamayālaṅkārāntaḥ pātināṃ padārthānāṃ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/277
 [^lotsawa]: Khenpo Tsöndrü. (2015). *Seventy points of Abhisamayālaṃkāra* (A. Pearcey, Trans.). Lotsawa House. Retrieved November 13, 2026, from https://www.lotsawahouse.org/tibetan-masters/khenpo-tsondru/seventy-points-abhisamayalankara
 [^bdrc-p4ffb3922]: Buddhist Digital Resource Center. (n.d.). *Abhisamayalankarantah patinam* (P4FFB3922) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4FFB3922.md
 [^bdrc-pc5dee364]: Buddhist Digital Resource Center. (n.d.). *Abhisamayālaṃkāravivaraṇa* (PC5DEE364) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC5DEE364.md
+[^k10-tripathi]: K10plus. (n.d.). *Prajñāpāramitopadeśaśāstre abhisamayālaṅkaravṛttiḥ sphuṭārthā* [Catalogue record 659517132]. Common Library Network and Southwest German Library Network. Retrieved December 5, 2026, from https://opac.k10plus.de/DB=2.299/PPNSET?PPN=659517132

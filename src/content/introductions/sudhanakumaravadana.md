@@ -21,7 +21,7 @@ parallels:
     ref: "T 1448, fasc. 13, 60b26–c13"
     title: 根本說一切有部毘奈耶藥事
     url: https://cbetaonline.dila.edu.tw/zh/T1448_013
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The tale of Prince Sudhana and the *kinnarī* Manoharā is one of the most popular *avadānas* of northern Buddhism. It survives in two main early versions: a Mahāsāṅghika one in the *Mahāvastu*, the *Kinnarījātaka*, and a Mūlasarvāstivāda one in the *Bhaiṣajyavastu* of the monastic code (*vinaya*), close to the text of the *Divyāvadāna*, where it is the thirtieth of thirty-eight stories; Kṣemendra later retold it in verse.[^jaini1966][^wiki-divy] The *Divyāvadāna* was first edited from Nepalese manuscripts by Cowell and Neil in 1886, and English translations of the story appear in Tatelman's *Heavenly Exploits* (2005) with the Sanskrit text.[^wiki-divy]
@@ -45,6 +45,6 @@ Kudo sets the passage beside the Gilgit *Bhaiṣajyavastu* (folios 176r5–176v4
 [^jaini1966]: Jaini, P. S. (1966). The story of Sudhana and Manoharā: An analysis of the texts and the Borobudur reliefs. *Bulletin of the School of Oriental and African Studies, 29*(3), 533–558. https://doi.org/10.1017/S0041977X00073407
 [^gretil-bhv]: Göttingen State and University Library. (n.d.). *Bhaiṣajyavastu* [TEI XML]. GRETIL. Retrieved December 1, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhaiSajyavastu.xml
 [^kudo2014]: Kudo, N. (2014). Brief communication: Newly identified folios in the *Gilgit Buddhist Manuscripts*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 17*, 517–518.
-[^kudo2015]: Kudo, N. (2015). Newly identified manuscripts in the *Gilgit Buddhist Manuscripts*: Avadānas and dhāraṇīs. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 18*, 253–262.
+[^kudo2015]: Kudo, N. (2015). Newly identified manuscripts in the *Gilgit Buddhist Manuscripts*: Avadānas and dhāraṇīs. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 18*, 253–262. https://cir.nii.ac.jp/crid/1520853833785005952
 [^iriab]: MEOBTIS. (n.d.). *Sudhanakumāra-avadāna (Gilgit fragments FE 3300–3301)* [Digital edition record]. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/sudhanakumara-avadana-gilgit-fe3300.md
 [^gretil-kalpa]: Göttingen State and University Library. (n.d.). *Avadānakalpalatā* [TEI XML]. GRETIL. Retrieved December 1, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemendra-avadAnakalpalatA.xml

@@ -7,11 +7,11 @@ summary: A short Sanskrit dance-drama (nṛtyanāṭaka) in scenes with sung pie
 editions:
   - ref: dsbc:273
     history: >-
-      The Digital Sanskrit Buddhist Canon lists this romanised text under the nāṭaka (drama) category of the śāstrapiṭaka. Its bibliographic and technical fields (editor, publisher, year, input personnel) are empty, so the printed source and the people who keyed it are not recorded.[^dsbc273]
+      The Digital Sanskrit Buddhist Canon lists this romanised text under the nāṭaka (drama) category of the śāstrapiṭaka. Its bibliographic and technical fields (editor, publisher, year, input personnel) are empty, so the printed source and the people who keyed it are not recorded.[^dsbc273] In the text *śra* often stands where an initial vowel is expected, apparently a fault of font conversion.[^dsbc273]
   - ref: dsbc:489
     history: >-
       The Devanāgarī version of the same text; like the romanised record, it gives no printed source or input details.[^dsbc489]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Nṛtyaprasūtiḥ* is a short dance-drama in Sanskrit. The opening line describes it as a *nṛtyanāṭaka* composed by Śrī Subrahmaṇya Dīkṣita (printed as *śrīsuvrahmaṇyadīkṣivena viracitaṃ*).[^dsbc273] It begins with a benedictory *nāndī* in praise of the Buddha, conqueror of Māra, seated at the foot of a tree among his disciples and turning the wheel of the teaching, and is then divided into scenes (*dṛśya*). Narrative in prose alternates with sung pieces headed by the names of melodic types (*rāga*), such as Gaula, Pantuvarālī and Nītimati.[^dsbc273]

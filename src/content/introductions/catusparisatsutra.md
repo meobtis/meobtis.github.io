@@ -37,7 +37,7 @@ parallels:
     ref: Vin Mv 1, sections 1–14
     title: Mahākhandhaka, translated by Chris Tham
     url: https://tidipa.github.io/khandhaka/
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Catuṣpariṣat sūtra* ("The Four Assemblies Sūtra") is a Sanskrit narrative discourse on the beginnings of the Buddha's community. The fullest of the digital texts, the TITUS version of Ernst Waldschmidt's revised Sanskrit text, has twenty-two sections of numbered passages, Varga E and Varga 1–21, with many words and passages in parentheses.[^titus-cps]
@@ -68,10 +68,10 @@ Kloppenborg places the account among the oldest parts of the canon, and likewise
 [^dsbc427]: University of the West. (n.d.). *चतुष्परिषत् सूत्रम्* [Devanāgarī version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/427
 [^titus-cps]: Gippert, J., & Kupfer, K. (Eds.). (2008). *Catuṣpariṣatsūtra* [TITUS text]. Goethe-Universität Frankfurt am Main. Retrieved November 28, 2026, from https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/cps/cps.htm
 [^analayo2017a]: Anālayo. (2017). *Dīrgha-āgama studies* (DILA Research Series 6). Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dastudies.pdf
-[^bucknell2014]: Bucknell, R. S. (2014). The structure of the Sanskrit Dīrgha-āgama from Gilgit vis-à-vis the Pali Dīgha-nikāya. In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 57–101). Dharma Drum Publishing Corporation.
-[^hartmann2014]: Hartmann, J.-U. (2014). The Dīrgha-āgama of the (Mūla-)Sarvāstivādins: What was the purpose of this collection? In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 135–166). Dharma Drum Publishing Corporation.
+[^bucknell2014]: Bucknell, R. S. (2014). The structure of the Sanskrit Dīrgha-āgama from Gilgit vis-à-vis the Pali Dīgha-nikāya. In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 57–101). Dharma Drum Publishing Corporation. https://cir.nii.ac.jp/crid/1971993809822317835
+[^hartmann2014]: Hartmann, J.-U. (2014). The Dīrgha-āgama of the (Mūla-)Sarvāstivādins: What was the purpose of this collection? In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 135–166). Dharma Drum Publishing Corporation. https://cir.nii.ac.jp/crid/1971993809822317835
 [^hartmann1994]: Hartmann, J.-U. (1994). Der Ṣaṭsūtraka-Abschnitt des in Ostturkistan überlieferten Dīrghāgama. *Zeitschrift der Deutschen Morgenländischen Gesellschaft, Supplement, 10*, 324–334. https://epub.ub.uni-muenchen.de/21125/1/Hartmann_dirghagama_satsutraka.pdf
-[^waldschmidt1962]: Waldschmidt, E. (Ed.). (1962). *Das Catuṣpariṣatsūtra: Eine kanonische Lehrschrift über die Begründung der buddhistischen Gemeinde. Teil III: Textbearbeitung: Vorgang 22–28* (Abhandlungen der Deutschen Akademie der Wissenschaften zu Berlin, Klasse für Sprachen, Literatur und Kunst, 1960, Nr. 1). Akademie-Verlag.
+[^waldschmidt1962]: Waldschmidt, E. (Ed.). (1962). *Das Catuṣpariṣatsūtra: Eine kanonische Lehrschrift über die Begründung der buddhistischen Gemeinde. Teil III: Textbearbeitung: Vorgang 22–28* (Abhandlungen der Deutschen Akademie der Wissenschaften zu Berlin, Klasse für Sprachen, Literatur und Kunst, 1960, Nr. 1). Akademie-Verlag. https://doi.org/10.1515/9783112537121
 [^gretil-sbv]: Göttingen State and University Library. (n.d.). *Saṅghabhedavastu* [TEI XML]. GRETIL. Retrieved November 30, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saGghabhedavastu.xml
 [^bdrc-pbc36540d]: Buddhist Digital Resource Center. (n.d.). *Catuṣpariṣat sūtram* (PBC36540D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PBC36540D.md
 [^waldschmidt-etext]: Waldschmidt, E. (n.d.). *Das Catuṣpariṣatsūtra, Teil II: Textbearbeitung: Vorgang 1–21* [E-text with preliminary note]. Scribd. Retrieved November 30, 2026, from https://www.scribd.com/document/482338609/Catu%E1%B9%A3pari%E1%B9%A3at-S%C5%ABtra

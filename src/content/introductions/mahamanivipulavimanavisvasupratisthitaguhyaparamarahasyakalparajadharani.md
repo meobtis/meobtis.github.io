@@ -6,8 +6,8 @@ summary: A fragment of a Sanskrit dhāraṇī ritual text from the Gilgit manusc
 editions:
   - ref: gretil:sa_mahAmaNivipulavimAnavizvasupratiSThitaguhyaparamarahasyakalparAjadhAraNI
     history: >-
-      Based on H. Matsumura's edition, "A Text on Esoteric Iconography from the Gilgit Manuscripts", in *The Mikkyo Zuzo* 2 (1983), pp. 71–79. Klaus Wille keyed the data, Reinhold Grünendahl carried out the initial normalisation and Maximilian Mehner converted the file to TEI markup.[^gretil-mmv]
-updated: 2026-12-02
+      Based on H. Matsumura's edition, "A Text on Esoteric Iconography from the Gilgit Manuscripts", in *The Mikkyo Zuzo* 2 (1983), pp. 71–79. Klaus Wille keyed the data, Reinhold Grünendahl carried out the initial normalisation and Maximilian Mehner converted the file to TEI markup.[^gretil-mmv] The opening of the chapter on the painted image (*paṭavidhāna*) stands twice in the file.[^gretil-mmv]
+updated: 2026-12-05
 ---
 
 The *Mahāmaṇivipulavimānaviśvasupratiṣṭhitaguhyaparamarahasyakalparājadhāraṇī* is a ritual text built around a dhāraṇī, known here from a fragment among the Gilgit manuscripts.[^gretil-mmv] These Buddhist birch-bark manuscripts were found near Gilgit in 1931 and are generally dated to about the fifth to sixth centuries.[^wiki-gilgit] The digital text transcribes folios 53 to 57 (pages 1724 to 1733 of the facsimile edition *Gilgit Buddhist Manuscripts*); the beginning and end of the manuscript are lost.[^gretil-mmv]

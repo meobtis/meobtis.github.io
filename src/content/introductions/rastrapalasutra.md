@@ -8,7 +8,7 @@ editions:
   - ref: gretil:sa_rASTrapAlasUtra
     history: >-
       The text reproduces Ernst Waldschmidt's edition of the Sanskrit remnants of the sūtra from Central Asia, published in the Lamotte Festschrift (Louvain-la-Neuve, 1980) and reprinted in his *Ausgewählte kleine Schriften* (Stuttgart, 1989). Klaus Wille keyed the text and contributed it to GRETIL; it was normalised by Reinhold Grünendahl and converted to TEI markup by Maximilian Mehner.[^gretil-rastrapala]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Rāṣṭrapālasūtra* presented here is an early discourse about Rāṣṭrapāla, the son of a householder of Sthūlakoṣṭhaka in the Kuru country. The householders of the town come to hear the Buddha, and Rāṣṭrapāla resolves to go forth. Told that he must first have his parents' permission, he refuses food when they withhold it, resisting the appeals of his parents and relatives. Later episodes bring the venerable Rāṣṭrapāla back to his family, where his former wives ask what heavenly nymphs he leads the optimal life for, and the text ends with King Kauravya rejoicing in his words, bowing and taking his leave.[^gretil-rastrapala]
@@ -19,4 +19,4 @@ The digital text reproduces Waldschmidt's edition, with restored passages set ap
 
 [^84000toh62]: Vienna Buddhist Translation Studies Group (Trans.). (2021). *The questions of Rāṣṭrapāla (1)* (Toh 62). 84000: Translating the Words of the Buddha. https://84000.co/translation/toh62
 [^gretil-rastrapala]: Göttingen State and University Library. (n.d.). *Rāṣṭrapālasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rASTrapAlasUtra.xml
-[^analayo2011]: Anālayo. (2011). *A comparative study of the Majjhima-nikāya* (Vol. 1). Dharma Drum Publishing Corporation.
+[^analayo2011]: Anālayo. (2011). *A comparative study of the Majjhima-nikāya* (Vol. 1). Dharma Drum Publishing Corporation. https://cir.nii.ac.jp/crid/1971149384863741706

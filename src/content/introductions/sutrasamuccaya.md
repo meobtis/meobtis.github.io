@@ -8,7 +8,7 @@ editions:
   - ref: iriab:sutrasamuccaya
     history: >-
       Diplomatic transcription by Saerji and bShad sgrub rgya mtsho of folios 77 to 83 (verso, line 6) of the Rtse gdong manuscript, published with photographs in 2026; folio 80 is missing, and the transcription breaks off within the fifth of the work's themes.[^saerji2026] The digital text keeps the editorial signs but omits the introduction, notes and apparatus.[^record]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The Compendium of Sūtras (*Sūtrasamuccaya*) is an anthology of passages from Buddhist scriptures, especially Mahāyāna sūtras. In Bhikkhu Pāsādika's division it falls into eleven themes. The first five concern the appearance of a Buddha, obtaining a human birth, being born at the opportune moment, confidence in the Tathāgata's teaching, and the beings who generate the aspiration to awakening.[^saerji2026]
@@ -21,7 +21,7 @@ Jinamitra, Śīlendrabodhi and Ye shes sde translated the work into Tibetan in t
 
 The Sanskrit was long thought lost apart from quotations in later works; in 2009 Seishi Karashima identified two fragments among Aurel Stein's manuscripts from Xinjiang.[^saerji2026] In 2020 Wang's team reported a palm-leaf manuscript in the Tibet Autonomous Region. Working from photographs of folios 90b–97a, they counted about 35 leaves, many stuck together, and provisionally dated the script to the tenth or eleventh century.[^wang2020] Saerji and bShad sgrub rgya mtsho identify it with a manuscript that they examined at Rtse gdong monastery. They describe 68 leaves in Proto-Nāgarī script, which they date to the ninth or tenth century. They estimate that this portion of the manuscript ran from folio 76 to folio 153, about 77 leaves, of which about 88 per cent survives, and call it the most complete Sanskrit copy of the work known.[^saerji2026]
 
-[^saerji2026]: Saerji, & bShad sgrub rgya mtsho. (2026). A preliminary report on Sanskrit manuscript of the *Sūtrasamuccaya* attributed to Nāgārjuna: With diplomatic transcription of the folios 77–83v6. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 29*, 117–130.
+[^saerji2026]: Saerji, & bShad sgrub rgya mtsho. (2026). A preliminary report on Sanskrit manuscript of the *Sūtrasamuccaya* attributed to Nāgārjuna: With diplomatic transcription of the folios 77–83v6. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 29*, 117–130. https://cir.nii.ac.jp/crid/1520026969544986112
 [^record]: MEOBTIS. (n.d.). *Sūtrasamuccaya* [Digital edition record]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/sutrasamuccaya.md
 [^silk2001]: Silk, J. A. (2001). The place of the *Lotus Sūtra* in Indian Buddhism. *The Journal of Oriental Studies, 11*, 87–105. https://dlbs.liberal.ntu.edu.tw/search/search_detail.jsp?seq=274792
 [^harrison2018]: Harrison, P. (2018). Early Mahāyāna: Laying out the field. In P. Harrison (Ed.), *Setting out on the great way: Essays on early Mahāyāna Buddhism* (pp. 7–31). Equinox. https://sgs.stanford.edu/publications/setting-out-great-way-essays-early-mahayana-buddhism

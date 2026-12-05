@@ -1,21 +1,14 @@
 # Introductions to verify
 
-State on 5 December 2026. Only points that are still unverified are listed, each with the source that is missing.
-All other introductions have no recorded open point.
+State on 6 December 2026. Only points that are still unverified are listed, each with what was tried and the source
+that is missing. "Owner's library" means the file names and a text search of its 1,206 PDFs (136 give little or no text) and
+its Markdown and text files. All other introductions have no recorded open point.
 
-| Introduction (`src/content/introductions/`) | Still unverified | Missing source |
-| --- | --- | --- |
-| `abhayapaddhati.md` | Year of Luo Hong's edition: the page records 2013 (publisher) and 2012 (distributor) | The printed volume or a national library record; library catalogue entries seen only as search results give 2010 |
-| `abhisamayalamkaravivarana.md` | Whether the Sanskrit in Tripathi's 1977 volume is original or a modern rendering from Tibetan | Preface of Tripathi's edition |
-| `aksayamatinirdesa.md` | Details of Braarvig's 1993 reconstruction; the Drewes (2025) citation was not rechecked | Braarvig (1993); Drewes (2025) |
-| `alambanapariksa.md` | Only the title and bibliographic record of Lin (2007) are relied on | The article itself |
-| `alokamala-nama-idam.md` | Colophon attribution and Lindtner's dating rest on a journal review not re-read | The review in *JIABS* |
-| `bodhisatvapitaka.md` | Year of Liland et al.'s edition (2025 or 2026) and the ninth-century date of the manuscript rest on the publisher's description | The edition itself |
-| `buddhakapalatantra.md` | Year of Luo Hong's edition: the digital records give both 2010 and 2013 | The printed volume |
-| `ganapatihrdaydharani.md` | Year of Iwamoto's *Kleinere Dhāraṇī Texte* (the GRETIL header gives 1937) | The printed volume or a library record |
-| `nitisastram.md` | Whether the Sanskrit is a modern restoration from the Tibetan (S. Pathak's edition, 1961) | Pathak's edition or a readable description of it |
-| `pratityasamutpadahrdayakarika.md`, `pratityasamutpadahrdayavyakhyana.md` | Whether the Sanskrit in Gyaltsen Namdrol's 1997 volume is original or restored from Tibetan | Introduction of the 1997 Sarnath volume |
-| `bodhyapattidesanavrttih.md`, `dharmadhatudarsanagitih.md`, `dharmadhatugarbhavivarana.md`, `vimalaratnalekhah.md`, `prajnahrdayavyakhya.md`, `ratnakarandodghata-madhyamanamopadesah.md` | That the Sanskrit is rendered back from Tibetan is inferred from the translators' colophon; who made it and when is not stated | The printed editions' prefaces |
-| `vasantatilaka.md` | Whether the digital text was keyed from the 1990 Sarnath edition; the manuscripts behind it | The 1990 edition's introduction; a DSBC bibliography for books 973 and 974 |
-| `visvaprakasah.md` | Whether the "London, 1911" of the digital record means the catalogued Benares printing of 1911 | A record of a London 1911 printing |
-| `grahamatrka-vasudhara-namastottarasataka-and-vajravidarana-dharanis.md` | Identification of the damaged passages beyond the recognisable titles and closing lines | A proofread transcription of the scan |
+| Introduction (`src/content/introductions/`) | Still unverified | Tried | Missing source |
+| --- | --- | --- | --- |
+| `alokamala-nama-idam.md` | That the colophon names Kambala, the Tibetan title, and Lindtner's c. 450–525 rest on Tola and Dragonetti's review, not re-read. Cheung's later dating is given as reported by Sugiki (2025) | Owner's library; K10plus; Crossref; Scherer (2006) at Equinox (payment required); Cheung's institute page (refused); DILA glossary (cites Lindtner with both 525 and 535) | The review, *JIABS* 10(1), 1987, pp. 161–163 (Heidelberg bot check), or Lindtner's *Miscellanea Buddhica* (1985); Cheung (2020) |
+| `bodhisatvapitaka.md` | The year on the imprint of Liland et al.'s edition (publisher and Crossref: February 2026; K10plus and CiNii: 2025) and the grounds for the ninth-century date of the manuscript | Owner's library; Crossref; publisher's page; K10plus; CiNii | The edition (Austrian Academy of Sciences Press, doi 10.1553/978OEAW95481; sold in print and as PDF, EUR 79) |
+| `dharmadhatudarsanagitih.md` | Whether the digital Sanskrit is Losang Dorje Rabling's restoration (1999) | Owner's library; K10plus; CiNii; Internet Archive; source repositories; the digital record names no source | *Ācārya Dīpaṃkaraśrījñāna praṇīta pañca grantha saṃgraha* (Sarnath, 1999; Bhoṭa-Bhāratīya granthamālā 41) |
+| `bodhyapattidesanavrttih.md` | Whether the digital Sanskrit is Rabling's restoration (2001) | As above; the Internet Archive item `bdrc-W3CN15690` is access-restricted | *Āryatriskandhasūtraṃ ṭīkātrayasaṃvalitam* (Sarnath, 2001; granthamālā 49) |
+| `prajnahrdayavyakhya.md` | Whether the digital Sanskrit is Sonam Rabten's restoration (2000) | Owner's library; K10plus; CiNii; Internet Archive; source repositories; the digital record names no source | *Satyadvayāvatārādigranthacatuṣṭayam* (Sarnath, 2000; granthamālā 46) |
+| `vasantatilaka.md` | Whether the digital text was keyed from the 1990 Sarnath edition; the manuscripts behind that edition | Owner's library; CiNii and K10plus records; Open Philology bibliography; the live DSBC pages of books 973 and 974 (all bibliography fields blank); Internet Archive; web search | The 1990 edition with its introduction (Rare Buddhist Text Series 7) |

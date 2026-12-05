@@ -10,7 +10,7 @@ summary: Abhayākaragupta's comprehensive treatise on Mahāyāna thought; the Sa
 editions:
   - ref: dsbc:846
     history: >-
-      The DSBC record names Kano Kazuo and Li Xuezhu as editors of the source edition (2013). The romanised text was input and proofread by Miroj Shakya in 2019, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc846]
+      The DSBC record names Kano Kazuo and Li Xuezhu as editors of the source edition (2013). The romanised text was input and proofread by Miroj Shakya in 2019, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc846] It gives only a short passage on the two realisations, not the whole work.[^dsbc846]
   - ref: bdrc:P573A1719
     history: >-
       A Buddhist Digital Resource Center e-text of the Kano and Li text (2013), rebuilt from the romanised DSBC file.[^bdrc-p573a1719]
@@ -20,7 +20,7 @@ editions:
   - ref: bdrc:PE4382737-iast
     history: >-
       A machine transliteration (Aksharamukha 2.3) into IAST of the Devanāgarī e-text; the Devanāgarī text is the authoritative one.[^bdrc-pe4382737]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Munimatālaṃkāra* (Tibetan *thub pa'i dgongs rgyan*, "Ornament to the Subduer's Thought") is a treatise attributed to the Indian Buddhist scholar Abhayākaragupta, who is placed around 1064 to 1125. It is described as an encyclopaedic Mahāyāna treatise based on Maitreya's *Abhisamayālaṅkāra*; David Seyfort Ruegg calls it one of the last major comprehensive treatises of Indian Buddhism, presenting Mahāyāna thought based on the Prajñāpāramitā, Madhyamaka and Yogācāra. It survives in Tibetan translation, was widely studied in Tibet until the fourteenth century, and its last chapter argues for the superiority of the Mahāyāna.[^wiki-abhaya]

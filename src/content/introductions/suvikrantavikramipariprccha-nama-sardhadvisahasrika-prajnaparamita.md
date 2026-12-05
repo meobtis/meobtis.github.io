@@ -20,7 +20,7 @@ editions:
   - ref: bdrc:P4F9408FE
     history: >-
       A Buddhist Digital Resource Center e-text of Vaidya's text (1961), of DSBC origin; the text shown here is rebuilt from the romanised DSBC file.[^bdrc-p4f9408fe]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Suvikrāntavikrāmiparipṛcchā nāma sārdhadvisāhasrikā prajñāpāramitā* is a sūtra of the perfection of wisdom whose title names its interlocutor, the bodhisattva Suvikrāntavikrāmin, and a length of two and a half thousand lines. In English it is known as "The Questions of Suvikrāntavikrāmin", the title under which the Tibetan version (Toh 14, in the Perfection of Wisdom section) is catalogued by 84000.[^84000toh14] The Sanskrit text of the Digital Sanskrit Buddhist Canon is divided into seven chapters: *nidāna*, *Ānanda*, *tathatā*, *aupamya*, *Subhūti*, *caryā* and *anuśaṃsā*.[^dsbc74][^vaidya1961]
@@ -34,7 +34,7 @@ The Sanskrit editions rest on a single manuscript in Cambridge University Librar
 [^dsbc74]: University of the West. (n.d.). *Suvikrāntavikrāmiparipṛcchā nāma sārdhadvisāhasrikā prajñāpāramitā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/74
 [^dsbc405]: University of the West. (n.d.). *सुविक्रान्तविक्रामिपरिपृच्छा नाम सार्धद्विसाहस्रिका प्रज्ञापारमिता*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/405
 [^84000toh14]: 84000. (n.d.). *The Perfection of Wisdom teachings "The Questions of Suvikrāntavikrāmin"* (Toh 14). 84000: Translating the Words of the Buddha. Retrieved November 13, 2026, from https://84000.co/translation/toh14.html
-[^vaidya1961]: Vaidya, P. L. (Ed.). (1961). *Mahāyāna-sūtra-saṃgrahaḥ* (Pt. 1). Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning.
+[^vaidya1961]: Vaidya, P. L. (Ed.). (1961). *Mahāyāna-sūtra-saṃgrahaḥ* (Pt. 1). Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning. https://cir.nii.ac.jp/crid/1971993809683739138
 [^gretil-svp]: Göttingen State and University Library. (n.d.). *Suvikrāntavikrāmiparipṛcchā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_suvikrAntavikrAmiparipRcchA.xml
 [^bdrc-p4f9408fe]: Buddhist Digital Resource Center. (n.d.). *Suvikrāntavikrāmiparipṛcchā nāma sārdhadvisāhasrikā prajñāpāramitā* (P4F9408FE) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4F9408FE.md
 [^dejong]: de Jong, J. W. (n.d.). *Notes on Prajñāpāramitā texts: 2. The Suvikrāntavikramiparipṛcchā*. Jain eLibrary. Retrieved December 2, 2026, from https://jainqq.org/explore/269715/1

@@ -8,7 +8,7 @@ editions:
   - ref: iriab:falk-gupta-style-bronze-inscription
     history: >-
       The text is transcribed from page 18 of Harry Falk's article of 2018. It keeps the opening curl, the dots that show the reach of the single lotus leaves and the printed divisions; the article's introduction, translation, notes and apparatus are not reproduced.[^iriab-record][^falk2018]
-updated: 2026-12-01
+updated: 2026-12-05
 ---
 
 This brief Sanskrit dedication runs round the lower lotus leaves of the base of a standing bronze Buddha, which Harry Falk saw in a private collection in London and published in 2018. The previous owner had acquired the figure from the collection of Samuel Eilenberg. The script is a variety of Brāhmī based on that of the Gupta period, with its closer parallels only in the area from Gandhāra up the Indus; a few letter forms appeared to Falk to be unique.[^falk2018]
@@ -21,6 +21,6 @@ The praise of parents for a "most difficult task" is rare. Falk compared another
 
 Falk considered that the letter forms allow a date around the early sixth century. Taking the evidence together, including the style of the figure, he concluded that its home, if not necessarily its place of manufacture, was most probably the region around the upper Indus, and he dated it only broadly, from the late fourth to the middle of the sixth century.[^falk2018]
 
-[^falk2018]: Falk, H. (2018). A standing bronze Buddha in Gupta style from the north-western Himalaya. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 21*, 17–26.
-[^falk2021]: Falk, H. (2021). Two fragmentary Kharoṣṭhī inscriptions. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 24*, 7–16.
+[^falk2018]: Falk, H. (2018). A standing bronze Buddha in Gupta style from the north-western Himalaya. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 21*, 17–26. https://cir.nii.ac.jp/crid/1520853833145541504
+[^falk2021]: Falk, H. (2021). Two fragmentary Kharoṣṭhī inscriptions. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 24*, 7–16. https://cir.nii.ac.jp/crid/1520009410099097344
 [^iriab-record]: MEOBTIS. (n.d.). *Inscription on a standing bronze Buddha in Gupta style (London)* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/falk-gupta-style-bronze-inscription.md

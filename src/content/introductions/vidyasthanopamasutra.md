@@ -7,7 +7,7 @@ editions:
   - ref: gretil:sa_vidyAsthAnopamasUtra
     history: >-
       The text follows Ernst Waldschmidt's edition of a small Brāhmī scroll, published in the *Nachrichten der Akademie der Wissenschaften in Göttingen* (1959) and reprinted in his collected papers, *Von Ceylon bis Turfan* (Göttingen, 1967). Klaus Wille keyed it in, and Reinhold Grünendahl and Maximilian Mehner later normalised it and converted it to TEI markup. Restored letters are marked, and notes within the text point to parallel wording in other Sanskrit fragments.[^gretil-vidya]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vidyāsthānopamasūtra* (roughly "Discourse on the Comparison with the Branches of Knowledge") is a short Sanskrit sūtra, set at Śrāvastī in Anāthapiṇḍada's park in the Jeta Grove, where the Buddha addresses the monks.[^gretil-vidya]
@@ -19,4 +19,4 @@ When Tathāgatas arise in the world, they understand both these worldly skills a
 Another manuscript witness is a fragment in the British Library (Or. 15009/83), written in a North Turkestan form of Brāhmī. Its legible lines name the discourse *Vidyāsthānopama* and have an opening that differs from Waldschmidt's text, with the conventional praise of a teaching as good in its beginning, middle and end.[^blsf2009][^gretil-vidya]
 
 [^gretil-vidya]: Göttingen State and University Library. (n.d.). *Vidyāsthānopamasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vidyAsthAnopamasUtra.xml
-[^blsf2009]: Karashima, S., & Wille, K. (Eds.). (2009). *Buddhist manuscripts from Central Asia: The British Library Sanskrit fragments* (Vol. II). International Research Institute for Advanced Buddhology, Soka University.
+[^blsf2009]: Karashima, S., & Wille, K. (Eds.). (2009). *Buddhist manuscripts from Central Asia: The British Library Sanskrit fragments* (Vol. II). International Research Institute for Advanced Buddhology, Soka University. https://ci.nii.ac.jp/ncid/BA77926420

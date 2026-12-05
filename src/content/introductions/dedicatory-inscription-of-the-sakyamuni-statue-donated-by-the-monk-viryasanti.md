@@ -8,7 +8,7 @@ editions:
   - ref: iriab:viryasanti-sakyamuni-inscription
     history: >-
       The Sanskrit is transcribed from page 59 of Haiyan Hu-von Hinüber and Luo Wenhua's article of 2023, keeping the angle brackets that mark a syllable omitted by the engraver and supplied by the editors; the article's introduction, translation, commentary and notes are not reproduced.[^iriab-record][^hinuberluo2023]
-updated: 2026-12-01
+updated: 2026-12-05
 ---
 
 This short Sanskrit dedication is engraved on the back of the pedestal of a bronze statue of Śākyamuni in the Palace Museum, Beijing (inventory number Gu-966). Haiyan Hu-von Hinüber and Luo Wenhua published it in 2023. It declares the image to be the religious gift (*deyadharma*) of a Buddhist monk (*śākyabhikṣu*) named Vīryaśanti. The engraver evidently forgot the first syllable, *śā*, of *śākyabhikṣu*; a faint mark below the line looks like a later attempt to add it.[^hinuberluo2023]
@@ -21,5 +21,5 @@ Vīryaśanti's name was previously unknown. The editors place him among the monk
 
 The bronze has been in the Palace Museum since 1959, and nothing is known of where it came from or who gave it. Blue pigment on the hair and gold paint on the face and neck suggest that it had been kept in Tibet. It long received little attention. In 2023 it was brought out of storage, and the editors announced that it would be seen for the first time in an exhibition of Gandhāran art expected to open in Beijing that March.[^hinuberluo2023]
 
-[^hinuberluo2023]: Hu-von Hinüber, H., & Luo, W. (2023). The Śākyamuni statue donated by the monk Vīryaśanti: A brief note on an inscribed Kashmir bronze kept in the Palace Museum, Peking. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 57–65.
+[^hinuberluo2023]: Hu-von Hinüber, H., & Luo, W. (2023). The Śākyamuni statue donated by the monk Vīryaśanti: A brief note on an inscribed Kashmir bronze kept in the Palace Museum, Peking. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 57–65. https://cir.nii.ac.jp/crid/1520296343320682752
 [^iriab-record]: MEOBTIS. (n.d.). *Dedicatory inscription of the Śākyamuni statue donated by the monk Vīryaśanti* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/viryasanti-sakyamuni-inscription.md

@@ -8,7 +8,7 @@ editions:
   - ref: iriab:phanigiri-rudrapurusadatta-inscription
     history: >-
       The text follows Peter Skilling and Oskar von Hinüber's edition of 2011 (pp. 7–8) and was given a second proofreading pass against page images on 15 November 2026. It reproduces the date and the four verses, without the introduction, translation, remarks, notes or Prakrit closing formula.[^iriab-record][^skilling2011] It therefore keeps readings of 2011, among them year 16, *sa dharmmajena* and *śakkyakuleddhva(j)ena*, which later work revises.[^iriab-record][^dharma104]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 This inscription of ten lines is cut on an octagonal pillar from the Buddhist site of Phanigiri, which the 2011 publication places in Andhra Pradesh; in March 2005 the pillar was kept in a storage centre in the village. K. Munirathnam made a first attempt at reading it, and Peter Skilling and Oskar von Hinüber published a new edition and translation in 2011.[^skilling2011] The date and four verses are in Sanskrit and the closing record of the donation is in Prakrit.[^skilling2011]
@@ -19,6 +19,6 @@ Arlo Griffiths and Vincent Tournier's digital edition (EIAD 104), which draws on
 
 Rudrapuruṣadatta was the last of four known kings of the Ikṣvāku dynasty, which ruled on the eastern coast of South India for roughly a century between about 225 and 325 CE. The inscription showed that he reigned longer than the fifteen years previously attributed to him, supporting the longer chronology of the dynasty. It was also the first inscription known to give his name in Sanskrit form. Skilling and von Hinüber, reading year 16, calculated a date of about 18 December in 306 or 316 CE. By 2011 only the pillar appeared to survive; they compared the complete monument to the wheel-topped columns shown in reliefs at Phanigiri and Kanaganahalli.[^skilling2011]
 
-[^skilling2011]: Skilling, P., & von Hinüber, O. (2011). An epigraphical Buddhist poem from Phanigiri (Andhrapradesh) from the time of Rudrapuruṣadatta. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 14*, 7–12.
+[^skilling2011]: Skilling, P., & von Hinüber, O. (2011). An epigraphical Buddhist poem from Phanigiri (Andhrapradesh) from the time of Rudrapuruṣadatta. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 14*, 7–12. https://cir.nii.ac.jp/crid/1520290883646205824
 [^dharma104]: Griffiths, A., & Tournier, V. (2026). *EIAD 104. Octagonal pillar from Phanigiri — reign of Siri-Ruddapurisadatta, year 18* [Digital edition]. DHARMA. Retrieved December 1, 2026, from https://dharmalekha.info/texts/INSEIAD00104
 [^iriab-record]: MEOBTIS. (n.d.). *Phanigiri octagonal-pillar inscription of Rudrapuruṣadatta (Buddhist poem), Sanskrit part* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/phanigiri-rudrapurusadatta-inscription.md

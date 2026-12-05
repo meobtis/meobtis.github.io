@@ -28,7 +28,7 @@ parallels:
     ref: T 223, 419a29–b1 (fragment 17)
     title: 摩訶般若波羅蜜經
     url: https://cbetaonline.dila.edu.tw/en/T0223_027
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 This is a set of twenty small manuscript pieces, not a single work. Ye Shaoyong published them in transliteration in 2010 as Buddhist Sanskrit fragments recently found in Xinjiang. Fragments 5 and 6 are presented as one joined text, and each identified entry is set beside parallel passages in Sanskrit, with some comparison with Chinese translations and notes on unusual forms and scribal slips. The article has no descriptive introduction and gives no find-spot, holding library, script or date.[^ye2010]
@@ -41,6 +41,6 @@ Two readings stand out. Ye notes that the chapter title in fragment 7, *nigamana
 
 Further context comes from the National Library of China's catalogue of 2013. Its preface, by Duan Qing, cites Ye's work of 2010 as an earlier publication of material reprinted there. It reports that in 2003 the library acquired non-Chinese manuscripts from the Khotan region, among them more than seventy Sanskrit pieces in Brāhmī script, all remains of Buddhist works on paper, whose differences of format and writing point to different dates and places of copying. It also mentions pieces that match two of Ye's entries: BH4-34, the last leaf of a Lotus Sūtra with the chapter title of fragment 7, and BH4-1, BH4-2 and BH4-23, which Ye joined to recover part of the Jalavāhana chapter. Duan suggests that a Lotus Sūtra circulating in Khotan may have ended, like Dharmarakṣa's Chinese translation, with its twenty-seventh chapter.
 
-[^ye2010]: Ye, S. (2010). Buddhist Sanskrit fragments recently found in Xinjiang Province. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 13*, 87–110.
+[^ye2010]: Ye, S. (2010). Buddhist Sanskrit fragments recently found in Xinjiang Province. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 13*, 87–110. https://cir.nii.ac.jp/crid/1520853833754203392
 [^duan2013]: Duan, Q. (2013). 前言 [Preface]. In Q. Duan & Z. Zhang (Eds.), *中国国家图书馆藏西域文书：梵文、佉卢文卷* [Xinjiang manuscripts preserved in the National Library of China: Sanskrit fragments and Kharoṣṭhī documents] (pp. 1–5). Zhongxi Book Company. https://fanfoyan.com/publi/national-lib-skt.pdf
 [^iriab-record]: MEOBTIS. (n.d.). *Buddhist Sanskrit fragments recently found in Xinjiang Province (20 fragments)* [Digital transliteration]. MEOBTIS IRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/xinjiang-sanskrit-fragments-ye-xiii.md

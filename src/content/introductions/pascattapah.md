@@ -20,7 +20,7 @@ editions:
   - ref: bdrc:P6A52575C-iast
     history: >-
       A machine transliteration into IAST of the Devanāgarī Buddhist Digital Resource Center e-text, which is the authoritative text.[^bdrc-p6a52575c-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 *Paścāttāpaḥ* ("Regret") is a short Sanskrit poem of fifteen verses by the Sri Lankan Davuldeṇa Jñaneśvara. Bhikkhu Tampalawela Dhammaratana and Bhikkhu Pāsādika edited and translated it in *Buddhist Studies Review* in 2003, presenting it as contemporary Sri Lankan poetry.[^bsr2003] The Digital Sanskrit Buddhist Canon classes it under *kāvya* (poetry) and names that journal as its source.[^dsbc874]
@@ -31,6 +31,6 @@ The verses dwell on that decay: failing senses and memory, trembling limbs, a be
 
 [^dsbc874]: University of the West. (n.d.). *Paścāttāpaḥ* [Romanized]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/874
 [^dsbc875]: University of the West. (n.d.). *पश्चत्तापः* [Devanāgarī]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/875
-[^bsr2003]: Dhammaratana, T., & Pāsādika, Bhikkhu (Eds. & Trans.). (2003). ‘Regret’, contemporary Sri Lankan poetry: Paścāttāpaḥ by Davuldeṇa Jñaneśvara. *Buddhist Studies Review, 20*(2), 183–188.
+[^bsr2003]: Dhammaratana, T., & Pāsādika, Bhikkhu (Eds. & Trans.). (2003). ‘Regret’, contemporary Sri Lankan poetry: Paścāttāpaḥ by Davuldeṇa Jñaneśvara. *Buddhist Studies Review, 20*(2), 183–188. https://doi.org/10.1558/bsrv.v20i2.14274
 [^bdrc-p6a52575c]: Buddhist Digital Resource Center. (n.d.). *Paścāttāpaḥ* (P6A52575C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P6A52575C.md
 [^bdrc-p6a52575c-iast]: Buddhist Digital Resource Center. (n.d.). *Paścāttāpaḥ* (P6A52575C) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P6A52575C.md

@@ -20,7 +20,7 @@ editions:
       The Devanāgarī version of the same Digital Sanskrit Buddhist Canon text, also in 56 chapters; its record gives no separate bibliographic details.[^dsbc425]
   - ref: bdrc:P27DAA76A
     history: >-
-      A Buddhist Digital Resource Center e-text headed "BA: Gaṇḍavyūhasūtra" that contains only the opening of the sūtra: the first chapter (*Nidāna*) and the beginning of the second.[^bdrc-p27daa76a]
+      A Buddhist Digital Resource Center e-text headed *Gaṇḍavyūhasūtra* (series code BA) that contains only the opening of the sūtra: the first chapter (*Nidāna*) and the beginning of the second.[^bdrc-p27daa76a]
   - ref: bdrc:P23A0AE38
     history: >-
       A Buddhist Digital Resource Center e-text of the whole sūtra in Vaidya's 1960 edition, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-p23a0ae38]

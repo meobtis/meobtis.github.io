@@ -19,8 +19,8 @@ editions:
       The Devanāgarī counterpart of the DSBC romanised text, with the same input date (2004), proof-reader and sponsor; its own bibliographic fields are left blank.[^dsbc404]
   - ref: bdrc:P43822424
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (1961); it contains this sūtra, rebuilt from the romanised DSBC file.[^bdrc-p43822424]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (1961); it contains this sūtra, rebuilt from the romanised DSBC file.[^bdrc-p43822424]
+updated: 2026-12-05
 ---
 
 The *Saptaśatikā prajñāpāramitā* is a short Mahāyāna sūtra of the Perfection of Wisdom (*prajñāpāramitā*) literature. Its name means "[Perfection of Wisdom] in seven hundred lines", and it is also known as the *Mañjuśrīparivarta*, as the opening lines of the digital editions indicate. Its English translation for 84000 is entitled *The Perfection of Wisdom in Seven Hundred Lines*.[^84000toh24]

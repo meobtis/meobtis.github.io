@@ -15,8 +15,8 @@ editions:
       The Devanāgarī version is the parallel of the romanised file, with the same input date (2004), proof-reader, supplier and sponsor; its record gives no separate bibliographic details.[^dsbc708]
   - ref: bdrc:P6352295A
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Pandey's *Bauddha Stotra Saṃgraha* (1994); it contains this one hymn, rebuilt from the romanised DSBC file.[^bdrc-p6352295a]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names Pandey's *Bauddha Stotra Saṃgraha* (1994); it contains this one hymn, rebuilt from the romanised DSBC file.[^bdrc-p6352295a]
+updated: 2026-12-05
 ---
 
 The *Saptabuddhastotra* ("Hymn to the Seven Buddhas") is a short Sanskrit hymn of nine verses in a long metre. According to the text itself, each of the first seven verses praises one of the seven Buddhas of the past in turn (Vipaśyin, Śikhin, Viśvabhū, Krakucchanda, Kanakamuni, Kāśyapa and Śākyamuni), the eighth praises the future Buddha Maitreya, and the ninth is a concluding wish that the merit of the praise may lead to release.[^dsbc189]

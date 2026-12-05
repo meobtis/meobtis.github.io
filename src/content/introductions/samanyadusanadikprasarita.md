@@ -30,8 +30,8 @@ editions:
       A Buddhist Digital Resource Center e-text from the GRETIL collection, crediting data entry to members of the Digital Sanskrit Buddhist Canon Input Project; its record names no printed edition.[^bdrc-pa2a088a8]
   - ref: bdrc:PC029348E
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Shastri's *Six Buddhist Nyaya tracts* (1989); it contains this tract, rebuilt from the romanised DSBC file.[^bdrc-pc029348e]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names Shastri's *Six Buddhist Nyaya tracts* (1989); it contains this tract, rebuilt from the romanised DSBC file.[^bdrc-pc029348e]
+updated: 2026-12-05
 ---
 
 The *Sāmānyadūṣaṇadikprasāritā* ("The Exposition of the Direction of the Refutation of Universals"), also known in shorter form as the *Sāmānyadūṣaṇa*, is a short philosophical tract attributed to the Buddhist logician Paṇḍita Aśoka. Its opening verse announces its aim: to refute the universal (*sāmānya*) that others have conceived as pervasive, permanent and one, in order to cut the knot of delusion.[^dsbc301]

@@ -20,7 +20,7 @@ editions:
   - ref: iriab:mannerheim-pancavimsatisahasrika-pancaparamitanirdesa-fragments
     history: >-
       Seishi Karashima's transliteration of Mannerheim Fragments Nos. 7 and 8, published in 2005 (*ARIRIAB* 8, pp. 81–104).[^karashima2005] The digital text gives only his own transliteration, without J. N. Reuter's earlier one, the parallels or the notes.[^rec-mannerheim]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Pañcaviṃśatisāhasrikā Prajñāpāramitā* ("Perfection of Wisdom in Twenty-Five Thousand Lines") is one of the long Mahāyāna Perfection of Wisdom sūtras. It opens in the usual manner of a sūtra, with the Buddha on Vulture Peak at Rājagṛha among a great assembly of monks and bodhisattvas; he then enters a focus (*samādhi*) and sends out rays of light across the world systems.[^gretil-kimura] In the Degé Kangyur the Tibetan translation fills three volumes and has seventy-six chapters, and it is second in length to the *One Hundred Thousand Lines* among the long Perfection of Wisdom sūtras. Its first seventy-one chapters correspond to that larger work, and the closing chapters contain a chapter on Maitreya, the story of Sadāprarudita and Dharmodgata, and the entrusting of the teaching to Ānanda. Subhūti is the most prominent of the Buddha's partners in the dialogue; Śāriputra, Śakra, Maitreya, Pūrṇa and Ānanda also speak.[^84000toh9]
@@ -35,5 +35,5 @@ In Sanskrit, a nearly complete birch-bark manuscript found at Gilgit in 1931 dat
 [^gretil-gold]: Göttingen State and University Library. (n.d.). *Pañcaviṃśatisāhasrikā Prajñāpāramitā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzatisAhasrikA-prajJApAramitA.xml
 [^gretil-dutt]: Göttingen State and University Library. (n.d.). *Pañcaviṃśatisāhasrikā Prajñāpāramitā, 1* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzatisAhasrikA-prajJApAramitA1.xml
 [^gretil-kimura]: Göttingen State and University Library. (n.d.). *Pañcaviṃśatisāhasrikā Prajñāpāramitā, 1-8* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_paJcaviMzatisAhasrikA-prajJApAramitA1-8.xml
-[^karashima2005]: Karashima, S. (2005). Two Sanskrit fragments of the *Pañcaviṃśatisāhasrikā Prajñāpāramitā* in the Mannerheim Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 8*, 81–104.
+[^karashima2005]: Karashima, S. (2005). Two Sanskrit fragments of the *Pañcaviṃśatisāhasrikā Prajñāpāramitā* in the Mannerheim Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 8*, 81–104. https://cir.nii.ac.jp/crid/1520572357247018368
 [^rec-mannerheim]: MEOBTIS. (n.d.). *Pañcaviṃśatisāhasrikā Prajñāpāramitā, Mannerheim Fragments Nos. 7 and 8* [Digital transliteration, front matter]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mannerheim-pancavimsatisahasrika-pancaparamitanirdesa-fragments.md

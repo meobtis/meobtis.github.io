@@ -19,7 +19,7 @@ editions:
       The Devanāgarī DSBC version is the parallel of the romanised text, input by DSBC staff in 2004 and proofread by Miroj Shakya; its record gives no separate bibliographic data.[^dsbc440]
   - ref: bdrc:PC9BF44FB
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (1961); it contains this sūtra, rebuilt from the romanised DSBC file.[^bdrc-pc9bf44fb]
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (1961); it contains this sūtra, rebuilt from the romanised DSBC file.[^bdrc-pc9bf44fb]
 updated: 2026-12-05
 ---
 
@@ -37,4 +37,4 @@ The *Testament of Ba* reports that a Chinese version was translated into Tibetan
 [^dsbc440]: University of the West. (n.d.). *शालिस्तम्बसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/440
 [^bdrc-pc9bf44fb]: Buddhist Digital Resource Center. (n.d.). *Śālistambasūtram* (PC9BF44FB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC9BF44FB.md
 [^tham-ricestalk]: Tham, C. (Trans.). (n.d.). *The sūtra of the rice stalk* [English translation of the *Śālistambasūtram*]. GitHub. Retrieved December 5, 2026, from https://github.com/meobtis/meobtis-en/blob/main/en/%C5%9A%C4%81listambas%C5%ABtram.md
-[^reat1993]: Reat, N. Ross. (1993). *The Śālistamba sūtra: Tibetan original, Sanskrit reconstruction, English translation, critical notes (including Pali parallels, Chinese version, and ancient Tibetan fragments)* (pp. 3–4). Delhi: Motilal Banarsidass Publishers.
+[^reat1993]: Reat, N. Ross. (1993). *The Śālistamba sūtra: Tibetan original, Sanskrit reconstruction, English translation, critical notes (including Pali parallels, Chinese version, and ancient Tibetan fragments)* (pp. 3–4). Delhi: Motilal Banarsidass Publishers. https://cir.nii.ac.jp/crid/1970304959958511164

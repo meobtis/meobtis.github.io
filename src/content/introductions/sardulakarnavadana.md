@@ -28,7 +28,7 @@ parallels:
     ref: T 1301
     title: 舍頭諫太子二十八宿經
     url: https://cbetaonline.dila.edu.tw/en/T1301_001
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Śārdūlakarṇāvadāna* is an *avadāna*, a narrative of the past and present deeds of Buddhist figures, transmitted as the thirty-third of the thirty-eight stories in the Sanskrit collection known as the *Divyāvadāna*; the GRETIL text presents it separately as that story.[^wiki-divy][^gretil-sardula] Like the other stories of the collection it opens with the usual formula, placing the Buddha at Śrāvastī in Anāthapiṇḍada's park, the Jetavana.[^gretil-sardula]
@@ -49,8 +49,8 @@ The *Divyāvadāna* as a whole was edited by Cowell and Neil (1886) and by P. L.
 [^wiki-ananda]: Wikipedia contributors. (n.d.). Ananda. In *Wikipedia*. Retrieved November 14, 2026, from https://en.wikipedia.org/wiki/Ananda
 [^gretil-sardula]: Göttingen State and University Library. (n.d.). *Śārdūlakarṇāvadāna [= Avadāna 33 of the Divyāvadāna]* [TEI XML]. GRETIL. Retrieved November 14, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zArdUlakarNAvadAna.xml
 [^titus-sardula]: Sugita, M., & Gippert, J. (Eds.). (1998). *Śārdūlakarṇāvadāna* [TITUS text]. Goethe-Universität Frankfurt am Main. Retrieved November 28, 2026, from https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/sardulak/sardu.htm
-[^miyazaki2015]: Miyazaki, T., Nagashima, J., Tamai, T., & Zhou, L. (2015). The *Śārdūlakarṇāvadāna* from Central Asia. In S. Karashima & M. I. Vorobyova-Desyatovskaya (Eds.), *Buddhist manuscripts from Central Asia: The St. Petersburg Sanskrit fragments* (Vol. 1, pp. 1–84). Institute of Oriental Manuscripts of the Russian Academy of Sciences; International Research Institute for Advanced Buddhology, Soka University.
-[^zysk2023]: Zysk, K. G. (2023). Animal omens in Buddhist Sanskrit literature: The call of the crow, the howl of the jackal, and the knowledge of the wagtail. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 125–166.
+[^miyazaki2015]: Miyazaki, T., Nagashima, J., Tamai, T., & Zhou, L. (2015). The *Śārdūlakarṇāvadāna* from Central Asia. In S. Karashima & M. I. Vorobyova-Desyatovskaya (Eds.), *Buddhist manuscripts from Central Asia: The St. Petersburg Sanskrit fragments* (Vol. 1, pp. 1–84). Institute of Oriental Manuscripts of the Russian Academy of Sciences; International Research Institute for Advanced Buddhology, Soka University. https://cir.nii.ac.jp/crid/1971149384892155184
+[^zysk2023]: Zysk, K. G. (2023). Animal omens in Buddhist Sanskrit literature: The call of the crow, the howl of the jackal, and the knowledge of the wagtail. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 125–166. https://cir.nii.ac.jp/crid/1520859293272624000
 [^zysk2022]: Zysk, K. G. (2022). Three versions of crow omens. *History of Science in South Asia, 10*, 235–246. https://doi.org/10.18732/hssa91
 [^record-stp]: MEOBTIS. (n.d.). *Śārdūlakarṇāvadāna* (St Petersburg fragments) [Digital transcription, front matter]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/sardulakarnavadana.md
 [^record]: MEOBTIS. (n.d.). *Śārdūlakarṇāvadāna: vāyasaruta, śivāruta and khañjarīṭakajñāna (animal omens)* [Digital transcription, front matter]. MEOBTIS IRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/sardulakarnavadana-animal-omens.md

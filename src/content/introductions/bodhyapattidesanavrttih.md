@@ -20,7 +20,8 @@ Its exposition covers the purpose and subject matter of the sūtra: the offences
 
 The colophon states that the commentary was composed by the great teacher (*mahācārya*) Nāgārjuna, and that it was translated and revised by the great Indian scholar Śāntarakṣita and the Tibetan translator Ñeva Devaghoṣa. Restored words stand in brackets throughout the Sanskrit text.[^dsbc262] The records of both digital versions leave the bibliographic fields (title, editor, publisher, place and year) empty.[^dsbc262][^dsbc556]
 
-The closing note on the translators is worded as the colophon of a Tibetan translation. This suggests that the Sanskrit given here has been rendered back from the Tibetan, although the record does not say so or name who did it.[^dsbc262]
+The closing note on the translators is worded as the colophon of a Tibetan translation, which indicates that the Sanskrit given here has been rendered back from the Tibetan.[^dsbc262] A Sanskrit restoration by Losang Dorje Rabling of the Triskandha-sūtra with its commentaries by Nāgārjuna, Jitāri and Dīpaṃkaraśrījñāna was published at Sarnath in 2001.[^cinii-trisk] Since the record of the digital text names no source, it does not say whether this is Rabling's restoration.[^dsbc262]
 
 [^dsbc262]: University of the West. (n.d.). *Bodhyāpattideśanāvṛttiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/262
 [^dsbc556]: University of the West. (n.d.). *बोध्यापत्तिदेशनावृत्तिः* [Devanāgarī version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/556
+[^cinii-trisk]: National Institute of Informatics. (n.d.). *Āryatriskandhasūtraṃ ṭīkātrayasaṃvalitam* [Catalogue record BA57295291]. CiNii Books. Retrieved December 5, 2026, from https://ci.nii.ac.jp/ncid/BA57295291

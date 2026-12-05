@@ -10,10 +10,10 @@ summary: Kamalaśīla's eighth-century Madhyamaka treatise demonstrating that al
 editions:
   - ref: gretil:sa_kamalazIla-madhyamakAloka
     history: >-
-      The GRETIL text was keyed by members of the Digital Sanskrit Buddhist Canon Input Project, normalised by Reinhold Grünendahl and converted to TEI markup by Maximilian Mehner. The record says that the source is unknown.[^gretil-mal]
+      The GRETIL text was keyed by members of the Digital Sanskrit Buddhist Canon Input Project, normalised by Reinhold Grünendahl and converted to TEI markup by Maximilian Mehner. The record says that the source is unknown.[^gretil-mal] The text ends with the colophon of the Tibetan translators, so that the Sanskrit is a restoration from the Tibetan.[^gretil-mal]
   - ref: dsbc:241
     history: >-
-      The romanised DSBC text is based on the edition by Penpa Dorje (Sarnath: Central Institute of Higher Tibetan Studies, 2001). It was input by DSBC staff in 2007 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc241]
+      The romanised DSBC text is based on the edition by Penpa Dorje (Sarnath: Central Institute of Higher Tibetan Studies, 2001). It was input by DSBC staff in 2007 and proofread by Miroj Shakya, with the Nagarjuna Institute of Exact Methods as supplier and the University of the West as sponsor.[^dsbc241] The Sanskrit is a restoration from the Tibetan translation, as the closing colophon shows.[^dsbc241]
   - ref: dsbc:536
     history: >-
       The Devanāgarī page, input in 2007 and proofread by Miroj Shakya, holds only the opening of the work, about an eighth of the romanised text; its record names no printed edition.[^dsbc536]
@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:P9C2664C4
     history: >-
       Buddhist Digital Resource Center e-text P9C2664C4, recorded as taken from the Digital Sanskrit Buddhist Canon. It records Penpa Dorje as editor, Central Institute of Higher Tibetan Studies as publisher and 2001 as the year. The text given here is rebuilt from the romanised file of that collection.[^bdrc-p9c2664c4]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Madhyamakāloka* ("Illumination of the Middle Way") is a treatise by Kamalaśīla (c. 740–795), a disciple of Śāntarakṣita who was called to Tibet after his teacher's death and defended the Indian position in the debate at Samye. It is the fourth of the works that he wrote in Tibet, and it sets out to demonstrate conclusively that things are devoid of a fixed identity or intrinsic nature.[^mcclintock2005] His works are preserved mostly in Tibetan.[^mcclintock2005]

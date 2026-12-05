@@ -14,8 +14,8 @@ editions:
       The Devanāgarī version is the parallel of the romanised text, with the same input date (2004), proof-reader, supplier and sponsor; its record gives no bibliographic details of its own.[^dsbc623]
   - ref: bdrc:P3C9BB41E
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Pandey's *Bauddha Stotra Saṃgraha* (1994); it contains this one hymn, rebuilt from the romanised DSBC file.[^bdrc-p3c9bb41e]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names Pandey's *Bauddha Stotra Saṃgraha* (1994); it contains this one hymn, rebuilt from the romanised DSBC file.[^bdrc-p3c9bb41e]
+updated: 2026-12-05
 ---
 
 The *Saptavidhānuttarastotram* is a short Sanskrit hymn (*stotra*) addressed to Avalokiteśvara under the name Lokanātha, "Lord of the World". It opens with a salutation to the venerable Lokanātha and consists of twelve verses, the first ten of which share a refrain in which the speaker bows and praises Lokanātha, and it closes with a colophon calling it the "*saptavidhānuttara*" hymn of the liberated Avalokiteśvara.[^dsbc136] The title appears to refer to a sevenfold (*saptavidha*) supreme (*anuttara*) form of worship, and verse 11 mentions an offering made in seven ways (*saptadhā*); this reading is drawn from the text itself.[^dsbc136]

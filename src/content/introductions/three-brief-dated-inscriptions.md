@@ -8,7 +8,7 @@ editions:
   - ref: iriab:three-brief-dated-inscriptions-hinuber
     history: >-
       The text follows Oskar von Hinüber's readings of 2010, giving the three inscriptions with the *oṃ* sign shown as # and uncertain or editorial characters in parentheses; his discussion and translations are not reproduced. The transcription had a second pass against the page images on 15 November 2026.[^vonhinuber2010][^iriab-record]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 These are three short Sanskrit inscriptions on stone, of unknown provenance, which Oskar von Hinüber published together in 2010 from photographs in the possession of I. Kurita, who had brought them to his attention. He described the reading of all three as doubtful in many respects and their purpose as far from clear.[^vonhinuber2010]
@@ -21,7 +21,7 @@ The third, of unknown size, contains the word *vuddhāḥ*, "Buddhas", in an obs
 
 The Indoskript database dates the first inscription differently, to 926/7 CE, and the third to 937/8 CE, both in the Hindu Śāhi era. It classes their script as late Proto-Śāradā and enters Swat as place of origin, while also marking the origin as unknown. Both records cite von Hinüber's article and a 2016 Peshawar doctoral thesis by Nasha Bin Rodziadi Khaw.[^indoskript906][^indoskript905]
 
-[^vonhinuber2010]: von Hinüber, O. (2010). Three brief dated inscriptions. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 13*, 9–12.
+[^vonhinuber2010]: von Hinüber, O. (2010). Three brief dated inscriptions. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 13*, 9–12. https://cir.nii.ac.jp/crid/1520572357653376640
 [^iriab-record]: MEOBTIS. (n.d.). *Three brief dated inscriptions* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/three-brief-dated-inscriptions-hinuber.md
 [^indoskript906]: Indoskript. (n.d.). *Śrī Priyaṃvada inscription* [Database record 906]. Retrieved December 1, 2026, from https://www.indoskript.phil.uni-wuerzburg.de/manuscripts/details/906
 [^indoskript905]: Indoskript. (n.d.). *Ghaṭṭibhoṭṭika inscription* [Database record 905]. Retrieved December 1, 2026, from https://www.indoskript.phil.uni-wuerzburg.de/manuscripts/details/905

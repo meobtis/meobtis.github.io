@@ -18,8 +18,8 @@ editions:
       This is the Devanāgarī counterpart of the romanised DSBC text, with the same input date (2004), proof-reader, supplier and sponsor; its record gives no separate bibliographic details.[^dsbc606]
   - ref: bdrc:PEF2AD849
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of the journal *Dhīḥ* (2003); it contains this work, rebuilt from the romanised DSBC file.[^bdrc-pef2ad849]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names the journal *Dhīḥ* (2003); it contains this work, rebuilt from the romanised DSBC file.[^bdrc-pef2ad849]
+updated: 2026-12-05
 ---
 
 The *Samyaksaṃbuddhabhāṣitaṃ pratimālakṣaṇam* ("The characteristics of images, spoken by the perfectly awakened Buddha") is a short Sanskrit work on the making of Buddhist images. It belongs to the technical literature on image-making (*śilpa*) and is framed as a sūtra-style discourse, beginning with the usual "Thus have I heard" and the Buddha's residence at Jetavana.[^gretil-pratima]

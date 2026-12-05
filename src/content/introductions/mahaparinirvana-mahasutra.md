@@ -17,7 +17,7 @@ parallels:
     ref: T 374
     title: 大般涅槃經
     url: https://cbetaonline.dila.edu.tw/en/T0374_001
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mahāparinirvāṇa-mahāsūtra*, often called the Mahāyāna *Mahāparinirvāṇa Sūtra*, is a different work from the mainstream *Mahāparinirvāṇa-sūtra* (Pāli *Mahāparinibbāna-sutta*), despite the nearly identical names; the title with *mahāsūtra* is attested in the surviving Sanskrit.[^radich2015] Its main independent witnesses are those Sanskrit fragments; a Chinese translation of about 416–418 ascribed to Buddhabhadra and Faxian (T 376); Dharmakṣema's of about 421–432 (T 374); and a ninth-century Tibetan translation by Jinamitra, Jñānagarbha and Devacandra. The Tibetan and T 376 cover roughly the same material, which spans the range of the fragments and corresponds to about the first quarter of Dharmakṣema's much longer version.[^radich2015]
@@ -31,5 +31,5 @@ Four of the five pieces edited here come from early in the sūtra. Three of them
 The fifth, folio 178, preserves the close of the shared text.[^habata2015][^radich2015] The assembly asks the Buddha to remain until Kāśyapa, Ānanda and King Ajātaśatru arrive. He entrusts the teaching to Mañjuśrī until Mahākāśyapa comes with Ānanda, and shows himself as ill, as a skilful means. The closing words name the sūtra and call it the essence of all preaching of the True Dharma.[^habata2015]
 
 [^radich2015]: Radich, M. (2015). *The Mahāparinirvāṇa-mahāsūtra and the emergence of tathāgatagarbha doctrine* (Hamburg Buddhist Studies 5). Hamburg University Press. https://hup.sub.uni-hamburg.de/oa-pub/catalog/book/221
-[^habata2015]: Habata, H. (2015). The *Mahāparinirvāṇa-mahāsūtra* fragments in the Petrovsky Collection (1). In S. Karashima & M. I. Vorobyova-Desyatovskaya (Eds.), *Buddhist manuscripts from Central Asia: The St. Petersburg Sanskrit fragments* (Vol. 1, pp. 525–542). The Institute of Oriental Manuscripts of the Russian Academy of Sciences; The International Research Institute for Advanced Buddhology, Soka University.
+[^habata2015]: Habata, H. (2015). The *Mahāparinirvāṇa-mahāsūtra* fragments in the Petrovsky Collection (1). In S. Karashima & M. I. Vorobyova-Desyatovskaya (Eds.), *Buddhist manuscripts from Central Asia: The St. Petersburg Sanskrit fragments* (Vol. 1, pp. 525–542). The Institute of Oriental Manuscripts of the Russian Academy of Sciences; The International Research Institute for Advanced Buddhology, Soka University. https://cir.nii.ac.jp/crid/1971149384892155184
 [^iriab-record]: MEOBTIS. (n.d.). *Mahāparinirvāṇa-mahāsūtra (Petrovsky Collection fragments, 1)* [Digital transliteration]. MEOBTIS IRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mahaparinirvana-mahasutra-petrovsky.md

@@ -10,7 +10,7 @@ summary: A short Sanskrit hymn in praise of the dharmadhātu, the component of u
 editions:
   - ref: dsbc:796
     history: >-
-      The romanised text follows an edition by Liu Zhen published by the China Tibetology Publishing House (Beijing and Hamburg, 2015). It was input and proofread by Miroj Shakya in 2018, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc796]
+      The romanised text follows an edition by Liu Zhen published by the China Tibetology Publishing House (Beijing and Hamburg, 2015). It was input and proofread by Miroj Shakya in 2018, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc796] The text given breaks off after verse 85, in the following verse.[^dsbc796]
   - ref: dsbc:798
     history: >-
       The Devanagari version names the same editor and publisher (Liu Zhen; China Tibetology Publishing House), without place or year, and the same input and proofreading by Miroj Shakya in 2018.[^dsbc798]
@@ -20,7 +20,7 @@ editions:
   - ref: bdrc:P564BEFB5
     history: >-
       The Center's Devanāgarī e-text, rebuilt from the Devanāgarī file of the Digital Sanskrit Buddhist Canon; its record names Liu Zhen's edition.[^bdrc-p564befb5]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Dharmadhātustava* is a Buddhist hymn (*stava*) in praise of the *dharmadhātu*, the "component of phenomena" or ultimate reality. In the Tibetan canon it is catalogued as Toh 1118 under the heading of eulogies, with the English title *Praise of the Dharmadhātu*.[^84000toh1118] The Sanskrit is in verse.[^dsbc796] The work is also known in English through the translation and commentary by Karl Brunnhölzl, which presents it together with a commentary by the Third Karmapa, Rangjung Dorje.[^wikidharmadhatu]

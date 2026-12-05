@@ -19,14 +19,14 @@ editions:
   - ref: bdrc:P44AF562A
     history: >-
       A Buddhist Digital Resource Center e-text naming Bapat and Gokhale's 1982 edition; its text was rebuilt from the DSBC file in Latin script.[^bdrc-p44af562a]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vinayasūtravṛtti* is the commentary that Guṇaprabha wrote on his own *Vinayasūtra*; the edition's title calls it his own explanation (*svavyākhyāna*).[^gretil-vinayasutra-1] An opening verse, with its first words restored by the editors, says that Guṇaprabha made these sūtras of the Vinaya and that a commentary on them is now to be spoken.[^gretil-vinayasutra-1]
 
 The digital texts cover the first of the work's sections, on going forth (*pravrajyā*), which begins with admission as a novice (*śrāmaṇera*) and goes on to higher ordination.[^gretil-vinayasutra-1][^dsbc93] The commentary quotes the sūtras in turn and explains them word by word. On the very first, which introduces the "conduct of deliverance" (*niryāṇavṛtta*), it explains that the opening particle marks the topic that governs everything up to the end of the collection, and discusses what is meant by the going out from which there is no return, in relation to extinguishment. The section closes by naming itself the *pravrajyāvastu* in the author's commentary on the Vinaya.[^gretil-vinayasutra-1]
 
-Guṇaprabha's work is a digest connected with the Mūlasarvāstivāda Vinaya,[^luo2021] the code followed in Tibetan Buddhism.[^wikivinaya] Traditional accounts that make him a brahmin-born monk of Mathurā, a pupil of Vasubandhu and a teacher of King Harṣa are regarded by Paul Nietupski as uncertain.[^nietupski]
+Guṇaprabha's work is a digest connected with the Mūlasarvāstivāda Vinaya,[^luo2021] the code followed in Tibetan Buddhism.[^wikivinaya] Traditional accounts that make him a monk of brahmin family at Mathurā, a pupil of Vasubandhu and a mentor to King Harṣa are regarded by Paul Nietupski as uncertain;[^nietupski2009] he dates Guṇaprabha to about 550–630.[^nietupski2017]
 
 [^gretil-vinayasutra-1]: Göttingen State and University Library. (n.d.). *Vinayasūtra 1, pravrajyāvastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vinayasUtra-1pravrajyAvastu.xml
 [^dsbc93]: University of the West. (n.d.). *Vinaya sūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/93
@@ -34,4 +34,5 @@ Guṇaprabha's work is a digest connected with the Mūlasarvāstivāda Vinaya,[^
 [^bdrc-p44af562a]: Buddhist Digital Resource Center. (n.d.). *Vinaya Sutra* (P44AF562A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P44AF562A.md
 [^luo2021]: Luo, H. (2021). The Karmabhedavastu of Guṇaprabha's Vinayasūtra. *Acta Asiatica Varsoviensia, 34*, 97–143. https://doi.org/10.60018/AcAsVa.zueo9805
 [^wikivinaya]: Wikipedia contributors. (n.d.). Vinaya. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Vinaya
-[^nietupski]: Nietupski, P. K. (n.d.). Who was Guṇaprabha? In *Tibetan Buddhist Encyclopedia*. Retrieved December 2, 2026, from https://www.tibetanbuddhistencyclopedia.com/en/wiki/Who_Was_Gu%E1%B9%87aprabha%3F
+[^nietupski2009]: Nietupski, P. K. (2009). Guṇaprabha's *Vinayasūtra* corpus: Texts and contexts. *Journal of the International Association of Tibetan Studies, 5*, 1–19. https://old.thlib.org/collections/texts/jiats/?_escaped_fragment_=jiats%3D%2F05%2Fnietupski%2Fb2%2F
+[^nietupski2017]: Nietupski, P. (2017). Guṇaprabha on monastic authority and authoritative doctrine. *Journal of Buddhist Ethics, 24*, 169–224. https://blogs.dickinson.edu/buddhistethics/files/2017/06/Nietupski-Gunaprabha-final.pdf

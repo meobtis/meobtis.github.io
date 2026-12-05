@@ -36,7 +36,7 @@ editions:
   - ref: iriab:st-petersburg-kasyapaparivarta-fragment
     history: >-
       Transliteration and reconstruction of folio [4]6 (SI P/20/2) of the Petrovsky collection in St Petersburg, covering part of §§ 139–141, edited by Seishi Karashima and Margarita I. Vorobyova-Desyatovskaya (*ARIRIAB* 10, 2007, pp. 48–50); the editors' reconstruction stands in the footnotes.[^karashima2007][^iriab-kp-stp]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Kāśyapaparivarta* ("The Chapter of Kāśyapa") is a Mahāyāna sūtra in which the Buddha, on Vulture Peak at Rājagṛha, addresses the elder Mahākāśyapa, beginning with four things that cause a bodhisattva's wisdom to decline, such as disrespect for the Dharma and for those who teach it.[^gretil-kp][^dsbc44] The oldest part of the sūtra took shape at the earliest stage of Mahāyāna literature. Both the Madhyamaka and the Yogācāra regarded it as one of their basic texts, and its formulation of the bodhisattva's moral code, the first in full, was widely quoted and highly regarded in Central and East Asia.[^vorobyova2002]
@@ -47,7 +47,7 @@ The only nearly complete Sanskrit manuscript, in Brāhmī script and perhaps cop
 
 Fragments show that at least two Sanskrit forms circulated in Eastern Turkestan in the first centuries CE: a shorter, apparently earlier one in prose, and an extended one, represented by the main manuscript, in which verses follow and summarise the prose. Fragments in Khotanese are also known.[^vorobyova2002]
 
-[^vorobyova2002]: Vorobyova-Desyatovskaya, M. I. (Ed.). (2002). *The Kāśyapaparivarta: Romanized text and facsimiles* (in collaboration with S. Karashima & N. Kudo; Bibliotheca Philologica et Philosophica Buddhica 5). International Research Institute for Advanced Buddhology, Soka University.
+[^vorobyova2002]: Vorobyova-Desyatovskaya, M. I. (Ed.). (2002). *The Kāśyapaparivarta: Romanized text and facsimiles* (in collaboration with S. Karashima & N. Kudo; Bibliotheca Philologica et Philosophica Buddhica 5). International Research Institute for Advanced Buddhology, Soka University. https://cir.nii.ac.jp/crid/1971149384818568200
 [^84000heap]: 84000. (n.d.). *Heap of jewels* (*Mahāratnakūṭasūtra*). 84000: Translating the Words of the Buddha. Retrieved December 2, 2026, from https://scholar.84000.co/article/64b31ee3-3243-413c-b731-51c26ee744df
 [^gretil-kp]: Göttingen State and University Library. (n.d.). *Kāśyapaparivartasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kAzyapaparivartasUtra.xml
 [^gretil-kp-alt]: Göttingen State and University Library. (n.d.). *Kāśyapaparivartasūtra* (alternative version) [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kAzyapaparivartasUtra-alt.xml
@@ -55,7 +55,7 @@ Fragments show that at least two Sanskrit forms circulated in Eastern Turkestan 
 [^dsbc424]: University of the West. (n.d.). *काश्यपपरिवर्त सूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/424
 [^bdrc-pcc667c55]: Buddhist Digital Resource Center. (n.d.). *Kāśyapaparivarta* (PCC667C55) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PCC667C55.md
 [^bdrc-p826ac407]: Buddhist Digital Resource Center. (n.d.). *Kāśyapaparivarta-nāma-mahāyāna-sūtra* (P826AC407) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P826AC407.md
-[^karashima2004]: Karashima, S. (2004). Sanskrit fragments of the *Kāśyapaparivarta* and the *Pañcapāramitānirdeśasūtra* in the Mannerheim Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 7*, 105–118.
-[^karashima2007]: Karashima, S., & Vorobyova-Desyatovskaya, M. I. (2007). Some Buddhist Sanskrit fragments from the collection of the St. Petersburg Branch of the Institute of Oriental Studies of the Russian Academy of Sciences (1). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 10*, 45–56.
+[^karashima2004]: Karashima, S. (2004). Sanskrit fragments of the *Kāśyapaparivarta* and the *Pañcapāramitānirdeśasūtra* in the Mannerheim Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 7*, 105–118. https://cir.nii.ac.jp/crid/1520290882527695488
+[^karashima2007]: Karashima, S., & Vorobyova-Desyatovskaya, M. I. (2007). Some Buddhist Sanskrit fragments from the collection of the St. Petersburg Branch of the Institute of Oriental Studies of the Russian Academy of Sciences (1). *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 10*, 45–56. https://cir.nii.ac.jp/crid/1520290882978583808
 [^iriab-kp-mannerheim]: MEOBTIS. (n.d.). *Kāśyapaparivarta (Mannerheim Fragment No. 3 + Hoernle Fragments No. 143, S.B. 38 + S.B. 39)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mannerheim-kasyapaparivarta-fragment.md
 [^iriab-kp-stp]: MEOBTIS. (n.d.). *Kāśyapaparivarta (St. Petersburg fragment SI P/20/2)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/st-petersburg-kasyapaparivarta-fragment.md

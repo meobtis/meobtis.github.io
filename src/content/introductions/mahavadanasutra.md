@@ -36,7 +36,7 @@ parallels:
     ref: T 4
     title: 七佛父母姓字經
     url: https://cbetaonline.dila.edu.tw/en/T0004_001
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mahāvadānasūtra* is a Sanskrit sūtra about the Buddhas of the past. It is the counterpart of the Pāli *Mahāpadāna Sutta* (Dīgha Nikāya 14), an account of the Buddhas who preceded Gotama, with a long narrative of one of them, Vipassī.[^bucknell2014] The Sanskrit text, known from manuscripts, opens with monks gathered at Śrāvastī discussing how the Buddha can know so much about the Buddhas of earlier ages, after which the Buddha himself takes up the question.[^gretil-mav]
@@ -46,6 +46,6 @@ Anālayo cites as counterparts of DN 14 the Chinese *Dīrgha-āgama* discourse D
 In the Sanskrit *Dīrgha-āgama* of the (Mūla-)Sarvāstivādins the *Mahāvadāna-sūtra* is the fifth discourse, in the opening *Ṣaṭsūtraka-nipāta* beside the *Mahāparinirvāṇa-sūtra* (sixth) and the *Catuṣpariṣat-sūtra* (fourth); Bucknell sets it against the Pāli *Mahāpadāna* (DN 14).[^bucknell2014][^analayo2017a] Hartmann notes that the last three discourses of this section, the *Catuṣpariṣat*, the *Mahāvadāna* and the *Mahāparinirvāṇa*, together form a consecutive biography of the Buddha, and that the *Mahāvadāna* uses the career of Vipaśyin as the model for all Buddhas, including Śākyamuni.[^hartmann2014]
 
 [^gretil-mav]: Göttingen State and University Library. (n.d.). *Mahāvadānasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_mahAvadAnasUtra.xml
-[^bucknell2014]: Bucknell, R. S. (2014). The structure of the Sanskrit Dīrgha-āgama from Gilgit vis-à-vis the Pali Dīgha-nikāya. In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 57–101). Dharma Drum Publishing Corporation.
+[^bucknell2014]: Bucknell, R. S. (2014). The structure of the Sanskrit Dīrgha-āgama from Gilgit vis-à-vis the Pali Dīgha-nikāya. In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 57–101). Dharma Drum Publishing Corporation. https://cir.nii.ac.jp/crid/1971993809822317835
 [^analayo2017a]: Anālayo. (2017). *Dīrgha-āgama studies* (DILA Research Series 6). Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/dastudies.pdf
-[^hartmann2014]: Hartmann, J.-U. (2014). The Dīrgha-āgama of the (Mūla-)Sarvāstivādins: What was the purpose of this collection? In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 135–166). Dharma Drum Publishing Corporation.
+[^hartmann2014]: Hartmann, J.-U. (2014). The Dīrgha-āgama of the (Mūla-)Sarvāstivādins: What was the purpose of this collection? In Dhammadinnā (Ed.), *Research on the Dīrgha-āgama* (pp. 135–166). Dharma Drum Publishing Corporation. https://cir.nii.ac.jp/crid/1971993809822317835

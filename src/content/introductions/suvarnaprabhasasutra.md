@@ -20,7 +20,7 @@ editions:
       The Devanāgarī version of the Digital Sanskrit Buddhist Canon text, also in 21 chapters; its record gives no bibliographic details of its own.[^dsbc447]
   - ref: bdrc:P1E93F3ED
     history: >-
-      A Buddhist Digital Resource Center e-text of Bagchi's edition (1967), of DSBC origin; the text shown here is rebuilt from the romanised DSBC file.[^bdrc-p1e93f3ed]
+      A Buddhist Digital Resource Center e-text of Bagchi's edition (1967), of DSBC origin; the text shown here is rebuilt from the romanised DSBC file.[^bdrc-p1e93f3ed] In chapters 20 and 21 the e-text lacks the letter *j*.[^bdrc-p1e93f3ed]
   - ref: iriab:otani-suvarnaprabhasottamasutra-fragments
     history: >-
       Seishi Karashima's transliteration of two Early Turkestan Brāhmī fragments in the Otani Collection at Ryukoku University (Nos. 622a and 624a, from chapter 3 and the Four Great Kings passage), with Lüshun Museum folio parallels in the footnotes (*ARIRIAB* 6, 2003, pp. 185–190).[^karashima2003][^iriab-otani-suvarna]
@@ -40,5 +40,5 @@ The sūtra survives in several recensions. Three Chinese versions are extant: by
 [^dsbc60]: University of the West. (n.d.). *Suvarṇaprabhāsasūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/60
 [^dsbc447]: University of the West. (n.d.). *सुवर्णप्रभाससूत्रम्* [Devanagari]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/447
 [^bdrc-p1e93f3ed]: Buddhist Digital Resource Center. (n.d.). *Suvarṇaprabhāsasūtram* (P1E93F3ED) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P1E93F3ED.md
-[^karashima2003]: Karashima, S. (2003). Sanskrit fragments of the Sutra of Golden Light, the Lotus Sutra, the *Āryaśrīmahādevīvyākaraṇa* and the *Anantamukhanirhāradhāraṇī* in the Otani Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 6*, 183–196.
+[^karashima2003]: Karashima, S. (2003). Sanskrit fragments of the Sutra of Golden Light, the Lotus Sutra, the *Āryaśrīmahādevīvyākaraṇa* and the *Anantamukhanirhāradhāraṇī* in the Otani Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 6*, 183–196. https://cir.nii.ac.jp/crid/1520290883737249920
 [^iriab-otani-suvarna]: MEOBTIS. (n.d.). *Suvarṇaprabhāsottamasūtra (Otani Collection Nos. 622a & 624a, with Lüshun Museum parallels)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/otani-suvarnaprabhasottamasutra-fragments.md

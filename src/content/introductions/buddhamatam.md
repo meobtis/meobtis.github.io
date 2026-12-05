@@ -7,11 +7,11 @@ summary: A short Sanskrit prose essay on the rise of the Buddha's teaching in In
 editions:
   - ref: dsbc:270
     history: >-
-      Romanised text keyed in 2015 by Miroj Shakya, who also proofread it, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West; the record gives no bibliographic details of a printed source.[^dsbc270]
+      Romanised text keyed in 2015 by Miroj Shakya, who also proofread it, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West; the record gives no bibliographic details of a printed source.[^dsbc270] The page opens with a paragraph on dramatic art from another essay before the essay itself.[^dsbc270]
   - ref: dsbc:490
     history: >-
       Devanāgarī version of the same text, with identical input details (Miroj Shakya, 2015; Nagarjuna Institute of Exact Methods; University of the West) and no printed source stated.[^dsbc490]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 *Buddhamatam* ("The Buddha's Doctrine") is a very short piece of Sanskrit prose in two parts, on the teaching and on the sage who gave it. The Digital Sanskrit Buddhist Canon lists it among its drama (*nāṭaka*) texts, but it is not a play. The page there opens with a paragraph on dramatic art (*nāṭyam*), mentioning Bharata and Abhinavagupta, which belongs to another essay; *Buddhamatam* follows under its own heading.[^dsbc270]

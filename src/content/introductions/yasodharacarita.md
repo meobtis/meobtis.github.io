@@ -19,7 +19,7 @@ editions:
   - ref: bdrc:PC1821405
     history: >-
       A Buddhist Digital Resource Center e-text naming the 2003 publication; its text was rebuilt from the DSBC file in Latin script.[^bdrc-pc1821405]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Yaśodharācarita* ("The Story of Yaśodharā") is a Sanskrit poem (*kāvya*) by Davuldeṇa Jñāneśvara Mahāsthavira, a Sri Lankan monk of recent times. Bhikkhu Tampalawela Dhammaratana and Bhikkhu Pāsādika presented it as an example of contemporary Sri Lankan Sanskrit poetry, beginning in 2003.[^gretil-yasodhara][^wiki-dhammaratana] The same editors report that his verse has been described as conforming exactly to the rules of classical Sanskrit poetry, and he was still publishing Sanskrit works in 2002.[^dhammaratana2003]
@@ -30,7 +30,7 @@ She then goes to the royal park, whose keeper tells of the Bodhisattva's descent
 
 [^gretil-yasodhara]: Göttingen State and University Library. (n.d.). *Yaśodharācarita* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_davuldeNa-jJAnezvara-mahAsthavira-yazodharAcarita.xml
 [^wiki-dhammaratana]: Wikipedia contributors. (n.d.). Tampalawela Dhammaratana. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Tampalawela_Dhammaratana
-[^dhammaratana2003]: Dhammaratana, T., & Pāsādika, Bhikkhu. (2003). "Regret": Contemporary Sri Lankan Sanskrit poetry: *Paścāttāpaḥ* by Davuldeṇa Jñāneśvara. *Buddhist Studies Review, 20*(2), 183–188.
+[^dhammaratana2003]: Dhammaratana, T., & Pāsādika, Bhikkhu. (2003). "Regret": Contemporary Sri Lankan Sanskrit poetry: *Paścāttāpaḥ* by Davuldeṇa Jñāneśvara. *Buddhist Studies Review, 20*(2), 183–188. https://doi.org/10.1558/bsrv.v20i2.14274
 [^dsbc227]: University of the West. (n.d.). *Yaśodharācaritam*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/227
 [^dsbc473]: University of the West. (n.d.). *यशोधराचरितम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/473
 [^bdrc-pc1821405]: Buddhist Digital Resource Center. (n.d.). *Yaśodharā Caritam* (PC1821405) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC1821405.md

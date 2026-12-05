@@ -7,8 +7,8 @@ summary: A short Buddhist Sanskrit dhāraṇī in which the Buddha teaches Ānan
 editions:
   - ref: gretil:sa_gaNapatihRdaydhAraNI
     history: >-
-      The GRETIL text, headed *Gaṇapatihṛdaydhāraṇī*, follows Yutaka Iwamoto's edition in *Kleinere Dhāraṇī Texte* (Kyoto, 1937; Beiträge zur Indologie 2, pp. 10–12). Klaus Wille keyed it, Reinhold Grünendahl normalised it and Maximilian Mehner converted it to TEI markup.[^gretil-ganapati]
-updated: 2026-12-02
+      The GRETIL text, headed *Gaṇapatihṛdaydhāraṇī*, follows Yutaka Iwamoto's edition in *Kleinere Dhāraṇī Texte* (Kyoto, 1937; Beiträge zur Indologie 2, pp. 10–12), a year confirmed by the library record of the booklet.[^k10-iwamoto] Klaus Wille keyed it, Reinhold Grünendahl normalised it and Maximilian Mehner converted it to TEI markup.[^gretil-ganapati]
+updated: 2026-12-05
 ---
 
 The *Gaṇapatihṛdayadhāraṇī* is a very short Buddhist Sanskrit text that calls itself, in its closing words, the *Āryamahāgaṇapatihṛdaya*, the "heart" of the liberated Great Gaṇapati. It opens with "Thus have I heard" and is set at Rājagṛha on Vulture Peak, where the Buddha addresses Ānanda in the presence of 1,250 monks and many bodhisattvas.[^gretil-ganapati][^84000toh665]
@@ -19,3 +19,4 @@ The work was translated into Tibetan by the early ninth century, since its title
 
 [^gretil-ganapati]: Göttingen State and University Library. (n.d.). *Gaṇapatihṛdaydhāraṇī* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gaNapatihRdaydhAraNI.xml
 [^84000toh665]: Dharmachakra Translation Committee (Trans.). (2023). *The heart mantra of Gaṇapati* (Toh 665). 84000: Translating the Words of the Buddha. Retrieved December 2, 2026, from https://www.84000.co/translation/toh665
+[^k10-iwamoto]: K10plus. (n.d.). *Kleinere Dhāraṇī Texte* [Catalogue record 428248446]. Common Library Network and Southwest German Library Network. Retrieved December 5, 2026, from https://opac.k10plus.de/DB=2.299/PPNSET?PPN=428248446

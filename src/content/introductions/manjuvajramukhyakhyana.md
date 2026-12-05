@@ -10,7 +10,7 @@ summary: A Sanskrit ritual manual of the Jñānapāda school of the Guhyasamāja
 editions:
   - ref: dsbc:854
     history: >-
-      Romanised text input in 2019 and proofread by Miroj Shakya from Kimiaki Tanaka's edition (Watanabeshuppan, Tokyo, 2018), supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc854]
+      Romanised text input in 2019 and proofread by Miroj Shakya from Kimiaki Tanaka's edition (Watanabeshuppan, Tokyo, 2018), supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc854] The text breaks off in the middle of a word.[^dsbc854]
   - ref: dsbc:855
     history: >-
       The Devanāgarī counterpart of the same text, with the same bibliographic source (Tanaka, 2018), input date (2019), proofreader, supplier and sponsor.[^dsbc855]

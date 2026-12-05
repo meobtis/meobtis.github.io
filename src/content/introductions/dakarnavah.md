@@ -10,7 +10,7 @@ summary: A late tantra of the Saṃvara tradition, represented here by a short S
 editions:
   - ref: dsbc:809
     history: >-
-      The romanised text is based on an edition by Nagendra Narayan Chaudhuri (Calcutta: Metropolitan Printing & Publishing House, 1935), and was keyed and proofread by Miroj Shakya in 2018 for the Nagarjuna Institute of Buddhist Studies, sponsored by the University of the West.[^dsbc809]
+      The romanised text is based on an edition by Nagendra Narayan Chaudhuri (Calcutta: Metropolitan Printing & Publishing House, 1935), and was keyed and proofread by Miroj Shakya in 2018 for the Nagarjuna Institute of Buddhist Studies, sponsored by the University of the West.[^dsbc809] The text has no section marker VII: section VI is followed by VIII.[^dsbc809]
   - ref: dsbc:810
     history: >-
       The Devanagari text is the same work with the same bibliographic record, and was likewise input and proofread by Miroj Shakya in 2018.[^dsbc810]
@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PD2162A31
     history: >-
       The Center's Devanāgarī e-text, rebuilt from the Devanāgarī file of the Digital Sanskrit Buddhist Canon; its record names Chaudhuri's edition (1935).[^bdrc-pd2162a31]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Ḍākārṇava* ("Ocean of the Ḍākas"), also called the *Śrīḍākārṇavamahāyoginītantrarāja*, is one of the last scriptures of the Buddhist Saṃvara tradition in South Asia. It was probably composed in eastern India between the late tenth and the twelfth century, the version that survives being compiled around the early twelfth century.[^sugiki2022] Its fifteenth chapter, for instance, teaches a large maṇḍala of Heruka with 986 principal deities.[^sugiki2022] The Digital Sanskrit Buddhist Canon classes the work among the Yoginī tantras.[^dsbc809]

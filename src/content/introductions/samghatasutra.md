@@ -32,7 +32,7 @@ editions:
   - ref: bdrc:PCFF0E4D8
     history: >-
       A Buddhist Digital Resource Center e-text from the DSBC collection, naming von Hinüber as editor of an unpublished text; it is rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pcff0e4d8]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Saṃghāṭasūtra* is a Mahāyāna sūtra that opens in the usual way, with the Buddha at Rājagṛha on Vulture Peak among a vast assembly of monks, bodhisattvas, gods and nāgas, after which the bodhisattva Sarvaśūra rises to ask for a teaching.[^gretil-sa] Oskar von Hinüber describes it as a popular devotional text that gives a rare view of the world of an ordinary Buddhist devotee. Its Sanskrit is unpretentious and often incorrect. The first part is dominated by simple thoughts on the great benefits of making merit, the second is mostly devoted to consolation in a world of illness and death, and the culmination at the end is universal salvation. He infers that it addressed lay people and their daily worries and hopes more than learned monks. It is nevertheless not always easy to follow: the grammar is free, technical Buddhist terms abound, and digressions and abrupt changes of subject almost hide its structure.[^vonhinuber2021]
@@ -43,7 +43,7 @@ The work was also widely read beyond India. Fragments of twenty-seven Khotanese 
 
 In 1932 the Sanskrit original was considered lost. Manuscripts of it appeared in a handlist of the Gilgit collection in Delhi published in 1959, and von Hinüber studied them there in 1967 and photographed further manuscripts in Srinagar in 1976. His editions of 1967, 1973 and 1981 remained unpublished. After other complete or nearly complete copies had come to light, he published the *editio maior* in 2021, the first version with a full text-historical apparatus.[^vonhinuber2021]
 
-[^vonhinuber2021]: von Hinüber, O. (2021). *The Saṃghāṭasūtra: A popular devotional Buddhist Sanskrit text* (editio maior; Annual Report of the International Research Institute for Advanced Buddhology at Soka University, Vol. 24, Supplement). International Research Institute for Advanced Buddhology, Soka University.
+[^vonhinuber2021]: von Hinüber, O. (2021). *The Saṃghāṭasūtra: A popular devotional Buddhist Sanskrit text* (editio maior; Annual Report of the International Research Institute for Advanced Buddhology at Soka University, Vol. 24, Supplement). International Research Institute for Advanced Buddhology, Soka University. https://cir.nii.ac.jp/crid/1520853835029022464
 [^gretil-sa]: Göttingen State and University Library. (n.d.). *Saṃghāṭasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saMghATasUtra.xml
 [^gretil-alt]: Göttingen State and University Library. (n.d.). *Saṃghāṭasūtra* (alternative version) [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saMghATasUtra-alt.xml
 [^dsbc31]: University of the West. (n.d.). *Āryasaṃghāṭa sūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/31

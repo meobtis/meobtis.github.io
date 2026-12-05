@@ -10,7 +10,7 @@ summary: Maheśvara's Sanskrit verse dictionary of words with several meanings, 
 editions:
   - ref: dsbc:815
     history: >-
-      The DSBC record names Maheśvara as author and gives London, 1911, as place and year, without an editor or publisher. The text was input by Anjana Shakya in 2018, proof-read by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc815] A book of 1911 under the title *Visvaprakasa* in the Chowkhamba Sanskrit Series (nos. 160 and 168), published at Benares, is also catalogued under Maheśvara, though the DSBC record does not name it.[^ia-visva]
+      The DSBC record names Maheśvara as author and gives London, 1911, as place and year, without an editor or publisher. The text was input by Anjana Shakya in 2018, proof-read by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc815] The edition of 1911 under Maheśvara's name is Chowkhamba Sanskrit Series nos. 160 and 168, edited by Śīlaskandha Sthavira and Paṇḍita Ratna Gopāla Bhaṭṭa and printed and published at Benares.[^ia-visva][^k10-visva] Its title page also names agents in Leipzig, Bombay and London, the last being the booksellers Probsthain & Co., which may account for the "London" of the record.[^ia-visva]
   - ref: dsbc:816
     history: >-
       The Devanāgarī version of the same DSBC text, with the same bibliographic and input details.[^dsbc816]
@@ -39,3 +39,4 @@ The main part is a dictionary of homonyms in sections arranged by the final cons
 [^bdrc-p648bfb4e]: Buddhist Digital Resource Center. (n.d.). *Viśvaprakāśaḥ* (P648BFB4E) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P648BFB4E.md
 [^bdrc-p7f657fa1-iast]: Buddhist Digital Resource Center. (n.d.). *Viśvaprakāśaḥ* (P7F657FA1) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P7F657FA1.md
 [^bdrc-p7f657fa1]: Buddhist Digital Resource Center. (n.d.). *Viśvaprakāśaḥ* (P7F657FA1) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P7F657FA1.md
+[^k10-visva]: K10plus. (n.d.). *Viśvaprakāśaḥ nāma śabdakoṣaḥ* [Catalogue record 428402755]. Common Library Network and Southwest German Library Network. Retrieved December 5, 2026, from https://opac.k10plus.de/DB=2.299/PPNSET?PPN=428402755

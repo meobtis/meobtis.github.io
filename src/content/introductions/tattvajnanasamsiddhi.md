@@ -8,14 +8,14 @@ summary: A short Sanskrit Buddhist tantric ritual manual on the sādhana of the 
 editions:
   - ref: gretil:sa_zUnyasamAdhipAda-tattvajJAnasaMsiddhi
     history: >-
-      The GRETIL text is based on Janardan Pandey's edition of the work together with Vīryaśrīmitra's Marmakalikāpañjikā (Sarnath: Rare Buddhist Texts Research Unit, 2000; Rare Buddhist Text Series 23). It was keyed in by members of the Digital Sanskrit Buddhist Canon Input Project, converted to legacy GRETIL formats by Reinhold Grünendahl and to TEI markup by Maximilian Mehner.[^gretil-tjs]
+      The GRETIL text is based on Janardan Pandey's edition of the work together with Vīryaśrīmitra's Marmakalikāpañjikā (Sarnath: Rare Buddhist Texts Research Unit, 2000; Rare Buddhist Text Series 23). It was keyed in by members of the Digital Sanskrit Buddhist Canon Input Project, converted to legacy GRETIL formats by Reinhold Grünendahl and to TEI markup by Maximilian Mehner.[^gretil-tjs] The text opens with five introductory verses (0.1–0.5) in which a commentator announces his work.[^gretil-tjs]
   - ref: dsbc:352
     history: >-
-      The Digital Sanskrit Buddhist Canon files this romanised text with the commentaries on the Yoginī tantras, citing Janardan Pandey's edition published at Sarnath by the Central Institute of Higher Tibetan Studies in 2000. The record gives no input personnel or dates.[^dsbc352]
+      The Digital Sanskrit Buddhist Canon files this romanised text with the commentaries on the Yoginī tantras, citing Janardan Pandey's edition published at Sarnath by the Central Institute of Higher Tibetan Studies in 2000. The record gives no input personnel or dates.[^dsbc352] The text opens with five introductory verses in which a commentator announces his work.[^dsbc352]
   - ref: bdrc:P76FD704F
     history: >-
       A Buddhist Digital Resource Center e-text that BDRC records as coming from GRETIL, with data entry by members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-p76fd704f]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Tattvajñānasaṃsiddhi* ("Accomplishment of the Knowledge of Reality") is a short Sanskrit work of Buddhist tantric ritual setting out the practice of the goddess Vajravārāhī.[^gretil-tjs] GRETIL names its author as Śūnyasamādhipāda;[^gretil-tjs] the commentary in the Digital Sanskrit Buddhist Canon calls him the teacher Śūnyatāsamādhivajra, who composed it as a *sādhana* (practice manual) of Vajradevī.[^dsbc800]

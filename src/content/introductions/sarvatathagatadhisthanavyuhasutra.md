@@ -23,8 +23,8 @@ editions:
       Digitised from Nalinaksha Dutt's *Gilgit Manuscripts*, vol. 1 (Delhi: Sri Satguru Publication, 1984), electronically prepared by Almuth Degener (Mainz, 2003; TITUS version by Jost Gippert).[^titus-sarvatat]
   - ref: bdrc:P1B2A721C
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Dutt's *Gilgit Manuscripts* (1984); it contains this sūtra, rebuilt from the romanised DSBC file.[^bdrc-p1b2a721c]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names Dutt's *Gilgit Manuscripts* (1984); it contains this sūtra, rebuilt from the romanised DSBC file.[^bdrc-p1b2a721c]
+updated: 2026-12-05
 ---
 
 The *Sarvatathāgatādhiṣṭhānavyūhasūtra* is a Mahāyāna sūtra whose closing words also give it the longer name *Sarvatathāgatādhiṣṭhānasattvāvalokanabuddhakṣetrasandarśanavyūha*.[^gretil-sarvatathagata] The corresponding Tibetan work (Toh 98, also catalogued among the tantras as Toh 721) is entitled in its 84000 English translation *The Marvelous Display of Buddhafields*, with the Sanskrit title *Buddhakṣetrasaṃdarśanavyūha*.[^84000toh98]

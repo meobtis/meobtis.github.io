@@ -7,11 +7,11 @@ summary: A Sanskrit treatise on prosody (chandas) attributed to Ratnākaraśānt
 editions:
   - ref: dsbc:108
     history: >-
-      The Digital Sanskrit Buddhist Canon text reproduces the edition by Losang Norbu Shastri (Sarnath: Central Institute of Higher Tibetan Studies, 1990). It was keyed in 2013 by Milan Shakya and proofread by Miroj Shakya, supplied by the Nagarjuna Institute of the Exact Methods and sponsored by the University of the West.[^dsbc108]
+      The Digital Sanskrit Buddhist Canon text reproduces the edition by Losang Norbu Shastri (Sarnath: Central Institute of Higher Tibetan Studies, 1990). It was keyed in 2013 by Milan Shakya and proofread by Miroj Shakya, supplied by the Nagarjuna Institute of the Exact Methods and sponsored by the University of the West.[^dsbc108] After the closing colophons the text of chapters 3 to 6 is printed a second time.[^dsbc108]
   - ref: bdrc:P49C85826
     history: >-
-      A Buddhist Digital Resource Center e-text rebuilt from the romanised Digital Sanskrit Buddhist Canon file; its record names Losang Norbu Shastri's edition (Central Institute of Higher Tibetan Studies, 1990).[^bdrc-p49c85826]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text rebuilt from the romanised Digital Sanskrit Buddhist Canon file; its record names Losang Norbu Shastri's edition (Central Institute of Higher Tibetan Studies, 1990).[^bdrc-p49c85826] Chapters 3 to 6 are repeated after the closing colophons.[^bdrc-p49c85826]
+updated: 2026-12-05
 ---
 
 The *Chandoratnākara* is a Sanskrit work on prosody, the science of metres (*chandas*). The text in the Digital Sanskrit Buddhist Canon presents it as a work of Ratnākaraśānti, in verse with a prose commentary (*vṛtti*), and its title describes it as accompanied by the author's own commentary.[^dsbc108] The Canon files it under poetics (*alaṃkāra*) among the treatises.[^dsbc108]

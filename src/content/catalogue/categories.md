@@ -26,6 +26,7 @@ categories:
   "gretil:sa_nagaropamasUtra": "sutra/agama"  # Nagaropamasūtra
   "gretil:sa_dhvajAgrasUtra": "sutra/agama"  # Dhvajāgrasūtra
   "gretil:sa_candrasUtra": "sutra/agama"  # Candrasūtra
+  "gretil:sa_vidyAsthAnopamasUtra": "sutra/agama"  # Vidyāsthānopamasūtra
   "gretil:sa_pratItyasamutpAdavibhaGgasUtra": "sutra/agama"  # Pratītyasamutpādavibhaṅgasūtra
   "dsbc:38": "sutra/agama"  # Catuṣpariṣat sūtram
   "gretil:sa_satyasUtra": "sutra/agama"  # Satyasūtra

@@ -8,7 +8,7 @@ editions:
   - ref: iriab:sirika-pedestal-inscription-mathura
     history: >-
       The text gives the Śirika inscription, the provisional new reading of the Saheth-Maheth inscription with its reconstructed verses, and two pedestal inscriptions from Kauśāmbī, from pages 31, 33 and 35 of Oskar von Hinüber's article of 2008, leaving out the introduction, translation, discussion, notes and D. R. Sahni's earlier reading.[^iriab-record][^vonhinuber2008]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 These are two Buddhist donative inscriptions on the pedestals of Bodhisattva images, which Oskar von Hinüber discussed together in 2008.[^vonhinuber2008] The first runs to two lines on an image of the type also called a "Cakravartin Buddha". Seishi Karashima brought it to his attention, with photographs received from Isao Kurita. The statue's origin and whereabouts are unknown, although von Hinüber regards Mathurā as its probable provenance, and the script clearly points to the early Kuṣāṇa period.[^vonhinuber2008]
@@ -21,5 +21,5 @@ What links the two inscriptions is the form *bohisatva* for *bodhisattva*, previ
 
 Because Śirika's gift went to the Mahāsāṃghikas, who were well established in Mathurā, the article closes by adding to earlier surveys of the schools named in inscriptions. Among the additions are two Mahāsāṃghika dedications on Buddha images from Kauśāmbī, dated in the year 83 and both naming the donor Juvusaka, son of the lay follower Kuṇṭaka; the first names the Mahārāja Śrī Bhadramāgha. Von Hinüber warns that the reading is uncertain in many places. He judges the two images to be the work of one artist and does not rule out that they belonged to a larger set of eight Buddhas.[^vonhinuber2008]
 
-[^vonhinuber2008]: von Hinüber, O. (2008). The pedestal inscription of Śirika. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 11*, 31–35.
+[^vonhinuber2008]: von Hinüber, O. (2008). The pedestal inscription of Śirika. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 11*, 31–35. https://cir.nii.ac.jp/crid/1520853832744035712
 [^iriab-record]: MEOBTIS. (n.d.). *Pedestal inscription of Śirika (Bodhisatva image from Mathurā) and the Saheth-Maheth Bodhisatva inscription (provisional new reading), with two Kauśāmbī pedestal inscriptions* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/sirika-pedestal-inscription-mathura.md

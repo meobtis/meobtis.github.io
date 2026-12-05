@@ -20,7 +20,7 @@ editions:
   - ref: bdrc:P313A41B3
     history: >-
       A Buddhist Digital Resource Center e-text of Vaidya's text (1961), of DSBC origin; the text shown here is rebuilt from the romanised DSBC file.[^bdrc-p313a41b3]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Svalpākṣarā prajñāpāramitā*, "The Perfection of Wisdom in a Few Syllables" (Tibetan *Yi ge nyung ngu*), is a very short Mahāyāna sūtra. In the Tibetan Degé Kangyur it is Toh 22, and 84000 gives its Sanskrit title as *svalpākṣarā bhagavatī prajñāpāramitā*.[^84000toh22] The Sanskrit text is only a few paragraphs long.
@@ -32,7 +32,7 @@ The Sanskrit colophon, as reported by 84000, says that Nāgārjuna retrieved the
 Several Sanskrit witnesses exist, and editions were published by Edward Conze (1956), P. L. Vaidya (1961) and Akira Yuyama (1977). A Chinese translation (Taishō 258) was made in 982 CE by Devaśāntika (Tianxizai), and English translations were made by Charles Willemen (1973) and Yuyama (1977).[^84000toh22] The digital editions here follow Vaidya's printed text.
 
 [^84000toh22]: Doctor, A. (Trans.). (n.d.). *The perfection of wisdom in a few syllables* (Toh 22). 84000: Translating the Words of the Buddha. Retrieved November 13, 2026, from https://84000.co/translation/toh22
-[^vaidya1961]: Vaidya, P. L. (Ed.). (1961). *Mahāyāna-sūtra-saṃgrahaḥ* (Pt. 1; Buddhist Sanskrit Texts 17). Mithila Institute.
+[^vaidya1961]: Vaidya, P. L. (Ed.). (1961). *Mahāyāna-sūtra-saṃgrahaḥ* (Pt. 1; Buddhist Sanskrit Texts 17). Mithila Institute. https://cir.nii.ac.jp/crid/1971993809683739138
 [^gretil-svalp]: Göttingen State and University Library. (n.d.). *Svalpākṣarā prajñāpāramitā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_svalpAkSarA-prajJApAramitA.xml
 [^dsbc75]: University of the West. (n.d.). *Svalpākṣarā prajñāpāramitā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/75
 [^dsbc406]: University of the West. (n.d.). *स्वल्पाक्षरा प्रज्ञापारमिता*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/406

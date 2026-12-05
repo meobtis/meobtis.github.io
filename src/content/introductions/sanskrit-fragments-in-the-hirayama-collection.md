@@ -12,7 +12,7 @@ parallels:
     ref: SN 22.76 (verse in Hir. Skt. 2)
     title: Arahantasutta
     url: https://tipitaka2500.github.io/tipitaka/13S3/1/1.2/1.2.3/1.2.3.4.html
-updated: 2026-12-01
+updated: 2026-12-05
 ---
 
 These are nine Sanskrit manuscript fragments, numbered Hir. Skt. 1–9, which were found in the Bāmiyān Valley and are preserved in the Hirayama Collection in Kamakura, Japan. Their editors studied photographs obtained in 2015 in a manuscript reading circle at Soka University and published transliterations in 2018. In their view Buddhists in ancient Bactria or India must have written the pieces.[^hirabayashi2018] Photographs had already appeared in Tamai's 2016 facsimile volume of the collection's manuscripts,[^hirabayashi2018] which has a section of Sanskrit fragments.[^tamai2016]
@@ -31,7 +31,7 @@ No. 5 mentions the sound of the *gaṇḍī* (gong), calls on the assembly to di
 
 No. 9 preserves part of a colophon closing a seventeenth section, a "chapter on kings".[^hirabayashi2018] Richard Salomon, who noted it in 2002, observed that it evidently comes from the same group of manuscripts as the Schøyen fragments, in a hand much like that of a story fragment mentioning King Huviṣka. It may belong to a collection of stories arranged by theme, but he cautioned that the identity of the hand, and so of the text, was not certain.[^salomon2002]
 
-[^hirabayashi2018]: Hirabayashi, J., Karashima, S., Nagashima, J., & Tamai, T. (2018). Sanskrit fragments in the Hirayama Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 21*, 291–298.
+[^hirabayashi2018]: Hirabayashi, J., Karashima, S., Nagashima, J., & Tamai, T. (2018). Sanskrit fragments in the Hirayama Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 21*, 291–298. https://cir.nii.ac.jp/crid/1520009407317811200
 [^record]: MEOBTIS. (n.d.). *Sanskrit fragments in the Hirayama Collection (Hir. Skt. 1–9)* [Markdown edition]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/hirayama-collection-sanskrit-fragments.md
 [^tamai2016]: Tamai, T. (Ed.). (2016). *Sanskrit, Gāndhārī and Bactrian manuscripts in the Hirayama Collection: Facsimile edition*. International Research Institute for Advanced Buddhology, Soka University. https://ci.nii.ac.jp/ncid/BB21156428
 [^skilton2002]: Skilton, A. (2002). Samādhirājasūtra. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 2, pp. 97–177). Hermes Publishing. https://hermesorder.no/docs/BMSC_2_2002.pdf

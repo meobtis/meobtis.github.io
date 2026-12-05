@@ -18,8 +18,10 @@ The *Dharmadhātudarśanagīti* ("Song on Seeing the Dharmadhātu") is a Sanskri
 
 The colophon states that it was composed by the great teacher Dīpaṃkaraśrījñāna, and that the same Indian preceptor translated it into Tibetan together with the monk Tshul khrims rgyal ba (Śīlavijaya).[^dsbc901] Dīpaṃkaraśrījñāna is the Indian scholar better known as Atiśa (c. 982–1054), who left Vikramaśīla in 1040 and died in Tibet.[^wikipedia-atisa] The record of the digital text names no printed source.[^dsbc901]
 
-The closing note on the translators is worded as the colophon of a Tibetan translation. This suggests that the Sanskrit given here has been rendered back from the Tibetan, although the record does not say so or name who did it.[^dsbc901]
+The closing note on the translators is worded as the colophon of a Tibetan translation, which indicates that the Sanskrit given here has been rendered back from the Tibetan.[^dsbc901] A Sanskrit restoration of the work by Losang Dorje Rabling was published at Sarnath in 1999, in a volume of five treatises of Dīpaṃkaraśrījñāna.[^k10-pancha][^cinii-pancha] Since the record of the digital text names no source, it does not say whether this is Rabling's restoration.[^dsbc901]
 
 [^dsbc901]: University of the West. (n.d.). *Dharmadhātudarśanagītiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/901
 [^dsbc900]: University of the West. (n.d.). *Dharmadhātudarśanagītiḥ* [Devanagari]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/900
 [^wikipedia-atisa]: Wikipedia contributors. (n.d.). Atiśa. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Ati%C5%9Ba
+[^k10-pancha]: K10plus. (n.d.). *Ācārya Dīpaṅkaraśrijñāna praṇīta pañca grantha saṃgraha* [Catalogue record 117798251X]. Common Library Network and Southwest German Library Network. Retrieved December 5, 2026, from https://opac.k10plus.de/DB=2.299/PPNSET?PPN=117798251X
+[^cinii-pancha]: National Institute of Informatics. (n.d.). *Ācārya Dīpaṃkaraśrījñāna praṇīta pañca grantha saṃgraha* [Catalogue record BA56874307]. CiNii Books. Retrieved December 5, 2026, from https://ci.nii.ac.jp/ncid/BA56874307

@@ -11,7 +11,7 @@ summary: Asaṅga's systematic summary of Yogācāra doctrine in ten chapters; t
 editions:
   - ref: dsbc:867
     history: >-
-      The Digital Sanskrit Buddhist Canon record leaves the editor, publisher, place and year of the source blank. Its technical details name Miroj Shakya as input person and proofreader (2019), the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor.[^dsbc867]
+      The Digital Sanskrit Buddhist Canon record leaves the editor, publisher, place and year of the source blank. Its technical details name Miroj Shakya as input person and proofreader (2019), the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor.[^dsbc867] The text is partial, ending in chapter II.[^dsbc867]
   - ref: dsbc:868
     history: >-
       The Devanāgarī version of the same partial text, with the same input and proofreading details (Miroj Shakya, 2019).[^dsbc868]
@@ -24,7 +24,7 @@ editions:
   - ref: bdrc:PC1884667
     history: >-
       Buddhist Digital Resource Center e-text PC1884667 in Devanāgarī, recorded as taken from the Digital Sanskrit Buddhist Canon. The text given here is rebuilt from the Devanāgarī file of that collection.[^bdrc-pc1884667]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mahāyānasaṃgraha* ("Summary of the Great Vehicle", also rendered "A Compendium of the Mahāyāna") is a systematic treatise of the Yogācāra school, attributed to Asaṅga, who is dated to about 310–390.[^wiki-mahayanasamgraha] It is arranged in ten chapters. The first three treat the support of what is to be known, which is the storehouse consciousness (*ālayavijñāna*), its characteristics, which are the three intrinsic natures, and entry into those characteristics through representation-only. The others move through the six perfections, the ten bodhisattva stages and the three higher trainings in virtue, focus and wisdom, to the relinquishment that results, the transformation of the basis, and the knowledge of Buddhahood.[^wiki-mahayanasamgraha]

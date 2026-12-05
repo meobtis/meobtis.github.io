@@ -8,14 +8,14 @@ summary: A short Sanskrit treatise defending the Vajrayāna by reasoning and scr
 editions:
   - ref: dsbc:359
     history: >-
-      The Digital Sanskrit Buddhist Canon lists this romanised text under the section for commentaries on the Yogottara tantras, in one chapter, with no editor, publisher, place or year of a printed edition given in its record.[^dsbc359]
+      The Digital Sanskrit Buddhist Canon lists this romanised text under the section for commentaries on the Yogottara tantras, in one chapter, with no editor, publisher, place or year of a printed edition given in its record.[^dsbc359] Stray repeated fragments of the text stand after the closing colophon.[^dsbc359]
   - ref: dsbc:593
     history: >-
       The Devanāgarī form of the same DSBC text; its record gives no printed edition, input personnel or date.[^dsbc593]
   - ref: bdrc:PB79A9191
     history: >-
       A Buddhist Digital Resource Center e-text of the work, ascribed in its heading to Śāntarakṣita; BDRC records no printed edition for it.[^bdrc-pb79a9191]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Tattvasiddhi* ("Establishment of Reality") is a short Sanskrit treatise in defence of the Vajrayāna, in argumentative prose with verses. It opens with homage to Vajrasattva and a verse in which the author, having bowed to the Vajrayāna, undertakes to explain the *Tattvasiddhi* in order to dispel delusion. The prose that follows is addressed to those who have not gathered the habits of virtue, have not attended a teacher and so do not understand the great Vajrayāna.[^dsbc359]

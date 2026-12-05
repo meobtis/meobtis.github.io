@@ -12,7 +12,7 @@ summary: The fifteenth section of the Mūlasarvāstivāda Vinayavastu, on monast
 editions:
   - ref: gretil:sa_zayanAsanavastu
     history: >-
-      Based on Raniero Gnoli's edition of the Gilgit manuscript of the Śayanāsanavastu and the Adhikaraṇavastu (Serie Orientale Roma 50, Rome, 1978). The data entry was done by Seishi Karashima, with normalisation and conversion by Reinhold Grünendahl and Maximilian Mehner.[^gretil-sayan]
+      Based on Raniero Gnoli's edition of the Gilgit manuscript of the Śayanāsanavastu and the Adhikaraṇavastu (Serie Orientale Roma 50, Rome, 1978). The data entry was done by Seishi Karashima, with normalisation and conversion by Reinhold Grünendahl and Maximilian Mehner.[^gretil-sayan] In places pairs of the letter *ḥ* stand around a word or passage, apparently for damaged editorial marks.[^gretil-sayan]
   - ref: dsbc:725
     history: >-
       The romanised text is based on Gnoli's 1978 edition (Rome: Istituto Italiano per il Medio ed Estremo Oriente). It was input and proof-read by Milan Shakya in July 2017, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc725]
@@ -28,7 +28,7 @@ editions:
   - ref: bdrc:P29D8E3BB-iast
     history: >-
       A machine transliteration into Roman script, made with Aksharamukha, of the Devanāgarī BDRC e-text, which remains the authoritative form.[^bdrc-p29d8e3bb-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Śayanāsanavastu*, the chapter on lodgings and seating, is the fifteenth section of the *Vinayavastu*, the first of the four divisions of the Mūlasarvāstivāda Vinaya, whose seventeen chapters set out the procedures and rules of monastic life. According to the 84000 introduction to the *Vinayavastu*, this chapter concerns the kinds of shelter suitable for monastics, such as temples, multi-storey buildings, huts and caves.[^84000toh1]

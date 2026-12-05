@@ -19,7 +19,7 @@ editions:
       The Devanāgarī version of the same DSBC text, input by DSBC staff in 2006 and proofread by Milan Shakya; its record gives no bibliographic details.[^dsbc542]
   - ref: bdrc:PC7061990
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Negi's *Atisha-virachita Ekadasagrantha* (1992); it contains this treatise, rebuilt from the romanised DSBC file.[^bdrc-pc7061990]
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names Negi's *Atisha-virachita Ekadasagrantha* (1992); it contains this treatise, rebuilt from the romanised DSBC file.[^bdrc-pc7061990]
   - ref: bdrc:PEEE067C3
     history: >-
       A Buddhist Digital Resource Center e-text from the GRETIL collection, crediting data entry to members of the Digital Sanskrit Buddhist Canon Input Project; its record names no printed edition.[^bdrc-peee067c3]

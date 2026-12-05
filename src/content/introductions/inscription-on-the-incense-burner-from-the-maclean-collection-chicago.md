@@ -8,7 +8,7 @@ editions:
   - ref: iriab:incense-burner-maclean-saladitya-inscription
     history: >-
       The text is transcribed from page 3 of Oskar von Hinüber's article of 2010, with the two printed lines run together and the marks for uncertain, damaged and superfluous letters kept. It was proofread a second time against page images on 15 November 2026; the article's introduction, translation, discussion and notes are not reproduced.[^iriab-record][^vonhinuber2010]
-updated: 2026-12-01
+updated: 2026-12-05
 ---
 
 This is a Sanskrit dedication of one and a half lines along the handle of an incense burner in the MacLean Collection, Chicago. The burner belongs to a larger set that includes four large candlesticks. Richard A. Pegg had published it in a collection catalogue of 2007 without the text of the inscription, which Oskar von Hinüber edited in 2010. Corrosion makes it hard to read; von Hinüber worked from a rubbing and from enlarged photographs, and noted that doubts remain about details.[^vonhinuber2010]
@@ -21,7 +21,7 @@ The donor's name is built like those of the Palola Ṣāhi rulers of the Bhagada
 
 At the time of publication this was the third incense burner known from the north-west of the Indian cultural area, and the second portable one. Von Hinüber thought that the set was most probably assembled for honouring a Buddha image with incense and light. Its candlesticks were clearly made for candles, for which he knew no evidence in ancient Indian literature or art; he suggested that the set, whose origin is unknown, might be among the easternmost traces of candle use by the middle of the first millennium CE.[^vonhinuber2010]
 
-[^vonhinuber2010]: von Hinüber, O. (2010). An inscribed incense burner from the MacLean Collection in Chicago. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 13*, 3–8.
-[^luovonhinuber2022]: Luo, W., & von Hinüber, O. (2022). The inscribed Buddha image donated by Vappaṭa and Dhruvabhaṭā kept in the Sakya Monastery. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 25*, 3–9.
-[^huluo2024]: Hu-von Hinüber, H., & Luo, W. (2024). Traveling for 1300 years: The journey of three inscribed Buddhist bronzes from northwest India via Tibet to the treasury of the Manchu emperors. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 27*, 17–27.
+[^vonhinuber2010]: von Hinüber, O. (2010). An inscribed incense burner from the MacLean Collection in Chicago. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 13*, 3–8. https://cir.nii.ac.jp/crid/1520853833736380288
+[^luovonhinuber2022]: Luo, W., & von Hinüber, O. (2022). The inscribed Buddha image donated by Vappaṭa and Dhruvabhaṭā kept in the Sakya Monastery. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 25*, 3–9. https://cir.nii.ac.jp/crid/1520292240206174336
+[^huluo2024]: Hu-von Hinüber, H., & Luo, W. (2024). Traveling for 1300 years: The journey of three inscribed Buddhist bronzes from northwest India via Tibet to the treasury of the Manchu emperors. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 27*, 17–27. https://cir.nii.ac.jp/crid/1520863241222061952
 [^iriab-record]: MEOBTIS. (n.d.). *Inscription on the incense burner from the MacLean Collection, Chicago (Śīlādityanandin, AD 532)* [Markdown transcription]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/incense-burner-maclean-saladitya-inscription.md

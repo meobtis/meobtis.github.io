@@ -28,7 +28,7 @@ editions:
   - ref: bdrc:P9B8C4112
     history: >-
       A Buddhist Digital Resource Center e-text from the GRETIL collection, crediting data entry to members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-p9b8c4112]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Trisvabhāvanirdeśa* (Treatise on the Three Intrinsic Natures, also rendered "Exposition on the Three Natures") is a short Sanskrit work in verse belonging to the Yogācāra tradition. It is traditionally listed among the works of Vasubandhu, and in the digital editions it opens with a homage to Mañjuśrī and is ascribed to the master Vasubandhu.[^gretil-tsn][^sep-vasubandhu] The Stanford Encyclopedia of Philosophy groups it with the *Thirty Verses* as one of Vasubandhu's concise Yogācāra works.[^sep-vasubandhu]
@@ -47,7 +47,7 @@ A diplomatic transcription published in 2023 adds further manuscript evidence: a
 [^sep-vasubandhu]: Gold, J. C. (2021). Vasubandhu. In E. N. Zalta (Ed.), *The Stanford encyclopedia of philosophy* (Winter 2021 ed.). Retrieved November 13, 2026, from https://plato.stanford.edu/archives/win2021/entries/vasubandhu/
 [^kapstein2017]: Kapstein, M. T. (2018). Who wrote the *Trisvabhāvanirdeśa*? Reflections on an enigmatic text and its place in the history of Buddhist philosophy. *Journal of Indian Philosophy, 46*(1), 1–30. https://doi.org/10.1007/s10781-017-9334-2
 [^wiki-vasubandhu]: Wikipedia contributors. (n.d.). Vasubandhu. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Vasubandhu
-[^li2023]: Li, K. (2023). Diplomatic transcription of the Sanskrit manuscript of the *Trisvabhāvaḥ*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 109–113.
+[^li2023]: Li, K. (2023). Diplomatic transcription of the Sanskrit manuscript of the *Trisvabhāvaḥ*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 26*, 109–113. https://cir.nii.ac.jp/crid/1520577818294677504
 [^iriab-tsn]: Li, K. (2023). *Trisvabhāvaḥ* [Romanised text with front matter]. MEOBTIS ARIRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/trisvabhava.md
 [^bdrc-p35a783a4]: Buddhist Digital Resource Center. (n.d.). *Trisvabhāvanirdeśaḥ* (P35A783A4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P35A783A4.md
 [^bdrc-p9b8c4112]: Buddhist Digital Resource Center. (n.d.). *Trisvabhāvanirdeśa* (P9B8C4112) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9B8C4112.md

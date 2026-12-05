@@ -1,5 +1,5 @@
 {
-	"generated": "2026-12-05T00:16:57.921Z",
+	"generated": "2026-12-05T03:14:20.541Z",
 	"sources": [
 		{
 			"id": "gretil",
@@ -155,13 +155,13 @@
 					"id": "agama",
 					"label": "Āgama",
 					"description": "Early discourses from the Āgama collections.",
-					"count": 23
+					"count": 24
 				},
 				{
 					"id": "mahayana-sutra",
 					"label": "Mahāyāna sūtras",
 					"description": "Mahāyāna sūtras other than the Prajñāpāramitā.",
-					"count": 50
+					"count": 49
 				},
 				{
 					"id": "prajnaparamita",
@@ -31139,7 +31139,7 @@
 		},
 		{
 			"title": "Vidyāsthānopamasūtra",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/agama",
 			"editions": [
 				{
 					"ref": "gretil:sa_vidyAsthAnopamasUtra",

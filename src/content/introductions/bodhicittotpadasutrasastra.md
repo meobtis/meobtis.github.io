@@ -1,6 +1,6 @@
 ---
 title: Bodhicittotpādasūtraśāstra
-englishTitle: Treatise on Discourses about Giving Rise to the Bodhicitta
+englishTitle: Treatise on Resolving to Become a Buddha
 refs:
   - gretil:sa_vasubandhu-bodhicittotpAdasUtrazAstra
   - dsbc:327
@@ -14,7 +14,7 @@ editions:
       The GRETIL header gives the source as Bhadanta Śāntibhikṣu's 1949 edition (details unknown). The text was keyed by members of the Digital Sanskrit Buddhist Canon Input Project, contributed to GRETIL, then normalised and converted to TEI by Reinhold Grünendahl and Maximilian Mehner.[^gretil-bcs]
   - ref: dsbc:327
     history: >-
-      The Digital Sanskrit Buddhist Canon record names Bhadanta Śāntibhikṣu as editor and gives the printed source as "VBA 2", India, 1949, which corresponds to the Sanskrit published in *Visva-Bharati Annals*.[^dsbc327][^tbe]
+      The Digital Sanskrit Buddhist Canon record names Bhadanta Śāntibhikṣu as editor and gives the printed source as "VBA 2", India, 1949, which corresponds to the Sanskrit published by Śāntibhikṣu in volume 2 of *Visva-Bharati Annals*.[^dsbc327][^santibhiksu1949]
   - ref: dsbc:567
     history: >-
       The Devanāgarī version of the same Digital Sanskrit Buddhist Canon text; its record gives no bibliographic details of its own.[^dsbc567]
@@ -24,18 +24,20 @@ editions:
   - ref: bdrc:PE41D86C6
     history: >-
       A Buddhist Digital Resource Center e-text, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as an edition edited by Bhadanta Shantibhiksu (VBA 2, 1949). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pe41d86c6]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
-The *Bodhicittotpādasūtraśāstra* is a short Mahāyāna treatise on the arousing of *bodhicitta*, the resolve to attain awakening for the benefit of all beings. It is divided into twelve sections (*varga*), and an English-language page on it gives the title as "The Treatise on Discourses about Giving Rise to the Bodhicitta".[^tbe] The Chinese translator's attribution names Vasubandhu as author, whereas Nanjio's catalogue records a different attribution, to Maitreya.[^tbe]
+The *Bodhicittotpādasūtraśāstra* is a short Mahāyāna treatise on the arousing of *bodhicitta*, the resolve to become a buddha for the benefit of others. Bhikshu Dharmamitra's English translation from the Chinese calls it *Vasubandhu's Treatise on Resolving to Become a Buddha*.[^dharmamitra2008] The Chinese version, in two fascicles, names the bodhisattva Vasubandhu as author and Kumārajīva as translator, under the Later Qin.[^cbeta1659]
 
-The twelve sections begin with the motivation to teach and the arousing of the aspiration itself, followed by the vows, then one section on each of the six perfections (generosity, virtue, forbearance, energy, mental disposition and wisdom). The last three sections introduce the teaching on reality (*tathatā*), define emptiness, and treat the acquisition of merit.[^tbe] Its editors note that its method, an ordered series of reflections and an exhaustive set of vows, differs from the ritual format of worship used in Śāntideva's *Bodhicaryāvatāra*.[^tbe]
+The work has twelve chapters. The first three are an exhortation, the arousing of the aspiration and the vows; the next six take up the perfections of giving, virtue, forbearance, energy, mental disposition and wisdom; and the last three treat the approach to reality (*tathatā*), emptiness and the absence of signs, and merit.[^gretil-bcs][^dharmamitra2008] Bhadanta Śāntibhikṣu, who put the work into Sanskrit, observes that its language is strongly influenced by that of the sūtras: the whole eleventh chapter appears to be a sūtra, and the first and twelfth also seem to contain sūtra passages, while the subject is set out in the logical order expected of a treatise (*śāstra*). He notes that the work gives no definition of awakening, and finds its philosophical tendency to be that of the Mādhyamikas' teaching of emptiness, without a trace of the Yogācāra.[^santibhiksu1949] Dharmamitra reports that he could not identify with certainty the sūtra to which the treatise refers.[^dharmamitra2008]
 
-The attribution to Vasubandhu would place the work in the fourth century CE, close in time to its Chinese translator Kumārajīva (334–413 CE). That translation is described as a sense translation rather than a literal one, and is therefore of limited use for reconstructing any Sanskrit original.[^tbe] No original Sanskrit survives. The Sanskrit text now known is a modern rendering made in 1949 by Bhadanta Śāntibhikṣu at Visva-Bharati from the Chinese; it has unusual syntax and some misprints, and its translator did not claim to restore Vasubandhu's own wording.[^tbe] It was published as "Fa Fu T'i Hsin Ching Lun: Bodhicittotpāda-sūtra-Śāstra of Vasubandhu" in *Visva-Bharati Annals*.[^tbe]
+Śāntibhikṣu accepted the work as Vasubandhu's, dated the author to about 280–360 CE, and argued that the interval of about a century before Kumārajīva was too short to suggest extensive interpolation.[^santibhiksu1949] Dharmamitra remarks that there is no consensus on Vasubandhu's dates, and estimates that he flourished not much later than 300 CE.[^dharmamitra2008]
 
-An English translation by Kate Crosby and Andrew Skilton, made from Śāntibhikṣu's Sanskrit, covers only the first three sections (motivation, arousing bodhicitta and vows). It is presented as a reading text pending a more faithful translation from the Chinese.[^tbe]
+The Sanskrit text now known is not an original: Śāntibhikṣu, a lecturer at the Cheena-Bhavana of Visva-Bharati, translated it from the Chinese and published it in 1949.[^santibhiksu1949] He describes Kumārajīva's translation as generally one that follows the sense, less close to its source than the translations of Xuanzang, and says that although the meaning of the lost original can be ascertained from it, the original cannot be restored from the translation alone.[^santibhiksu1949]
 
-[^tbe]: Tibetan Buddhist Encyclopedia. (n.d.). *Bodhicittotpādasūtra'Śāstra*. Retrieved November 13, 2026, from https://www.tibetanbuddhistencyclopedia.com/en/wiki/Bodhicittotp%C4%81das%C5%ABtra%E2%80%99S%C4%81stra
+[^santibhiksu1949]: Śāntibhikṣu, B. (Trans.). (1949). Fa-fu-t'i-hsin-ching-lun: Bodhicittotpāda-sūtra-śāstra of Vasubandhu. *Visva-Bharati Annals, 2*. https://archive.org/stream/in.ernet.dli.2015.21763/2015.21763.Visva-bharati-Annals-Vol2_djvu.txt
+[^dharmamitra2008]: Dharmamitra, B. (Trans.). (2008). *Vasubandhu's treatise on resolving to become a Buddha: A treatise on the generating the bodhi resolve sutra* [Excerpt: contents and translator's introduction]. Kalavinka Press. http://www.kalavinka.org/book_excerpts/V-Bcitta_excerpts/VBcitta_X-21_Title_TOC_Intro.pdf
+[^cbeta1659]: Chinese Buddhist Electronic Text Association. (n.d.). *Fa putixin jing lun 發菩提心經論* (Taishō No. 1659; translated by Kumārajīva) [Catalogue data]. CBETA. Retrieved December 5, 2026, from https://cbdata.dila.edu.tw/stable/works?work=T1659
 [^gretil-bcs]: Göttingen State and University Library. (n.d.). *Bodhicittotpādasūtraśāstra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-bodhicittotpAdasUtrazAstra.xml
 [^dsbc327]: University of the West. (n.d.). *Bodhicittotpādasūtraśāstra*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/327
 [^dsbc567]: University of the West. (n.d.). *बोधिचित्तोत्पाद सूत्र शास्त्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/567

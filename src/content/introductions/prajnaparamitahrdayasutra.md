@@ -36,7 +36,7 @@ editions:
   - ref: bdrc:P9495C957
     history: >-
       A Buddhist Digital Resource Center e-text of the long version in Vaidya's edition (1961), rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p9495c957]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The Heart of the Perfection of Wisdom (*Prajñāpāramitāhṛdaya*), widely known as the Heart Sūtra, is one of the
@@ -73,7 +73,7 @@ out problems in its readings and grammar.[^attwood2015] P. L. Vaidya's *Mahāyā
 [^nattier1992]: Nattier, J. (1992). The Heart Sūtra: A Chinese apocryphal text? *Journal of the International Association of Buddhist Studies, 15*(2), 153–223. https://journals.ub.uni-heidelberg.de/index.php/jiabs/article/view/8800
 [^conze1948]: Conze, E. (1948). Text, sources, and bibliography of the *Prajñāpāramitā-hṛdaya*. *Journal of the Royal Asiatic Society, 80*(1–2), 33–51. https://doi.org/10.1017/S0035869X00101686
 [^attwood2015]: Attwood, J. (2015). Heart murmurs: Some problems with Conze's *Prajñāpāramitāhṛdaya*. *Journal of the Oxford Centre for Buddhist Studies, 8*, 28–48. https://jocbs.org/index.php/jocbs/article/view/104
-[^vaidya1961]: Vaidya, P. L. (Ed.). (1961). *Mahāyāna-sūtra-saṃgrahaḥ* (Pt. 1; Buddhist Sanskrit Texts 17). Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning.
+[^vaidya1961]: Vaidya, P. L. (Ed.). (1961). *Mahāyāna-sūtra-saṃgrahaḥ* (Pt. 1; Buddhist Sanskrit Texts 17). Mithila Institute of Post-Graduate Studies and Research in Sanskrit Learning. https://cir.nii.ac.jp/crid/1971993809683739138
 [^gretil-hrdaya]: Göttingen State and University Library. (n.d.). *Prajñāpāramitāhṛdayasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prajJApAramitAhRdayasUtra.xml
 [^gretil-short]: Göttingen State and University Library. (n.d.). *Prajñāpāramitāhṛdayasūtra, saṃkṣiptamātṛkā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA.xml
 [^gretil-long]: Göttingen State and University Library. (n.d.). *Prajñāpāramitāhṛdayasūtra, vistaramātṛkā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_prajJApAramitAhRdayasUtravistaramAtRkA.xml

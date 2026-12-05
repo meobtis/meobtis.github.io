@@ -11,7 +11,7 @@ summary: A short Sanskrit verse text on dream omens, which opens with a salutati
 editions:
   - ref: dsbc:770
     history: >-
-      The romanised text gives as its source *Sanskrit Manuscripts in China*, edited by Ernst Steinkellner (Beijing: China Tibetology Publishing House, 2009). Miroj Shakya input and proof-read it in 2018; the Nagarjuna Institute of Buddhist Studies supplied it and the University of the West sponsored it.[^dsbc770]
+      The romanised text gives as its source *Sanskrit Manuscripts in China*, edited by Ernst Steinkellner (Beijing: China Tibetology Publishing House, 2009). Miroj Shakya input and proof-read it in 2018; the Nagarjuna Institute of Buddhist Studies supplied it and the University of the West sponsored it.[^dsbc770] The text ends in the middle of a verse.[^dsbc770]
   - ref: dsbc:771
     history: >-
       The Devanāgarī version carries the same bibliographic and input details as the romanised text: Steinkellner's 2009 volume as the source, with data entry and proofreading by Miroj Shakya in 2018.[^dsbc771]
@@ -24,7 +24,7 @@ editions:
   - ref: bdrc:PCA14CD9F-iast
     history: >-
       A machine transliteration into Roman script, made with Aksharamukha, of the Devanāgarī BDRC e-text, which remains the authoritative form.[^bdrc-pca14cd9f-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Svapnādhyāya* ("Chapter on Dreams") is a short text in Sanskrit verse on the interpretation of dreams, which the Digital Sanskrit Buddhist Canon files under medical science (*cikitsāvidyā*). It begins with the salutation *namo buddhāya* and announces in its first verse that it will expound a teaching on dreams composed by Bṛhaspati, by which people may know the good and bad indicated in their dreams.[^dsbc770]

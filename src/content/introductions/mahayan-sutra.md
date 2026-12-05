@@ -7,11 +7,11 @@ summary: A Sanskrit verse narrative in nineteen chapters, ascribed in its coloph
 editions:
   - ref: wikisource:an-93-mahayan-sutra
     history: >-
-      Wikisource volunteers' transcription in Devanāgarī of a Nepalese manuscript of 198 pages, digitised as "AN 93 Mahayan Sutra", whose scan is on Wikimedia Commons. The record counts one page at proofreading level 2 and 198 at level 3, and warns that some pages are unproofread machine-read text.[^wikisource-an93][^commons-an93] Archive Nepal lists the manuscript among its Nepalbhasa manuscripts.[^archivenepal-an93]
+      Wikisource volunteers' transcription in Devanāgarī of a Nepalese manuscript of 199 pages, digitised as "AN 93 Mahayan Sutra", whose scan is on Wikimedia Commons. The record counts one page at proofreading level 2 and 198 at level 3, and warns that some pages are unproofread machine-read text.[^wikisource-an93][^commons-an93] Archive Nepal lists the manuscript among its Nepalbhasa manuscripts.[^archivenepal-an93]
   - ref: wikisource:an-93-mahayan-sutra-iast
     history: >-
       A machine transliteration of the Devanāgarī transcription into IAST (Aksharamukha 2.3); the Devanāgarī text remains the authoritative one.[^wikisource-an93-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The work in this manuscript, labelled "Mahayan Sutra" by its holding record, names itself in its colophons the *Adbhuta-kuladīpa-dharmarājakathā*, "the tale of Dharmarāja about the marvellous Kuladīpa", and attributes itself to Vikramānanda. It is a narrative in verse in nineteen chapters, each closed by its own colophon, the last being on the merit of giving (*dāna*).[^wikisource-an93]

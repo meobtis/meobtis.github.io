@@ -8,7 +8,7 @@ editions:
   - ref: iriab:sakya-vappata-dhruvabhata-inscription
     history: >-
       Oskar von Hinüber's reading was published in 2022, with an introduction by Luo Wenhua, who provides the account of the find, and with photographs of the image and of all four inscribed sides.[^luovh2022] The article was reprinted in 2025 in von Hinüber's *Kleine Schriften zur Epigraphik*.[^vh2025] The digital text gives the reading from pp. 4–5, with the labels for the sides of the pedestal, and omits the introduction, translation, commentary and notes.[^record]
-updated: 2026-12-01
+updated: 2026-12-05
 ---
 
 This is a Sanskrit dedicatory inscription running around the square pedestal of a bronze image of the Buddha Śākyamuni from north-west India, kept in the Sakya Monastery in Tibet. Luo Wenhua noticed it in the monastery's treasure hall in 2020, on his fourth visit there, when the image and its inscription were still unpublished. The image is 18 cm high, and a ring for attaching a halo is visible on its back. The text begins on the Buddha's right and continues over the front, left and back of the pedestal. It is slightly damaged, but only a few characters are difficult to read.[^luovh2022]
@@ -21,8 +21,8 @@ The year is reckoned in the Laukika era and is taken on palaeographical grounds 
 
 The image carries accession number 0339 and was among the Sakya sculptures that Luo selected as curator for a 2026 exhibition at the Palace Museum in Beijing. In publishing further images from the monastery, von Hinüber also observed that a dot on the back of this Buddha's head most likely represents the *mūrdhacchidra*, the opening in the skull through which a Buddha's emanations are understood to leave and return.[^vh2026]
 
-[^luovh2022]: Luo, W., & von Hinüber, O. (2022). The inscribed Buddha image donated by Vappaṭa and Dhruvabhaṭā kept in the Sakya Monastery. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 25*, 3–9.
-[^huluo2024]: Hu-von Hinüber, H., & Luo, W. (2024). Traveling for 1300 years: The journey of three inscribed Buddhist bronzes from northwest India via Tibet to the treasury of the Manchu emperors. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 27*, 17–27.
-[^vh2025]: von Hinüber, O. (2025). An inscribed brass stūpa from the Potala collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 28*, 3–6.
-[^vh2026]: von Hinüber, O. (2026). Nine inscribed brass images from the Sakya Monastery including a note on *mūrdhacchidra* / *mūrdhasandhi*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 29*, 3–12.
+[^luovh2022]: Luo, W., & von Hinüber, O. (2022). The inscribed Buddha image donated by Vappaṭa and Dhruvabhaṭā kept in the Sakya Monastery. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 25*, 3–9. https://cir.nii.ac.jp/crid/1520292240206174336
+[^huluo2024]: Hu-von Hinüber, H., & Luo, W. (2024). Traveling for 1300 years: The journey of three inscribed Buddhist bronzes from northwest India via Tibet to the treasury of the Manchu emperors. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 27*, 17–27. https://cir.nii.ac.jp/crid/1520863241222061952
+[^vh2025]: von Hinüber, O. (2025). An inscribed brass stūpa from the Potala collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 28*, 3–6. https://cir.nii.ac.jp/crid/1520867611153898624
+[^vh2026]: von Hinüber, O. (2026). Nine inscribed brass images from the Sakya Monastery including a note on *mūrdhacchidra* / *mūrdhasandhi*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 29*, 3–12. https://cir.nii.ac.jp/crid/1520026969545006592
 [^record]: MEOBTIS. (n.d.). *Dedicatory inscription of the Buddha image donated by Vappaṭa and Dhruvabhaṭā (Sakya Monastery)* [Digital edition record]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/sakya-vappata-dhruvabhata-inscription.md

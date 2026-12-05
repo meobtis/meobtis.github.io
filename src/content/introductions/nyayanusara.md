@@ -13,7 +13,7 @@ parallels:
     ref: T 1562, 334b29–335a5
     title: 阿毘達磨順正理論
     url: https://cbetaonline.dila.edu.tw/en/T1562_001
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *\*Nyāyānusāra* (often rendered "Conformance to the Correct Principle") is a major Abhidharma treatise by Saṅghabhadra, a Sarvāstivādin contemporary of Vasubandhu, written as an extended commentary on and defence of Kaśmīri Vaibhāṣika orthodoxy against Vasubandhu's *Abhidharmakośabhāṣya*. The complete work survives only in Xuanzang's Chinese translation (T 1562), although parts of the Sanskrit survive in later quotations and in fragments from the Turfan finds (chiefly from the fourth chapter, from a manuscript with five lines to a side).[^ye2016]
@@ -22,6 +22,6 @@ This fragment (D0201), written on hemp paper in a Northern Brāhmī script with 
 
 The leaf preserves part of the first chapter's discussion of tangible objects (*spraṣṭavya*): their elevenfold nature, the relation between touch and the bodily faculty, and explanations of qualities such as smoothness, roughness, lightness and cold. Small cursive additions appear between the lines. The editors note that passages on the same topics in Sthiramati's *Pañcaskandhakavibhāṣā* are closely related, and followed their edition with a Chinese study in 2018.[^ye2016][^ye2018]
 
-[^ye2016]: Ye, S., Peng, J., & Liang, X. (2016). Sanskrit fragments of Abhidharma texts found in Dunhuang. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 19*, 211–216.
+[^ye2016]: Ye, S., Peng, J., & Liang, X. (2016). Sanskrit fragments of Abhidharma texts found in Dunhuang. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 19*, 211–216. https://cir.nii.ac.jp/crid/1520009408092274944
 [^iriab-record]: MEOBTIS. (n.d.). *Nyāyānusāra (Dunhuang fragment D0201)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/dunhuang-nyayanusara-fragment-d0201.md
 [^ye2018]: Ye, S., Peng, J., & Liang, X. (2018). 敦煌研究院舊藏阿毗達磨梵文殘葉 [Sanskrit fragments of Abhidharma texts preserved in the Dunhuang Academy]. *敦煌研究, 2018*(2), 123–130. https://dlbs.liberal.ntu.edu.tw/en/search/search_detail.jsp?seq=598805

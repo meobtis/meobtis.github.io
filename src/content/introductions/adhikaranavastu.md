@@ -12,7 +12,7 @@ summary: The sixteenth section of the Mūlasarvāstivāda Vinayavastu, on the se
 editions:
   - ref: gretil:sa_adhikaraNavastu
     history: >-
-      Based on Raniero Gnoli's edition of the Gilgit manuscript of the Śayanāsanavastu and the Adhikaraṇavastu (Serie Orientale Roma 50, Rome, 1978). The data entry was done by Seishi Karashima, with normalisation and conversion by Reinhold Grünendahl and Maximilian Mehner.[^gretil-adhik]
+      Based on Raniero Gnoli's edition of the Gilgit manuscript of the Śayanāsanavastu and the Adhikaraṇavastu (Serie Orientale Roma 50, Rome, 1978). The data entry was done by Seishi Karashima, with normalisation and conversion by Reinhold Grünendahl and Maximilian Mehner.[^gretil-adhik] In places pairs of the letter *ḥ* stand around a word or passage, apparently for damaged editorial marks, and an appendix and English index headings of the printed volume follow the closing colophon.[^gretil-adhik]
   - ref: dsbc:726
     history: >-
       Romanised text based on Gnoli's 1978 edition (Istituto Italiano per il Medio ed Estremo Oriente, Rome). It was input and proofread by Milan Shakya in July 2017, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc726]

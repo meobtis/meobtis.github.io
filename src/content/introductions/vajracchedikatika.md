@@ -12,14 +12,14 @@ editions:
       Based on Pema Tendzin's edition of the sūtra with Kamalaśīla's commentary (Sarnath, 1994; Bibliotheca Indo-Tibetica 29), whose Sanskrit commentary is his restoration from the Tibetan. Members of the Digital Sanskrit Buddhist Canon Input Project entered the data, with normalisation and conversion by Reinhold Grünendahl and Maximilian Mehner.[^gretil-vajratika]
   - ref: dsbc:279
     history: >-
-      Romanised text titled *Āryaprajñāpāramitāvajracchedikāṭīkā*, based on Pema Tendzin's edition published by the Central Institute of Higher Tibetan Studies, Sarnath, in 1994. It was input by DSBC staff in 2008, proofread by Milan Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc279]
+      Romanised text titled *Āryaprajñāpāramitāvajracchedikāṭīkā*, based on Pema Tendzin's edition published by the Central Institute of Higher Tibetan Studies, Sarnath, in 1994. It was input by DSBC staff in 2008, proofread by Milan Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc279] The Sanskrit is a restoration from the Tibetan translation.[^dsbc279]
   - ref: dsbc:496
     history: >-
       The Devanāgarī form of the same DSBC text, with the same input date, proofreader, supplier and sponsor, and blank bibliographic fields.[^dsbc496]
   - ref: bdrc:P09F660F4
     history: >-
       A Buddhist Digital Resource Center e-text of Pema Tendzin's text (1994), rebuilt from the romanised DSBC file.[^bdrc-p09f660f4]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vajracchedikāṭīkā*, also titled *Āryaprajñāpāramitāvajracchedikāṭīkā*, is an extended commentary (*vistṛtaṭīkā*) on the *Vajracchedikā Prajñāpāramitā*, the Diamond Sūtra, by the teacher (*ācārya*) Kamalaśīla. The Sanskrit available here is a modern restoration from Tibetan. The closing statement of the edition says that Kamalaśīla composed the commentary according to the Madhyamaka method, that it was translated into Tibetan in the eighth century by the Indian teacher Mañjuśrīmitra and the Tibetan translator Ye shes sde, and that Pema Tenzin restored it from the Tibetan into Sanskrit.[^gretil-vajratika][^dsbc279]

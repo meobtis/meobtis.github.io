@@ -13,7 +13,7 @@ editions:
       The record names Kazunobu Matsuda as editor of the edition published in the Bulletin of the Research Institute of Bukkyo University (Japan, 1996). It was keyed in by DSBC staff in 2008, proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc13] The 84000 translation of the sūtra is likewise based on Matsuda's 1996 edition.[^84000toh142]
   - ref: dsbc:380
     history: >-
-      A Devanāgarī rendering of the same text, with the same input details (DSBC staff, 2008; proofreader Miroj Shakya) but no bibliographic details of its own.[^dsbc380]
+      A Devanāgarī rendering of the same text, with the same input details (DSBC staff, 2008; proofreader Miroj Shakya) but no bibliographic details of its own.[^dsbc380] Many *anusvāras* are missing from the text.[^dsbc380]
   - ref: bdrc:P6DCC6AB4
     history: >-
       A Buddhist Digital Resource Center e-text in romanised form, titled *Nirvikalpapraveśadhāraṇī* and divided into numbered sections, with restored passages in round brackets. Its record names no printed edition or data-entry personnel.[^bdrc-p6dcc6ab4]

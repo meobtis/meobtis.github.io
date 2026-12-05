@@ -16,7 +16,7 @@ editions:
   - ref: iriab:yuktisastikavrtti-folio-xvii
     history: >-
       The edition by Li Xuezhu, Kano Kazuo and Ye Shaoyong (2014) of a folio from a bundle of loose leaves catalogued at the Potala Palace, known from images at the China Tibetology Research Center, with the commentary on verses 25–27.[^li2014b] The digital text gives the Sanskrit column only, without the parallel Tibetan, introduction or notes, and had a second pass against the page images.[^rec-xvii]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Yuktiṣaṣṭikāvṛtti* is the commentary of the seventh-century master Candrakīrti on the *Yuktiṣaṣṭikā*, or Sixty Verses on Reasoning, a Madhyamaka treatise of sixty verses and a verse of homage by Nāgārjuna. Li Xuezhu and Ye Shaoyong describe it as the only surviving commentary on the verses by an Indian master. In it Candrakīrti observes that, like the *Mūlamadhyamakakārikā*, the *Yuktiṣaṣṭikā* opens with homage and is an independent treatise.[^li2014] His own opening verse bows to the author of the Sixty Verses, which clear away the two extremes, and undertakes to explain them according to the Middle Way; the prose then begins by praising the teacher’s insight into contingent coarising.[^ye2013]
@@ -29,9 +29,9 @@ Ye shes sde, active in about the early ninth century, translated the commentary 
 
 The Sanskrit was long thought lost apart from the opening dedication and a few following words, written on the last leaf of a manuscript of the *Madhyamakahṛdayakārikā* from Zhalu monastery, transcribed by Rāhula Sāṅkṛtyāyana and identified by V. V. Gokhale. Ye then published a broken palm-leaf folio in a form of eastern Nāgarī script that may date from the tenth or eleventh century; it recovered the Sanskrit of root verses 31 and 32.[^ye2013] A second folio, probably from the same manuscript, yielded what its editors report as the first recovery of verses 25–27 in Sanskrit; they infer that one folio is missing between the two.[^li2014b]
 
-[^li2014]: Li, X., & Ye, S. (2014). *Liushi ruli song: Fan Zang Han hejiao, daodu, yizhu* [Yuktiṣaṣṭikākārikā: Sanskrit–Tibetan–Chinese edition, introduction and translation] (Sanskrit–Tibetan–Chinese Buddhist Texts Series, Vol. 2). Zhongxi Book Company.
-[^ye2013]: Ye, S. (2013). A Sanskrit folio of the *Yuktiṣaṣṭikāvṛtti* from Tibet. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 16*, 233–240.
-[^li2014b]: Li, X., Kano, K., & Ye, S. (2014). A Sanskrit folio of the *Yuktiṣaṣṭikāvṛtti* newly found in Tibet. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 17*, 189–194.
+[^li2014]: Li, X., & Ye, S. (2014). *Liushi ruli song: Fan Zang Han hejiao, daodu, yizhu* [Yuktiṣaṣṭikākārikā: Sanskrit–Tibetan–Chinese edition, introduction and translation] (Sanskrit–Tibetan–Chinese Buddhist Texts Series, Vol. 2). Zhongxi Book Company. https://cir.nii.ac.jp/crid/1971993809677162422
+[^ye2013]: Ye, S. (2013). A Sanskrit folio of the *Yuktiṣaṣṭikāvṛtti* from Tibet. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 16*, 233–240. https://cir.nii.ac.jp/crid/1520009407280438400
+[^li2014b]: Li, X., Kano, K., & Ye, S. (2014). A Sanskrit folio of the *Yuktiṣaṣṭikāvṛtti* newly found in Tibet. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 17*, 189–194. https://cir.nii.ac.jp/crid/1520572358773195136
 [^rec-liye]: MEOBTIS. (n.d.). *Yuktiṣaṣṭikāvṛtti (Sanskrit fragments)* [Digital text]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/nagarjuna/blob/main/texts/romanized/yuktisastikavrtti-fragments-li-ye-2014.md
 [^rec-xvi]: MEOBTIS. (n.d.). *Yuktiṣaṣṭikāvṛtti (Candrakīrti): ARIRIAB XVI* [Digital text]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/yuktisastikavrtti-folio-xvi.md
 [^rec-xvii]: MEOBTIS. (n.d.). *Yuktiṣaṣṭikāvṛtti (Candrakīrti): ARIRIAB XVII* [Digital text]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/yuktisastikavrtti-folio-xvii.md

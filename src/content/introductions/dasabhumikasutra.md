@@ -20,11 +20,11 @@ editions:
       This is the Devanagari version of the same Digital Sanskrit Buddhist Canon text; its record gives no separate bibliographic details.[^dsbc428]
   - ref: bdrc:P2D4FBF9D
     history: >-
-      A short Buddhist Digital Resource Center e-text titled *BA: Daśabhūmikasūtra*, which gives only the opening of the sūtra: introductory verses, the setting and the beginning of the first chapter, breaking off among its verses. Its record names no printed source.[^bdrc-p2d4fbf9d]
+      A short Buddhist Digital Resource Center e-text titled *Daśabhūmikasūtra*, which gives only the opening of the sūtra: introductory verses, the setting and the beginning of the first chapter, breaking off among its verses. Its record names no printed source.[^bdrc-p2d4fbf9d]
   - ref: bdrc:PFFFE88CE
     history: >-
       A Center e-text derived from the Digital Sanskrit Buddhist Canon whose record names Vaidya's edition (1967). It is much shorter than the Canon's file and its chapters are out of order, the tenth stage and the entrusting chapter following the first, and it ends within the verses of the first stage.[^bdrc-pfffe88ce]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Daśabhūmikasūtra* ("Sūtra on the Ten Stages", also called the Ten Stages Sūtra) is an early and influential Mahāyāna scripture that describes the ten stages (*bhūmi*) through which a bodhisattva advances towards buddhahood. In Chinese and Tibetan it is also known as an independent work, but it is best known as a chapter of the large *Avataṃsaka* ("Flower Garland") collection: it is the twenty-sixth sūtra of the Chinese version in thirty-nine sections, and a modified form appears again within Sudhana's journey.[^wikipedia-ten-stages] In the Tibetan Kangyur it is chapter 31 of the *Buddhāvataṃsaka*, which the 84000 translation renders as *A Multitude of Buddhas*, and the sūtra itself is titled there *The Ten Bhūmis*.[^84000toh44-31]
@@ -40,5 +40,5 @@ For the Sanskrit original, 84000 reports that the prose follows Johannes Rahder'
 [^gretil-dasabhumika]: Göttingen State and University Library. (n.d.). *Daśabhūmikasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dazabhUmikasUtra.xml
 [^dsbc39]: University of the West. (n.d.). *Daśabhūmikasūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/39
 [^dsbc428]: University of the West. (n.d.). *दशभूमिकसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/428
-[^bdrc-p2d4fbf9d]: Buddhist Digital Resource Center. (n.d.). *BA: Daśabhūmikasūtra* (P2D4FBF9D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2D4FBF9D.md
+[^bdrc-p2d4fbf9d]: Buddhist Digital Resource Center. (n.d.). *Daśabhūmikasūtra* (P2D4FBF9D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2D4FBF9D.md
 [^bdrc-pfffe88ce]: Buddhist Digital Resource Center. (n.d.). *Daśabhūmikasūtram* (PFFFE88CE) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PFFFE88CE.md

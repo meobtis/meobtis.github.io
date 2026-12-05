@@ -22,8 +22,8 @@ editions:
       A machine transliteration into IAST of the Devanāgarī Buddhist Digital Resource Center e-text P4BD475FE, which is the authoritative version.[^bdrc-p4bd475fe]
   - ref: bdrc:P4BD475FE
     history: >-
-      A Buddhist Digital Resource Center e-text in Devanāgarī catalogued under the title *The Buddhakapālatantra Chapters 9 to 14*, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as that title edited by Luo Hong (China Tibetology Publishing House, 2013). The text was rebuilt from the Devanāgarī Digital Sanskrit Buddhist Canon file.[^bdrc-p4bd475fe]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text in Devanāgarī drawn from the Digital Sanskrit Buddhist Canon collection; its record gives as printed source an edition by Luo Hong (China Tibetology Publishing House, 2013). The text was rebuilt from the Devanāgarī Digital Sanskrit Buddhist Canon file.[^bdrc-p4bd475fe]
+updated: 2026-12-05
 ---
 
 The *Buddhakapālatantra* is a Buddhist tantra classed in the Digital Sanskrit Buddhist Canon among the yoginītantras.[^dsbc797] The digital texts do not give the whole work: the edition they derive from, *The Buddhakapālatantra Chapters 9 to 14*, edited by Luo Hong, covers only those six chapters.[^dsbc797]

@@ -36,7 +36,7 @@ editions:
   - ref: bdrc:P08B35124
     history: >-
       The Devanāgarī Buddhist Digital Resource Center e-text of Asmussen's text, rebuilt from the DSBC Devanāgarī file.[^bdrc-p08b35124]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Bhadracarīpraṇidhāna*, in English "The Prayer of Good Conduct" (also called "The King of Prayers" or the "Prayer of Samantabhadra"), is a first-person aspiration prayer in verse. In the Kangyur it survives as a stand-alone text of sixty-three verses (Toh 1095, whose Sanskrit title is given as *Ārya-bhadracaryā-praṇidhāna-rāja*), and it also forms the closing section of the *Gaṇḍavyūha* (*The Stem Array*), the last part of the *Avataṃsaka*, where it has sixty-two verses.[^84000toh1095][^anandajoti2018]
@@ -54,7 +54,7 @@ Sanskrit editions of the verses have been prepared from the *Gaṇḍavyūha* by
 [^dsbc710]: University of the West. (n.d.). *भद्रचरीप्रणिधान*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/710
 [^dsbc842]: University of the West. (n.d.). *Bhadracaryādeśanā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/842
 [^dsbc843]: University of the West. (n.d.). *भद्रचर्यादेशना*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/843
-[^bdrc-p5b59b54a]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P5B59B54A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5B59B54A.md
+[^bdrc-p5b59b54a]: Buddhist Digital Resource Center. (n.d.). *Bhadracarīpraṇidhānastotram* (P5B59B54A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5B59B54A.md
 [^bdrc-pb6ce4460]: Buddhist Digital Resource Center. (n.d.). *Bhadracaryādeśanā* (PB6CE4460) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB6CE4460.md
 [^bdrc-p08b35124]: Buddhist Digital Resource Center. (n.d.). *Bhadracaryādeśanā* (P08B35124) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P08B35124.md
 [^dsbc842-md]: University of the West. (n.d.). *Bhadracaryādeśanā* [Digital Sanskrit Buddhist Canon book 842, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/dsbc/blob/main/texts/romanized/%C5%9B%C4%81strapi%E1%B9%ADaka/stotra/sarvatath%C4%81gata/Bhadracary%C4%81de%C5%9Ban%C4%81.md

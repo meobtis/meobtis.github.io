@@ -24,7 +24,7 @@ editions:
   - ref: bdrc:PDF994FFF
     history: >-
       A Buddhist Digital Resource Center e-text of Pandey's 1997 edition, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-pdf994fff]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Gurupañcāśikā* is a work of fifty Sanskrit verses on the proper attitude towards the teacher in tantric Buddhism, known in English as the Fifty Verses of Guru Devotion and in Tibetan as *bla ma lnga bcu pa*.[^wikiguruyoga] Its colophon names the great teacher Aśvaghoṣa as author. The opening verse says that, having bowed to the teacher's lotus feet, he will state briefly the pure service of the teacher that many tantras proclaim.[^gretil-guru]
@@ -38,4 +38,4 @@ The disciple is to give the teacher whatever is most valued, to see no differenc
 [^dsbc485]: University of the West. (n.d.). *गुरुपञ्चाशिका*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/485
 [^wikiguruyoga]: Wikipedia contributors. (n.d.). Guru yoga. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Guru_yoga
 [^bdrc-p7a4d9ca4]: Buddhist Digital Resource Center. (n.d.). *Gurupañcāśikā* (P7A4D9CA4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P7A4D9CA4.md
-[^bdrc-pdf994fff]: Buddhist Digital Resource Center. (n.d.). *Bauddhalaghugrangtha-sangraha* (PDF994FFF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDF994FFF.md
+[^bdrc-pdf994fff]: Buddhist Digital Resource Center. (n.d.). *Gurupañcāśikā* (PDF994FFF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDF994FFF.md

@@ -19,7 +19,7 @@ editions:
   - ref: bdrc:P9876C343
     history: >-
       A Buddhist Digital Resource Center e-text of the text in Vaidya's collection (Mithila Institute, 1961), rebuilt from the romanised DSBC file.[^bdrc-p9876c343]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Nairātmyaparipṛcchā* ("Questions on Not-Self") is a short Mahāyāna sūtra in Sanskrit. P. L. Vaidya printed it in the first part of the *Mahāyāna-sūtra-saṃgrahaḥ*, a collection of Mahāyāna sūtras, on pages 174 and following.[^gretil-nairatmya] The text is cast as a dialogue in which non-Buddhist questioners (*tīrthika*) ask followers of the Mahāyāna how, if the body is without self and no supreme self (*paramātman*) exists, laughter, weeping, play, anger, pride, envy and slander can arise.[^gretil-nairatmya]
@@ -31,4 +31,4 @@ Twenty-six verses follow. They contrast the worldly with the transcendent, descr
 [^gretil-nairatmya]: Göttingen State and University Library. (n.d.). *Nairātmyaparipṛcchāmahāyānasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nairAtmyaparipRcchAmahAyAnasUtra.xml
 [^dsbc51]: University of the West. (n.d.). *Nairātmyaparipṛcchā nāma mahāyānasūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/51
 [^dsbc429]: University of the West. (n.d.). *नैरात्म्यपरिपृच्छा नाम महायानसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/429
-[^bdrc-p9876c343]: Buddhist Digital Resource Center. (n.d.). *Mahāyāna-sūtra-saṃgrahaḥ (part 1)* (P9876C343) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9876C343.md
+[^bdrc-p9876c343]: Buddhist Digital Resource Center. (n.d.). *Nairātmyaparipṛcchā nāma mahāyānasūtram* (P9876C343) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9876C343.md

@@ -11,12 +11,12 @@ editions:
   - ref: dsbc:588
     history: >-
       The Devanāgarī version of the same text; its record likewise names no printed source or input details.[^dsbc588]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mahāmāyāsādhanopāyikā* ("Means of Accomplishing Mahāmāyā") is a very short Sanskrit prose manual of the *sādhana* type, a practice text for visualising a tantric deity. Its heading and its colophon ascribe it to Kukkuripāda, and the Digital Sanskrit Buddhist Canon classes it among the commentaries on the yoginītantras.[^dsbc346] Practice manuals on the *Mahāmāyātantra* by Kukkuripa are also mentioned in the introduction to the 84000 translation of that tantra.[^84000toh425]
 
-After the preliminaries of washing, worship, confession, rejoicing in merit, its dedication and going for refuge, the practitioner glosses the sounds that make up the name Heruka: each stands for a characteristic of all phenomena, for instance that they are free of causes, that they are like an echo, or that by nature they are unarisen. He contemplates emptiness, dispels obstacles and visualises a vajra enclosure and, among eight cremation grounds, a red four-petalled lotus.[^dsbc346] Four goddesses, embodying goodwill, compassion, sympathetic joy and equanimity, rouse the deity with a song in Apabhraṃśa.[^dsbc346]
+After the preliminaries of washing, worship, confession, rejoicing in merit, its dedication and going for refuge, the practitioner glosses the sounds that make up the name Heruka: each stands for a characteristic of all phenomena, for instance that they are free of causes, that they are like an echo, or that by nature they are unarisen. He contemplates emptiness, dispels obstacles and visualises a vajra enclosure and, among eight cremation grounds, a red four-petalled lotus.[^dsbc346] Four goddesses, embodying goodwill, compassion, happiness for others and equanimity, rouse the deity with a song in Apabhraṃśa.[^dsbc346]
 
 The yogin then sees himself as Karuṇācalavajra, with four faces and four arms, three eyes, tawny upstanding hair, bone ornaments and a garland of heads, embodying the knowledge of the pure *dharmadhātu*. Around him are the ḍākinīs Vajra, Ratna, Padma and Viśva, each correlated with one of the components earth, water, fire and wind and with one of the other four knowledges.[^dsbc346] The manual closes with the placing of the maṇḍalas of the components on the body, a silent form of recitation, a mantra and the instruction that the yogin may then go about all activities in order to be freed from ordinary conceptions.[^dsbc346]
 

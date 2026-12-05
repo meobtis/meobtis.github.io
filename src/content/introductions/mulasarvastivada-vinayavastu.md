@@ -17,7 +17,7 @@ editions:
   - ref: bdrc:P466DD49E
     history: >-
       A Buddhist Digital Resource Center e-text of the text in Dutt's *Gilgit Manuscripts* (Sri Satguru Publications, 1984), rebuilt from the romanised DSBC file.[^bdrc-p466dd49e]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vinayavastu* is one of the four divisions of the Vinaya, the monastic code, of the Mūlasarvāstivāda school. It is a collection of seventeen chapters (*vastu*), each setting out monastic rules on a topic such as ordination or robes; the chapter on medicines is the sixth.[^84000toh1-6] The Mūlasarvāstivāda Vinaya is preserved in Tibetan, in a translation dated to the ninth century, and in Chinese, in an eighth-century translation, and only in part in Sanskrit.[^wiki-msv]
@@ -30,6 +30,6 @@ Mūlasarvāstivāda origins are debated: some regard the school as an offshoot o
 
 [^wiki-msv]: Wikipedia contributors. (n.d.). Mūlasarvāstivāda. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Mūlasarvāstivāda
 [^dsbc91]: University of the West. (n.d.). *Mūlasarvāstivāda-vinayavastu*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/91
-[^bdrc-p466dd49e]: Buddhist Digital Resource Center. (n.d.). *Gilgit Manuscripts* (P466DD49E) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P466DD49E.md
+[^bdrc-p466dd49e]: Buddhist Digital Resource Center. (n.d.). *Mūlasarvāstivāda-vinayavastu* (P466DD49E) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P466DD49E.md
 [^dsbc454]: University of the West. (n.d.). *मूलसर्वास्तिवाद विनयवस्तु*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/454
 [^84000toh1-6]: Dharmachakra Translation Committee (Trans.). (n.d.). *The chapter on medicines* (Toh 1-6). 84000: Translating the Words of the Buddha. Retrieved December 2, 2026, from https://84000.co/translation/toh1-6

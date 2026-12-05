@@ -23,12 +23,12 @@ editions:
   - ref: bdrc:PF883F7C9
     history: >-
       A Buddhist Digital Resource Center e-text of GRETIL origin, crediting members of the Digital Sanskrit Buddhist Canon Input Project for data entry; it names no printed edition.[^bdrc-pf883f7c9]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Sekoddeśa* ("summary of consecration") is a Sanskrit text in 174 verses on consecration or initiation (*seka*, *abhiṣeka*), belonging to the Kālacakra tradition. It begins with a salutation to Kālacakra. Sucandra asks the Bhagavān, the teacher, to tell him in brief about the sevenfold and threefold consecrations and the unsurpassed one, for the sake of worldly and supramundane attainments, and the Buddha undertakes to explain them in summary form.[^gretil-seko]
 
-The opening verses distinguish kinds of exposition in the tantra, and the work goes on to the yogic practice connected with the highest consecration: signs such as smoke, mirage, fireflies and a lamp flame that appear to the practitioner, the image (*bimba*) seen in emptiness, and the union of that image with unchanging bliss, summed up as an indivisible awakening mind of emptiness and compassion. The closing verse says that the means of accomplishing consecration and the imperishable has been spoken in summary to Candra.[^gretil-seko]
+The opening verses distinguish kinds of exposition in the tantra, and the work goes on to the yogic practice connected with the highest consecration: signs such as smoke, mirage, fireflies and a lamp flame that appear to the practitioner, the image (*bimba*) seen in emptiness, and the union of that image with unchanging happiness, summed up as an indivisible awakening mind of emptiness and compassion. The closing verse says that the means of accomplishing consecration and the imperishable has been spoken in summary to Candra.[^gretil-seko]
 
 The Kālacakra literature is closely tied to initiation: the third of the five chapters of the *Kālacakratantra* deals with preparation and consecration.[^wikikc] The *Sekoddeśa* is described as the most significant surviving fragment of the original tantra and as the subject of a commentary by Nāropa.[^wikikc] Nāropa (also Naḍapāda) is a figure whose dates are disputed, with proposals of about 956–1040 and 1016–1100, and the Indian tradition credits him with major works on the Kālacakra, a point largely absent from Tibetan hagiography.[^wikinaropa] Modern scholarship dates the Kālacakra texts to the early eleventh century.[^wikikc]
 

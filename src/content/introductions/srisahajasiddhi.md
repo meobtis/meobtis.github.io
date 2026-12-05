@@ -24,14 +24,14 @@ editions:
   - ref: bdrc:P44CD748F-iast
     history: >-
       A machine transliteration into Roman script, made with Aksharamukha, of the Devanāgarī BDRC e-text, which remains the authoritative form.[^bdrc-p44cd748f-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Śrīsahajasiddhi* is a short Sanskrit tantric work on the accomplishment of the "innate" or "co-emergent" (*sahaja*), written mostly in numbered verses. The colophons of its chapters and its final colophon ascribe it to the venerable Ḍombī Heruka (*Śrīḍombiherukapāda*).[^dsbc786]
 
 It opens with a salutation to Vajranātha and a promise to explain the accomplishment of the innate for the benefit of beings, going beyond fire offerings, sacrifice and austerity and without the practices of beginners. The first chapter, the teaching on the innate, treats the female as wisdom (*prajñā*) and the male as means (*upāya*), distinguishes four joys, ending in the innate joy, which it says the fully awakened Buddha taught, describes the fire of *caṇḍālī* blazing at the navel, and says that the innate is not told by another but is known by oneself through serving the guru.[^dsbc786]
 
-The second chapter concerns the pledges (*samaya*). It teaches the single taste of all things, the five families of the buddhas with their emblems and colours, and refers to Hevajra. The third, on accomplishment through the pledges, refers to the *Hevajrayoginītantra*, explains purity and conduct as matters of self-awareness, warns the disciple who has gained success against failing to honour the guru, and ends with the successful practitioner's higher knowledges.[^dsbc786]
+The second chapter concerns the pledges (*samaya*). It teaches the single taste of all things, the five families of the buddhas with their emblems and colours, and refers to Hevajra. The third, on accomplishment through the pledges, refers to the *Hevajrayoginītantra*, explains purity and conduct as matters of self-awareness, warns the disciple who has gained success against failing to honour the guru, and ends with the successful practitioner's experiential understandings.[^dsbc786]
 
 Malati J. Shendge edited the Sanskrit text in the *Indo-Iranian Journal*, and the digital editions follow that publication.[^shendge1967][^dsbc786]
 

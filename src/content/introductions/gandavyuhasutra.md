@@ -24,7 +24,7 @@ editions:
   - ref: bdrc:P23A0AE38
     history: >-
       A Buddhist Digital Resource Center e-text of the whole sūtra in Vaidya's 1960 edition, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-p23a0ae38]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Gaṇḍavyūhasūtra* is a Mahāyāna sūtra that forms the final and longest chapter of the *Buddhāvataṃsaka* (*Avataṃsaka*) collection. In the Tibetan Kangyur it is catalogued as Toh 44-45, and Peter Alan Roberts's English translation for 84000 is titled *The Stem Array*; it occupies 72 of the 115 fascicles of the Tibetan *Buddhāvataṃsaka*.[^84000gv] The translators divide it into 56 chapters, following the division found in the later Sanskrit version, which is not present in the Tibetan or Chinese translations.[^84000gv] The meaning of the Sanskrit title is uncertain, and other renderings such as "Supreme Array" are also found; the work is also widely known in English as part of the *Flower Ornament Scripture*.[^wiki-gv]
@@ -38,5 +38,5 @@ The Tibetan translation is by Yeshé Dé, Jinamitra and Surendrabodhi and was mo
 [^gretil-gv]: Göttingen State and University Library. (n.d.). *Gaṇḍavyūhasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_gaNDavyUhasUtra.xml
 [^dsbc40]: University of the West. (n.d.). *Gaṇḍavyūha sūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/40
 [^dsbc425]: University of the West. (n.d.). *गण्डव्यूहः सूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/425
-[^bdrc-p27daa76a]: Buddhist Digital Resource Center. (n.d.). *BA: Gaṇḍavyūhasūtra* (P27DAA76A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P27DAA76A.md
+[^bdrc-p27daa76a]: Buddhist Digital Resource Center. (n.d.). *Gaṇḍavyūhasūtra* (P27DAA76A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P27DAA76A.md
 [^bdrc-p23a0ae38]: Buddhist Digital Resource Center. (n.d.). *Gaṇḍavyūha Sūtram* (P23A0AE38) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P23A0AE38.md

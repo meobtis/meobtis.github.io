@@ -13,8 +13,10 @@ merge:
     - "gretil:sa_smaller-sukhAvatIvyUha"
     - "dsbc:58"
     - "dsbc:446"
-  # Sukhāvatīvyūha, the longer sūtra
+  # Sukhāvatīvyūha, the longer sūtra (Fujita’s input and the input of Vaidya’s edition)
   - - "dsbc:59"
+    - "gretil:sa_sukhAvatIvyUha"
+    - "gretil:sa_sukhAvatIvyUhavistaramAtRkA"
     - "dsbc:445"
   - - "dsbc:915"
     - "dsbc:914"
@@ -216,7 +218,7 @@ merge:
     - "iriab:prajnaparamitaratnagunasamcayagatha-turfan-blockprint"
   # Avadānaśataka
   - - "gretil:sa_avadAnazataka"
-    - "dsbc:361-iast"
+    - "dsbc:3"
     - "dsbc:361"
     - "iriab:avadanasataka-supriya-gilgit-fe3281"
   # Sumāgadhāvadāna
@@ -534,6 +536,7 @@ merge:
     - "bdrc:PE6C8C44B"
   # Sambandhaparīkṣāvyākhyā (Prabhācandra)
   - - "dsbc:522"
+    - "gretil:sa_dharmakIrti-saMbandhaparIkSA-comm"
     - "dsbc:302"
     - "bdrc:P7170188A"
   # Triṃśikāvijñaptibhāṣya

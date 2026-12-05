@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PDCF68FA8-iast
     history: >-
       A machine transliteration into IAST (Aksharamukha 2.3) of the Devanāgarī e-text PDCF68FA8, which remains the authoritative text.[^bdrc-pdcf68fa8-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 This text is the chapter on the eleventh section (*paṭala*) of the *Guhyasamāja Tantra* from the *Pradīpoddyotana* ("Illuminating Lamp"), a commentary ascribed to the teacher (*ācārya*) Candrakīrti. Its heading names Candrakīrti, and its colophon reads that this is the explanation by six alternatives (*ṣaṭkoṭivyākhyā*) of the eleventh chapter in the *Pradīpoddyotana* commentary. It begins by linking the chapter to the first, where two kinds of deity form were taught for yogins of the two stages of practice.[^dsbc737]
@@ -37,6 +37,6 @@ Candrakīrti, the author of the *Pradīpoddyotana*, is sometimes called the "tan
 [^berzin]: Berzin, A. (n.d.). *Explaining vajra expressions: 6 alternatives & 4 modes*. Study Buddhism. Retrieved December 2, 2026, from https://studybuddhism.com/en/advanced-studies/vajrayana/tantra-advanced/explaining-vajra-expressions-6-alternatives-4-modes
 [^wiki-candrakirti]: Wikipedia contributors. (n.d.). Candrakīrti. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Candrak%C4%ABrti
 [^wiki-guhyasamaja]: Wikipedia contributors. (n.d.). Guhyasamāja Tantra. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Guhyasamāja_Tantra
-[^bdrc-p23d2e732]: Buddhist Digital Resource Center. (n.d.). *DhīhJournal* (P23D2E732) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P23D2E732.md
-[^bdrc-pdcf68fa8]: Buddhist Digital Resource Center. (n.d.). *Dhīh Journal* (PDCF68FA8) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PDCF68FA8.md
-[^bdrc-pdcf68fa8-iast]: Buddhist Digital Resource Center. (n.d.). *Dhīh Journal* (PDCF68FA8) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDCF68FA8.md
+[^bdrc-p23d2e732]: Buddhist Digital Resource Center. (n.d.). *Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā* (P23D2E732) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P23D2E732.md
+[^bdrc-pdcf68fa8]: Buddhist Digital Resource Center. (n.d.). *Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā* (PDCF68FA8) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PDCF68FA8.md
+[^bdrc-pdcf68fa8-iast]: Buddhist Digital Resource Center. (n.d.). *Guhyasamājatantrapradīpodyotanaṭīkā ṣaṭkoṭivyākhyā* (PDCF68FA8) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDCF68FA8.md

@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:P93533EDF
     history: >-
       A Buddhist Digital Resource Center e-text of Pandey's text (Motilal Banarsidass, 1994), rebuilt from the romanised DSBC file.[^bdrc-p93533edf]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Pañcarakṣādevīstotrāṇi* ("Hymns to the Five Protective Goddesses") is a set of five Sanskrit stotras. They are numbered and titled as hymns to Mahāpratisarā, Mahāmantrānusāriṇī, Mahāmāyūrī, Mahāśītavatī and Mahāsāhasrapramardinī. Each has five verses ending in homage to the goddess, and each closes with a colophon naming it a praise of that protective goddess (*rakṣādevī*).[^dsbc168] The names are those of the Pañcarakṣā, a group of five Buddhist protective texts, each presided over by a goddess.[^wiki]
@@ -26,5 +26,5 @@ The verses recall what each goddess's formula is said to have done. Mahāpratisa
 
 [^dsbc168]: University of the West. (n.d.). *Pañcarakṣādevīstotrāṇi*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/168
 [^dsbc656]: University of the West. (n.d.). *Pañcarakṣādevīstotrāṇi* [Devanāgarī]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/656
-[^bdrc-p93533edf]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P93533EDF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P93533EDF.md
+[^bdrc-p93533edf]: Buddhist Digital Resource Center. (n.d.). *Pañcarakṣādevīstotrāṇi* (P93533EDF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P93533EDF.md
 [^wiki]: Wikipedia contributors. (n.d.). Pañcarakṣā. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Pañcarakṣā

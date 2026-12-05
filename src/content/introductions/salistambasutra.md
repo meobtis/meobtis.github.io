@@ -6,7 +6,7 @@ refs:
   - dsbc:55
   - dsbc:440
   - bdrc:PC9BF44FB
-summary: A short Mahāyāna sūtra, "The Discourse on the Rice Seedling", in which Maitreya explains to Śāriputra the Buddha's remark on contingent coarising, using the growth of a rice seedling as the model.
+summary: A short Mahāyāna sūtra, "The Discourse on the Rice Seedling" or "The Sūtra of the Rice Stalk", in which Maitreya explains to Śāriputra the Buddha's remark on contingent coarising, using the growth of a rice seedling as the model.
 editions:
   - ref: gretil:sa_zAlistambasUtra
     history: >-
@@ -20,10 +20,10 @@ editions:
   - ref: bdrc:PC9BF44FB
     history: >-
       A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (1961); it contains this sūtra, rebuilt from the romanised DSBC file.[^bdrc-pc9bf44fb]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
-The *Śālistambasūtra* is a short Mahāyāna sūtra, "The Discourse on the Rice Seedling", also known in English as "The Rice Seedling". It is framed as an explanation by the bodhisattva Maitreya, at the request of Śāriputra, of a brief teaching the Buddha gave while looking at a rice seedling: that one who sees contingent coarising sees the Dharma, and one who sees the Dharma sees the Buddha. It is regarded as one of the most important sūtras on contingent coarising (*pratītyasamutpāda*).[^84000toh210] N. Ross Reat considers it a very early Mahāyāna sūtra, noting that it has many parallels with material in the Pāḷi suttas—especially the *Mahātaṇhāsaṅkhayasutta* (M I 256–271)—and could date as far back as 200 BCE.[^reat1993]
+The *Śālistambasūtra* is a short Mahāyāna sūtra, "The Discourse on the Rice Seedling", also known in English as "The Rice Seedling" and rendered, too, as "The Sūtra of the Rice Stalk".[^tham-ricestalk] It is framed as an explanation by the bodhisattva Maitreya, at the request of Śāriputra, of a brief teaching the Buddha gave while looking at a rice seedling: that one who sees contingent coarising sees the Dharma, and one who sees the Dharma sees the Buddha. It is regarded as one of the most important sūtras on contingent coarising (*pratītyasamutpāda*).[^84000toh210] N. Ross Reat considers it a very early Mahāyāna sūtra, noting that it has many parallels with material in the Pāḷi suttas—especially the *Mahātaṇhāsaṅkhayasutta* (M I 256–271)—and could date as far back as 200 BCE.[^reat1993]
 
 The text explains the Dharma as the eightfold path and the Buddha as the one who awakens to all phenomena, and then treats contingent coarising in two parts, outer and inner. The outer kind is illustrated by the growth of a plant from a seed through the conjunction of several components, the inner kind by the twelve links from ignorance to ageing and death.[^84000toh210] The Sanskrit text printed by Vaidya opens at Vulture Peak near Rājagṛha, where Śāriputra goes to Maitreya's walking place to ask the meaning of the Buddha's words; Maitreya's answer describes the outer sequence as depending on the coming together of the components earth, water, fire, wind, space and season.[^gretil-salistamba]
 
@@ -36,4 +36,5 @@ The *Testament of Ba* reports that a Chinese version was translated into Tibetan
 [^dsbc55]: University of the West. (n.d.). *Śālistambasūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/55
 [^dsbc440]: University of the West. (n.d.). *शालिस्तम्बसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/440
 [^bdrc-pc9bf44fb]: Buddhist Digital Resource Center. (n.d.). *Śālistambasūtram* (PC9BF44FB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC9BF44FB.md
+[^tham-ricestalk]: Tham, C. (Trans.). (n.d.). *The sūtra of the rice stalk* [English translation of the *Śālistambasūtram*]. GitHub. Retrieved December 5, 2026, from https://github.com/meobtis/meobtis-en/blob/main/en/%C5%9A%C4%81listambas%C5%ABtram.md
 [^reat1993]: Reat, N. Ross. (1993). *The Śālistamba sūtra: Tibetan original, Sanskrit reconstruction, English translation, critical notes (including Pali parallels, Chinese version, and ancient Tibetan fragments)* (pp. 3–4). Delhi: Motilal Banarsidass Publishers.

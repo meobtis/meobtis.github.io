@@ -34,7 +34,7 @@ The same question of Tārā and the opening of the same answer are also found in
 
 [^dsbc768]: University of the West. (n.d.). *Śrīlokeśvarabhāṣitaparājikā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/768
 [^dsbc769]: University of the West. (n.d.). *Śrīlokeśvarabhāṣitaparājikā* [Devanāgarī]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/769
-[^bdrc-p66117260]: Buddhist Digital Resource Center. (n.d.). *Śrīlokeśvarabhāṣitapārājikā* (P66117260) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanised/P66117260.md
+[^bdrc-p66117260]: Buddhist Digital Resource Center. (n.d.). *Śrīlokeśvarabhāṣitapārājikā* (P66117260) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P66117260.md
 [^bdrc-p20ebe0e3]: Buddhist Digital Resource Center. (n.d.). *Śrīlokeśvarabhāṣitapārājikā* (P20EBE0E3) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P20EBE0E3.md
-[^bdrc-p20ebe0e3-iast]: Buddhist Digital Resource Center. (n.d.). *Śrīlokeśvarabhāṣitapārājikā* (P20EBE0E3) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanised/P20EBE0E3.md
+[^bdrc-p20ebe0e3-iast]: Buddhist Digital Resource Center. (n.d.). *Śrīlokeśvarabhāṣitapārājikā* (P20EBE0E3) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P20EBE0E3.md
 [^dsbc776]: University of the West. (n.d.). *Lokeśvara-pārājikā*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/776

@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:P62C5C44A
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn in Pandey's anthology, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-p62c5c44a]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Kalyāṇatriṃśatikāstotra* ("Hymn of Thirty Verses on Welfare") is a Sanskrit Buddhist hymn (*stotra*) that the Digital Sanskrit Buddhist Canon files under the hymns to Vajrayoginī.[^dsbc211] Its colophon names the goddess as Vajradevī, who dwells in the three bodies (*trikāya*).[^dsbc211]
@@ -26,4 +26,4 @@ The litany presents her as the one who creates and destroys beings and protects 
 
 [^dsbc211]: University of the West. (n.d.). *Kalyāṇatriṃśatikāstotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/211
 [^dsbc675]: University of the West. (n.d.). *कल्याणत्रिंशतिकास्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/675
-[^bdrc-p62c5c44a]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P62C5C44A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P62C5C44A.md
+[^bdrc-p62c5c44a]: Buddhist Digital Resource Center. (n.d.). *Kalyāṇatriṃśatikāstotram* (P62C5C44A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P62C5C44A.md

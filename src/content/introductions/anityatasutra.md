@@ -23,8 +23,8 @@ editions:
       The Devanāgarī version of the same DSBC text. Its record gives the same input date (2004), proof-reader, supplier and sponsor as the romanised version, but no bibliographic details of its own.[^dsbc421]
   - ref: bdrc:P221EF8EE
     history: >-
-      A Buddhist Digital Resource Center e-text rebuilt from the romanised DSBC file, whose record titles it *Buddhist Himalaya Vol.1, No.2.* and names M. B. Shakya's edition of 1988.[^bdrc-p221ef8ee]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text rebuilt from the romanised DSBC file, whose record names M. B. Shakya's edition of 1988.[^bdrc-p221ef8ee]
+updated: 2026-12-05
 ---
 
 The *Anityatāsūtra* ("Sūtra on Impermanence"), also transmitted as the *Āryānityatāsūtra*, is a very short discourse on the impermanence of mental constructions. In the Tibetan Kangyur two works with this title stand side by side in the General Sūtra section (Toh 309 and Toh 310), which share a theme and a similar narrative frame but differ in content; the English translation of Toh 310 is titled *The Sūtra on Impermanence (2)*.[^84000toh310]
@@ -41,4 +41,4 @@ The text's affiliation is uncertain. The 84000 translators tentatively suggest, 
 [^gretil-aryanityata]: Göttingen State and University Library. (n.d.). *Āryānityatāsūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryAnityatAsUtra.xml
 [^dsbc27]: University of the West. (n.d.). *Āryānityatā sūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/27
 [^dsbc421]: University of the West. (n.d.). *आर्यानित्यता सूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/421
-[^bdrc-p221ef8ee]: Buddhist Digital Resource Center. (n.d.). *Buddhist Himalaya Vol.1, No.2.* (P221EF8EE) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P221EF8EE.md
+[^bdrc-p221ef8ee]: Buddhist Digital Resource Center. (n.d.). *Āryānityatā sūtram* (P221EF8EE) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P221EF8EE.md

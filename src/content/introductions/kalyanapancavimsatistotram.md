@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:P1A3DB710
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn in Pandey's anthology, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-p1a3db710]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Kalyāṇapañcaviṃśatistotram* is a Sanskrit Buddhist hymn of twenty-five long verses. Its colophon calls it the praise in twenty-five verses of welfare (*kalyāṇa*) extracted from the *Svayambhū Purāṇa*, and the Digital Sanskrit Buddhist Canon files it among the hymns connected with Svayambhū.[^dsbc194] H. H. Wilson published an English translation of it under the title *Naipālīya Devatā Kalyāṇa Pañcaviṃśatikā*, as a set of stanzas invoking the deities of Nepal.[^wilson]
@@ -27,4 +27,4 @@ Later verses praise sacred bathing places (*tīrtha*) and the benefits obtained 
 [^dsbc194]: University of the West. (n.d.). *Kalyāṇapañcaviṃśatistotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/194
 [^dsbc712]: University of the West. (n.d.). *कल्याणपञ्चविंशतिस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/712
 [^wilson]: Wilson, H. H. (n.d.). *Essays and lectures on the religion of the Hindus* (Vol. 2). Trübner. Retrieved December 2, 2026, from https://jainqq.org/pagetext/Essays_Lectures_on_Religion_of_Hindu_Vol_02/007689/21
-[^bdrc-p1a3db710]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P1A3DB710) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P1A3DB710.md
+[^bdrc-p1a3db710]: Buddhist Digital Resource Center. (n.d.). *Kalyāṇapañcaviṃśatistotram* (P1A3DB710) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P1A3DB710.md

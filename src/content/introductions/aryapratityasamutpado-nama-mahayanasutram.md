@@ -16,12 +16,12 @@ editions:
   - ref: gretil:sa_pratItyasamutpAdamahAyAnasUtra
     history: >-
       The GRETIL text is based on P. L. Vaidya's edition in the Mahāyāna-sūtra-saṃgrahaḥ, Part 1 (Darbhanga: Mithila Institute, 1961; Buddhist Sanskrit Texts 17), where it appears as item 119. The data were entered by members of the Digital Sanskrit Buddhist Canon Input Project and later normalised and converted to TEI markup for GRETIL.[^gretil-pratitya]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Āryapratītyasamutpāda* ("The Mahāyāna Sūtra on Contingent Coarising") is a very brief Mahāyāna sūtra, a single short chapter. It is found in the Digital Sanskrit Buddhist Canon in a printing of Vaidya's 1961 collection of Mahāyāna sūtras.[^dsbc28]
 
-The text opens in the usual way ("Thus have I heard"), with the Buddha on a rock in the heaven of the Thirty-Three gods, surrounded by great disciples, bodhisattvas such as Maitreya, Avalokiteśvara and Vajrapāṇi, and gods including Brahmā, Śakra and Pañcaśikha. Avalokiteśvara asks the Buddha to teach the assembly, and the Buddha answers with the well-known verse beginning *ye dharmā hetuprabhavā* ("Whatever phenomena arise from a primary cause, the Tathāgata indeed has declared their primary cause, and whatever is their cessation"). He then declares that contingent coarising is the Dharma-body of the Tathāgatas, that whoever sees it sees the Tathāgata, and that a devotee who recites the verse while making a miniature caitya, tree or parasol will gain merit and appear again in the Brahmā world and later among the Pure Abode gods. The assembly then rejoices.[^dsbc28]
+The text opens in the usual way ("Thus have I heard"), with the Buddha on a rock in the heaven of the Thirty-Three gods, surrounded by great disciples, bodhisattvas such as Maitreya, Avalokiteśvara and Vajrahasta, and gods including Brahmā, Śakra and Pañcaśikha. Avalokiteśvara asks the Buddha to teach the assembly, and the Buddha answers with the well-known verse beginning *ye dharmā hetuprabhavā* ("Whatever phenomena arise from a primary cause, the Tathāgata indeed has declared their primary cause, and whatever is their cessation"). He then declares that contingent coarising is the Dharma-body of the Tathāgatas, that whoever sees it sees the Tathāgata, and that a devotee who recites the verse while making a miniature caitya, tree or parasol will gain merit and appear again in the Brahmā world and later among the Pure Abode gods. The assembly then rejoices.[^dsbc28]
 
 The author and date of this short text are unknown. The verse itself, also called the *Pratītyasamutpāda-gāthā*, is known in Sanskrit and Pali and was widely treated as a protective formula; it was inscribed on caityas, stūpas and images and placed inside them.[^wiki-gatha] The sūtra thus presents a Mahāyāna framing for this widespread devotional verse.
 

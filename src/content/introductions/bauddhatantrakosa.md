@@ -36,14 +36,14 @@ editions:
       The Devanāgarī Buddhist Digital Resource Center e-text of Part I, rebuilt from the DSBC Devanāgarī file.[^bdrc-p626af4a6]
   - ref: bdrc:PB52CB2CB
     history: >-
-      A Buddhist Digital Resource Center e-text of the *Dhīḥ* text of 1986, titled in its record after the journal and rebuilt from the romanised DSBC file.[^bdrc-pb52cb2cb]
+      A Buddhist Digital Resource Center e-text of the *Dhīḥ* text of 1986, rebuilt from the romanised DSBC file.[^bdrc-pb52cb2cb]
   - ref: bdrc:P34DB0416-iast
     history: >-
       A machine transliteration into IAST (Aksharamukha 2.3) of the Devanāgarī Buddhist Digital Resource Center e-text of the *Dhīḥ* text.[^bdrc-p34db0416]
   - ref: bdrc:P34DB0416
     history: >-
       The Devanāgarī Buddhist Digital Resource Center e-text of the *Dhīḥ* text, rebuilt from the DSBC Devanāgarī file.[^bdrc-p34db0416]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Bauddhatantrakośa* ("Dictionary of Buddhist Tantra") is a Sanskrit-language reference work on Buddhist tantric literature. The longer of its two digital texts is Part I of a multi-part work edited by Vajravallabha Dwivedi and Thinlay Ram Shashni and issued by the Central Institute of Higher Tibetan Studies at Sarnath in 1990.[^dsbc229] A bookseller listing of a later volume uses the form "Buddhist Tantra Kosha".[^exotic]
@@ -61,5 +61,5 @@ A later volume listed by a bookseller gives the same institute as publisher, Thi
 [^exotic]: Exotic India. (n.d.). *बौद्ध तन्त्र कोश: Buddhist tantra kosha (Volume 3)* [Product listing]. Retrieved November 13, 2026, from https://www.exoticindiaart.com/book/details/buddhist-tantra-kosha-volume-3-ubb109/
 [^bdrc-p27219e1f]: Buddhist Digital Resource Center. (n.d.). *Bauddha Tantra Kośa (Part I)* (P27219E1F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P27219E1F.md
 [^bdrc-p626af4a6]: Buddhist Digital Resource Center. (n.d.). *बौद्ध तन्त्र कोश (1)* (P626AF4A6) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P626AF4A6.md
-[^bdrc-pb52cb2cb]: Buddhist Digital Resource Center. (n.d.). *Dhīh Journal* (PB52CB2CB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB52CB2CB.md
-[^bdrc-p34db0416]: Buddhist Digital Resource Center. (n.d.). *Dhīh Journal* (P34DB0416) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P34DB0416.md
+[^bdrc-pb52cb2cb]: Buddhist Digital Resource Center. (n.d.). *Bauddha pāribhāṣikāḥ śabdāḥ* (PB52CB2CB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB52CB2CB.md
+[^bdrc-p34db0416]: Buddhist Digital Resource Center. (n.d.). *Bauddha pāribhāṣikāḥ śabdāḥ* (P34DB0416) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P34DB0416.md

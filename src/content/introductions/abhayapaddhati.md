@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PBD67401D
     history: >-
       The Devanāgarī Buddhist Digital Resource Center e-text naming Luo Hong's edition, rebuilt from the DSBC Devanāgarī file.[^bdrc-pbd67401d]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Abhayapaddhati* is a Sanskrit commentary by Abhayākaragupta on the *Buddhakapālatantra*, a scripture of the yoginītantra class, which followers of tantric Buddhism regarded as the highest category of esoteric scriptures. The publisher of its modern edition describes the author as one of the most learned and influential Indian Buddhist masters of the early second millennium.[^oeaw] He is dated to about 1064–1125, worked in the reign of the Pāla king Rāmapāla and became abbot of the monastery of Vikramaśīla.[^wiki-abhaya]
@@ -36,7 +36,7 @@ Luo Hong edited and translated these chapters, with annotation and together with
 [^austriaca]: Austrian Academy of Sciences Press. (n.d.). *Abhayākaragupta's Abhayapaddhati, Chapters 9-14* (Luo, H., Ed.). Austriaca. Retrieved November 13, 2026, from https://austriaca.at/978-7-80253-309-7
 [^dsbc805]: University of the West. (n.d.). *Abhayapaddhati*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/805
 [^dsbc806]: University of the West. (n.d.). *अभयपद्धति*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/806
-[^wiki-abhaya]: Wikipedia contributors. (n.d.). *Abhayakaragupta*. Wikipedia. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Abhayakaragupta
+[^wiki-abhaya]: Wikipedia contributors. (n.d.). Abhayakaragupta. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Abhayakaragupta
 [^bdrc-pe4d2f309]: Buddhist Digital Resource Center. (n.d.). *Abhayapaddhati* (PE4D2F309) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE4D2F309.md
 [^bdrc-pbd67401d-iast]: Buddhist Digital Resource Center. (n.d.). *Abhayapaddhati* (PBD67401D) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PBD67401D.md
 [^bdrc-pbd67401d]: Buddhist Digital Resource Center. (n.d.). *Abhayapaddhati* (PBD67401D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PBD67401D.md

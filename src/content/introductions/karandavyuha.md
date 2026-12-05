@@ -28,7 +28,7 @@ editions:
   - ref: wikisource:an-94-karanya-biu-paath-iast
     history: >-
       A machine transliteration of the Devanāgarī transcription into IAST (Aksharamukha 2.3); the Devanāgarī text remains the authoritative one.[^archivenepal-an94]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Kāraṇḍavyūha* is a Mahāyāna sūtra devoted to the bodhisattva Avalokiteśvara; the printed Sanskrit text is headed *Avalokiteśvaraguṇa-Kāraṇḍavyūha*.[^gretil-karandavyuha] Its title is usually rendered in English as "The Basket's Display", since *karaṇḍa* normally means a reed basket and *vyūha* a display or presentation.[^84000toh116] In the Tibetan Kangyur it is Toh 116.[^84000toh116] The Sanskrit text edited by Vaidya is divided into 24 chapters.[^dsbc42]
@@ -48,5 +48,5 @@ The Archive Nepal manuscript is a Nepalese copy of the prose sūtra rather than 
 [^commons-an94]: Wikimedia Commons contributors. (n.d.). *File:AN 94 Karanya Biu Paath.pdf* [Scan linked from the Archive Nepal entry]. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:AN_94_Karanya_Biu_Paath.pdf
 [^wiki-sambat]: Wikipedia contributors. (n.d.). *Nepal Sambat*. Wikipedia. Retrieved November 22, 2026, from https://en.wikipedia.org/wiki/Nepal_Sambat
 [^dsbc423]: University of the West. (n.d.). *कारण्डव्यूहः सूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/423
-[^bdrc-pd52692c3]: Buddhist Digital Resource Center. (n.d.). *Mahāyāna-sūtra-saṃgrahaḥ (part 1)* (PD52692C3) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PD52692C3.md
+[^bdrc-pd52692c3]: Buddhist Digital Resource Center. (n.d.). *Kāraṇḍavyūhaḥ* (PD52692C3) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PD52692C3.md
 [^ws94]: Wikisource contributors. (n.d.). *Kāraṇḍavyūha* (AN 94) [Transcription, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/wikisource/blob/main/texts/devanagari/an-94-karanya-biu-paath.md

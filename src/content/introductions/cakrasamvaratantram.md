@@ -44,7 +44,7 @@ editions:
   - ref: bdrc:PE5149640
     history: >-
       The Center's Devanāgarī e-text of volume 2, rebuilt from the Digital Sanskrit Buddhist Canon's Devanāgarī file of that volume; its record names Pandey's edition (Central Institute of Higher Tibetan Studies, 2002).[^bdrc-pe5149640]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The Cakrasaṃvara Tantra, also called the *Śrīherukābhidhāna* and the *Laghusaṃvara*, is a Buddhist tantra of the Yoginī (or "mother") class of the highest yoga tantras. Its central deity is Saṃvara, or Heruka, usually shown in union with Vajravārāhī; the text concerns rites and yogic practice, including mandala construction, consecration, mantra and fire offerings.[^wiki-cakrasamvara] The Sanskrit text of the edition has fifty-one chapters (*paṭala*) and calls itself a great king of Yoginī tantras (*mahāyoginītantrarāja*) in its closing colophon.[^dsbc81] The chapters are terse and cryptic: the first, on entering the mandala, begins with the announcement that the secret of the union with Śrī Heruka will be explained briefly, as the same edition shows.[^dsbc80]
@@ -63,7 +63,7 @@ The work has attracted many commentaries. According to a general survey, Jayabha
 [^dsbc372]: University of the West. (n.d.). *चक्रसंवरतन्त्रम् [Vol.1]*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/372
 [^bdrc-pb51af9a6]: Buddhist Digital Resource Center. (n.d.). *Śrīherukābhidhānaṃ Cakrasaṃvaratantram with the Vivṛti Commentary of Bhavabhaṭṭa* (PB51AF9A6) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB51AF9A6.md
 [^bdrc-p5b449444]: Buddhist Digital Resource Center. (n.d.). *Śrīherukābhidhānaṃ Cakrasaṃvaratantram with the Vivṛti Commentary of Bhavabhaṭṭa* (P5B449444) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5B449444.md
-[^bdrc-pdf28083a-iast]: Buddhist Digital Resource Center. (n.d.). *चक्रसंवरतन्त्रम् [Vol.1]* (PDF28083A) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDF28083A.md
-[^bdrc-pe5149640-iast]: Buddhist Digital Resource Center. (n.d.). *चक्रसंवरतन्त्रम् [Vol.2]* (PE5149640) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE5149640.md
+[^bdrc-pdf28083a-iast]: Buddhist Digital Resource Center. (n.d.). *Cakrasaṃvaratantram [Vol.1]* (PDF28083A) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDF28083A.md
+[^bdrc-pe5149640-iast]: Buddhist Digital Resource Center. (n.d.). *Cakrasaṃvaratantram [Vol.2]* (PE5149640) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE5149640.md
 [^bdrc-pdf28083a]: Buddhist Digital Resource Center. (n.d.). *चक्रसंवरतन्त्रम् [Vol.1]* (PDF28083A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PDF28083A.md
 [^bdrc-pe5149640]: Buddhist Digital Resource Center. (n.d.). *चक्रसंवरतन्त्रम् [Vol.2]* (PE5149640) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PE5149640.md

@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PF91999D2
     history: >-
       A Buddhist Digital Resource Center e-text from the GRETIL collection, crediting data entry to members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-pf91999d2]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Abhisamayālaṅkāravṛtti Sphuṭārthā* is a commentary by Haribhadra on the *Abhisamayālaṅkāra*, the verse treatise on the perfection of wisdom (*prajñāpāramitā*) attributed to Maitreya. The Sanskrit text introduces itself as the work of the teacher Haribhadra on the *Prajñāpāramitopadeśaśāstra*, and is divided into eight chapters, beginning with the chapter on the knowledge of all aspects (*sarvākārajñatā*).[^gretil-sphut][^dsbc278] Its title is sometimes translated "Blossomed Meaning" (Tibetan *'grel pa don gsal*).[^wiki-aa]
@@ -34,6 +34,8 @@ Haribhadra is dated variously: library catalogues describe him as active in the 
 
 The text ends with a Sanskrit colophon on its Tibetan translation: it was first translated and settled by the Indian paṇḍita Vidyākaraprabha with Vandeśrīkūṭa, and later settled anew by the paṇḍita Amaragomin and others with the monk Dhīmatprajña.[^gretil-sphut]
 
+The Sanskrit of this commentary in Tripathi's volume is a modern rendering into Sanskrit: the library record names him as its Sanskrit renderer and editor.[^cinii-sphut] This agrees with the closing colophon, which is that of the Tibetan translators put into Sanskrit.[^gretil-sphut]
+
 [^gretil-sphut]: Göttingen State and University Library. (n.d.). *Abhisamayālaṃkāravṛttiḥ sphuṭārthā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_abhisamayAlaMkAravRttiH-sphuTArthA.xml
 [^dsbc278]: University of the West. (n.d.). *Abhisamayālaṅkāravṛttiḥ sphuṭārthā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/278
 [^dsbc494]: University of the West. (n.d.). *Abhisamayālaṅkāravṛttiḥ sphuṭārthā* [Devanagari]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/494
@@ -41,3 +43,4 @@ The text ends with a Sanskrit colophon on its Tibetan translation: it was first 
 [^wiki-aa]: Wikipedia contributors. (n.d.). Abhisamayalankara. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Abhisamayalankara
 [^bdrc-pdb6dbdbb]: Buddhist Digital Resource Center. (n.d.). *Abhisamayālaṅkāravṛttiḥ sphuṭārthā* (PDB6DBDBB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDB6DBDBB.md
 [^bdrc-pf91999d2]: Buddhist Digital Resource Center. (n.d.). *Abhisamayālaṃkāravṛttiḥ sphuṭārthā* (PF91999D2) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF91999D2.md
+[^cinii-sphut]: National Institute of Informatics. (n.d.). *Prajñāpāramitopadeśaśāstre Abhisamayālaṅkāravṛttiḥ Sphuṭārthā* [Catalogue record BA7339998X]. CiNii Books. Retrieved December 5, 2026, from https://ci.nii.ac.jp/ncid/BA7339998X

@@ -18,8 +18,8 @@ editions:
       The Devanāgarī counterpart of the romanised DSBC text, which the DSBC record names as its parallel version.[^dsbc67]
   - ref: bdrc:P669EA080
     history: >-
-      A Buddhist Digital Resource Center e-text of Shakya's edition, titled in its record after the journal *Buddhist Himalaya* and rebuilt from the romanised DSBC file.[^bdrc-p669ea080]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text of Shakya's edition, rebuilt from the romanised DSBC file.[^bdrc-p669ea080]
+updated: 2026-12-05
 ---
 
 The *Advayaśatikā prajñāpāramitā* is a very short Perfection of Wisdom sūtra in Sanskrit. It opens in the usual way, with the Buddha at Rājagṛha on Vulture Peak with a large assembly, and then consists of a brief dialogue between the Buddha and Subhūti. The Buddha says that those who wish to train should hear and master the perfection of wisdom, because all the qualities of the path are contained in it. These include the perfections, the kinds of emptiness, the factors of awakening and the qualities of a buddha. Subhūti twice exclaims that this perfection of wisdom is hard to fathom, and the Buddha replies by calling it utterly free and utterly pure. He adds that it is difficult to accept for those with bad companions or little merit, and that those who teach it will be upheld by the buddhas of the three times. The closing colophon calls the text a *dhāraṇī sūtra*.[^gretil-advaya]
@@ -28,4 +28,4 @@ The work should not be confused with the *Adhyardhaśatikā prajñāpāramitā*,
 
 [^gretil-advaya]: Göttingen State and University Library. (n.d.). *Advayaśatikā prajñāpāramitā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_advayazatikA-prajJApAramitA.xml
 [^dsbc67]: University of the West. (n.d.). *Ārya advayaśatikā prajñāpāramitā sūtra*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/67
-[^bdrc-p669ea080]: Buddhist Digital Resource Center. (n.d.). *Buddhist Himalaya* (P669EA080) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P669EA080.md
+[^bdrc-p669ea080]: Buddhist Digital Resource Center. (n.d.). *Ārya advayaśatikā prajñāpāramitā sūtra* (P669EA080) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P669EA080.md

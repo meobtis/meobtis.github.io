@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:P2C4DE236
     history: >-
       A Buddhist Digital Resource Center e-text from the GRETIL collection, titled like the GRETIL file; its record credits data entry to members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-p2c4de236]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Abhidharmadīpa* ("Lamp of Abhidharma") is a Sanskrit Buddhist treatise on Abhidharma, consisting of verses (*kārikā*) and a prose commentary, the *Vibhāṣāprabhāvṛtti*; this is the text with both. It was unknown, in the original or in Chinese or Tibetan translation, until photographs of an incomplete palm-leaf manuscript taken in Tibet by Rāhula Sāṅkṛtyāyana were published, and the photographs too were incomplete.[^jaini1977] Sāṅkṛtyāyana found the manuscript in 1937, and the work was at first named *Abhidharma-pradīpa*.[^cinii-jaini] The edition on which the digital texts rest is Padmanabh S. Jaini's critical edition, a revision of his University of London thesis, published at Patna by the Kashi Prasad Jayaswal Research Institute in 1959 and reissued in a second edition in 1977.[^cinii-jaini]
@@ -36,7 +36,7 @@ The incomplete manuscript preserves no author's name. Jaini argued that the auth
 [^cinii-jaini]: National Institute of Informatics. (n.d.). *Abhidharmadīpa with Vibhāṣāprabhāvṛtti* [Catalogue record BA00568510]. CiNii Books. Retrieved November 13, 2026, from https://ci.nii.ac.jp/ncid/BA00568510?l=en
 [^jaini1977-intro]: Jaini, P. S. (Ed.). (1977). *Abhidharmadīpa with Vibhāṣāprabhāvṛtti* (2nd ed.; introduction). Kashi Prasad Jayaswal Research Institute. Retrieved November 13, 2026, from https://www.jainqq.org/explore/004384/13
 [^sasaki1962]: Sasaki, G. H. (1962). [Review of the book *Abhidharmadīpa with Vibhāṣāprabhāvṛtti*, by P. S. Jaini]. *Bulletin of the School of Oriental and African Studies, 25*(2), 373–375. https://doi.org/10.1017/S0041977X00064065
-[^gretil-comm]: Göttingen State and University Library. (n.d.). *Abhidharmadīpa with auto(?)entary Vibhāṣāprabhāvṛtti* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalamitra-abhidharmadIpa-comm.xml
+[^gretil-comm]: Göttingen State and University Library. (n.d.). *Abhidharmadīpa with auto(?)-commentary Vibhāṣāprabhāvṛtti* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalamitra-abhidharmadIpa-comm.xml
 [^dsbc95]: University of the West. (n.d.). *Abhidharmadīpaṭīkā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/95
 [^bdrc-p1b296122]: Buddhist Digital Resource Center. (n.d.). *Abhidharmadipa and its commentary called Vibhasaprabhavrtti* (P1B296122) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P1B296122.md
-[^bdrc-p2c4de236]: Buddhist Digital Resource Center. (n.d.). *Abhidharmadīpa with auto(?)entary Vibhāṣāprabhāvṛtti* (P2C4DE236) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2C4DE236.md
+[^bdrc-p2c4de236]: Buddhist Digital Resource Center. (n.d.). *Abhidharmadīpa with autocommentary Vibhāṣāprabhāvṛtti* (P2C4DE236) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2C4DE236.md

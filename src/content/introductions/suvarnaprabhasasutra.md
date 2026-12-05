@@ -11,7 +11,7 @@ summary: A Mahāyāna sūtra, known in English as the Sūtra of Golden Light, on
 editions:
   - ref: gretil:sa_suvarNaprabhAsasUtra
     history: >-
-      Keyed from S. Bagchi's edition (Buddhist Sanskrit Texts 8, Darbhanga: Mithila Institute, 1967) by members of the Digital Sanskrit Buddhist Canon Input Project, contributed to GRETIL, and later normalised and converted to TEI markup by Reinhold Grünendahl and Maximilian Mehner.[^gretil-suvarna]
+      Keyed from S. Bagchi's edition (Buddhist Sanskrit Texts 8, Darbhanga: Mithila Institute, 1967) by members of the Digital Sanskrit Buddhist Canon Input Project, contributed to GRETIL, and later normalised and converted to TEI markup by Reinhold Grünendahl and Maximilian Mehner. GRETIL's file lacks the letter *j* in chapters 20 and 21; the letters are restored in the text given here from the Digital Sanskrit Buddhist Canon's text of those chapters.[^gretil-suvarna]
   - ref: dsbc:60
     history: >-
       The romanised Digital Sanskrit Buddhist Canon text in 21 chapters, with Bagchi's 1967 Mithila Institute edition (Darbhanga) as its source; DSBC staff input it in 2004 and Miroj Shakya proof-read it.[^dsbc60]
@@ -24,7 +24,7 @@ editions:
   - ref: iriab:otani-suvarnaprabhasottamasutra-fragments
     history: >-
       Seishi Karashima's transliteration of two Early Turkestan Brāhmī fragments in the Otani Collection at Ryukoku University (Nos. 622a and 624a, from chapter 3 and the Four Great Kings passage), with Lüshun Museum folio parallels in the footnotes (*ARIRIAB* 6, 2003, pp. 185–190).[^karashima2003][^iriab-otani-suvarna]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Suvarṇaprabhāsasūtra* (also *Suvarṇabhāsottama*, "the sublime golden light") is a Mahāyāna sūtra known in English as the Sūtra of Golden Light, or, in the 84000 translation, the Sūtra of the Sublime Golden Light. The Sanskrit text transmitted in Nepalese manuscripts is divided into 21 chapters, as in the digital editions here, which open with an introductory chapter (*nidānaparivarta*).[^dsbc60][^84000toh556]

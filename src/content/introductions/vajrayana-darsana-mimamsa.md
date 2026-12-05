@@ -10,10 +10,10 @@ summary: A modern Sanskrit treatise in six chapters by Wangchuk Dorje Negi on th
 editions:
   - ref: dsbc:832
     history: >-
-      The romanised text was keyed in 2018 by Bibek Shakya and proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West; the record gives no printed source, editor, publisher or year.[^dsbc832]
+      The romanised text was keyed in 2018 by Bibek Shakya and proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West; the record names Wangchuk Dorje Negi as author and Dharmadatta Chaturvedi as editor, with no publisher or year.[^dsbc832]
   - ref: dsbc:833
     history: >-
-      The Devanāgarī form of the same DSBC text, input by Bibek Shakya in 2018 and proofread by Miroj Shakya; its record names no printed source.[^dsbc833]
+      The Devanāgarī form of the same DSBC text, input by Bibek Shakya in 2018 and proofread by Miroj Shakya; its record names the same author and editor, with no publisher or year.[^dsbc833]
   - ref: bdrc:PEA552C83
     history: >-
       A Buddhist Digital Resource Center e-text of the work, rebuilt from the romanised DSBC file.[^bdrc-pea552c83]
@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:P16B42BAC-iast
     history: >-
       A machine transliteration into IAST (Aksharamukha 2.3) of that Devanāgarī e-text, which remains the authoritative form.[^bdrc-p16b42bac-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vajrayāna darśana mīmāṃsā* ("An Investigation of the Philosophy of the Vajrayāna") is a modern Sanskrit prose treatise on Vajrayāna Buddhism. Its closing colophon states that it was composed by the monk Wangchuk Dorje Negi and edited by the Sanskrit scholar Dharmadatta Chaturvedi.[^dsbc832] The Central Institute of Higher Tibetan Studies at Sarnath lists it, as a Sanskrit work of 2009, among the publications of Wangchuk Dorjee Negi.[^cihts-negi]

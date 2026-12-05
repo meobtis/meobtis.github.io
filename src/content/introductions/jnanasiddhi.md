@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:P006821F7-iast
     history: >-
       A machine transliteration into IAST (Aksharamukha 2.3) of the Devanāgarī e-text P006821F7, which remains the authoritative text.[^bdrc-p006821f7-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Jñānasiddhi* ("Accomplishment of Knowledge") is a Sanskrit treatise on Vajrayāna practice in twenty chapters (*paricchedas*). It opens with homage to Vajrasattva and to the "protector of the world" (*jagannātha*) and announces that it will teach the supreme means of accomplishment, the unsurpassed Vajrayāna declared in all the yoga tantras. Its colophon calls it a method of practice (*sādhanopāyikā*) named *Jñānasiddhi* that issued from Oḍiyāna, and names Indrabhūti as author.[^dsbc860]
@@ -35,6 +35,6 @@ The name Indrabhūti is borne by several figures whom Vajrayāna tradition has r
 [^dsbc860]: University of the West. (n.d.). *Jñānasiddhi*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/860
 [^dsbc861]: University of the West. (n.d.). *ज्ञानसिद्धिः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/861
 [^wiki-indrabhuti]: Wikipedia contributors. (n.d.). Indrabhuti. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Indrabhuti
-[^bdrc-p235363f4]: Buddhist Digital Resource Center. (n.d.). *Two Vajrayāna Works* (P235363F4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P235363F4.md
+[^bdrc-p235363f4]: Buddhist Digital Resource Center. (n.d.). *Jñānasiddhi* (P235363F4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P235363F4.md
 [^bdrc-p006821f7]: Buddhist Digital Resource Center. (n.d.). *ज्ञानसिद्धिः* (P006821F7) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P006821F7.md
-[^bdrc-p006821f7-iast]: Buddhist Digital Resource Center. (n.d.). *ज्ञानसिद्धिः* (P006821F7) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P006821F7.md
+[^bdrc-p006821f7-iast]: Buddhist Digital Resource Center. (n.d.). *Jñānasiddhiḥ* (P006821F7) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P006821F7.md

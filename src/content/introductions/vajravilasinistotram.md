@@ -15,10 +15,10 @@ editions:
   - ref: bdrc:P59B63B7F
     history: >-
       A Buddhist Digital Resource Center e-text of Pandey's text (Motilal Banarsidass, 1994), rebuilt from the romanised DSBC file.[^bdrc-p59b63b7f]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
-The *Vajravilāsinīstotram* is a short Sanskrit hymn of twenty-two verses addressed to the goddess Vajrayoginī, who is also invoked in the text as Vajravārāhī. It opens with the salutation "om namaḥ śrīvajrayoginyai" and consists of rhymed verses in which the poet praises the goddess's body and attributes, appeals to her for protection from dissatisfaction, and refers to the Vajrayāna themes of the purity of subject and object, emptiness and innate bliss.[^dsbc214] The colophon calls it the "*Śrīvajravilāsinīstotra* in the *Guhyasamayasādhana* tantra" and ascribes the work to the *mahāpaṇḍita* Vibhūticandra.[^dsbc214]
+The *Vajravilāsinīstotram* is a short Sanskrit hymn of twenty-two verses addressed to the goddess Vajrayoginī, who is also invoked in the text as Vajravārāhī. It opens with the salutation "om namaḥ śrīvajrayoginyai" and consists of rhymed verses in which the poet praises the goddess's body and attributes, appeals to her for protection from dissatisfaction, and refers to the Vajrayāna themes of the purity of subject and object, emptiness and innate happiness.[^dsbc214] The colophon calls it the "*Śrīvajravilāsinīstotra* in the *Guhyasamayasādhana* tantra" and ascribes the work to the *mahāpaṇḍita* Vibhūticandra.[^dsbc214]
 
 In the middle of the hymn the poet confesses before the goddess the wrong done with body, speech and mind under passion, hatred and delusion, and the last verse turns the merit gained through devotion towards her. The digital text is drawn from a modern printed collection of Buddhist hymns and gives variant readings in brackets.[^dsbc214]
 

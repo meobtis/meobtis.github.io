@@ -47,8 +47,8 @@ indexes.
 **The source repositories are meant to be complete; this website decides what to show.** A repository has every text of
 its source, whatever the subject (what is still missing is recorded in that repository's README), with the metadata a site needs, for example `buddhist: true` or `false` in `meobtis/sarit`. The
 catalogue builder (`scripts/catalog`) then chooses what MEOBTIS indexes and merges editions of the same work. For SARIT it
-indexes the Buddhist texts (23 of 83). For GRETIL it indexes the texts in its two Buddhist sections and seven editions of
-Buddhist works that GRETIL files elsewhere, listed in [`sources/gretil.md`](src/content/sources/gretil.md) (353 of 766).
+indexes the Buddhist texts (23 of 83). For GRETIL it indexes the texts in its two Buddhist sections and eight editions of
+Buddhist works that GRETIL files elsewhere, listed in [`sources/gretil.md`](src/content/sources/gretil.md) (366 of 826).
 Of the DSBC it leaves out books marked not Buddhist (`buddhist: false`) or without a text (`no_text: true`). Of BDRC it
 indexes the Buddhist e-texts in Sanskrit, or Sanskrit mixed with another language, in Latin or Devanāgarī script, and
 leaves out later copies of an identical text (`duplicate_of`). Of the Wikisource transcriptions it indexes the Buddhist

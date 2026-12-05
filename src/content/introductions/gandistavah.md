@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:PA4E64485
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn in Pandey's 1994 anthology, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-pa4e64485]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Gaṇḍīstava* ("Hymn of the Gaṇḍī") is a Sanskrit hymn (*stotra*) of thirty-four numbered verses. Both its heading and its colophon ascribe it to the teacher (*ācārya*) Āryadeva. The Digital Sanskrit Buddhist Canon files it among the hymns in a group named for the *gaṇḍī*.[^dsbc150]
@@ -26,4 +26,4 @@ Much of the hymn is praise of the Buddha, in particular of his victory over Mār
 
 [^dsbc150]: University of the West. (n.d.). *Gaṇḍīstavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/150
 [^dsbc639]: University of the West. (n.d.). *गण्डीस्तवः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/639
-[^bdrc-pa4e64485]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (PA4E64485) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA4E64485.md
+[^bdrc-pa4e64485]: Buddhist Digital Resource Center. (n.d.). *Gaṇḍīstavaḥ* (PA4E64485) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA4E64485.md

@@ -16,7 +16,7 @@ editions:
   - ref: dsbc:548
     history: >-
       This is the Devanāgarī version of the same DSBC text, as the record of the romanised edition indicates.[^dsbc256]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Āpattideśanāvidhi* (Ritual for the Confession of Downfalls) is a very brief Sanskrit liturgical text. The edition front matter and colophon ascribe it to the master Dīpaṃkaraśrījñāna, that is Atiśa.[^gretil-apatti][^dsbc256] The Tibetan canon catalogue entry used by the 84000 project lists a work of this name in the Middle Way section of the Tengyur as Toh 3973, under the English title "Ritual for the Confession of Downfalls".[^84000toh3973]
@@ -27,6 +27,9 @@ The colophon states that the work was composed by the ācārya Dīpaṃkaraśrī
 
 The 84000 catalogue records the Tibetan version only by title and collection.[^84000toh3973] Both digital editions derive from the Sarnath volume of eleven works attributed to Atiśa edited by Negi (1992), whose full bibliographic details are given in the DSBC record.[^dsbc256]
 
+The Sanskrit read here is not transmitted from an Indian manuscript: it belongs to the volume of eleven treatises by Atiśa that Ramesh Chandra Negi restored into Sanskrit, translated and edited, and published at Sarnath in 1992.[^cinii-negi]
+
 [^gretil-apatti]: Göttingen State and University Library. (n.d.). *Āpattideśanāvidhi* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarazrIjJAna-ApattidezanAvidhi.xml
 [^dsbc256]: University of the West. (n.d.). *Āpattideśanāvidhiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/256
 [^84000toh3973]: 84000: Translating the Words of the Buddha. (n.d.). *Ritual for the confession of downfalls* (Toh 3973). Retrieved November 13, 2026, from https://84000.co/translation/toh3973
+[^cinii-negi]: Atīśa. (1992). *Atīśaviracitā ekādaśagranthāḥ* [Eleven treatises by Atiśa] (R. C. Negi, Ed. & Trans.; Bhoṭa-Bhāratīya-granthamālā 24). Central Institute of Higher Tibetan Studies. https://ci.nii.ac.jp/ncid/BA22822029

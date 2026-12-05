@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:P04938C38
     history: >-
       A Buddhist Digital Resource Center e-text in Devanāgarī from the DSBC collection, rebuilt from the Devanāgarī DSBC file; its record names Savitri Prakashan, 2013.[^bdrc-p04938c38]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Saddharma-pārājikā* is a short Sanskrit work, mostly in verse, which the Digital Sanskrit Buddhist Canon (DSBC) takes from a printed book entitled *Pārājikā (Texts from Nepal)*.[^dsbc766] It opens with a salutation to Vajrasattva and to all the buddhas and then moves to a dialogue in which Mañjuśrī asks Bhagavān how, in the coming Kali age, beings can be cleansed of the dissatisfaction that ripens from evil deeds.[^dsbc766]
@@ -34,7 +34,7 @@ In Vinaya literature the *pārājika* rules are those whose breach entails expul
 
 [^dsbc766]: University of the West. (n.d.). *Saddharma-pārājikā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/766
 [^dsbc767]: University of the West. (n.d.). *सद्धर्म-पाराजिका*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/767
-[^bdrc-p747f20fd]: Buddhist Digital Resource Center. (n.d.). *Pārājikā (Texts from Nepal)* (P747F20FD) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P747F20FD.md
-[^bdrc-p04938c38-iast]: Buddhist Digital Resource Center. (n.d.). *Pārājikā (Texts from Nepal)* (P04938C38) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P04938C38.md
-[^bdrc-p04938c38]: Buddhist Digital Resource Center. (n.d.). *Pārājikā (Texts from Nepal)* (P04938C38) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P04938C38.md
+[^bdrc-p747f20fd]: Buddhist Digital Resource Center. (n.d.). *Saddharma-pārājikā* (P747F20FD) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P747F20FD.md
+[^bdrc-p04938c38-iast]: Buddhist Digital Resource Center. (n.d.). *Saddharma-pārājikā* (P04938C38) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P04938C38.md
+[^bdrc-p04938c38]: Buddhist Digital Resource Center. (n.d.). *Saddharma-pārājikā* (P04938C38) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P04938C38.md
 [^wiki-parajika]: Wikipedia contributors. (n.d.). *Pārājika*. Wikipedia. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Parajika

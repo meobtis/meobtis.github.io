@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:P624FCD40
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn in Pandey's anthology, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-p624fcd40]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Hārītīstotra* is a Sanskrit hymn (*stotra*) of nine verses. The first eight share the refrain "I bow with devotion to the queen of the yakṣas, mother of many sons" (*yakṣeśvarīṃ bahusutāṃ praṇamāmi bhaktyā*), and the ninth states the benefits of reciting it.[^dsbc152]
@@ -29,4 +29,4 @@ Hārītī is known in Buddhist legend as a yakṣī or rākṣasī who preyed on
 [^dsbc152]: University of the West. (n.d.). *Hāratīstotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/152
 [^dsbc717]: University of the West. (n.d.). *हारीतीस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/717
 [^wiki-hariti]: Wikipedia contributors. (n.d.). Hariti. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Hariti
-[^bdrc-p624fcd40]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P624FCD40) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P624FCD40.md
+[^bdrc-p624fcd40]: Buddhist Digital Resource Center. (n.d.). *Hāratīstotram* (P624FCD40) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P624FCD40.md

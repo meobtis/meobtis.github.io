@@ -16,14 +16,14 @@ editions:
       A Devanāgarī version of the same text with identical input details (Miroj Shakya, 2020; Nagarjuna Institute of Buddhist Studies; University of the West). Its title in Devanāgarī is garbled in comparison with the romanised one.[^dsbc877][^record877]
   - ref: bdrc:PFCCC1ABF
     history: >-
-      A Buddhist Digital Resource Center e-text catalogued under the title *Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ*, drawn from the Digital Sanskrit Buddhist Canon collection; its record names no printed edition. The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pfccc1abf]
+      A Buddhist Digital Resource Center e-text drawn from the Digital Sanskrit Buddhist Canon collection; its record names no printed edition. The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pfccc1abf]
   - ref: bdrc:PEFFA66FF-iast
     history: >-
       A machine transliteration into IAST of the Devanāgarī Buddhist Digital Resource Center e-text PEFFA66FF, which is the authoritative version.[^bdrc-peffa66ff]
   - ref: bdrc:PEFFA66FF
     history: >-
-      A Buddhist Digital Resource Center e-text in Devanāgarī catalogued under the title *Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ*, drawn from the Digital Sanskrit Buddhist Canon collection; its record names no printed edition. The text was rebuilt from the Devanāgarī Digital Sanskrit Buddhist Canon file.[^bdrc-peffa66ff]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text in Devanāgarī drawn from the Digital Sanskrit Buddhist Canon collection; its record names no printed edition. The text was rebuilt from the Devanāgarī Digital Sanskrit Buddhist Canon file.[^bdrc-peffa66ff]
+updated: 2026-12-05
 ---
 
 The *Bauddhatantrokta Siddhauṣadhisaṅgraha*, a title that may be rendered "Collection of Accomplished Medicines Taught in the Buddhist Tantras", is a short Sanskrit compilation of remedies and ritual procedures. The Digital Sanskrit Buddhist Canon catalogues it among the modern (*adhunātana*) works of its *śāstrapiṭaka* section, under the spelling *Boudhatantrokta Siddhauṣadhi Saṅgrahaḥ*.[^dsbc876]

@@ -20,11 +20,11 @@ editions:
       The Devanāgarī counterpart of the romanised DSBC text, with the same input date (2004), proof-reader and sponsor.[^dsbc554]
   - ref: bdrc:P22BCE688
     history: >-
-      A Buddhist Digital Resource Center e-text catalogued under the title *Bodhipathpradipa of Atisha*, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as that title edited by Shastri, Losang Norbu (Central Institute of Higher Tibetan Studies, 1984). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p22bce688]
+      A Buddhist Digital Resource Center e-text drawn from the Digital Sanskrit Buddhist Canon collection; its record gives as printed source an edition by Shastri, Losang Norbu (Central Institute of Higher Tibetan Studies, 1984). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p22bce688]
   - ref: bdrc:PFBACB7E0
     history: >-
       A Buddhist Digital Resource Center e-text drawn from the GRETIL collection, with data entry credited to members of the Digital Sanskrit Buddhist Canon Input Project; it carries the Sanskrit text in romanised form.[^bdrc-pfbacb7e0]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Bodhipathapradīpa*, usually rendered *A Lamp for the Path to Enlightenment*, is a short Buddhist text in verse by Atiśa (Dīpaṃkaraśrījñāna), an eleventh-century teacher, and is described as his best-known work. It reconciles the doctrines of different Buddhist schools and sets out three levels of spiritual aspiration, which later became the basis of the Tibetan *lamrim* ("stages of the path") tradition.[^wiki-bpp] In Tibetan it is called *Byang chub lam gyi sgron ma*.[^wiki-bpp]

@@ -23,12 +23,12 @@ editions:
   - ref: bdrc:P572281BB
     history: >-
       Buddhist Digital Resource Center e-text P572281BB in Devanāgarī, recorded as taken from the Digital Sanskrit Buddhist Canon. It records Vajravallabha Dvivedi as editor, Central University of Tibetan Studies as publisher and 1986 as the year. The text given here is rebuilt from the Devanāgarī file of that collection.[^bdrc-p572281bb]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Lupta bauddhavacana saṁgraha* ("Collection of lost Buddhist sayings") is a compilation of Sanskrit quotations, which the Digital Sanskrit Buddhist Canon files among the lexicons (*kośa*) of its treatise section.[^dsbc739] A catalogue record for a larger book of the same name describes it as a collection of quotations from rare Buddhist literature.[^cinii-lupta]
 
-The digital text has fifty-six numbered quotations, in verse and prose, under thirty-five headings. Each heading names the author or scripture to which the passages belong, and the numbering restarts or breaks off from one heading to the next.[^dsbc739] Many headings are tantric scriptures, such as the *Ucchuṣmatantra*, the *Caturdevīparipṛcchā*, the *Ḍākinīvajrapañjara*, the *Tattvasaṃgraha*, the *Vajraḍāka*, the *Sampuṭatantra* and the *Sekoddeśa*; there is also the *Jñānālokālaṅkāra*, a Mahāyāna sūtra. Others are authors, among them Āryadeva, Jñānapāda, Nāgārjuna and Virūpākṣa, mostly with the honorific ending *-pāda*.[^dsbc739] The quotations include, for example, a verse attributed to the *Ādibuddha* on the indestructible bliss and a verse under Āryadeva on debate conducted from the standpoint of emptiness.[^dsbc739]
+The digital text has fifty-six numbered quotations, in verse and prose, under thirty-five headings. Each heading names the author or scripture to which the passages belong, and the numbering restarts or breaks off from one heading to the next.[^dsbc739] Many headings are tantric scriptures, such as the *Ucchuṣmatantra*, the *Caturdevīparipṛcchā*, the *Ḍākinīvajrapañjara*, the *Tattvasaṃgraha*, the *Vajraḍāka*, the *Sampuṭatantra* and the *Sekoddeśa*; there is also the *Jñānālokālaṅkāra*, a Mahāyāna sūtra. Others are authors, among them Āryadeva, Jñānapāda, Nāgārjuna and Virūpākṣa, mostly with the honorific ending *-pāda*.[^dsbc739] The quotations include, for example, a verse attributed to the *Ādibuddha* on the indestructible happiness and a verse under Āryadeva on debate conducted from the standpoint of emptiness.[^dsbc739]
 
 The text given here is the one published in the journal *Dhīḥ* in 1986.[^dsbc739] A book-length collection under the same title was issued at Sarnath from 1990 by the Rare Buddhist Text Research Project of the Central Institute of Higher Tibetan Studies, in two volumes, by Vrajavallabha Dwivedi and, for the second, Banarsi Lal.[^cinii-lupta]
 

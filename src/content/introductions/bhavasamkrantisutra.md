@@ -19,8 +19,8 @@ editions:
       This is the Devanāgarī counterpart of the romanised DSBC text, with the same input details (DSBC staff, 2004; proof-reader Miroj Shakya) but without its own bibliographic record.[^dsbc430]
   - ref: bdrc:P66974443
     history: >-
-      A Buddhist Digital Resource Center e-text catalogued under the title *Bhavasaṅkrāntisūtram*, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as that title edited by Shastri, N..Aiyaswami (The Adyar Library, 1938). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p66974443]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text drawn from the Digital Sanskrit Buddhist Canon collection; its record gives as printed source an edition by Shastri, N..Aiyaswami (The Adyar Library, 1938). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p66974443]
+updated: 2026-12-05
 ---
 
 The *Bhavasaṅkrāntisūtra* is a short sūtra of the early Mahāyāna that has been translated into English as "The Sūtra on Transmigration Through Existences". It consists of a prose section followed by seven verses, and its prose and verse parts differ in theme.[^84000toh226]
@@ -31,8 +31,11 @@ The date and authorship of the sūtra are not established. The 84000 introductio
 
 For a long time no Sanskrit witness of the whole sūtra was known; the surviving Sanskrit was found in quotation, notably in Śāntideva's *Śikṣāsamuccaya*. A manuscript of twenty sūtras later found in the Potala Palace in Lhasa was edited and translated into English by Bhikṣuṇī Vinītā in 2010, although its origin and date are unknown.[^84000toh226] The Sanskrit digital texts from GRETIL and the Digital Sanskrit Buddhist Canon derive from N. Aiyaswami Shastri's 1938 edition, published by the Adyar Library.[^gretil-bhavasamkranti][^dsbc37]
 
+The Sanskrit of Aiyaswami Sastri's volume is a modern restoration from the Tibetan and Chinese versions.[^sastri1938]
+
 [^84000toh226]: Kīrtimukha Translation Group (Trans.). (n.d.). *The sūtra on transmigration through existences* (Toh 226). 84000: Translating the Words of the Buddha. Retrieved November 13, 2026, from https://www.84000.co/translation/toh226
 [^gretil-bhavasamkranti]: Göttingen State and University Library. (n.d.). *Bhavasaṃkrāntisūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_bhavasaMkrAntisUtra.xml
 [^dsbc37]: University of the West. (n.d.). *Bhavasaṅkrāntisūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/37
 [^dsbc430]: University of the West. (n.d.). *भवसङ्क्रान्तिसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/430
 [^bdrc-p66974443]: Buddhist Digital Resource Center. (n.d.). *Bhavasaṅkrāntisūtram* (P66974443) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P66974443.md
+[^sastri1938]: Aiyaswami Sastri, N. (Ed.). (1938). *Bhavasaṅkrānti sūtra and Nāgārjuna's Bhavasaṅkrānti śāstra with the commentary of Maitreyanātha*. Adyar Library. https://archive.org/details/in.ernet.dli.2015.279699

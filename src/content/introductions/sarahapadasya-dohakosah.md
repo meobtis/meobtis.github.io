@@ -10,20 +10,20 @@ summary: The Dohākoṣa ("Treasury of Dohās") of the Buddhist siddha Saraha, A
 editions:
   - ref: dsbc:350
     history: >-
-      The Romanised text is based on an edition by P. C. Bagchi published at Calcutta by the Metropolitan Printing and Publishing House; the record gives the year as "1838", which is most probably a slip for 1938. It was input by Bibek Shakya in 2015, proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc350]
+      The Romanised text is based on an edition by P. C. Bagchi published at Calcutta by the Metropolitan Printing and Publishing House; the record gives the year as 1938. It was input by Bibek Shakya in 2015, proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc350]
   - ref: dsbc:590
     history: >-
-      The Devanāgarī version of the same work, input by Bibek Shakya in 2015 and proofread by Miroj Shakya; its record also names P. C. Bagchi as editor and gives the year "1838".[^dsbc590]
+      The Devanāgarī version of the same work, input by Bibek Shakya in 2015 and proofread by Miroj Shakya; its record also names P. C. Bagchi as editor and gives the year 1938.[^dsbc590]
   - ref: bdrc:P4DDA9859
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, rebuilt from the romanised DSBC file; its record names Bagchi's edition with the year "1838".[^bdrc-p4dda9859]
+      A Buddhist Digital Resource Center e-text from the DSBC collection, rebuilt from the romanised DSBC file; its record names Bagchi's edition of 1938.[^bdrc-p4dda9859]
   - ref: bdrc:P4AE4A484-iast
     history: >-
       A machine transliteration (Aksharamukha) into IAST of the Devanāgarī Buddhist Digital Resource Center e-text.[^bdrc-p4ae4a484-iast]
   - ref: bdrc:P4AE4A484
     history: >-
-      A Buddhist Digital Resource Center e-text in Devanāgarī, rebuilt from the Devanāgarī DSBC file; its record likewise names Bagchi's edition with the year "1838".[^bdrc-p4ae4a484]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text in Devanāgarī, rebuilt from the Devanāgarī DSBC file; its record likewise names Bagchi's edition of 1938.[^bdrc-p4ae4a484]
+updated: 2026-12-05
 ---
 
 The *Sarahapādasya dohākoṣaḥ* is a collection of *dohās*, couplets in an Apabhraṃśa vernacular, attributed to the Buddhist siddha Saraha, here accompanied by a Sanskrit commentary. The commentary opens with a salutation to Vajrasattva and announces that a *pañjikā* on the *Dohākoṣa*, following the tradition of the innate (*sahaja*), is being written; it then takes up the verses, quoting them in their vernacular form and explaining them in Sanskrit.[^dsbc350] Its closing lines call it the *pañjikā* on the *Dohākoṣa* and the work of the venerable Advayavajra; this colophon stands within square brackets in the e-text.[^dsbc350] The commentary begins with the six philosophical positions (Brahmā, Īśvara, the Arhat of the Jains, the Buddhists, the Lokāyata and Sāṃkhya) and attacks the claims made for brahmins on the ground of birth.[^dsbc350]

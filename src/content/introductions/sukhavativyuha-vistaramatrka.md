@@ -2,24 +2,32 @@
 title: Sukhāvatīvyūha (vistaramātṛkā)
 englishTitle: The Longer Sukhāvatīvyūha Sūtra
 refs:
+  - gretil:sa_sukhAvatIvyUha
+  - gretil:sa_sukhAvatIvyUhavistaramAtRkA
   - dsbc:59
   - dsbc:445
   - bdrc:PAF111408
 summary: The longer Mahāyāna sūtra on the buddha-field Sukhāvatī, telling of the vows of the monk Dharmākara, a past life of the buddha Amitābha.
 editions:
+  - ref: gretil:sa_sukhAvatIvyUha
+    history: >-
+      Keyed and contributed to GRETIL by Yoshimichi Fujita; Reinhold Grünendahl made the initial normalisation and conversion, and Maximilian Mehner the TEI-conformant markup. The record names no printed edition, and the text is not divided into sections, although its verses are numbered.[^gretil-sukh-fujita]
+  - ref: gretil:sa_sukhAvatIvyUhavistaramAtRkA
+    history: >-
+      The longer recension from P. L. Vaidya's *Mahāyāna-sūtra-saṃgraha*, part 1 (Darbhanga: Mithila Institute, 1961), pp. 221–253, in forty-seven numbered sections. It was keyed and contributed by members of the Digital Sanskrit Buddhist Canon Input Project; Reinhold Grünendahl made the initial normalisation and conversion, and Maximilian Mehner the TEI-conformant markup.[^gretil-sukh-vaidya]
   - ref: dsbc:59
     history: >-
-      The longer recension (vistaramātṛkā) in romanised form, from the same edition of Vaidya (1961). Input by DSBC staff in 2004, proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc59]
+      The longer recension (vistaramātṛkā) in romanised form, from P. L. Vaidya's edition (1961). Input by DSBC staff in 2004, proofread by Miroj Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West.[^dsbc59]
   - ref: dsbc:445
     history: >-
       A Devanāgarī version of the longer recension, input by DSBC staff in 2004 and proof-read by Miroj Shakya; its record gives no bibliographic details.[^dsbc445]
   - ref: bdrc:PAF111408
     history: >-
       A Buddhist Digital Resource Center e-text of Vaidya's 1961 text, of DSBC origin; the text shown here is rebuilt from the romanised DSBC file.[^bdrc-paf111408]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
-The name Sukhāvatīvyūha ("Array of the Land of Happiness") is used for two related Mahāyāna sūtras that describe the buddha-field of Sukhāvatī and its buddha Amitābha, also called Amitāyus. This is the longer (or larger) of the two, labelled *vistaramātṛkā* in the digital texts here; the shorter sūtra is listed separately. The two, together with the *Amitāyurdhyāna* ("Contemplation") sūtra, which survives only in Chinese, are the three Pure Land scriptures of East Asian Buddhism.[^84000toh115]
+The name Sukhāvatīvyūha ("Array of the Land of Happiness") is used for two related Mahāyāna sūtras that describe the buddha-field of Sukhāvatī and its buddha Amitābha, also called Amitāyus. This is the longer (or larger) of the two, labelled *vistaramātṛkā* in the texts that follow Vaidya; the shorter sūtra is listed separately. The two, together with the *Amitāyurdhyāna* ("Contemplation") sūtra, which survives only in Chinese, are the three Pure Land scriptures of East Asian Buddhism.[^84000toh115]
 
 The Sanskrit text opens with the Bhagavān staying on Vulture Peak at Rājagṛha with a great company of monks and bodhisattvas, where Ānanda remarks on the clarity of his faculties.[^dsbc59-md] The sūtra tells how the monk Dharmākara, a past life of Amitābha, made a series of vows and so created the land. The 18th vow of the Chinese version that became standard, which promises that those who call on Amitābha will appear again there, became central to Pure Land thought.[^wiki-longer]
 
@@ -40,3 +48,5 @@ Three fragmentary folios of a Sanskrit manuscript of the larger sūtra in the Sc
 [^bdrc-paf111408]: Buddhist Digital Resource Center. (n.d.). *Sukhāvatīvyūhaḥ (vistaramātṛkā)* (PAF111408) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PAF111408.md
 [^dsbc59-md]: University of the West. (n.d.). *Sukhāvatīvyūhaḥ (vistaramātṛkā)* [Digital Sanskrit Buddhist Canon book 59, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/dsbc/blob/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/mah%C4%81y%C4%81nas%C5%ABtra/Sukh%C4%81vat%C4%ABvy%C5%ABha%E1%B8%A5%20(vistaram%C4%81t%E1%B9%9Bk%C4%81).md
 [^dsbc445]: University of the West. (n.d.). *सुखावतीव्यूहः [विस्तरमातृका]*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/445
+[^gretil-sukh-fujita]: Göttingen State and University Library. (n.d.). *Sukhāvatīvyūha* [TEI XML]. GRETIL. Retrieved December 5, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sukhAvatIvyUha.xml
+[^gretil-sukh-vaidya]: Göttingen State and University Library. (n.d.). *Sukhāvatīvyūha, vistaramātṛkā* [TEI XML]. GRETIL. Retrieved December 5, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sukhAvatIvyUhavistaramAtRkA.xml

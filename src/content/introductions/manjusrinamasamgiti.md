@@ -32,7 +32,7 @@ editions:
   - ref: bdrc:P1745E595
     history: >-
       A Buddhist Digital Resource Center e-text of Pandey's text (1994), rebuilt from the romanised DSBC file.[^bdrc-p1745e595]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mañjuśrīnāmasaṃgīti* ("Chanting the Names of Mañjuśrī", also rendered as a litany or concert of names), also titled *Advayaparamārthā nāmasaṅgīti*, is a Buddhist tantric text consisting of a litany of epithets of Mañjuśrī, understood as the embodiment of non-dual awakened knowledge. It is presented as a teaching given by the Buddha to Vajrapāṇi and his wrathful retinue, is regarded in the tradition as a concise summary of the Buddha's teaching, and its names are used in meditative practice. It is a short verse text of some 160 to 170 verses with prose and mantra passages, usually divided into thirteen chapters; descriptions count its length slightly differently.[^wiki-mns][^tribe2016] The Sanskrit of the Digital Sanskrit Buddhist Canon opens with the salutation "om namaḥ śrīmahāmañjunāthāya" before the narrative frame introducing the recitation.[^dsbc110] The text moves from a request for instruction through the Vajradhātu maṇḍala and the five kinds of knowledge to the recitation of mantras.[^wiki-mns]
@@ -52,4 +52,4 @@ The item listed as "Namasangati" in Archive Nepal's Nepalbhasa manuscripts colle
 [^dsbc629]: University of the West. (n.d.). *अद्वयपरमार्था नामसङ्गीतिः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/629
 [^an-an92]: Archive Nepal. (n.d.). *Namasangati* [Manuscript, Nepalbhasa manuscripts collection]. Archive Nepal. Retrieved November 22, 2026, from https://www.archivenepal.org/search?q=Namasangati
 [^commons-an92]: Wikimedia Commons contributors. (n.d.). *File:AN 92 Namsangati.pdf*. Wikimedia Commons. Retrieved November 22, 2026, from https://commons.wikimedia.org/wiki/File:AN_92_Namsangati.pdf
-[^bdrc-p1745e595]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P1745E595) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P1745E595.md
+[^bdrc-p1745e595]: Buddhist Digital Resource Center. (n.d.). *Advayaparamārthā nāmasaṅgītiḥ* (P1745E595) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P1745E595.md

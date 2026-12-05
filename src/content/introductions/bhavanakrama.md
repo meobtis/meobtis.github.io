@@ -30,7 +30,7 @@ editions:
   - ref: bdrc:P79437985
     history: >-
       A Buddhist Digital Resource Center e-text drawn from the GRETIL collection, with data entry credited to members of the Digital Sanskrit Buddhist Canon Input Project; it carries the Sanskrit text in romanised form.[^bdrc-p79437985]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Bhāvanākrama* ("stages of meditation", literally the "process of cultivation") is the title of three related treatises attributed to the Indian Buddhist scholar Kamalaśīla. They set out a gradual path of Mahāyāna practice that unites calm abiding (*śamatha*) with insight (*vipaśyanā*), and in Tibetan Buddhism they are among the principal Indian sources on meditation.[^mcclintock2005] The three works overlap in content and are conventionally called the first, second and third *Bhāvanākrama*.[^wiki-kamalashila]
@@ -44,7 +44,7 @@ The three works survive in Tibetan translation, and the first and third are also
 Giuseppe Tucci published the Sanskrit and Tibetan texts of the first *Bhāvanākrama*, with an introduction and English summary, as part of *Minor Buddhist Texts, Part II* (Rome, 1958).[^snellgrove1959] English translations include Stephen Beyer's of the first text (1974), several of the second, and Parmananda Sharma's translation of all three (1997).[^wiki-bhk]
 
 [^mcclintock2005]: McClintock, S. L. (2005). Kamalaśīla. In *Encyclopedia of religion*. Encyclopedia.com. Retrieved November 13, 2026, from https://encyclopedia.com/religion/dictionaries-thesauruses-pictures-and-press-releases/kamalasila
-[^wiki-kamalashila]: Wikipedia contributors. (n.d.). Kamalashila. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Kamalashila
+[^wiki-kamalashila]: Wikipedia contributors. (n.d.). Kamalaśīla. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Kamalashila
 [^wiki-bhk]: Wikipedia contributors. (n.d.). Bhavanakrama. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Bhavanakrama
 [^snellgrove1959]: Snellgrove, D. L. (1959). [Review of the book *Minor Buddhist Texts, Part II: First Bhāvanākrama of Kamalaśīla, Sanskrit and Tibetan texts with introduction and English summary*, by G. Tucci]. *Journal of the Royal Asiatic Society, 91*(3–4), 185–186. https://doi.org/10.1017/S0035869X0011857X
 [^gretil-bhk]: Göttingen State and University Library. (n.d.). *Bhāvanākrama* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kamalazIla-bhAvanAkrama.xml

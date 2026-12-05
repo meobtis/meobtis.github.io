@@ -3,7 +3,7 @@ title: Buddhist yoga manual
 refs:
   - gretil:sa_buddhist-yoga-manual
 summary: A fragmentary Sanskrit Buddhist meditation text, known in scholarship as the Yogalehrbuch, transcribed from manuscript fragments among the Turfan finds.
-updated: 2026-12-02
+updated: 2026-12-05
 editions:
   - ref: gretil:sa_buddhist-yoga-manual
     history: >-
@@ -14,7 +14,7 @@ The *Buddhist yoga manual* is a Sanskrit Buddhist text on meditative practice, e
 
 The fragments describe what a practitioner (*yogācāra*) sees in the course of meditation. Their visionary imagery includes the surroundings appearing like a cremation ground, a banner of beryl issuing from the tip of the nose, streams of light that pass through the body and illuminate the great hells, and the four great elements compared to venomous snakes.[^gretil-yoga]
 
-The manual includes instructions on mindfulness of breathing. Anālayo notes that for the last of its sixteen steps it follows a sequence of contemplations, beginning with impermanence and going on to eradication, fading away and cessation, that is found in the Saṃyukta-āgama version and in the *Śrāvakabhūmi*, and that differs from the one in the Pāli *Ānāpānasati-sutta*.[^analayo2011]
+The manual includes instructions on awareness of breathing. Anālayo notes that for the last of its sixteen steps it follows a sequence of contemplations, beginning with impermanence and going on to eradication, fading away and cessation, that is found in the Saṃyukta-āgama version and in the *Śrāvakabhūmi*, and that differs from the one in the Pāli *Ānāpānasati-sutta*.[^analayo2011]
 
 [^analayo2011]: Anālayo. (2011). *A comparative study of the Majjhima-nikāya* (Vol. 2). Dharma Drum Publishing Corporation. http://www.ddc.com.tw
 [^gretil-yoga]: Göttingen State and University Library. (n.d.). *Buddhist yoga manual* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_buddhist-yoga-manual.xml

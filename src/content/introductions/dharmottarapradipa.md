@@ -19,7 +19,7 @@ editions:
   - ref: bdrc:PE8547E02
     history: >-
       A Buddhist Digital Resource Center e-text titled with the full name of the subcommentary; its record credits the data entry to Helmut Krasser.[^bdrc-pe8547e02]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Dharmottarapradīpa* ("Lamp on Dharmottara") is a Sanskrit subcommentary by Durvekamiśra (Durveka Miśra) on Dharmottara's *Nyāyabinduṭīkā*, which is in turn a commentary on Dharmakīrti's *Nyāyabindu*.[^gretil-dp] The *Nyāyabindu*, often rendered "Drop of Reasoning", is one of Dharmakīrti's works on epistemology and logic.[^sep-dharmakirti] Dharmottara's commentary is the only one of his works known to survive in the original Sanskrit.[^wiki-dharmottara] The *Pradīpa* follows the *Ṭīkā* closely, quoting the words of the passages that it explains, and it is divided according to the chapters of the *Nyāyabindu*, beginning with the one on perception.[^gretil-dp]
@@ -32,4 +32,4 @@ The three chapters treat perception, inference for oneself and inference for oth
 [^sarit-dp]: SARIT. (n.d.). *Dharmottarapradīpa* [TEI XML]. SARIT corpus. Retrieved November 13, 2026, from https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/dharmottarapradipa.xml
 [^sep-dharmakirti]: Tillemans, T. (2026). Dharmakīrti. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy*. Stanford University. https://plato.stanford.edu/entries/dharmakiirti/
 [^wiki-dharmottara]: Wikipedia contributors. (n.d.). Dharmottara. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Dharmottara
-[^bdrc-pe8547e02]: Buddhist Digital Resource Center. (n.d.). *Dharmottarapradīpa subcommentary on Dharmottara's Nyāyabinduṭīkā on Dharmakīrti's* (PE8547E02) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE8547E02.md
+[^bdrc-pe8547e02]: Buddhist Digital Resource Center. (n.d.). *Dharmottarapradīpa subcommentary on Dharmottara's Nyāyabinduṭīkā on Dharmakīrti's Nyāyabindu* (PE8547E02) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE8547E02.md

@@ -14,8 +14,8 @@ editions:
       The Devanāgarī version is the parallel of the romanised text, with the same input date (2004), proofreader and supplier; its record gives no separate bibliographic details.[^dsbc694]
   - ref: bdrc:PF64EB86F
     history: >-
-      A Buddhist Digital Resource Center e-text catalogued under the title *Bauddha Stotra Saṃgraha*, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as that title edited by Pandey, Janardan Shastri (Motilal Banarsidass, 1994). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pf64eb86f]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text drawn from the Digital Sanskrit Buddhist Canon collection; its record gives as printed source an edition by Pandey, Janardan Shastri (Motilal Banarsidass, 1994). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pf64eb86f]
+updated: 2026-12-05
 ---
 
 The *Buddhabhaṭṭārakastotram* ("Hymn to the Venerable Buddha") is a short Sanskrit hymn of praise in nineteen verses. In the Digital Sanskrit Buddhist Canon it is classified among the hymns to Śākyamuni, and it is taken from a printed anthology of Buddhist hymns, the *Bauddha Stotra Saṃgraha*, edited by Janardan Shastri Pandey.[^dsbc175] The text opens with "om namo buddhāya", and the closing line describes it as a hymn to the Buddha composed by Brahmā.[^dsbc175]
@@ -24,4 +24,4 @@ Each of the opening verses names the Buddha under a string of epithets (for exam
 
 [^dsbc175]: University of the West. (n.d.). *Buddhabhaṭṭārakastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/175
 [^dsbc694]: University of the West. (n.d.). *बुद्धभट्टारकस्तोत्रम्* [Devanāgarī version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/694
-[^bdrc-pf64eb86f]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (PF64EB86F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF64EB86F.md
+[^bdrc-pf64eb86f]: Buddhist Digital Resource Center. (n.d.). *Buddhabhaṭṭārakastotram* (PF64EB86F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF64EB86F.md

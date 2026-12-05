@@ -14,17 +14,17 @@ editions:
       The GRETIL text gives its source as N. Aiyaswami Sastri's edition of Harivarman's *Satyasiddhiśāstra*, Vol. I (Baroda: Oriental Institute, 1975; Gaekwad's Oriental Series 159). Udip Shakya keyed the data and contributed it to GRETIL; Reinhold Grünendahl did the initial normalisation and Maximilian Mehner the conversion to TEI markup.[^gretil-ssz]
   - ref: dsbc:311
     history: >-
-      The Digital Sanskrit Buddhist Canon files this romanised text in five parts under the Sautrāntika section of the śāstra collection. Its record names the Oriental Institute, Baroda, 1975, and gives the editor as B. J. Sandesara, although the volume is catalogued as Aiyaswami Sastri's work. DSBC staff input it in 2008 and Miroj Shakya proof-read it.[^dsbc311][^cinii-satyasiddhi]
+      The Digital Sanskrit Buddhist Canon files this romanised text in five parts under the Sautrāntika section of the śāstra collection. Its record names N. Aiyaswami Sastri as editor and the Oriental Institute, Baroda, 1975. DSBC staff input it in 2008 and Miroj Shakya proof-read it.[^dsbc311][^cinii-satyasiddhi]
   - ref: dsbc:718
     history: >-
       The Devanāgarī version of the same DSBC text, in five parts, input in 2008 by DSBC staff and proof-read by Miroj Shakya.[^dsbc718]
   - ref: bdrc:P78497257
     history: >-
-      A Buddhist Digital Resource Center e-text of DSBC origin, with the same editorial details (Sandesara, Oriental Institute, 1975); the text shown here is rebuilt from the romanised DSBC file.[^bdrc-p78497257]
+      A Buddhist Digital Resource Center e-text of DSBC origin, with the same editorial details (Aiyaswami Sastri, Oriental Institute, 1975); the text shown here is rebuilt from the romanised DSBC file.[^bdrc-p78497257]
   - ref: bdrc:PFE84A2FF
     history: >-
       A Buddhist Digital Resource Center e-text of GRETIL origin, crediting Udip Shakya for data entry; it names no printed edition.[^bdrc-pfe84a2ff]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Satyasiddhiśāstra* (also known as the *Tattvasiddhi*, and in Chinese as the *Chengshi lun*) is a treatise attributed to Harivarman. The only complete surviving version is the Chinese translation made by Kumārajīva in 411 (Taishō no. 1646), in sixteen fascicles and 202 chapters arranged under the framework of the four realisations.[^wiki-tattva]

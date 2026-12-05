@@ -28,7 +28,7 @@ editions:
   - ref: bdrc:PA0DB1B77
     history: >-
       The Devanāgarī Buddhist Digital Resource Center e-text of Gnoli's edition, rebuilt from the DSBC Devanāgarī file.[^bdrc-pa0db1b77]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Adhikaraṇavastu* is the sixteenth chapter of the *Vinayavastu*, the first of the four Scriptural Divisions of the Mūlasarvāstivāda Vinaya. The *Vinayavastu* deals with the communal rites, procedures and disciplinary measures of monastic life, and has seventeen chapters.[^84000toh1] The Tibetan title of the chapter is rendered in English as "The Chapter on Disputes".[^84000toh1]
@@ -44,6 +44,6 @@ The Sanskrit text of this chapter is edited by Raniero Gnoli from the Gilgit man
 [^gretil-adhik]: Göttingen State and University Library. (n.d.). *Adhikaraṇavastu* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_adhikaraNavastu.xml
 [^dsbc726]: University of the West. (n.d.). *Adhikaraṇavastu*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/726
 [^dsbc727]: University of the West. (n.d.). *अधिकरणवस्तु*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/727
-[^bdrc-p3d84faac]: Buddhist Digital Resource Center. (n.d.). *The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu* (P3D84FAAC) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P3D84FAAC.md
-[^bdrc-pa0db1b77-iast]: Buddhist Digital Resource Center. (n.d.). *The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu* (PA0DB1B77) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA0DB1B77.md
-[^bdrc-pa0db1b77]: Buddhist Digital Resource Center. (n.d.). *The Gilgit Manuscript of the Sayanasanavastu and the Adhikaranavastu* (PA0DB1B77) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PA0DB1B77.md
+[^bdrc-p3d84faac]: Buddhist Digital Resource Center. (n.d.). *Adhikaraṇavastu* (P3D84FAAC) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P3D84FAAC.md
+[^bdrc-pa0db1b77-iast]: Buddhist Digital Resource Center. (n.d.). *Adhikaraṇavastu* (PA0DB1B77) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA0DB1B77.md
+[^bdrc-pa0db1b77]: Buddhist Digital Resource Center. (n.d.). *Adhikaraṇavastu* (PA0DB1B77) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PA0DB1B77.md

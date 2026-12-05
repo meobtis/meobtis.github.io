@@ -10,20 +10,20 @@ summary: A short modern Sanskrit song cycle on Yaśodharā, the wife of the Budd
 editions:
   - ref: dsbc:848
     history: >-
-      The romanised text was keyed in 2019 by Anjana Shakya and proofread by Miroj Shakya, with the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor; the record gives Calcutta, 1960, for the printed source, names no publisher and repeats the title in place of an editor.[^dsbc848]
+      The romanised text was keyed in 2019 by Anjana Shakya and proofread by Miroj Shakya, with the Nagarjuna Institute of Buddhist Studies as supplier and the University of the West as sponsor; the record gives Jatindra Bimal Chaudhuri as editor and Calcutta, 1960, for the printed source, and names no publisher.[^dsbc848]
   - ref: dsbc:849
     history: >-
       The Devanāgarī version of the same text, input and proofread in 2019 by the same persons; its record names Dr Jatindra Bimal Chaudhuri as editor of the Calcutta publication of 1960.[^dsbc849]
   - ref: bdrc:P63091D94
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, rebuilt from the romanised DSBC file; its record gives the year 1960 and repeats the title as editor.[^bdrc-p63091d94]
+      A Buddhist Digital Resource Center e-text from the DSBC collection, rebuilt from the romanised DSBC file; its record names Jatindra Bimal Chaudhuri as editor and gives the year 1960.[^bdrc-p63091d94]
   - ref: bdrc:P49B48889-iast
     history: >-
       A machine transliteration (Aksharamukha) into IAST of the Devanāgarī Buddhist Digital Resource Center e-text.[^bdrc-p49b48889-iast]
   - ref: bdrc:P49B48889
     history: >-
       A Buddhist Digital Resource Center e-text in Devanāgarī, rebuilt from the Devanāgarī DSBC file; its record names Dr Jatindra Bimal Chaudhuri as editor, 1960.[^bdrc-p49b48889]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Saṅgītamālikā* ("Garland of Songs") is a short Sanskrit poem which the Digital Sanskrit Buddhist Canon places under *kāvya* (poetry). Its heading describes it as being on the subject of Yaśodharā (*yaśodharāviṣaye*) and composed by Dr Yatīndravimala Chaudhuri (*caturdhurīṇa*).[^dsbc848] The Devanāgarī record names Dr Jatindra Bimal Chaudhuri, a form of the same name, as editor of the book printed at Calcutta in 1960.[^dsbc849] It is thus a modern devotional composition.

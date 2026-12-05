@@ -52,7 +52,7 @@ editions:
   - ref: bdrc:P964F06E4
     history: >-
       A Buddhist Digital Resource Center e-text of the *Madhyamakaśāstra* from the GRETIL collection, with data entry credited to members of the Digital Sanskrit Buddhist Canon Input Project; it names no printed edition.[^bdrc-p964f06e4]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mūlamadhyamakakārikā* ("Root Verses on the Middle Way"), also known simply as the *Madhyamakakārikā* and in English as the *Fundamental Wisdom of the Middle Way*, is a philosophical treatise in Sanskrit verse ascribed to Nāgārjuna. The Stanford Encyclopedia of Philosophy counts it as 450 verses and calls it Nāgārjuna's most important work, the central text of the "philosophy of the Middle Way", in which his thought is set out in full.[^sep] The verses are cited by chapter and verse, and the digital texts here follow that scheme (for example 1.1 is the opening verse of the first chapter, on conditions).[^gretil-mmk] The editions based on Vaidya's divide it into 27 chapters (*prakaraṇa*), the first being the "Examination of Conditions" (*Pratyayaparīkṣā*).[^dsbc242]
@@ -75,5 +75,5 @@ The work has attracted a large body of later commentary. Among those available i
 [^iriab-mmk]: MEOBTIS. (n.d.). *Mūlamadhyamakakārikā (Nāgārjuna), Sanskrit manuscript from Tibet* [Digital transliteration of leaves edited by Ye Shaoyong, ARIRIAB 10, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/mulamadhyamakakarika-tibet-manuscripts-part-x.md
 [^bdrc-p743000b8]: Buddhist Digital Resource Center. (n.d.). *Nāgārjuna: Mūlamadhyamakakārikā* (P743000B8) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P743000B8.md
 [^bdrc-p00ad3515]: Buddhist Digital Resource Center. (n.d.). *Mūlamadhyamakakārikā* (P00AD3515) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P00AD3515.md
-[^bdrc-p2e32e332]: Buddhist Digital Resource Center. (n.d.). *Madhyamakaśāstra of Nāgārjuna* (P2E32E332) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2E32E332.md
+[^bdrc-p2e32e332]: Buddhist Digital Resource Center. (n.d.). *Madhyamakaśāstram* (P2E32E332) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2E32E332.md
 [^bdrc-p964f06e4]: Buddhist Digital Resource Center. (n.d.). *Madhyamakaśāstra* (P964F06E4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P964F06E4.md

@@ -23,14 +23,14 @@ editions:
   - ref: bdrc:P9A9BFA68
     history: >-
       A second Buddhist Digital Resource Center e-text of Shastri's text (Journal of Sampurnanda Sanskrit University, 1955), rebuilt from the romanised DSBC file.[^bdrc-p9a9bfa68]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Pañcaskandhaprakaraṇa* ("Treatise on the Five Collections") is a short Yogācāra treatise attributed to Vasubandhu.[^wiki-vasubandhu][^gretil-pks] The Sanskrit given here is not an ancient text. Closing verses state that Śāstrī Śāntibhikṣu restored the treatise to Sanskrit on the basis of the Tibetan translation, credit whatever is good in it to the original teacher, and ask learned readers to forgive its faults.[^gretil-pks] A critical edition of the Sanskrit text of Vasubandhu's *Pañcaskandhaka* by Li Xuezhu and Ernst Steinkellner appeared in 2008.[^wiki-vasubandhu]
 
 The restored text is arranged in 167 numbered sections in three parts. The first sets out the five collections (*skandha*): form, feeling, apperception, mental constructions and consciousness. It begins with form as the four great elements and what is derived from them, goes on to the mental factors and the constructions dissociated from mind, such as the attainment of cessation, and ends with the characteristics of mind, the thinking organ and consciousness.[^gretil-pks]
 
-The second part treats the twelve sense bases, placing, for example, feeling, apperception, mental constructions, unmanifest form and the unconditioned in the base of mental objects. The third treats the eighteen components (*dhātu*) and the purpose of teaching in terms of collections, sense bases and components. The method throughout is that of short questions and definitions.[^gretil-pks]
+The second part treats the twelve sense bases, placing, for example, feeling, apperception, mental constructions, unmanifest form and the unconstructed in the base of mental objects. The third treats the eighteen components (*dhātu*) and the purpose of teaching in terms of collections, sense bases and components. The method throughout is that of short questions and definitions.[^gretil-pks]
 
 [^wiki-vasubandhu]: Wikipedia contributors. (n.d.). Vasubandhu. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Vasubandhu
 [^gretil-pks]: Göttingen State and University Library. (n.d.). *Pañcaskandhaprakaraṇa* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-paJcaskandhaprakaraNa.xml

@@ -10,7 +10,7 @@ summary: Candrakīrti's Sanskrit manual of the Ārya school of the Guhyasamāja 
 editions:
   - ref: dsbc:818
     history: >-
-      The Digital Sanskrit Buddhist Canon record names Luo Hong and Toru Tomabechi as editors, with the China Tibetology Publishing House (Beijing) as publisher and no year. The romanised text was input and proofread by Miroj Shakya in 2018, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc818]
+      The Digital Sanskrit Buddhist Canon record names Luo Hong and Toru Tomabechi as editors, with the China Tibetology Publishing House (Beijing) as publisher and 2010 as the year. The romanised text was input and proofread by Miroj Shakya in 2018, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West.[^dsbc818]
   - ref: dsbc:821
     history: >-
       The Devanāgarī form of the same text, with the same bibliographic details, input and proofread by Miroj Shakya in 2018.[^dsbc821]
@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PFCED252A-iast
     history: >-
       A machine transliteration into IAST (Aksharamukha 2.3) of that Devanāgarī e-text, which remains the authoritative form.[^bdrc-pfced252a-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vajrasattvaniṣpādanasūtra* ("Summary on Accomplishing Vajrasattva"), also called the *Vajrasattvasādhana*, is a Sanskrit tantric practice manual by the tantric author Candrakīrti; its closing colophon names him as the teacher (*ācārya*) Candrakīrti.[^dsbc818][^luotomabechi2010] Although the Digital Sanskrit Buddhist Canon files it among the Mahāyāna sūtras, it belongs to the Ārya school of exegesis of the *Guhyasamāja Tantra* and expounds that school's generation stage (*utpattikrama*).[^dsbc818][^luotomabechi2010]

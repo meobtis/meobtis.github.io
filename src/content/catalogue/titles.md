@@ -110,6 +110,7 @@ titles:
 
 # The author shown, where a source gives the root text's author for a commentary, or none.
 authors:
+  "gretil:sa_dharmakIrti-saMbandhaparIkSA-comm": "Prabhācandra"
   "gretil:sa_vasubandhu-triMzikAvijJaptikArikA-comm": "Sthiramati"
   "gretil:sa_dharmakIrti-nyAyabinduprakaraNa-comm": "Vinītadeva, Dharmottara"
   "gretil:sa_asaGga-mahAyAnasUtrAlaMkAra": "Vasubandhu"

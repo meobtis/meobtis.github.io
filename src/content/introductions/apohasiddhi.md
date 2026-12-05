@@ -24,7 +24,7 @@ editions:
   - ref: bdrc:P9D034ADB
     history: >-
       A Buddhist Digital Resource Center e-text of Shastri's volume (1989), rebuilt from the romanised DSBC file.[^bdrc-p9d034adb]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Apohasiddhi* ("Proof of Exclusion") is a Sanskrit treatise by the Buddhist monk and teacher Ratnakīrti, who wrote in the eleventh century, during a late peak of philosophical activity in Indian Buddhism.[^mcallister2020] It belongs to the epistemological (*pramāṇa*) tradition and defends the theory of *apoha*, "exclusion", sometimes called *anyāpoha*, "exclusion of what is other". It is the subject of Patrick McAllister's monograph *Ratnakīrti's Proof of Exclusion*, which gives the Sanskrit work a new critical edition and an English translation, together with an analysis.[^mcallister2020] The English title used here is taken from that book.
@@ -38,4 +38,4 @@ The digital texts follow Shastri's printed volume (1989 printing), which collect
 [^dsbc286]: University of the West. (n.d.). *Apohasiddhiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/286
 [^dsbc500]: University of the West. (n.d.). *Apohasiddhiḥ* [Devanāgarī]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/500
 [^bdrc-p1a1a407f]: Buddhist Digital Resource Center. (n.d.). *Apohasiddhi* (P1A1A407F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P1A1A407F.md
-[^bdrc-p9d034adb]: Buddhist Digital Resource Center. (n.d.). *Six Buddhist Nyaya tracts in Sanskrit* (P9D034ADB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9D034ADB.md
+[^bdrc-p9d034adb]: Buddhist Digital Resource Center. (n.d.). *Apohasiddhiḥ* (P9D034ADB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9D034ADB.md

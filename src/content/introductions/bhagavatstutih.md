@@ -16,14 +16,14 @@ editions:
       The Devanāgarī version has the same bibliographic source (Dhīḥ, 2013) and the same input and proofreading credits as the romanised one (Rashmi Shakya, 2017).[^dsbc744]
   - ref: bdrc:P4F57CD1E
     history: >-
-      A Buddhist Digital Resource Center e-text catalogued under the title *Dhīh Journal*, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as that title edited by Prof. Geshe Ngawang Samten (Central University of Tibetan Studies, 2013). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p4f57cd1e]
+      A Buddhist Digital Resource Center e-text drawn from the Digital Sanskrit Buddhist Canon collection; its record gives as printed source an edition by Prof. Geshe Ngawang Samten (Central University of Tibetan Studies, 2013). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p4f57cd1e]
   - ref: bdrc:PC2BD44F9-iast
     history: >-
       A machine transliteration into IAST of the Devanāgarī Buddhist Digital Resource Center e-text PC2BD44F9, which is the authoritative version.[^bdrc-pc2bd44f9]
   - ref: bdrc:PC2BD44F9
     history: >-
-      A Buddhist Digital Resource Center e-text in Devanāgarī catalogued under the title *Dhīh Journal*, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as that title edited by Prof. Geshe Ngawang Samten (Central University of Tibetan Studies, 2013). The text was rebuilt from the Devanāgarī Digital Sanskrit Buddhist Canon file.[^bdrc-pc2bd44f9]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text in Devanāgarī drawn from the Digital Sanskrit Buddhist Canon collection; its record gives as printed source an edition by Prof. Geshe Ngawang Samten (Central University of Tibetan Studies, 2013). The text was rebuilt from the Devanāgarī Digital Sanskrit Buddhist Canon file.[^bdrc-pc2bd44f9]
+updated: 2026-12-05
 ---
 
 The *Bhagavatstutiḥ* ("Praise of the Bhagavān") is a Sanskrit hymn (*stotra*) of forty verses addressed to the Buddha, with the closing line *iti bhagavatstutiḥ*. It opens with the author's resolve, with mind, senses, speech and body intent, to praise a small part of the qualities of an ocean of virtues.[^dsbc743]
@@ -35,5 +35,5 @@ The Digital Sanskrit Buddhist Canon records the printed source as the journal *D
 [^dsbc743]: University of the West. (n.d.). *Bhagavatstutiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/743
 [^dsbc744]: University of the West. (n.d.). *Bhagavatstutiḥ* [Devanāgarī version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/744
 [^dsbcbib]: University of the West. (n.d.). *Bibliography*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://dsbcproject.org/canon-text/bibliography?page=19
-[^bdrc-p4f57cd1e]: Buddhist Digital Resource Center. (n.d.). *Dhīh Journal* (P4F57CD1E) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4F57CD1E.md
-[^bdrc-pc2bd44f9]: Buddhist Digital Resource Center. (n.d.). *Dhīh Journal* (PC2BD44F9) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PC2BD44F9.md
+[^bdrc-p4f57cd1e]: Buddhist Digital Resource Center. (n.d.). *Bhagavatstutiḥ* (P4F57CD1E) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4F57CD1E.md
+[^bdrc-pc2bd44f9]: Buddhist Digital Resource Center. (n.d.). *Bhagavatstutiḥ* (PC2BD44F9) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PC2BD44F9.md

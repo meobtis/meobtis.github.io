@@ -7,11 +7,11 @@ summary: A short Sanskrit sādhana, or meditation manual, for the deity Mahāmā
 editions:
   - ref: dsbc:345
     history: >-
-      The Digital Sanskrit Buddhist Canon lists this romanised text as input by DSBC staff in 2010, proofread by Dr. Miroj Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West. The bibliographic fields (printed edition, editor, publisher, year) are left blank in the record.[^dsbc345]
+      The Digital Sanskrit Buddhist Canon lists this romanised text as input by DSBC staff in 2010, proofread by Dr. Miroj Shakya, supplied by the Nagarjuna Institute of Exact Methods and sponsored by the University of the West. The bibliographic fields (printed edition, editor, publisher, year) are left blank in the record.[^dsbc345] The same text stands as an appendix to the Digital Sanskrit Buddhist Canon's *Mahāmāyātantra* with Ratnākaraśānti's *Guṇavatī*.[^dsbc345]
   - ref: dsbc:587
     history: >-
       The Devanāgarī counterpart of the romanised text, with the same input, proofreading, supplier and sponsor details (input 2010) and likewise no printed source recorded.[^dsbc587]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mahāmāyāsādhana* ("Practice of Mahāmāyā") is a short Sanskrit manual in prose and verse for meditation on the deity Mahāmāyā. It opens by describing the god as four-faced and four-armed, with the goddess on his lap and four further goddesses in the directions, and undertakes to teach his practice through the compassion of Mahāvajradhara.[^dsbc345] The Digital Sanskrit Buddhist Canon files it among the commentarial works on yoginī tantras.[^dsbc345]

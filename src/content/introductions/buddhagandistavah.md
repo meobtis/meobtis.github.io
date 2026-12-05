@@ -14,8 +14,8 @@ editions:
       The Devanāgarī version is the parallel of the romanised text, with the same input, proofreading, supplier and sponsor details (2004), but with no printed edition recorded in its front matter.[^dsbc640]
   - ref: bdrc:P888FF653
     history: >-
-      A Buddhist Digital Resource Center e-text catalogued under the title *Bauddha Stotra Saṃgraha*, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as that title edited by Pandey, Janardan Shastri (Motilal Banarsidass, 1994). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p888ff653]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text drawn from the Digital Sanskrit Buddhist Canon collection; its record gives as printed source an edition by Pandey, Janardan Shastri (Motilal Banarsidass, 1994). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p888ff653]
+updated: 2026-12-05
 ---
 
 The *Buddhagaṇḍīstavaḥ* is a Sanskrit hymn (*stotra*) of thirty-two verses. The Digital Sanskrit Buddhist Canon files it in a group of stotras concerning the *gaṇḍī*, and the text is headed, and closes, with an attribution to Ācārya Aśvaghoṣa.[^dsbc149] The attribution is that of the transmitted text.
@@ -26,4 +26,4 @@ The hymn then turns to the *gaṇḍī* itself, the gong of the Dharma. It is ha
 
 [^dsbc149]: University of the West. (n.d.). *Buddhagaṇḍīstavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/149
 [^dsbc640]: University of the West. (n.d.). *बुद्धगण्डीस्तवः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/640
-[^bdrc-p888ff653]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P888FF653) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P888FF653.md
+[^bdrc-p888ff653]: Buddhist Digital Resource Center. (n.d.). *Buddhagaṇḍīstavaḥ* (P888FF653) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P888FF653.md

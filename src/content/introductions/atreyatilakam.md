@@ -14,8 +14,8 @@ editions:
       The Devanāgarī version of the same DSBC text.[^dsbc601]
   - ref: bdrc:P499E311E
     history: >-
-      A Buddhist Digital Resource Center e-text in roman script whose record names Janardan Pandey's edition (2003); it runs the lines together and lacks verse numbers.[^bdrc-p499e311e]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text in roman script whose record names Janardan Pandey's edition (2003), rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p499e311e]
+updated: 2026-12-05
 ---
 
 The *Ātreyatilaka*, also titled *Pratimāmānalakṣaṇa* or *Pratibimbalakṣaṇa* ("characteristics of the measurement of images"), is a short Sanskrit treatise in verse on the proportions of sacred images, belonging to the śilpaśāstra literature. Its opening verses state that it gathers what earlier sages had said about the measures and characteristics of images, in a Buddhist treatise and elsewhere, and collects it in one place before turning to the characteristics of the image of the All Knowing.[^dsbc312] The verses that follow set out a system of units (the *tāla*, span and finger-breadth) and the shapes of faces, which illustrates its concern with iconometry. The digital text runs to 144 verses and closes with a section on the restoration of damaged images.[^dsbc312]

@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PB9EBF55B
     history: >-
       A second Buddhist Digital Resource Center e-text, from the GRETIL collection, with data entry credited to members of the Digital Sanskrit Buddhist Canon Input Project; it names no printed edition.[^bdrc-pb9ebf55b]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Pañcakrama* ("Five Stages") is a Sanskrit tantric work mostly in verse. It is traditionally attributed to Nāgārjuna, belongs to the Ārya school of *Guhyasamāja* exegesis and came to be of great importance in tantric Buddhism.[^uhh-pancakrama]
@@ -35,6 +35,6 @@ The colophons do not give all five stages to one hand. That of the second stage 
 [^gretil-pancakrama]: Göttingen State and University Library. (n.d.). *Pañcakrama* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-paJcakrama.xml
 [^dsbc355]: University of the West. (n.d.). *Pañcakramaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/355
 [^dsbc594]: University of the West. (n.d.). *पञ्चक्रमः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/594
-[^bdrc-p471849f4]: Buddhist Digital Resource Center. (n.d.). *Piṇḍīkrama Pañcakrama* (P471849F4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P471849F4.md
+[^bdrc-p471849f4]: Buddhist Digital Resource Center. (n.d.). *Pañcakramaḥ* (P471849F4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P471849F4.md
 [^bdrc-pb9ebf55b]: Buddhist Digital Resource Center. (n.d.). *Pañcakrama* (PB9EBF55B) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB9EBF55B.md
 [^uhh-pancakrama]: Pasedach, P. (2007, August 6). *Pañcakrama e-text added*. Centre for Tantric Studies, Universität Hamburg. https://www.tantric-studies.uni-hamburg.de/about-us/news/pancakrama-e-text-added.html

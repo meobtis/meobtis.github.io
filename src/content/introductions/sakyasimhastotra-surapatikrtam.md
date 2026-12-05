@@ -14,8 +14,8 @@ editions:
       The Devanāgarī version is the parallel of the romanised text, input by DSBC staff in 2004 and proofread by Miroj Shakya. Its own record gives no bibliographic details.[^dsbc704]
   - ref: bdrc:P83B64254
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the title of Pandey's *Bauddha Stotra Saṃgraha* (1994); it contains this one hymn, rebuilt from the romanised DSBC file.[^bdrc-p83b64254]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text from the DSBC collection, whose record names Pandey's edition (1994); it contains this one hymn, rebuilt from the romanised DSBC file.[^bdrc-p83b64254]
+updated: 2026-12-05
 ---
 
 The *Śākyasiṃhastotra* ("Hymn to the Lion of the Śākyas") is a short Sanskrit stotra, a verse hymn of praise addressed to the Buddha under the epithet Śākyasiṃha. The title carries the qualifier *surapatikṛtam*, "made by Surapati", an epithet of Indra, so the hymn presents itself as the praise of the Buddha offered by the lord of the gods. It consists of nine numbered verses, and the closing verse describes the hymn as written in the *sragdharā* metre.[^dsbc184]
@@ -24,4 +24,4 @@ Judging from the verses, the hymn follows the Buddha's life in outline: his desc
 
 [^dsbc184]: University of the West. (n.d.). *Śākyasiṃhastotram (surapatikṛtam)*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/184
 [^dsbc704]: University of the West. (n.d.). *शाक्यसिंहस्तोत्रम् [सुरपतिकृतम्]*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/704
-[^bdrc-p83b64254]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P83B64254) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P83B64254.md
+[^bdrc-p83b64254]: Buddhist Digital Resource Center. (n.d.). *Śākyasiṃhastotram (surapatikṛtam)* (P83B64254) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P83B64254.md

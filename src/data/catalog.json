@@ -1,5 +1,5 @@
 {
-	"generated": "2026-12-02T09:50:13.538Z",
+	"generated": "2026-12-05T00:16:57.921Z",
 	"sources": [
 		{
 			"id": "gretil",
@@ -11,10 +11,10 @@
 			"credit": "Text from GRETIL, the Göttingen Register of Electronic Texts in Indian Languages, maintained by the Göttingen State and University Library (SUB Göttingen), and its contributors named in the edition details.",
 			"terms": "Licence as stated in each text; most are licensed CC BY-NC-SA 4.0.",
 			"termsUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
-			"skipped": 413,
+			"skipped": 460,
 			"url": "https://github.com/meobtis/gretil",
-			"editions": 354,
-			"works": 303
+			"editions": 366,
+			"works": 306
 		},
 		{
 			"id": "dsbc",
@@ -2693,6 +2693,32 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amoghapAzahRdayasUtra-mz.xml"
 				},
 				{
+					"ref": "gretil:sa_amoghapAzahRdayasUtra",
+					"source": "gretil",
+					"sourceId": "sa_amoghapAzahRdayasUtra",
+					"label": "GRETIL (Dhīḥ edition)",
+					"script": "iast",
+					"title": "Amoghapāśahṛdayasūtra (Dhīḥ edition)",
+					"counterpart": "dsbc:384",
+					"slug": "gretil/sa_amoghapAzahRdayasUtra",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/a/Amoghap%C4%81%C5%9Bah%E1%B9%9Bdayas%C5%ABtra%20(Dh%C4%AB%E1%B8%A5%20edition).md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/a/Amoghap%C4%81%C5%9Bah%E1%B9%9Bdayas%C5%ABtra%20(Dh%C4%AB%E1%B8%A5%20edition).md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amoghapAzahRdayasUtra.xml"
+				},
+				{
+					"ref": "gretil:sa_amoghapAzahRdayasUtra-alt",
+					"source": "gretil",
+					"sourceId": "sa_amoghapAzahRdayasUtra-alt",
+					"label": "GRETIL (Shakya edition)",
+					"script": "iast",
+					"title": "Amoghapāśahṛdayasūtra (Shakya edition)",
+					"counterpart": "dsbc:384",
+					"slug": "gretil/sa_amoghapAzahRdayasUtra-alt",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/a/Amoghap%C4%81%C5%9Bah%E1%B9%9Bdayas%C5%ABtra%20(Shakya%20edition).md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/a/Amoghap%C4%81%C5%9Bah%E1%B9%9Bdayas%C5%ABtra%20(Shakya%20edition).md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_amoghapAzahRdayasUtra-alt.xml"
+				},
+				{
 					"ref": "dsbc:9",
 					"source": "dsbc",
 					"sourceId": "9",
@@ -3357,19 +3383,17 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_azokAvadAna.xml"
 				},
 				{
-					"ref": "dsbc:362-iast",
+					"ref": "dsbc:1",
 					"source": "dsbc",
-					"sourceId": "362-iast",
-					"label": "DSBC (transliterated)",
+					"sourceId": "1",
+					"label": "DSBC",
 					"script": "iast",
 					"title": "Aśokāvadānam",
-					"transliterated": true,
-					"transliteratedFrom": "dsbc:362",
 					"counterpart": "dsbc:362",
-					"slug": "dsbc/362-iast",
+					"slug": "dsbc/1",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/A%C5%9Bok%C4%81vad%C4%81nam.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/A%C5%9Bok%C4%81vad%C4%81nam.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/362"
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/1"
 				},
 				{
 					"ref": "dsbc:362",
@@ -3378,7 +3402,7 @@
 					"label": "DSBC देवनागरी",
 					"script": "deva",
 					"title": "अशोकावदानम्",
-					"counterpart": "dsbc:362-iast",
+					"counterpart": "dsbc:1",
 					"slug": "dsbc/362",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8/%E0%A4%85%E0%A4%B6%E0%A5%8B%E0%A4%95%E0%A4%BE%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D.md",
@@ -3661,19 +3685,17 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kSemendra-sudhanakinnaryavadAna.xml"
 				},
 				{
-					"ref": "dsbc:360-iast",
+					"ref": "dsbc:2",
 					"source": "dsbc",
-					"sourceId": "360-iast",
-					"label": "DSBC (transliterated)",
+					"sourceId": "2",
+					"label": "DSBC",
 					"script": "iast",
 					"title": "Avadānakalpalatā",
-					"transliterated": true,
-					"transliteratedFrom": "dsbc:360",
 					"counterpart": "dsbc:360",
-					"slug": "dsbc/360-iast",
+					"slug": "dsbc/2",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Avad%C4%81nakalpalat%C4%81.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Avad%C4%81nakalpalat%C4%81.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/360"
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/2"
 				},
 				{
 					"ref": "dsbc:360",
@@ -3682,7 +3704,7 @@
 					"label": "DSBC देवनागरी",
 					"script": "deva",
 					"title": "अवदानकल्पलता",
-					"counterpart": "dsbc:360-iast",
+					"counterpart": "dsbc:2",
 					"slug": "dsbc/360",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A4%B2%E0%A4%A4%E0%A4%BE.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%95%E0%A4%B2%E0%A5%8D%E0%A4%AA%E0%A4%B2%E0%A4%A4%E0%A4%BE.md",
@@ -3709,19 +3731,17 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_avadAnazataka.xml"
 				},
 				{
-					"ref": "dsbc:361-iast",
+					"ref": "dsbc:3",
 					"source": "dsbc",
-					"sourceId": "361-iast",
-					"label": "DSBC (transliterated)",
+					"sourceId": "3",
+					"label": "DSBC",
 					"script": "iast",
 					"title": "Avadānaśatakam",
-					"transliterated": true,
-					"transliteratedFrom": "dsbc:361",
 					"counterpart": "dsbc:361",
-					"slug": "dsbc/361-iast",
+					"slug": "dsbc/3",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Avad%C4%81na%C5%9Batakam.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Avad%C4%81na%C5%9Batakam.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/361"
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/3"
 				},
 				{
 					"ref": "dsbc:361",
@@ -3730,7 +3750,7 @@
 					"label": "DSBC देवनागरी",
 					"script": "deva",
 					"title": "अवदानशतकम्",
-					"counterpart": "dsbc:361-iast",
+					"counterpart": "dsbc:3",
 					"slug": "dsbc/361",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%AE%E0%A5%8D.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%B6%E0%A4%A4%E0%A4%95%E0%A4%AE%E0%A5%8D.md",
@@ -9097,19 +9117,17 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_divyAvadAna.xml"
 				},
 				{
-					"ref": "dsbc:364-iast",
+					"ref": "dsbc:4",
 					"source": "dsbc",
-					"sourceId": "364-iast",
-					"label": "DSBC (transliterated)",
+					"sourceId": "4",
+					"label": "DSBC",
 					"script": "iast",
 					"title": "Divyāvadānam",
-					"transliterated": true,
-					"transliteratedFrom": "dsbc:364",
 					"counterpart": "dsbc:364",
-					"slug": "dsbc/364-iast",
+					"slug": "dsbc/4",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Divy%C4%81vad%C4%81nam.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/avad%C4%81na/Divy%C4%81vad%C4%81nam.md",
-					"originalUrl": "https://www.dsbcproject.org/canon-text/book/364"
+					"originalUrl": "https://www.dsbcproject.org/canon-text/book/4"
 				},
 				{
 					"ref": "dsbc:364",
@@ -9118,7 +9136,7 @@
 					"label": "DSBC देवनागरी",
 					"script": "deva",
 					"title": "दिव्यावदानम्",
-					"counterpart": "dsbc:364-iast",
+					"counterpart": "dsbc:4",
 					"slug": "dsbc/364",
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8/%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/devanagari/%E0%A4%B8%E0%A5%82%E0%A4%A4%E0%A5%8D%E0%A4%B0%E0%A4%AA%E0%A4%BF%E0%A4%9F%E0%A4%95/%E0%A4%85%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8/%E0%A4%A6%E0%A4%BF%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B5%E0%A4%A6%E0%A4%BE%E0%A4%A8%E0%A4%AE%E0%A5%8D.md",
@@ -10484,10 +10502,23 @@
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/288"
 				},
 				{
+					"ref": "gretil:sa_dharmakIrti-hetubindu",
+					"source": "gretil",
+					"sourceId": "sa_dharmakIrti-hetubindu",
+					"label": "GRETIL (Gokhale edition)",
+					"script": "iast",
+					"title": "Hetubindu (Gokhale edition)",
+					"counterpart": "dsbc:525",
+					"slug": "gretil/sa_dharmakIrti-hetubindu",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/h/Hetubindu%20(Gokhale%20edition).md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/h/Hetubindu%20(Gokhale%20edition).md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-hetubindu.xml"
+				},
+				{
 					"ref": "gretil:sa_dharmakIrti-hetubindu-edsteinkellner",
 					"source": "gretil",
 					"sourceId": "sa_dharmakIrti-hetubindu-edsteinkellner",
-					"label": "GRETIL",
+					"label": "GRETIL (Steinkellner edition)",
 					"script": "iast",
 					"title": "Hetubindu",
 					"counterpart": "dsbc:525",
@@ -11010,6 +11041,19 @@
 					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/j/J%C4%81takam%C4%81l%C4%81_sa_AryazUra-jAtakamAlA.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/j/J%C4%81takam%C4%81l%C4%81_sa_AryazUra-jAtakamAlA.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryazUra-jAtakamAlA.xml"
+				},
+				{
+					"ref": "gretil:sa_AryazUra-jAtakamAlA-1-15",
+					"source": "gretil",
+					"sourceId": "sa_AryazUra-jAtakamAlA-1-15",
+					"label": "GRETIL (1–15, Hanisch)",
+					"script": "iast",
+					"title": "Jātakamālā",
+					"counterpart": "dsbc:368",
+					"slug": "gretil/sa_AryazUra-jAtakamAlA-1-15",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/j/J%C4%81takam%C4%81l%C4%81%201-15.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/j/J%C4%81takam%C4%81l%C4%81%201-15.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_AryazUra-jAtakamAlA-1-15.xml"
 				},
 				{
 					"ref": "dsbc:22",
@@ -17764,6 +17808,19 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabindu.xml"
 				},
 				{
+					"ref": "gretil:sa_dharmakIrti-nyAyabinduprakaraNakArikA",
+					"source": "gretil",
+					"sourceId": "sa_dharmakIrti-nyAyabinduprakaraNakArikA",
+					"label": "GRETIL (Sūtrapāṭha)",
+					"script": "iast",
+					"title": "Nyāyabinduprakaraṇakārikā",
+					"counterpart": "dsbc:513",
+					"slug": "gretil/sa_dharmakIrti-nyAyabinduprakaraNakArikA",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/n/Ny%C4%81yabinduprakara%E1%B9%87ak%C4%81rik%C4%81.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/n/Ny%C4%81yabinduprakara%E1%B9%87ak%C4%81rik%C4%81.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabinduprakaraNakArikA.xml"
+				},
+				{
 					"ref": "dsbc:513",
 					"source": "dsbc",
 					"sourceId": "513",
@@ -20451,7 +20508,7 @@
 					"ref": "gretil:sa_pratItyasamutpAdavibhaGgasUtra",
 					"source": "gretil",
 					"sourceId": "sa_pratItyasamutpAdavibhaGgasUtra",
-					"label": "GRETIL",
+					"label": "GRETIL (Chung)",
 					"script": "iast",
 					"title": "Pratītyasamutpādavibhaṅgasūtra",
 					"counterpart": "dsbc:395",
@@ -20459,6 +20516,19 @@
 					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/p/Prat%C4%ABtyasamutp%C4%81davibha%E1%B9%85gas%C5%ABtra.md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/p/Prat%C4%ABtyasamutp%C4%81davibha%E1%B9%85gas%C5%ABtra.md",
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratItyasamutpAdavibhaGgasUtra.xml"
+				},
+				{
+					"ref": "gretil:sa_pratItyasamutpAdAdivibhaGganirdezasUtra",
+					"source": "gretil",
+					"sourceId": "sa_pratItyasamutpAdAdivibhaGganirdezasUtra",
+					"label": "GRETIL (Vaidya edition)",
+					"script": "iast",
+					"title": "Pratītyasamutpādādivibhaṅganirdeśasūtra",
+					"counterpart": "dsbc:395",
+					"slug": "gretil/sa_pratItyasamutpAdAdivibhaGganirdezasUtra",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/p/Prat%C4%ABtyasamutp%C4%81d%C4%81divibha%E1%B9%85ganirde%C5%9Bas%C5%ABtra.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/p/Prat%C4%ABtyasamutp%C4%81d%C4%81divibha%E1%B9%85ganirde%C5%9Bas%C5%ABtra.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratItyasamutpAdAdivibhaGganirdezasUtra.xml"
 				},
 				{
 					"ref": "dsbc:65",
@@ -22961,7 +23031,7 @@
 			],
 			"commentaries": [
 				"dsbc:921",
-				"dsbc:302"
+				"gretil:sa_dharmakIrti-saMbandhaparIkSA-comm"
 			]
 		},
 		{
@@ -23001,8 +23071,22 @@
 		{
 			"title": "Sambandhaparīkṣāvyākhyā",
 			"titleDeva": "सम्बन्धपरीक्षाव्याख्या",
+			"author": "Prabhācandra",
 			"category": "sastra/pramana",
 			"editions": [
+				{
+					"ref": "gretil:sa_dharmakIrti-saMbandhaparIkSA-comm",
+					"source": "gretil",
+					"sourceId": "sa_dharmakIrti-saMbandhaparIkSA-comm",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Sambandhaparīkṣā with Prabhācandra's commentary",
+					"counterpart": "dsbc:522",
+					"slug": "gretil/sa_dharmakIrti-saMbandhaparIkSA-comm",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/s/Sambandhapar%C4%ABk%E1%B9%A3%C4%81%20with%20Prabh%C4%81candra's%20commentary.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/s/Sambandhapar%C4%ABk%E1%B9%A3%C4%81%20with%20Prabh%C4%81candra's%20commentary.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-saMbandhaparIkSA-comm.xml"
+				},
 				{
 					"ref": "dsbc:302",
 					"source": "dsbc",
@@ -25282,6 +25366,19 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zAntideva-zikSAsamuccaya.xml"
 				},
 				{
+					"ref": "gretil:sa_zAntideva-zikSAsamuccaya-alt",
+					"source": "gretil",
+					"sourceId": "sa_zAntideva-zikSAsamuccaya-alt",
+					"label": "GRETIL (Old version)",
+					"script": "iast",
+					"title": "Śikṣāsamuccaya (old version)",
+					"counterpart": "dsbc:560",
+					"slug": "gretil/sa_zAntideva-zikSAsamuccaya-alt",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/s/%C5%9Aik%E1%B9%A3%C4%81samuccaya%20(old%20version).md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/s/%C5%9Aik%E1%B9%A3%C4%81samuccaya%20(old%20version).md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zAntideva-zikSAsamuccaya-alt.xml"
+				},
+				{
 					"ref": "dsbc:560",
 					"source": "dsbc",
 					"sourceId": "560",
@@ -26584,6 +26681,32 @@
 					"url": "https://github.com/meobtis/dsbc/blob/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/mah%C4%81y%C4%81nas%C5%ABtra/Sukh%C4%81vat%C4%ABvy%C5%ABha%E1%B8%A5%20(vistaram%C4%81t%E1%B9%9Bk%C4%81).md",
 					"rawUrl": "https://raw.githubusercontent.com/meobtis/dsbc/main/texts/romanized/s%C5%ABtrapi%E1%B9%ADaka/mah%C4%81y%C4%81nas%C5%ABtra/Sukh%C4%81vat%C4%ABvy%C5%ABha%E1%B8%A5%20(vistaram%C4%81t%E1%B9%9Bk%C4%81).md",
 					"originalUrl": "https://www.dsbcproject.org/canon-text/book/59"
+				},
+				{
+					"ref": "gretil:sa_sukhAvatIvyUha",
+					"source": "gretil",
+					"sourceId": "sa_sukhAvatIvyUha",
+					"label": "GRETIL (Fujita)",
+					"script": "iast",
+					"title": "Sukhāvatīvyūha",
+					"counterpart": "dsbc:445",
+					"slug": "gretil/sa_sukhAvatIvyUha",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/s/Sukh%C4%81vat%C4%ABvy%C5%ABha.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/s/Sukh%C4%81vat%C4%ABvy%C5%ABha.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sukhAvatIvyUha.xml"
+				},
+				{
+					"ref": "gretil:sa_sukhAvatIvyUhavistaramAtRkA",
+					"source": "gretil",
+					"sourceId": "sa_sukhAvatIvyUhavistaramAtRkA",
+					"label": "GRETIL (Vaidya edition)",
+					"script": "iast",
+					"title": "Sukhāvatīvyūha",
+					"counterpart": "dsbc:445",
+					"slug": "gretil/sa_sukhAvatIvyUhavistaramAtRkA",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/religious-literature/buddhist/s/Sukh%C4%81vat%C4%ABvy%C5%ABha%2C%20vistaram%C4%81t%E1%B9%9Bk%C4%81.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/religious-literature/buddhist/s/Sukh%C4%81vat%C4%ABvy%C5%ABha%2C%20vistaram%C4%81t%E1%B9%9Bk%C4%81.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_sukhAvatIvyUhavistaramAtRkA.xml"
 				},
 				{
 					"ref": "dsbc:445",
@@ -29396,6 +29519,19 @@
 					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-vAdanyAya.xml"
 				},
 				{
+					"ref": "gretil:sa_dharmakIrti-vAdanyAya-alt",
+					"source": "gretil",
+					"sourceId": "sa_dharmakIrti-vAdanyAya-alt",
+					"label": "GRETIL (Gokhale edition)",
+					"script": "iast",
+					"title": "Vādanyāya (Gokhale edition)",
+					"counterpart": "dsbc:517",
+					"slug": "gretil/sa_dharmakIrti-vAdanyAya-alt",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/philosophy/buddhist/v/V%C4%81dany%C4%81ya%20(Gokhale%20edition).md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/philosophy/buddhist/v/V%C4%81dany%C4%81ya%20(Gokhale%20edition).md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-vAdanyAya-alt.xml"
+				},
+				{
 					"ref": "dsbc:517",
 					"source": "dsbc",
 					"sourceId": "517",
@@ -32065,10 +32201,23 @@
 			]
 		},
 		{
-			"title": "Yogaśatakam",
+			"title": "Yogaśataka",
 			"titleDeva": "योगशतकम्",
 			"category": "sciences/cikitsa",
 			"editions": [
+				{
+					"ref": "gretil:sa_yogazataka",
+					"source": "gretil",
+					"sourceId": "sa_yogazataka",
+					"label": "GRETIL",
+					"script": "iast",
+					"title": "Yogaśataka",
+					"counterpart": "dsbc:916",
+					"slug": "gretil/sa_yogazataka",
+					"url": "https://github.com/meobtis/gretil/blob/main/texts/sastra/ayurveda-alchemy-etc/Yoga%C5%9Bataka.md",
+					"rawUrl": "https://raw.githubusercontent.com/meobtis/gretil/main/texts/sastra/ayurveda-alchemy-etc/Yoga%C5%9Bataka.md",
+					"originalUrl": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yogazataka.xml"
+				},
 				{
 					"ref": "dsbc:917",
 					"source": "dsbc",

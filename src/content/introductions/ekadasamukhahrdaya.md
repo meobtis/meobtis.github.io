@@ -28,7 +28,7 @@ editions:
   - ref: titus:ekadasa
     history: >-
       Digitised from Nalinaksha Dutt's *Gilgit Manuscripts*, vol. 1 (Delhi: Sri Satguru Publication, 1984, pp. 35–40), electronically prepared by Almuth Degener (Mainz, 2003; TITUS version by Jost Gippert).[^titus-ekadasa]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Ekādaśamukhahṛdaya* ("Heart of the Eleven-Faced One"), also transmitted as the *Ekādaśamukha*, is a short dhāraṇī text, called in English the Eleven-Faced Avalokiteśvara Heart Dhāraṇī Sūtra.[^wiki-ekadasamukha] It opens in the usual sūtra manner, with the Buddha staying at Śrāvastī. Avalokiteśvara approaches him with a great retinue of vidyādharas, recalls hearing the formula from earlier buddhas, and announces that he will recite his *hṛdaya*, a "heart" or core mantra, said to have been taught over eleven aeons.[^gretil-ekadasa][^gretil-ekadasamukha]
@@ -45,4 +45,4 @@ The Sanskrit text survives in a manuscript from Gilgit; the Gilgit manuscripts w
 [^dsbc15]: University of the West. (n.d.). *Ekādaśamukham*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/15
 [^dsbc385]: University of the West. (n.d.). *एकादशमुखम्*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/385
 [^titus-ekadasa]: Degener, A., & Gippert, J. (Eds.). (2003). *Ekādaśamukham* [TITUS text]. Goethe-Universität Frankfurt am Main. Retrieved November 28, 2026, from https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/ekadasa/ekada.htm
-[^bdrc-p6157506c]: Buddhist Digital Resource Center. (n.d.). *Gilgit Manuscripts* (P6157506C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P6157506C.md
+[^bdrc-p6157506c]: Buddhist Digital Resource Center. (n.d.). *Ekādaśamukham* (P6157506C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P6157506C.md

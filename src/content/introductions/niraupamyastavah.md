@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:PEF5454B3
     history: >-
       A Buddhist Digital Resource Center e-text of Pandey's text (Motilal Banarsidass, 1994), rebuilt from the romanised DSBC file.[^bdrc-pef5454b3]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Niraupamyastava* ("Hymn to the Peerless One") is a short Sanskrit stotra in verse addressed to the Buddha. The hymn runs to twenty-five verses. It opens by saluting the one who teaches that existents lack intrinsic nature (*niḥsvabhāva*) and who acts for the benefit of a world that has fallen into wrong views, and its verses go on to praise the Buddha's vision of reality, his understanding of the profound nature of things, and his attainment through seeing sameness, without a duality between the cycle of rebirth and extinguishment. Towards the end it speaks of the Buddha's body of the teaching as permanent, stable and auspicious, says that his final extinguishment was displayed for the sake of those to be trained, and closes by dedicating the merit of the praise so that beings may become fit vessels for the sage's profound teaching.[^dsbc155]
@@ -26,4 +26,4 @@ The Digital Sanskrit Buddhist Canon classes the hymn with its Madhyamaka stotras
 [^dsbc667]: University of the West. (n.d.). *निरौपम्यस्तवः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/667
 [^wiki-nagarjuna]: Wikipedia contributors. (n.d.). Nagarjuna. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Nagarjuna
 [^westerhoff]: Westerhoff, J. C. (2026). Nāgārjuna. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy*. Retrieved November 13, 2026, from https://plato.stanford.edu/entries/nagarjuna/
-[^bdrc-pef5454b3]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (PEF5454B3) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PEF5454B3.md
+[^bdrc-pef5454b3]: Buddhist Digital Resource Center. (n.d.). *Niraupamyastavaḥ* (PEF5454B3) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PEF5454B3.md

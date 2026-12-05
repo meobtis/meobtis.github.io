@@ -10,7 +10,7 @@ summary: A modern Sanskrit commentary on Mokṣākaragupta's Tarkabhāṣā, the
 editions:
   - ref: dsbc:323
     history: >-
-      Romanised text input by DSBC staff in 2013, proofread by Milan Shakya and supplied by the Nagarjuna Institute of Exact Methods with sponsorship from the University of the West. The record cites the Baroda edition (The Oriental Institute, 1942) under Beynotosh Bhattacharyya as editor;[^dsbc323] the edition is that of Embar Krishnamacharya.[^east-tarkabhasa]
+      Romanised text input by DSBC staff in 2013, proofread by Milan Shakya and supplied by the Nagarjuna Institute of Exact Methods with sponsorship from the University of the West. The record cites the Baroda edition of Embar Krishnamacharya (The Oriental Institute, 1942).[^dsbc323][^east-tarkabhasa]
   - ref: dsbc:470
     history: >-
       The Devanāgarī form of the DSBC text, citing the same 1942 Baroda printing, input in 2013 and proofread by Milan Shakya.[^dsbc470]
@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:P9B5E37C4-iast
     history: >-
       A machine transliteration into IAST (Aksharamukha 2.3) of that Devanāgarī e-text, which remains the authoritative form.[^bdrc-p9b5e37c4-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Tarkabhāṣāṭīkā* is a Sanskrit commentary on the *Tarkabhāṣā*, Mokṣākaragupta's handbook of Buddhist epistemology (*pramāṇa*) and logic. It is the Sanskrit commentary with which Embar Krishnamacharya edited the *Tarkabhāṣā* in Baroda in 1942, as volume 94 of Gaekwad's Oriental Series.[^east-tarkabhasa] The Digital Sanskrit Buddhist Canon heads it with the title *Śrīmokṣākaraguptaviracitā tarkabhāṣāṭīkā*, but Mokṣākaragupta is the author of the text commented upon.[^dsbc323][^east-tarkabhasa]

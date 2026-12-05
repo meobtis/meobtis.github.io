@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:PC330BBB7
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn, rebuilt from the romanised Digital Sanskrit Buddhist Canon file; its record names Pandey's *Bauddha Stotra Saṃgraha* (Motilal Banarsidass, 1994).[^bdrc-pc330bbb7]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Daśabhūmīśvara* is a short Sanskrit work in verse whose heading and colophon call it a hymn (*stotra*), the "king of jewels among Mahāyāna sūtras". It has fifty-four numbered verses and closes with a brief prose passage.[^dsbc139]
@@ -26,4 +26,4 @@ The closing prose says that the son of the Jina has thus briefly set out the ten
 
 [^dsbc139]: University of the West. (n.d.). *Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/139
 [^dsbc662]: University of the West. (n.d.). *दशभूमीश्वरो नाम महायानसूत्ररत्नराजस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/662
-[^bdrc-pc330bbb7]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (PC330BBB7) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC330BBB7.md
+[^bdrc-pc330bbb7]: Buddhist Digital Resource Center. (n.d.). *Daśabhūmīśvaro nāma mahāyānasūtraratnarājastotram* (PC330BBB7) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC330BBB7.md

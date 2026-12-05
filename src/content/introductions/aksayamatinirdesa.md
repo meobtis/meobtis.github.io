@@ -7,8 +7,8 @@ summary: A Mahāyāna sūtra in which the bodhisattva Akṣayamati expounds eigh
 editions:
   - ref: bdrc:P2FFF2552
     history: >-
-      The Buddhist Digital Resource Center text was published as OpenPecha e-text P2FFF2552, set up in 2022.[^openpecha] It is not a manuscript text: its headings and wording match the Sanskrit reconstruction in the Oslo Bibliotheca Polyglotta edition, whose input Jens Braarvig completed in 2014.[^polyglotta][^polyglotta-columns] Sections are filed in alphabetical order of their headings, so the opening (I. Nidāna) follows the numbered chapters; stray English phrases and a "No sanskrit" note remain.[^openpecha]
-updated: 2026-12-02
+      The Buddhist Digital Resource Center text was published as OpenPecha e-text P2FFF2552, set up in 2022.[^openpecha] It is not a manuscript text: its headings and wording match the Sanskrit reconstruction in the Oslo Bibliotheca Polyglotta edition, whose input Jens Braarvig completed in 2014.[^polyglotta][^polyglotta-columns] The sections run from the title and opening (I. Nidāna) through the numbered imperishables; stray English phrases and a "No sanskrit" note remain.[^openpecha]
+updated: 2026-12-05
 ---
 
 The Teaching of Akṣayamati (*Akṣayamatinirdeśa*) is a Mahāyāna sūtra belonging to the *Mahāsaṃnipāta*, or Great Collection. The Buddha is staying at Rājagṛha when the bodhisattva Akṣayamati arrives from Unblinking, the eastern buddha field of the buddha Samantabhadra. Answering questions from Śāriputra, he expounds eighty "imperishables" (*akṣaya*), and the Buddha approves the teaching and urges its spread.[^84000]

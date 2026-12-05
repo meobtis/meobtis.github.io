@@ -19,7 +19,7 @@ editions:
   - ref: bdrc:PB683998F
     history: >-
       The Center's Devanāgarī e-text, rebuilt from the Devanāgarī file of the Digital Sanskrit Buddhist Canon; its record names Losang Dorjee Rabling's edition (2017).[^bdrc-pb683998f]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Dvādaśakāranayastotram* is a short Sanskrit hymn (*stotra*) in praise of the Buddha Śākyamuni. In the Digital Sanskrit Buddhist Canon it is filed among the stotras under the heading "Ādibuddha", and it opens with a homage to the Buddha Śākyamuni followed by an opening verse and fourteen numbered ones.[^dsbc760] The title can be read as "hymn on the method of the twelve acts", and the verses follow the deeds of the Buddha's life one by one, from his first generating the awakening mind to a closing dedication.[^dsbc760]
@@ -30,5 +30,5 @@ The record names no author or date. Both forms of the Digital Sanskrit Buddhist 
 
 [^dsbc760]: University of the West. (n.d.). *Dvādaśakāranayastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/760
 [^dsbc761]: University of the West. (n.d.). *Dvādaśakāranayastotram* [Devanāgarī]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/761
-[^bdrc-pb683998f-iast]: Buddhist Digital Resource Center. (n.d.). *द्वादशकारनयस्तोत्रम्* (PB683998F) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB683998F.md
+[^bdrc-pb683998f-iast]: Buddhist Digital Resource Center. (n.d.). *Dvādaśakāranayastotram* (PB683998F) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB683998F.md
 [^bdrc-pb683998f]: Buddhist Digital Resource Center. (n.d.). *द्वादशकारनयस्तोत्रम्* (PB683998F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PB683998F.md

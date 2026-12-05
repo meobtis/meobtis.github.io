@@ -15,7 +15,7 @@ editions:
   - ref: dsbc:549
     history: >-
       The Devanāgarī version of the same text, input by DSBC staff in 2004 and proofread by Miroj Shakya; its record names no printed source.[^dsbc549]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Garbhasaṃgraha* is a very short Sanskrit work of fourteen numbered verses, preceded by a salutation to the greatly compassionate one and followed by a colophon. It calls itself the "heart of all buddhas".[^gretil-gs]
@@ -26,7 +26,10 @@ The text then turns to the path. Moved first by great compassion for a world ove
 
 The colophon names the master Dīpaṃkaraśrījñāna, that is, Atiśa, as author, and the DSBC text is taken from a printed collection of eleven works ascribed to him.[^gretil-gs][^dsbc265] Atiśa is usually dated to about 982–1054 and is remembered as a teacher from Bengal who taught at Vikramaśīla and later in Tibet.[^wiki-atisa]
 
+The Sanskrit read here is not transmitted from an Indian manuscript: it belongs to the volume of eleven treatises by Atiśa that Ramesh Chandra Negi restored into Sanskrit, translated and edited, and published at Sarnath in 1992.[^cinii-negi]
+
 [^gretil-gs]: Göttingen State and University Library. (n.d.). *Garbhasaṃgrahaḥ* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_garbhasaMgrahaH.xml
 [^dsbc265]: University of the West. (n.d.). *Garbha-saṅgrahaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/265
 [^dsbc549]: University of the West. (n.d.). *गर्भ-सङ्ग्रहः*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/549
 [^wiki-atisa]: Wikipedia contributors. (n.d.). Atiśa. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Atiśa
+[^cinii-negi]: Atīśa. (1992). *Atīśaviracitā ekādaśagranthāḥ* [Eleven treatises by Atiśa] (R. C. Negi, Ed. & Trans.; Bhoṭa-Bhāratīya-granthamālā 24). Central Institute of Higher Tibetan Studies. https://ci.nii.ac.jp/ncid/BA22822029

@@ -19,8 +19,8 @@ editions:
       A Buddhist Digital Resource Center e-text in romanised form, titled *Nirvikalpapraveśadhāraṇī* and divided into numbered sections, with restored passages in round brackets. Its record names no printed edition or data-entry personnel.[^bdrc-p6dcc6ab4]
   - ref: bdrc:P5F4187BA
     history: >-
-      A Buddhist Digital Resource Center e-text catalogued under the title of the *Bulletin of the Research Institute of Bukkyo University*, with Matsuda's edition of 1996 as its printed source; the text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p5f4187ba]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text whose record names Matsuda's edition of 1996 as its printed source; the text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p5f4187ba]
+updated: 2026-12-05
 ---
 
 The *Avikalpapraveśadhāraṇī* ("The Dhāraṇī of Entering into Nonconceptuality", also *Nirvikalpapraveśadhāraṇī*) is a short Mahāyāna sūtra, numbered Toh 142 in the General Sūtra section of the Degé Kangyur.[^84000toh142] Despite the word *dhāraṇī* in its title, it is a discourse rather than an incantation, and the English translation published by 84000 titles it *The Dhāraṇī "Entering into Nonconceptuality"*.[^84000toh142]
@@ -35,4 +35,4 @@ The Tibetan translation was made between the seventh and ninth centuries by Jina
 [^dsbc13]: University of the West. (n.d.). *Avikalpapraveśadhāraṇī*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/13
 [^dsbc380]: University of the West. (n.d.). *अविकल्पप्रवेशधारणी*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/380
 [^bdrc-p6dcc6ab4]: Buddhist Digital Resource Center. (n.d.). *Nirvikalpapraveśadhāraṇī* (P6DCC6AB4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P6DCC6AB4.md
-[^bdrc-p5f4187ba]: Buddhist Digital Resource Center. (n.d.). *Bulletin of the Research Institute of Bukkyo University* (P5F4187BA) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5F4187BA.md
+[^bdrc-p5f4187ba]: Buddhist Digital Resource Center. (n.d.). *Avikalpapraveśadhāraṇī* (P5F4187BA) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5F4187BA.md

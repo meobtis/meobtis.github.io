@@ -74,6 +74,7 @@ split:
   # Sambandhaparīkṣāvyākhyā (Prabhācandra)
   - "dsbc:522"
   - "dsbc:302"
+  - "gretil:sa_dharmakIrti-saMbandhaparIkSA-comm"
   - "bdrc:P7170188A"
   # Triṃśikāvijñaptibhāṣya
   - "gretil:sa_vasubandhu-triMzikAvijJaptikArikA-comm"
@@ -104,6 +105,8 @@ split:
   - "dsbc:58"
   - "dsbc:446"
   - "dsbc:59"
+  - "gretil:sa_sukhAvatIvyUha"
+  - "gretil:sa_sukhAvatIvyUhavistaramAtRkA"
   - "dsbc:445"
   # Two different Avalokiteśvara hymns
   - "dsbc:123"

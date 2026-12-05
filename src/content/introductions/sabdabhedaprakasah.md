@@ -10,10 +10,10 @@ summary: A Sanskrit verse dictionary of words with variant forms, the supplement
 editions:
   - ref: dsbc:807
     history: >-
-      The romanised text was keyed in 2018 by Bibek Shakya and proof-read by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West. The record repeats the title in its editor field and gives no publisher, place or year.[^dsbc807]
+      The romanised text was keyed in 2018 by Bibek Shakya and proof-read by Miroj Shakya, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West. The record names Maheśvara as the author and gives no editor, publisher, place or year.[^dsbc807]
   - ref: dsbc:808
     history: >-
-      The Devanāgarī version has the same input and proof-reading credits (2018) as the romanised one. Its record names "Sriman Mahesvara" in the editor field and gives no publisher, place or year.[^dsbc808]
+      The Devanāgarī version has the same input and proof-reading credits (2018) as the romanised one. Its record likewise gives no editor, publisher, place or year.[^dsbc808]
   - ref: bdrc:PE542AF4D
     history: >-
       A Buddhist Digital Resource Center e-text in romanisation, rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pe542af4d]
@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PD4DACE6C-iast
     history: >-
       A machine transliteration into IAST of the Devanāgarī Buddhist Digital Resource Center e-text, which is the authoritative text.[^bdrc-pd4dace6c-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Śabdabhedaprakāśa* ("Illumination of the Varieties of Words") is a Sanskrit dictionary in verse of words that have more than one form. It is the supplement to the *Viśvaprakāśa*, a lexicon of words with several meanings by Maheśvara which is dated to 1111/1112 and which later lexicographers took as a model.[^vogel1979] The colophon of the digital text calls it the *Śabdabhedaprakāśa* within the *Viśvaprakāśa* composed by Maheśvara, whom it describes as a master of verse, prose and learning.[^dsbc807]

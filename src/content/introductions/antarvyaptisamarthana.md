@@ -39,7 +39,7 @@ editions:
   - ref: bdrc:PF7181558
     history: >-
       The Devanāgarī Buddhist Digital Resource Center e-text of the 2002 text, rebuilt from the DSBC Devanāgarī file.[^bdrc-pf7181558]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Antarvyāptisamarthana* is a short Sanskrit treatise on Buddhist logic and epistemology (*pramāṇa*). The title can be rendered roughly as a "justification" or "defence" of internal pervasion (*antarvyāpti*); no established English title is in use. The work is attributed to the Buddhist scholar Ratnākaraśānti, and a reference work describes it as a technical treatise on formal logic within the theory of valid knowledge.[^academia-ratnakarasanti]
@@ -60,6 +60,6 @@ The text survives in a Sanskrit manuscript held in the National Archives in Kath
 [^dsbc499]: University of the West. (n.d.). *अन्तर्व्याप्तिसमर्थनम्* [Book 499]. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/499
 [^dsbc742]: University of the West. (n.d.). *अन्तर्व्याप्तिसमर्थनम्* [Book 742]. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/742
 [^bdrc-p5570048d]: Buddhist Digital Resource Center. (n.d.). *Antarvyāptisamarthana* (P5570048D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5570048D.md
-[^bdrc-p6cd3c484]: Buddhist Digital Resource Center. (n.d.). *Antarvyāpti* (P6CD3C484) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P6CD3C484.md
+[^bdrc-p6cd3c484]: Buddhist Digital Resource Center. (n.d.). *Antarvyāptisamarthanam* (P6CD3C484) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P6CD3C484.md
 [^bdrc-pf7181558-iast]: Buddhist Digital Resource Center. (n.d.). *Antarvyāptisamarthanam* (PF7181558) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF7181558.md
 [^bdrc-pf7181558]: Buddhist Digital Resource Center. (n.d.). *Antarvyāptisamarthanam* (PF7181558) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PF7181558.md

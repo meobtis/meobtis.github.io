@@ -27,7 +27,7 @@ editions:
   - ref: iriab:otani-aryasrimahadevivyakarana-fragment
     history: >-
       Seishi Karashima's transliteration of an opening fragment from the Otani Collection (said to be from Qumtura, presumably now in the Lüshun Museum), matching the Gilgit text and Amoghavajra's Chinese translation (T 1253), from *ARIRIAB* VI (2003), pp. 191–192.[^karashima2003][^iriab-otani-smdv]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Āryaśrīmahādevīvyākaraṇa* ("The Prophecy concerning the Glorious Great Goddess") is a short Sanskrit text of one chapter. The Digital Sanskrit Buddhist Canon files it under the dhāraṇī texts of the sūtra collection, and gives the Gilgit Manuscripts, edited by Nalinaksa Dutt, as its source.[^dsbc11] The GRETIL record also preserves the alternative title *Dvādaśadaṇḍakanāmāṣṭaśatavimalīkaraṇā*.[^gretil-smdv] The Gilgit manuscripts are birch-bark Buddhist texts in Sanskrit found in Gilgit in 1931 and generally dated to roughly the fifth to sixth centuries, although later material has also been grouped with them.[^wiki-gilgit]
@@ -38,6 +38,6 @@ The text opens in the usual sūtra manner, with the Buddha staying in Sukhāvat�
 [^wiki-gilgit]: Wikipedia contributors. (n.d.). Gilgit manuscripts. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Gilgit_manuscripts
 [^gretil-smdv]: Göttingen State and University Library. (n.d.). *Śrīmahādevīvyākaraṇa* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_zrImahAdevIvyAkaraNa.xml
 [^titus-mahadevi]: Degener, A., & Gippert, J. (Eds.). (2003). *Āryaśrīmahādevīvyākaraṇam* [TITUS text]. Goethe-Universität Frankfurt am Main. Retrieved November 28, 2026, from https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/mahadevi/mahad.htm
-[^bdrc-p921e7742]: Buddhist Digital Resource Center. (n.d.). *Gilgit Manuscripts* (P921E7742) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P921E7742.md
+[^bdrc-p921e7742]: Buddhist Digital Resource Center. (n.d.). *Āryaśrīmahādevīvyākaraṇam* (P921E7742) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P921E7742.md
 [^karashima2003]: Karashima, S. (2003). Sanskrit fragments of the Sutra of Golden Light, the Lotus Sutra, the *Āryaśrīmahādevīvyākaraṇa* and the *Anantamukhanirhāradhāraṇī* in the Otani Collection. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 6*, 183–196.
 [^iriab-otani-smdv]: MEOBTIS. (n.d.). *Āryaśrīmahādevīvyākaraṇa (Otani Collection / Lüshun Museum fragment)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/otani-aryasrimahadevivyakarana-fragment.md

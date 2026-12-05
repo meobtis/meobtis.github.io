@@ -18,8 +18,8 @@ editions:
       The Devanāgarī version of the same Digital Sanskrit Buddhist Canon text.[^dsbc377]
   - ref: bdrc:P4017BDA1
     history: >-
-      A Buddhist Digital Resource Center e-text in roman script whose record names Mishra's 1995 edition; it runs the lines together and lacks verse numbers.[^bdrc-p4017bda1]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text in roman script whose record names Mishra's 1995 edition, rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p4017bda1]
+updated: 2026-12-05
 ---
 
 The *Advayasiddhi* ("Accomplishment of Non-duality") is a short Sanskrit work of Buddhist tantra attributed to the yoginī Lakṣmīṅkarā. It opens with a salutation to Vajrasattva and announces a concise supreme practice (*sādhana*) of that deity which dispenses with the usual apparatus of place, time, lunar day, asterism and maṇḍala.[^gretil-advayasiddhi] A recent Bengali translation describes it as a brief tantric manual of thirty-six verses,[^chakraborty2025] the number in the GRETIL text; the verses in the Digital Sanskrit Buddhist Canon text are numbered to thirty-five.[^gretil-advayasiddhi][^dsbc85]

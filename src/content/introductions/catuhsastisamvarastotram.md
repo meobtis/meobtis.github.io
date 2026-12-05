@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:PB5BF2B4F
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn, rebuilt from the romanised Digital Sanskrit Buddhist Canon file; its record names Pandey's *Bauddha Stotra Saṃgraha* (Motilal Banarsidass, 1994).[^bdrc-pb5bf2b4f]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Catuḥṣaṣṭisaṃvarastotram* ("Hymn to the Sixty-Four Saṃvaras") is a short Sanskrit stotra, a poem of praise, filed in the Digital Sanskrit Buddhist Canon under the stotras of the Cakrasaṃvara tradition.[^dsbc143]
@@ -28,4 +28,4 @@ The Digital Sanskrit Buddhist Canon took the text from Janardan Shastri Pandey's
 
 [^dsbc143]: University of the West. (n.d.). *Catuḥṣaṣṭisaṃvarastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/143
 [^dsbc642]: University of the West. (n.d.). *चतुःषष्टिसंवरस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/642
-[^bdrc-pb5bf2b4f]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (PB5BF2B4F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB5BF2B4F.md
+[^bdrc-pb5bf2b4f]: Buddhist Digital Resource Center. (n.d.). *Catuḥṣaṣṭisaṃvarastotram* (PB5BF2B4F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB5BF2B4F.md

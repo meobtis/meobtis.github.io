@@ -39,8 +39,8 @@ editions:
       The second instalment, published by Saerji in 2011, edits fragments 3, 4, 5 (folio 40), 6+7, 8, 9, 10 and 11; Saerji thanks Seishi Karashima and Tatsushi Tamai for looking through the manuscripts and suggesting corrections to the readings.[^saerji2011] The digital text gives only the Sanskrit transliteration of the fragments and records a second proofreading pass against page images on 15 November 2026.[^iriab-rkp14]
   - ref: bdrc:PB40BA377
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, catalogued under the collection title *Gilgit Manuscripts* and recorded as Dutt's edition of 1984; the text is rebuilt from the romanised Digital Sanskrit Buddhist Canon file of this sūtra.[^bdrc-pb40ba377]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text from the DSBC collection, recorded as Dutt's edition of 1984; the text is rebuilt from the romanised Digital Sanskrit Buddhist Canon file of this sūtra.[^bdrc-pb40ba377]
+updated: 2026-12-05
 ---
 
 The *Mahāsaṃnipātaratnaketudhāraṇīsūtra*, also called the *Ratnaketuparivarta* and known in English as the Ratnaketu Dhāraṇī (Toh 138 in the Tibetan Kangyur), is a Mahāyāna sūtra that mixes genres, above all *dhāraṇī* (incantation) and *vyākaraṇa* (prophecy). It is also transmitted as a section of the Mahāsaṃnipāta, the "Great Collection" of Mahāyāna sūtras.[^84000toh138]
@@ -70,4 +70,4 @@ Fragments of the *Ratnaketuparivarta* in the Schøyen Collection were published 
 [^iriab-rkp11]: Saerji. (2008). *Ratnaketuparivarta (Mahāsaṃnipātasūtra), new fragment (Xinjiang), folio with chapter 2* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/ratnaketuparivarta-saerji-part-xi.md
 [^iriab-rkp13]: Saerji. (2010). *Ratnaketuparivarta (Mahāsaṃnipātasūtra), more fragments (1): Fragments 1 and 2 (Xinjiang)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/ratnaketuparivarta-saerji-part-xiii.md
 [^iriab-rkp14]: Saerji. (2011). *Ratnaketuparivarta (Mahāsaṃnipātasūtra), more fragments (2): Fragments 3–11 (Xinjiang)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/ratnaketuparivarta-saerji-part-xiv.md
-[^bdrc-pb40ba377]: Buddhist Digital Resource Center. (n.d.). *Gilgit manuscripts* (PB40BA377) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB40BA377.md
+[^bdrc-pb40ba377]: Buddhist Digital Resource Center. (n.d.). *Mahāsannipātaratnaketudhāraṇī sūtraṃ* (PB40BA377) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB40BA377.md

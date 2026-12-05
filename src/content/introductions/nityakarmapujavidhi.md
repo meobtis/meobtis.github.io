@@ -19,7 +19,7 @@ editions:
   - ref: bdrc:P0AD0B42F
     history: >-
       A Buddhist Digital Resource Center e-text of the Samten and Pandey edition (Central Institute of Higher Tibetan Studies, 2002), rebuilt from the romanised DSBC file.[^bdrc-p0ad0b42f]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Nityakarmapūjāvidhi* ("Procedure for the Daily Rite of Worship") is a short Sanskrit ritual manual of Buddhist tantric practice. It begins with homage to Vajrasattva and sets out the steps of a daily rite: rinsing the mouth with a mantra for the purification of the body, the declaration of intent, honouring the teacher and the conch, the consecration of the offering vessels, and the bathing of the Buddhas with pure water.[^gretil-nkpv]
@@ -31,4 +31,4 @@ The Digital Sanskrit Buddhist Canon catalogues the text among its commentaries o
 [^gretil-nkpv]: Göttingen State and University Library. (n.d.). *Nityakarmapūjāvidhi* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nityakarmapUjAvidhi.xml
 [^dsbc349]: University of the West. (n.d.). *Nityakarmapūjāvidhiḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/349
 [^dsbc584]: University of the West. (n.d.). *नित्यकर्मपूजाविधिः*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/584
-[^bdrc-p0ad0b42f]: Buddhist Digital Resource Center. (n.d.). *Dhih Journal* (P0AD0B42F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P0AD0B42F.md
+[^bdrc-p0ad0b42f]: Buddhist Digital Resource Center. (n.d.). *Nityakarmapūjāvidhiḥ* (P0AD0B42F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P0AD0B42F.md

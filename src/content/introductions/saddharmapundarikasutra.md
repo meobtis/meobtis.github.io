@@ -64,11 +64,11 @@ editions:
       A Buddhist Digital Resource Center e-text of the sūtra in roman transliteration, with its 27 chapters headed by short chapter names; its record names no printed edition.[^bdrc-p85cae8ad]
   - ref: bdrc:P6054AA51
     history: >-
-      A Buddhist Digital Resource Center e-text from the DSBC collection, with its text rebuilt from the romanised DSBC file of Vaidya's 1960 edition; the record is titled after the first chapter.[^bdrc-p6054aa51]
+      A Buddhist Digital Resource Center e-text from the DSBC collection, with its text rebuilt from the romanised DSBC file of Vaidya's 1960 edition.[^bdrc-p6054aa51]
   - ref: iriab:otani-saddharmapundarikasutra-fragment
     history: >-
       Seishi Karashima's transliteration of Otani Collection fragment No. 623 (P.15d1) at Ryukoku University, in Early Turkestan Brāhmī, covering chapter 18 (Kern–Nanjio 365.1–368.3), from *ARIRIAB* VI (2003), pp. 190–191.[^iriab-otani-saddhp]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Saddharmapuṇḍarīkasūtra* ("the sūtra of the white lotus of the true Dharma") is one of the most influential Mahāyāna scriptures and is widely known in English as the Lotus Sūtra.[^wiki-lotus] The Sanskrit text in Vaidya's edition is arranged in 27 chapters, and 84000's Tibetan translation, which Peter Alan Roberts made with reference to the Sanskrit, is titled *The White Lotus of the Good Dharma*.[^84000toh113]
@@ -100,5 +100,5 @@ The Schøyen Collection holds 44 fragments of the sūtra, carrying 27 passages, 
 [^iriab-saddharmapundarikasutra-sackler-fragment-1]: MEOBTIS. (n.d.). *Saddharmapuṇḍarīkasūtra (fragment 1, Sackler Museum, Peking University)* [Digital transcription of an edition by D. Guan, ARIRIAB 17, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/saddharmapundarikasutra-sackler-fragment-1.md
 [^iriab-gilgit-saddharmapundarika-or11878bg]: MEOBTIS. (n.d.). *Saddharmapuṇḍarīkasūtra (Gilgit manuscript, British Library Or.11878B–G)* [Digital transcription of an edition by N. Kudo, ARIRIAB 18, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/gilgit-saddharmapundarika-or11878bg.md
 [^bdrc-p85cae8ad]: Buddhist Digital Resource Center. (n.d.). *Saddharmapuṇḍarīka* (P85CAE8AD) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P85CAE8AD.md
-[^bdrc-p6054aa51]: Buddhist Digital Resource Center. (n.d.). *1 nidānaparivartaḥ* (P6054AA51) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P6054AA51.md
+[^bdrc-p6054aa51]: Buddhist Digital Resource Center. (n.d.). *Saddharmapuṇḍarīkasūtram* (P6054AA51) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P6054AA51.md
 [^iriab-otani-saddhp]: MEOBTIS. (n.d.). *Saddharmapuṇḍarīkasūtra (Otani Collection No. 623)* [Digital transliteration of an edition by S. Karashima, ARIRIAB 6, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/otani-saddharmapundarikasutra-fragment.md

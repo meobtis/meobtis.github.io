@@ -1,5 +1,5 @@
 ---
-title: Marmakālikā
+title: Marmakalikā
 refs:
   - dsbc:348
   - dsbc:585
@@ -8,14 +8,14 @@ summary: Vīryaśrīmitra's Sanskrit commentary, the Marmakalikā, on the Tattva
 editions:
   - ref: dsbc:348
     history: >-
-      The romanised text is based on an edition edited by Janardan Shastri and published at Sarnath, Varanasi, in 2000; the record gives the volume as one including the Tattvajñānasiddhi together with the Marmakālikāpañjikā.[^dsbc348]
+      The romanised text is based on an edition by Janardan Shastri Pandey published by the Central Institute of Higher Tibetan Studies, Sarnath, Varanasi, in 2000; the record gives the volume as one including the Tattvajñānasiddhi together with the Marmakālikāpañjikā.[^dsbc348]
   - ref: dsbc:585
     history: >-
       The Devanāgarī version of the same DSBC text; its record gives no bibliographic details or input credits of its own.[^dsbc585]
   - ref: bdrc:P54856EDB
     history: >-
-      A Buddhist Digital Resource Center e-text naming Janardan Shastri's edition (Sarnath, 2000) as its source.[^bdrc-p54856edb]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text naming Janardan Shastri Pandey's edition (Central Institute of Higher Tibetan Studies, 2000) as its source.[^bdrc-p54856edb]
+updated: 2026-12-05
 ---
 
 The *Marmakalikā* (spelled *Marmakālikā* in the Digital Sanskrit Buddhist Canon's title) is a Sanskrit commentary of the *pañjikā* type, a gloss on words and passages, on the *Tattvajñānasaṃsiddhi*, a work on the practice of the goddess Vajravārāhī. Its colophon names it the *Marmakalikā*, a *pañjikā* on the *Tattvajñānasaṃsiddhi*, composed by the monk and great paṇḍita Vīryaśrīmitra of the Vikramaśīla monastery.[^dsbc348] The Canon files it among the commentaries on Yoginī tantras.[^dsbc348]
@@ -26,4 +26,4 @@ The nine sections treat the benediction, outer worship, meditation, the favourin
 
 [^dsbc348]: University of the West. (n.d.). *Marmakālikā*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/348
 [^dsbc585]: University of the West. (n.d.). *मर्मकालिका*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/585
-[^bdrc-p54856edb]: Buddhist Digital Resource Center. (n.d.). *Marmakālikā* (P54856EDB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P54856EDB.md
+[^bdrc-p54856edb]: Buddhist Digital Resource Center. (n.d.). *Marmakalikā* (P54856EDB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P54856EDB.md

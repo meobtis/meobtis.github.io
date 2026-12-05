@@ -16,7 +16,7 @@ editions:
   - ref: bdrc:PC922EF6A
     history: >-
       A Buddhist Digital Resource Center e-text whose record names Tucci's edition (Baroda, 1932); it has thirty chapter sections, lacking those for chapters 22 and 24.[^bdrc-pc922ef6a]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Abhisamayālaṅkārāloka* ("Illumination of the *Abhisamayālaṅkāra*") is a Sanskrit commentary by Haribhadra on the *Aṣṭasāhasrikā Prajñāpāramitā*, the Perfection of Wisdom in Eight Thousand Lines. It is dated to about 750 CE and is among the works most studied in Tibetan monasteries, where commentaries on it are still written.[^wiki-aal] Its title in English is not fixed; "Illumination of the Ornament of Clear Realisation" is a literal rendering of the Sanskrit.
@@ -29,4 +29,4 @@ According to Wikipedia, the work was translated into Tibetan around the tenth or
 [^dsbc493]: University of the West. (n.d.). *अभिसमयालङ्कारलोक*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/493
 [^wiki-aal]: Wikipedia contributors. (n.d.). Abhisamayalankaraloka. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Abhisamayalankaraloka
 [^nii-tucci1932]: National Institute of Informatics. (n.d.). *The commentaries on the Prajñāpāramitās* (Tucci, G., Ed.; Gaekwad's Oriental Series, no. 62). CiNii Books. Retrieved November 13, 2026, from https://ci.nii.ac.jp/ncid/BA16019770
-[^bdrc-pc922ef6a]: Buddhist Digital Resource Center. (n.d.). *Abhisamayālaṇkāraloka* (PC922EF6A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC922EF6A.md
+[^bdrc-pc922ef6a]: Buddhist Digital Resource Center. (n.d.). *Abhisamayālaṃkārāloka* (PC922EF6A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC922EF6A.md

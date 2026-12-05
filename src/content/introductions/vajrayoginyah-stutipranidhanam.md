@@ -15,12 +15,12 @@ editions:
   - ref: bdrc:P4F212C76
     history: >-
       A Buddhist Digital Resource Center e-text of Pandey's text (Motilal Banarsidass, 1994), rebuilt from the romanised DSBC file.[^bdrc-p4f212c76]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vajrayoginyāḥ stutipraṇidhāna* ("Praise of Vajrayoginī with Aspiration") is a short Sanskrit work of twenty-three verses. It opens with homage to Vajrayoginī, the Buddha, Dharma and Saṅgha, the teachers and the wrathful heroes. Its heading and colophon ascribe it to the *siddhācārya* Virūpa, and the colophon places it in the *Śrīguhyasamaya Tantra* as a praise of the three-bodied Vajrayoginī.[^dsbc217]
 
-The first part is a visualisation. At the navel, on a solar disc within a lotus, stands the red, triangular source of phenomena (*dharmodayā*) with a yellow *hrīṃ* at its centre, from which the yellow goddess arises in the central channel, with a dark and a fair-yellow companion in the left and right channels. The central goddess has cut off her own head with her knife and holds it in her left hand, while the knife in her right cuts off the sufferings of the world; the companions, named Varavarṇinī and Vajravairocanī, stand at her sides with knife and skull bowl, and the blood that rises from the headless trunk is drunk for the pacifying of all.[^dsbc217]
+The first part is a visualisation. At the navel, on a solar disc within a lotus, stands the red, triangular source of phenomena (*dharmodayā*) with a yellow *hrīṃ* at its centre, from which the yellow goddess arises in the central channel, with a dark and a fair-yellow companion in the left and right channels. The central goddess has cut off her own head with her knife and holds it in her left hand, while the knife in her right cuts off the dissatisfaction of the world; the companions, named Varavarṇinī and Vajravairocanī, stand at her sides with knife and skull bowl, and the blood that rises from the headless trunk is drunk for the pacifying of all.[^dsbc217]
 
 The second part is a prayer. The poet, calling himself childish and ignorant, asks the mother of the buddhas for her favour so that he may act for himself and others, for the evenness of body, speech and mind, release from the six destinies, a body like a diamond, freedom from the Māras, accomplishments without obstacle and the great seal, and wishes that all beings everywhere may be happy and attain buddhahood.[^dsbc217]
 

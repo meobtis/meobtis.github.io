@@ -1,5 +1,5 @@
 ---
-title: "MSV 6,09: Māṇavikā"
+title: Māṇavikā
 refs:
   - bdrc:P80484769
 summary: "A chapter of the Mūlasarvāstivāda Uttaragrantha in which Upāli questions the Buddha on points of monastic discipline, surviving in Sanskrit only in part."
@@ -21,7 +21,7 @@ parallels:
     ref: "T 1441, fascicle 7 (605a9–607a25)"
     title: 薩婆多部毘尼摩得勒伽
     url: https://cbetaonline.dila.edu.tw/zh/T1441_007
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Māṇavikā* is a chapter of the *Uttaragrantha*, the fourth and last part of the Vinaya (monastic code) of the Mūlasarvāstivāda school, following the two Vinayavibhaṅgas, the Vinayavastu and the Vinayakṣudraka. Gregory Schopen argued that the *Uttaragrantha* is no mere appendix but integral to this Vinaya, and possibly as early as its other parts or earlier. No Indic version survives complete. The full Tibetan translation, *'Dul ba gźuṅ dam pa*, has 53 *bam po* (fascicles) and is thought to date from the early ninth century; the *Māṇavikā* stands ninth among its sections.[^lee2024] A Tibetan e-text of the chapter places its opening in the 46th *bam po*.[^bdrc-tibetan]
@@ -34,5 +34,5 @@ Chinese counterparts occur in the *Shisong lü* (T 1435), translated between 404
 
 [^lee2024]: Lee, H. (2024). A preliminary report on the Sanskrit manuscript of the *Uttaragrantha* of the Mūlasarvāstivāda *Vinaya*. *Religions, 15*(6), Article 669. https://doi.org/10.3390/rel15060669
 [^bdrc-record]: Buddhist Digital Resource Center. (2022). *MSV 6,09: Māṇavikā* (P80484769) [E-text]. OpenPecha-Data. Retrieved December 1, 2026, from https://github.com/Openpecha-Data/P80484769
-[^bdrc-text]: Buddhist Digital Resource Center. (n.d.). *MSV 6,09: Māṇavikā* (P80484769) [Romanised Sanskrit text, Markdown conversion]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P80484769.md
+[^bdrc-text]: Buddhist Digital Resource Center. (n.d.). *Māṇavikā* (P80484769) [Romanised Sanskrit text, Markdown conversion]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P80484769.md
 [^bdrc-tibetan]: Buddhist Digital Resource Center. (n.d.). *MSV 6,09: Māṇavikā* (PBB225E8E) [Romanised Tibetan text, Markdown conversion]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PBB225E8E.md

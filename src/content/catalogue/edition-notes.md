@@ -1,5 +1,21 @@
 ---
 notes:
+  # Amoghapāśahṛdaya: the other two GRETIL inputs
+  "gretil:sa_amoghapAzahRdayasUtra": "Dhīḥ edition"
+  "gretil:sa_amoghapAzahRdayasUtra-alt": "Shakya edition"
+  # Jātakamālā 1–15
+  "gretil:sa_AryazUra-jAtakamAlA-1-15": "1–15, Hanisch"
+  # Pratītyasamutpādavibhaṅgasūtra
+  "gretil:sa_pratItyasamutpAdavibhaGgasUtra": "Chung"
+  "gretil:sa_pratItyasamutpAdAdivibhaGganirdezasUtra": "Vaidya edition"
+  # Sukhāvatīvyūha, the longer sūtra
+  "gretil:sa_sukhAvatIvyUha": "Fujita"
+  "gretil:sa_sukhAvatIvyUhavistaramAtRkA": "Vaidya edition"
+  # Hetubindu
+  "gretil:sa_dharmakIrti-hetubindu": "Gokhale edition"
+  "gretil:sa_dharmakIrti-hetubindu-edsteinkellner": "Steinkellner edition"
+  # Nyāyabindu
+  "gretil:sa_dharmakIrti-nyAyabinduprakaraNakArikA": "Sūtrapāṭha"
   "dsbc:792": "Part VI"
   "dsbc:793": "Part VI"
   "dsbc:794": "Part VII"

@@ -31,7 +31,7 @@ editions:
   - ref: bdrc:P94323521
     history: >-
       A Buddhist Digital Resource Center e-text of Dutt's text of the Gilgit manuscript (1984 reprint), whose text is taken from the romanised DSBC file.[^bdrc-p94323521]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Hayagrīvavidyā* is a very short Sanskrit text of the dhāraṇī (protective incantation) type, found in the edition of the Gilgit manuscripts prepared by Nalinaksha Dutt. The text opens with homage to the Three Jewels and to Avalokiteśvara, and then introduces the "heart" (*hṛdaya*) of Hayagrīva as spoken from the mouth of Avalokiteśvara and held by Vajradhara, said to accomplish every purpose and to destroy poisons and harmful spirits. A mantra follows, invoking Hayagrīva as a destroyer of poison, demons and hostile incantations and ending with *phaṭ* and *svāhā*. A closing prose passage gives rules for its use: protective recitation, binding a five-coloured thread with knots, rites at eclipses, and a sandalwood image group of Lokeśvara flanked by Vajradhara and Avalokiteśvara.[^gretil-hayagriva]
@@ -46,6 +46,6 @@ Hayagrīva ("horse-necked") is a wrathful figure in Buddhism, described in gener
 [^wiki-gilgit]: Wikipedia contributors. (n.d.). Gilgit manuscripts. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Gilgit_manuscripts
 [^titus-hayagriva]: Degener, A., & Gippert, J. (Eds.). (2003). *Hayagrīvavidyā* [TITUS text]. Goethe-Universität Frankfurt am Main. Retrieved November 28, 2026, from https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/hayagriv/hayag.htm
 [^dsbc120]: University of the West. (n.d.). *Avalokiteśvarahayagrīvadhāraṇī*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/120
-[^bdrc-p94323521]: Buddhist Digital Resource Center. (n.d.). *Gilgit Manuscripts* (P94323521) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P94323521.md
+[^bdrc-p94323521]: Buddhist Digital Resource Center. (n.d.). *Hayagrīvavidyā* (P94323521) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P94323521.md
 [^dsbc392]: University of the West. (n.d.). *हयग्रीवविद्या*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/392
 [^dsbc611]: University of the West. (n.d.). *अवलोकितेश्वरहयग्रीवधारणी*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/611

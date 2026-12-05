@@ -18,7 +18,7 @@ editions:
       The Devanāgarī version of the same text, keyed by DSBC staff in 2008 and proofread by Milan Shakya; its record names no printed edition.[^dsbc433]
   - ref: bdrc:P8A802645
     history: >-
-      Buddhist Digital Resource Center e-text P8A802645, recorded as taken from the Digital Sanskrit Buddhist Canon. It records Ernst Waldschmidt (spelt "Waldsmidt") as editor, Academie Verlag as publisher and 1950 as the year. The text given here is rebuilt from the romanised file of that collection.[^bdrc-p8a802645]
+      Buddhist Digital Resource Center e-text P8A802645, recorded as taken from the Digital Sanskrit Buddhist Canon. It records Ernst Waldschmidt as editor, Academie Verlag as publisher and 1950 as the year. The text given here is rebuilt from the romanised file of that collection.[^bdrc-p8a802645]
 parallels:
   - tradition: pali
     ref: DN 16
@@ -40,7 +40,7 @@ parallels:
     ref: T 7
     title: 大般涅槃經
     url: https://cbetaonline.dila.edu.tw/en/T0007_001
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mahāparinirvāṇasūtra* given here is the Sanskrit account of the Buddha's last journey, illness and death. It is not the Mahāyāna *Mahāparinirvāṇa Sūtra* with its teaching on buddha-nature, although the Digital Sanskrit Buddhist Canon files it among the Mahāyāna sūtras.[^wiki-mahayana][^dsbc48] It opens at Rājagṛha, where King Ajātaśatru, who is at odds with the Vṛjis, sends the brahmin minister Varṣākāra to the Buddha, and the Buddha speaks of the conditions under which the Vṛjis, and then the monks, will prosper and not decline.[^gretil-mps] In the numbering of the edition the narrative runs to fifty-one sections and ends with the sharing out of the relics and the monuments raised over them. The text has many gaps and restorations, marked by brackets, and German notes record passages found only in the Tibetan or Chinese versions.[^gretil-mps] It is the counterpart of the Pāli *Mahāparinibbāna Sutta* (Dīghanikāya 16).[^wiki-pali]

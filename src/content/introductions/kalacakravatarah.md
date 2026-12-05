@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PF7071344-iast
     history: >-
       A machine transliteration into IAST (Aksharamukha 2.3) of the Devanāgarī e-text PF7071344, which remains the authoritative text.[^bdrc-pf7071344-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Kālacakrāvatāra* ("Introduction to the Wheel of Time") is a Sanskrit work on the science of the heavenly bodies (*jyotiḥśāstra*). Its heading presents it as the work of the paṇḍita Abhayākaragupta.[^dsbc838]
@@ -39,4 +39,4 @@ An Abhayākaragupta who was abbot of Vikramaśīla and a prolific author, active
 [^wiki-abhaya]: Wikipedia contributors. (n.d.). Abhayakaragupta. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Abhayakaragupta
 [^bdrc-paecafaeb]: Buddhist Digital Resource Center. (n.d.). *Kālacakrāvatāraḥ* (PAECAFAEB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PAECAFAEB.md
 [^bdrc-pf7071344]: Buddhist Digital Resource Center. (n.d.). *कालचक्रावतारः* (PF7071344) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PF7071344.md
-[^bdrc-pf7071344-iast]: Buddhist Digital Resource Center. (n.d.). *कालचक्रावतारः* (PF7071344) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF7071344.md
+[^bdrc-pf7071344-iast]: Buddhist Digital Resource Center. (n.d.). *Kālacakrāvatāraḥ* (PF7071344) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF7071344.md

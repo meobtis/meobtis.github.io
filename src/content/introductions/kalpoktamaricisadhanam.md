@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PC2B1A4D2-iast
     history: >-
       A machine transliteration into IAST (Aksharamukha 2.3) of the Devanāgarī e-text PC2B1A4D2, which remains the authoritative text.[^bdrc-pc2b1a4d2-iast]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Kalpoktamārīcīsādhana* ("The Mārīcī Practice Taught in the Kalpa") is a Sanskrit ritual manual that the Digital Sanskrit Buddhist Canon places in its section on commentarial works of the Kriyā tantras. Its closing words name the paṇḍita and master Garbhapāda as author.[^dsbc728] The Tibetan canon contains a work with the same Sanskrit title (Toh 3228).[^84000toh3228]
@@ -35,6 +35,6 @@ Around her, in the four directions, are placed the attendant goddesses Varttāl�
 [^dsbc728]: University of the West. (n.d.). *Kalpoktamārīcīsādhanam*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/728
 [^dsbc729]: University of the West. (n.d.). *कल्पोक्तमारीचीसाधनम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/729
 [^84000toh3228]: 84000. (n.d.). *A Mārīcī sādhana as proclaimed in the procedural tantra [of Māyāmārīcī]* (Toh 3228) [Catalogue entry]. 84000: Translating the Words of the Buddha. Retrieved December 2, 2026, from https://scholar.84000.co/translation/toh3228
-[^bdrc-p48836d23]: Buddhist Digital Resource Center. (n.d.). *Essays on the History of Buddhism* (P48836D23) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P48836D23.md
-[^bdrc-pc2b1a4d2]: Buddhist Digital Resource Center. (n.d.). *Essays on the History of Buddhism* (PC2B1A4D2) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PC2B1A4D2.md
-[^bdrc-pc2b1a4d2-iast]: Buddhist Digital Resource Center. (n.d.). *Essays on the History of Buddhism* (PC2B1A4D2) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC2B1A4D2.md
+[^bdrc-p48836d23]: Buddhist Digital Resource Center. (n.d.). *Kalpoktamārīcīsādhanam* (P48836D23) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P48836D23.md
+[^bdrc-pc2b1a4d2]: Buddhist Digital Resource Center. (n.d.). *Kalpoktamārīcīsādhanam* (PC2B1A4D2) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PC2B1A4D2.md
+[^bdrc-pc2b1a4d2-iast]: Buddhist Digital Resource Center. (n.d.). *Kalpoktamārīcīsādhanam* (PC2B1A4D2) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PC2B1A4D2.md

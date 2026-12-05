@@ -84,7 +84,7 @@ editions:
   - ref: iriab:hastini-mahavastu
     history: >-
       The Hastinī story in the new edition, as published by Karashima and Marciniak in 2019; the parallel versions are not reproduced.[^karashima2019b]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The Mahāvastu ("Great Event" or "Great Story") is a long compilation in Buddhist Hybrid ("mixed") Sanskrit that presents itself as a part of the Vinaya of the Lokottaravādins, a branch of the Mahāsāṃghika school.[^keith] It survives in Sanskrit and was first made widely available through Émile Senart's three-volume edition, published in Paris between 1882 and 1897.[^gretil-mvu] J. J. Jones's complete English translation, in three volumes, appeared from 1949.[^wisdomlib]
@@ -109,9 +109,9 @@ Senart's text rests on six late Nepalese manuscripts, the oldest of them dated 1
 [^karashima2019b]: Karashima, S., & Marciniak, K. (2019). The story of Hastinī in the *Mahāvastu* and *Fobenxingji jing*. *Annual Report of the International Research Institute for Advanced Buddhology at Soka University, 22*, 103–124.
 [^marciniak2019]: Marciniak, K. (2019). *The Mahāvastu: A new edition* (Vol. III; Bibliotheca Philologica et Philosophica Buddhica XIV, 1). The International Research Institute for Advanced Buddhology, Soka University.
 [^marciniak2020]: Marciniak, K. (2020). *The Mahāvastu: A new edition* (Vol. II; Bibliotheca Philologica et Philosophica Buddhica XIV, 2). The International Research Institute for Advanced Buddhology, Soka University.
-[^bdrc-pd75d724d]: Buddhist Digital Resource Center. (n.d.). *Le Mahâvastu* (PD75D724D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PD75D724D.md
-[^bdrc-p853e7a5c]: Buddhist Digital Resource Center. (n.d.). *Le Mahâvastu* (P853E7A5C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P853E7A5C.md
-[^bdrc-p853e7a5c-iast]: Buddhist Digital Resource Center. (n.d.). *Le Mahâvastu* (P853E7A5C) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P853E7A5C.md
-[^bdrc-p040bf068]: Buddhist Digital Resource Center. (n.d.). *Le Mahavastu* (P040BF068) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P040BF068.md
-[^bdrc-pf6c8885b]: Buddhist Digital Resource Center. (n.d.). *Le Mahavastu* (PF6C8885B) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PF6C8885B.md
-[^bdrc-pf6c8885b-iast]: Buddhist Digital Resource Center. (n.d.). *Le Mahavastu* (PF6C8885B) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF6C8885B.md
+[^bdrc-pd75d724d]: Buddhist Digital Resource Center. (n.d.). *Mahāvastu Avadāna (Vol 1)* (PD75D724D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PD75D724D.md
+[^bdrc-p853e7a5c]: Buddhist Digital Resource Center. (n.d.). *Mahāvastu Avadāna (Vol 1)* (P853E7A5C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/P853E7A5C.md
+[^bdrc-p853e7a5c-iast]: Buddhist Digital Resource Center. (n.d.). *Mahāvastu Avadāna (Vol 1)* (P853E7A5C) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P853E7A5C.md
+[^bdrc-p040bf068]: Buddhist Digital Resource Center. (n.d.). *Mahāvastu Avadāna (Vol 2)* (P040BF068) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P040BF068.md
+[^bdrc-pf6c8885b]: Buddhist Digital Resource Center. (n.d.). *Mahāvastu Avadāna (Vol 2)* (PF6C8885B) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PF6C8885B.md
+[^bdrc-pf6c8885b-iast]: Buddhist Digital Resource Center. (n.d.). *Mahāvastu Avadāna (Vol 2)* (PF6C8885B) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF6C8885B.md

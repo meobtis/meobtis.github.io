@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:PDC5A256D
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn in Pandey's anthology, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-pdc5a256d]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Kamalākarasarvatathāgatastotram* is a Sanskrit hymn of praise to all the tathāgatas, in thirty-three verses with a short prose introduction. Its colophon states that it was spoken in the *Suvarṇaprabha*,[^dsbc192] and it corresponds, with many differences of reading, to the hymn of the fifth chapter of the *Suvarṇaprabhāsottamasūtra*. That chapter is called the *Kamalākarasarvatathāgatastavaparivarta*; in it the Buddha tells a goddess that a king named Suvarṇabhujendra once praised the buddhas of past, future and present with this hymn called *Kamalākara*.[^gretil-suv]
@@ -27,4 +27,4 @@ The hymn ends in aspiration. The speaker wishes to see in dreams a drum and to h
 [^dsbc192]: University of the West. (n.d.). *Kamalākarasarvatathāgatastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/192
 [^dsbc709]: University of the West. (n.d.). *कमलाकरसर्वतथागतस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/709
 [^gretil-suv]: Göttingen State and University Library. (n.d.). *Suvarṇaprabhāsasūtra* [TEI XML]. GRETIL. Retrieved December 2, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_suvarNaprabhAsasUtra.xml
-[^bdrc-pdc5a256d]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (PDC5A256D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDC5A256D.md
+[^bdrc-pdc5a256d]: Buddhist Digital Resource Center. (n.d.). *Kamalākarasarvatathāgatastotram* (PDC5A256D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDC5A256D.md

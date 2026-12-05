@@ -3,15 +3,19 @@ title: Yogaśatakam
 refs:
   - dsbc:917
   - dsbc:916
+  - gretil:sa_yogazataka
 summary: A Sanskrit verse handbook of about a hundred medical formulas covering the branches of Āyurveda, ascribed in its colophon to Nāgārjuna.
 editions:
+  - ref: gretil:sa_yogazataka
+    history: >-
+      GRETIL's text in Latin script, entered by Klaus Wille from Heinz Helmuth Michael Schmidt's Sanskrit and Tibetan edition (dissertation, Bonn, 1978), later normalised by Reinhold Grünendahl and converted to TEI by Maximilian Mehner.[^gretil-yogasataka]
   - ref: dsbc:917
     history: >-
       The text in Latin script has 109 verses with headings for its medical branches, partly in editorial brackets. It was input and proof-read by Miroj Shakya in 2023, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West; the record gives no printed edition, editor or publisher.[^dsbc917]
   - ref: dsbc:916
     history: >-
       The Devanāgarī version of the same text, with the same input details (Miroj Shakya, 2023), and likewise no printed source named.[^dsbc916]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Yogaśataka* ("Century of Formulas") is a Sanskrit work on medicine in verse, a collection of therapeutic recipes more than a systematic treatise.[^ifp] The Digital Sanskrit Buddhist Canon files it under the science of healing (*cikitsāvidyā*). The text opens, in lines the edition brackets, with homage to the Medicine Buddha, Bhaiṣajyaguru-vaiḍūryaprabharāja, and to Nāgārjuna, and its colophon calls it the composition of the venerable teacher Nāgārjuna.[^dsbc917]
@@ -24,3 +28,4 @@ Whether the work is by the philosopher Nāgārjuna is open to question. Christia
 [^dsbc916]: University of the West. (n.d.). *योगशतकम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/916
 [^ifp]: French Institute of Pondicherry. (n.d.). *Yogaśataka. Texte médical attribué à Nāgārjuna* [Publication record: J. Filliozat, 1979, Publications de l'Institut Français d'Indologie 62]. Retrieved December 2, 2026, from https://www.ifpindia.org/bookstore/pifi62/
 [^wiki-nagarjuna]: Wikipedia contributors. (n.d.). Nagarjuna. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Nagarjuna
+[^gretil-yogasataka]: Göttingen State and University Library. (n.d.). *Yogaśataka* [TEI XML]. GRETIL. Retrieved December 5, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_yogazataka.xml

@@ -44,6 +44,8 @@ best:
   - "dsbc:308"
   # Śikṣāsamuccaya
   - "dsbc:269"
+  # Sukhāvatīvyūha, the longer sūtra: the numbered sections of Vaidya’s edition
+  - "dsbc:59"
   # Sambandhaparīkṣā: the twenty-five kārikās
   - "dsbc:919"
   # Śārdūlakarṇāvadāna
@@ -51,6 +53,8 @@ best:
 
 # Editions put first before anything else is decided (this can also change the work’s title, author and labels).
 primary:
+  # Pratītyasamutpādavibhaṅgasūtra: Chung’s input, with the manuscript readings; it gives the work its title
+  - "gretil:sa_pratItyasamutpAdavibhaGgasUtra"
   # Ekādaśamukhahṛdaya: the readable text, not the re-edition with its markup and notes
   - "gretil:sa_ekAdazamukha"
   # Hidas 2012, rather than the older Pañcarakṣā edition

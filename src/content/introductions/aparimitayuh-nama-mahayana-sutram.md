@@ -20,7 +20,7 @@ editions:
   - ref: bdrc:P24B2B44D
     history: >-
       A Buddhist Digital Resource Center e-text of the text from the 1988 reprint of Hoernle's volume, rebuilt from the romanised DSBC file.[^bdrc-p24b2b44d]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Aparimitāyuḥ nāma mahāyāna sūtram* is a short Mahāyāna sūtra, better known in English as the Aparimitāyurjñāna Sūtra ("Immeasurable Longevity and Wisdom"). It concerns a buddha named Aparimitāyurjñāna, who is said to dwell in a realm above this world, and it promises long life and appearing again in a good state to those who write, recite, hear or honour the text. Although it is called a sūtra, all Kangyur collections place it among the Action Tantras. In Tibetan tradition it is known as the *Tsédo* ("Sūtra of Longevity") and is widely used in liturgy and for people in poor health.[^84000toh674]
@@ -39,4 +39,4 @@ The Digital Sanskrit Buddhist Canon text derives from Hoernle's 1916 publication
 [^84000toh674]: Roberts, P. A. (Trans.). (n.d.). *The Aparimitāyurjñāna Sūtra (1)* (Toh 674). 84000: Translating the Words of the Buddha. Retrieved November 13, 2026, from https://84000.co/translation/toh674.html
 [^84000toh675]: Roberts, P. A. (Trans.). (n.d.). *The Aparimitāyurjñāna Sūtra (2)* (Toh 675). 84000: Translating the Words of the Buddha. Retrieved November 13, 2026, from https://84000.co/translation/toh675
 [^gretil-aparimitayus]: Göttingen State and University Library. (n.d.). *Aparimitāyuḥsūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_aparimitAyuHsUtra.xml
-[^bdrc-p24b2b44d]: Buddhist Digital Resource Center. (n.d.). *Manuscripts Remains of Buddhist literature found in Eastern Turkestan* (P24B2B44D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P24B2B44D.md
+[^bdrc-p24b2b44d]: Buddhist Digital Resource Center. (n.d.). *Aparimitāyuḥ nāma mahāyāna sūtram* (P24B2B44D) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P24B2B44D.md

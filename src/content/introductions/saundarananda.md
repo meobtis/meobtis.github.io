@@ -30,10 +30,10 @@ editions:
   - ref: bdrc:P9B24E4DE
     history: >-
       A Buddhist Digital Resource Center e-text of Tripathi's edition (1999), of DSBC origin; the text shown here is rebuilt from the romanised DSBC file.[^bdrc-p9b24e4de]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
-The *Saundarananda* (*Saundarānanda*, "Nanda the Fair" or "Handsome Nanda") is a Sanskrit court epic (*mahākāvya*) by Aśvaghoṣa, a Buddhist poet usually dated to the first or second century CE.[^wiki-asvaghosa][^csl-handsome] Its closing colophon calls the author a monk of Sāketa, son of Suvarṇākṣī, a teacher, great poet and great debater.[^gretil-matsunami] The subject is the conversion of Nanda, the Buddha's half-brother: the first part of the poem deals with Nanda's life and the second with Buddhist doctrine and ascetic practice.[^wiki-asvaghosa] Nanda, wealthy, handsome and attached to his wife Sundarī, is made a monk against his inclination, and the poem follows his struggle with desire up to his liberation.[^csl-handsome]
+The *Saundarananda* (*Saundarānanda*, "Nanda the Fair" or "Handsome Nanda") is a Sanskrit court epic (*mahākāvya*) by Aśvaghoṣa, a Buddhist poet usually dated to the first or second century CE.[^wiki-asvaghosa][^csl-handsome] Its closing colophon calls the author a monk of Sāketa, son of Suvarṇākṣī, a teacher, great poet and great debater.[^gretil-matsunami] The subject is the conversion of Nanda, the Buddha's half-brother: the first part of the poem deals with Nanda's life and the second with Buddhist doctrine and ascetic practice.[^wiki-asvaghosa] Nanda, wealthy, handsome and attached to his wife Sundarī, is made a monk against his inclination, and the poem follows his struggle with desire up to his release.[^csl-handsome]
 
 The poem has eighteen cantos. The canto headings of the GRETIL text mark its course: the descriptions of Kapilavastu, of the king and of the Tathāgata, the entreaty of the wife, the going forth of Nanda, his lament, the attack on women and the censure of pride, the showing of heaven and its censure, virtue and the conquest of the senses, the abandoning of thoughts, the explanation of the four realisations, the attainment of the deathless, and finally Nanda's declaration of his realisation.[^gretil-matsunami] Near the end the poet explains that the work, whose theme is release, was made for the sake of calm and not of pleasure: he used the form of poetry to win over listeners whose minds are elsewhere, as a bitter medicine is mixed with honey.[^gretil-matsunami]
 

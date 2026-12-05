@@ -15,7 +15,7 @@ editions:
   - ref: dsbc:558
     history: >-
       The Devanāgarī version of the same text, input in 2006 and proofread by Milan Shakya; its record names no printed edition.[^dsbc558]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mahāyānapathasādhanasaṃgraha* ("Compendium of the Practice of the Mahāyāna Path") is a very short Sanskrit poem of nine and a half numbered verses. Its closing line gives the title in the form *Atisaṃkṣiptamahāyānapathasādhana*, "the very concise practice of the Mahāyāna path", and names the great teacher Dīpaṃkaraśrījñāna as its author.[^dsbc266] This is Atiśa (c. 982–1054), the scholar of Vikramaśīla who went to Tibet and wrote the *Bodhipathapradīpa*; the present work is listed among his writings.[^wiki-atisha] A further note says that the Indian preceptor himself and the monk Kalyāṇamati (*dGe ba'i blo gros*) translated and finalised it, a translator's note of the kind that accompanies Tibetan translations.[^dsbc266]
@@ -24,7 +24,10 @@ After homage to all Buddhas and bodhisattvas, the poem advises whoever wishes to
 
 Established in the aspiration and taking on the restraint for the sake of beings, the practitioner then follows the six perfections and the other practices of a bodhisattva and trains in the union of wisdom and skilful means. Cultivation is to be unceasing, like that of one who seeks fire and keeps working the fire stick, and so Buddhahood is soon reached, from which one acts effortlessly for others like a wish-fulfilling gem.[^dsbc266] The verses close by dedicating the merit of the compendium, that the world may travel the great path and that the author may reach the stage of a Buddha and become a guide of the world.[^dsbc266]
 
+The Sanskrit read here is not transmitted from an Indian manuscript: it belongs to the volume of eleven treatises by Atiśa that Ramesh Chandra Negi restored into Sanskrit, translated and edited, and published at Sarnath in 1992.[^cinii-negi]
+
 [^gretil-mps]: Göttingen State and University Library. (n.d.). *Mahāyānapathasādhanasaṃgraha* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarazrIjJAna-mahAyAnapathasAdhanasaMgraha.xml
 [^dsbc266]: University of the West. (n.d.). *Mahāyānapathasādhanasaṅgrahaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/266
 [^dsbc558]: University of the West. (n.d.). *महायानपथसाधनसङ्ग्रहः*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/558
 [^wiki-atisha]: Wikipedia contributors. (n.d.). Atisha. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Atisha
+[^cinii-negi]: Atīśa. (1992). *Atīśaviracitā ekādaśagranthāḥ* [Eleven treatises by Atiśa] (R. C. Negi, Ed. & Trans.; Bhoṭa-Bhāratīya-granthamālā 24). Central Institute of Higher Tibetan Studies. https://ci.nii.ac.jp/ncid/BA22822029

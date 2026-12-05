@@ -16,12 +16,12 @@ editions:
   - ref: dsbc:918
     history: >-
       The Devanāgarī version of the same text, likewise with no printed edition recorded, input and proofread by Miroj Shakya in 2023.[^dsbc918]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Sambandhaparīkṣā* ("Examination of Relations", literally an examination of *sambandha*, "relation" or "connection") is a short treatise by the Buddhist logician Dharmakīrti. It is a verse text with an accompanying prose commentary, the *Sambandhaparīkṣāvṛtti*.[^steinkellner2022]
 
-Its subject is the refutation of the various kinds of relation, including causality, that Indian philosophical schools held to exist in reality. Dharmakīrti's position is that such relations are only conceptually constructed.[^steinkellner2022] The verses begin from the definition of relation as dependence and ask what dependence there could be between things already established; they reject relation as a merging of natures, as reliance of one thing on another and as a third thing joining two, hold that all things rest in their own nature and that it is conceptual thought that mixes them, and go on to causality, conjunction and inherence. The text ends after twenty-five verses.[^dsbc919]
+Its subject is the refutation of the various kinds of relation, including causality, that Indian philosophical schools held to exist in reality. Dharmakīrti's position is that such relations are only conceptually constructed.[^steinkellner2022] The verses begin from the definition of relation as dependence and ask what dependence there could be between things already established; they reject relation as a merging of natures, as reliance of one thing on another and as a third thing joining two, hold that all things rest in their own intrinsic nature and that it is conceptual thought that mixes them, and go on to causality, conjunction and inherence. The text ends after twenty-five verses.[^dsbc919]
 
 Authorship of the commentary is a matter of record rather than certainty. Colophons of the Tibetan translations in the Tanjur name Dharmakīrti as its author, but a Sanskrit manuscript from Drepung monastery names Devendrabuddhi, who is traditionally regarded as Dharmakīrti's pupil.[^steinkellner2022]
 

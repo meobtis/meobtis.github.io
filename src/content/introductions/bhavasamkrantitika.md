@@ -22,8 +22,8 @@ editions:
       A Buddhist Digital Resource Center e-text drawn from the GRETIL collection, with data entry credited to members of the Digital Sanskrit Buddhist Canon Input Project; it carries the Sanskrit text in romanised form.[^bdrc-p0d12a205]
   - ref: bdrc:PFBFA78E3
     history: >-
-      A Buddhist Digital Resource Center e-text catalogued under the title *Bhavasaṅkrānti Śāstra*, drawn from the Digital Sanskrit Buddhist Canon collection; its record gives the printed source as that title edited by Shastri, Aiswami (The Adyar Library, 1938). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pfbfa78e3]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text drawn from the Digital Sanskrit Buddhist Canon collection; its record gives as printed source an edition by Shastri, Aiswami (The Adyar Library, 1938). The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-pfbfa78e3]
+updated: 2026-12-05
 ---
 
 The *Bhavasaṅkrāntiṭīkā* is a brief Sanskrit commentary attributed to a "Paṇḍita Maitreyanātha".[^gretil-bhavasamkranti] The Tibetan Tengyur has a word-by-word commentary (Toh 3841) on the *Bhavasaṅkrānti* treatise (Toh 3840) attributed to Nāgārjuna.[^84000toh226] That treatise is one of several similarly titled works ascribed to Nāgārjuna, each of which contains verses that loosely match the verse section of the *Bhavasaṅkrāntisūtra* ("Transmigration Through Existences"). The relationship between the sūtra and these treatises is unclear, and some scholars have suggested that the treatises influenced the sūtra's verses rather than the reverse.[^84000toh226]

@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PD034A09E
     history: >-
       The Devanāgarī Buddhist Digital Resource Center e-text naming the 1930 publication, rebuilt from the DSBC Devanāgarī file.[^bdrc-pd034a09e]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vimalaratnalekha* is a short Sanskrit letter in verse. Its closing note says that its forty verses were sent by the elder and great scholar Dīpaṃkaraśrījñāna to King Nayapāla, and adds that the same teacher and the translator-monk Jayaśīla translated them.[^dsbc879] Dīpaṃkaraśrījñāna, known as Atiśa, was born around 980 or 982, set out for Tibet in 1040 and died in about 1053; Banglapedia describes the work as a Sanskrit letter to Nayapāla, king of Magadha.[^banglapedia]
@@ -31,6 +31,8 @@ The *Vimalaratnalekha* is a short Sanskrit letter in verse. Its closing note say
 The printed text begins in the manner of a Tibetan translation, giving the title first for the Indian language and then in Tibetan, followed by homage to the guru and to the goddess Tārā.[^dsbc879] A letter in the epistle section of the Tibetan Tengyur is listed by 84000 as The Letter [Like a] Spotless Jewel (Toh 4188).[^84000epistles]
 
 The verses give compact practical advice to a ruler. The king is to take the teachers' instructions to heart, shun doubt, sleepiness and sloth, and guard the senses with awareness. He should see his own faults clearly and be blind to those of others, give up gain and renown, cultivate goodwill, compassion and the resolve for awakening, abandon the ten unwholesome actions, keep good friends and leave bad ones, meditate on impermanence and death, and dedicate all merit to great awakening. The letter says that, although scholars have taught much, it was written to cut off the misfortunes of kings, and closes by urging the king to remember the six deities, keep a pure observance and rule by the Dharma.[^dsbc879]
+
+The closing note on the translators is worded as the colophon of a Tibetan translation. This suggests that the Sanskrit given here has been rendered back from the Tibetan, although the record does not say so or name who did it.[^dsbc879]
 
 [^dsbc879]: University of the West. (n.d.). *Vimalaratnalekhaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/879
 [^dsbc880]: University of the West. (n.d.). *विमलरत्नलेखः* [Devanāgarī version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/880

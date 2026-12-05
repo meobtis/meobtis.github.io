@@ -43,7 +43,7 @@ editions:
   - ref: iriab:karmavibhangopadesa-part-xvii
     history: >-
       The concluding part (ARIRIAB 17, 2014, pp. 95–107), covering folios 73v.4–78r.4; the left side of folio 74 is broken.[^iriab-17]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Karmavibhaṅgopadeśa* ("Instruction on the Analysis of Action") is a Buddhist Sanskrit work in prose and verse connected with the *Karmavibhaṅga*, the analysis of actions and their results. As far as is known it survives in a single Nepalese manuscript, dated Nepal saṃvat 531 (1410–11 CE), which contains first the (*Mahā-*)*Karmavibhaṅga* and then, beginning on the same folio without a break, this second document.[^kudo2009]
@@ -56,7 +56,7 @@ It opens with a verse of homage.[^gretil-karmavibhanga] Among its subjects are t
 [^gretil-karmavibhanga]: Göttingen State and University Library. (n.d.). *Karmavibhaṅgopadeśa* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_karmavibhaGgopadeza.xml
 [^dsbc330]: University of the West. (n.d.). *Karmavibhaṅgopadeśaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/330
 [^dsbc448]: University of the West. (n.d.). *कर्मविभङ्गोपदेशः*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/448
-[^bdrc-pa8a7de7a]: Buddhist Digital Resource Center. (n.d.). *Mahāyāna-sūtra-saṃgrahaḥ (part 1)* (PA8A7DE7A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA8A7DE7A.md
+[^bdrc-pa8a7de7a]: Buddhist Digital Resource Center. (n.d.). *Karmavibhaṅgopadeśaḥ* (PA8A7DE7A) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA8A7DE7A.md
 [^iriab-12]: MEOBTIS. (n.d.). *Karmavibhaṅgopadeśa* [Digital transliteration of Kudo's edition, ARIRIAB 12, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/karmavibhangopadesa-part-xii.md
 [^iriab-13]: MEOBTIS. (n.d.). *Karmavibhaṅgopadeśa* [Digital transliteration of Kudo's edition, ARIRIAB 13, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/karmavibhangopadesa-part-xiii.md
 [^iriab-14]: MEOBTIS. (n.d.). *Karmavibhaṅgopadeśa* [Digital transliteration of Kudo's edition, ARIRIAB 14, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/karmavibhangopadesa-part-xiv.md

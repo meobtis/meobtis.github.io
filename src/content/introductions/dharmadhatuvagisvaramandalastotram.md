@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:P09079547
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn, rebuilt from the romanised Digital Sanskrit Buddhist Canon file; its record names Pandey's *Bauddha Stotra Saṃgraha* (Motilal Banarsidass, 1994).[^bdrc-p09079547]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Dharmadhātuvāgīśvaramaṇḍalastotra* is a short Sanskrit hymn of praise (*stotra*) in forty-five verses, mostly in the *anuṣṭubh* metre, ending with the colophon "śrī dharmadhātuvāgīśvaramaṇḍalastotraṃ samāptam". The Digital Sanskrit Buddhist Canon files it among the *stotra* devoted to Vāgīśvara, "Lord of Speech", an epithet of Mañjuśrī.[^dsbc203]
@@ -26,4 +26,4 @@ The record names no author or date. The text appears in Janardan Shastri Pandey'
 
 [^dsbc203]: University of the West. (n.d.). *Dharmadhātuvāgīśvaramaṇḍalastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/203
 [^dsbc689]: University of the West. (n.d.). *धर्मधातुवागीश्वरमण्डलस्तोत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/689
-[^bdrc-p09079547]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P09079547) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P09079547.md
+[^bdrc-p09079547]: Buddhist Digital Resource Center. (n.d.). *Dharmadhātuvāgīśvaramaṇḍalastotram* (P09079547) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P09079547.md

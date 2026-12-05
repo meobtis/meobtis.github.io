@@ -36,7 +36,7 @@ editions:
   - ref: bdrc:PB2AAF555
     history: >-
       A Buddhist Digital Resource Center e-text of Dutt's text (record dated 1984), rebuilt from the romanised DSBC file.[^bdrc-pb2aaf555]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Ajitasenavyākaraṇa* ("Ajitasena's Prediction") is a short sūtra whose colophon names it the *Ajitasenavyākaraṇanirdeśa*, a Mahāyāna sūtra.[^gretil-asv] It is known in Sanskrit from a complete manuscript found at Gilgit, an incomplete Central Asian manuscript now at St Petersburg (SI 2085) and three Central Asian fragments in the Hoernle Collection of the British Library; no Tibetan or Chinese translation is available for comparison.[^hirabayashi2015] The Gilgit manuscript, found in 1931, is dated to roughly the sixth or seventh century.[^wiki-ajitasena]
@@ -58,4 +58,4 @@ Dutt's edition appeared in the first volume of *Gilgit Manuscripts* (1939; repri
 [^hirabayashi2015]: Hirabayashi, J., Rasmussen, W. B., & Shomakhmadov, S. (2015). The *Ajitasenavyākaraṇa* from Central Asia and Gilgit. In S. Karashima & M. I. Vorobyova-Desyatovskaya (Eds.), *Buddhist manuscripts from Central Asia: The St. Petersburg Sanskrit fragments* (Vol. 1, pp. 85–143). Institute of Oriental Manuscripts of the Russian Academy of Sciences; International Research Institute for Advanced Buddhology, Soka University.
 [^iriab-asv-stp]: MEOBTIS. (n.d.). *Ajitasenavyākaraṇa* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/ajitasenavyakarana.md
 [^iriab-asv-g]: MEOBTIS. (n.d.). *Ajitasenavyākaraṇa (Gilgit manuscript)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/ajitasenavyakarana-gilgit.md
-[^bdrc-pb2aaf555]: Buddhist Digital Resource Center. (n.d.). *Gilgit Manuscripts* (PB2AAF555) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB2AAF555.md
+[^bdrc-pb2aaf555]: Buddhist Digital Resource Center. (n.d.). *Ajitasenavyākaraṇam* (PB2AAF555) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB2AAF555.md

@@ -24,7 +24,7 @@ editions:
   - ref: bdrc:P5335EF9C
     history: >-
       A Buddhist Digital Resource Center e-text of Vaidya's edition (1961), rebuilt from the romanised DSBC file.[^bdrc-p5335ef9c]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Arthaviniścayasūtra* is a short Buddhist discourse that gathers a long series of doctrinal categories under a single heading, the "exposition of the Dharma called the ascertainment of meanings". Its English title varies: the 84000 translation calls it *Distinctly Ascertaining the Meanings*,[^84000toh317] while N. H. Samtani rendered it as *Gathering the Meanings*.[^anandajoti2016] It is transmitted in Sanskrit manuscripts and in Tibetan and Chinese translations.
@@ -43,4 +43,4 @@ Alongside the Tibetan version there are two Chinese translations.[^84000toh317] 
 [^dsbc25]: University of the West. (n.d.). *Arthaviniścayasūtram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/25
 [^dsbc410]: University of the West. (n.d.). *अर्थविनिश्चयसूत्रम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/410
 [^iriab-avs]: MEOBTIS. (n.d.). *Arthaviniścayasūtra (fragment 3, Sackler Museum, Peking University)* [Digital transliteration, front matter]. MEOBTIS IRIAB repository. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/arthaviniscayasutra-sackler-fragment-3.md
-[^bdrc-p5335ef9c]: Buddhist Digital Resource Center. (n.d.). *Mahāyāna-sūtra-saṃgrahaḥ ( part 1)* (P5335EF9C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5335EF9C.md
+[^bdrc-p5335ef9c]: Buddhist Digital Resource Center. (n.d.). *Arthaviniścayasūtram* (P5335EF9C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P5335EF9C.md

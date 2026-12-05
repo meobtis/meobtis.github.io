@@ -33,7 +33,7 @@ editions:
       A Buddhist Digital Resource Center e-text in romanised form, titled *Śāntideva: Bodhicaryāvatāra*; its record names no printed edition or data entry. The text is divided into blocks of verses headed by chapter and verse numbers, which do not follow one another in chapter order.[^bdrc-p244d5f57]
   - ref: bdrc:P414BEB44
     history: >-
-      A Buddhist Digital Resource Center e-text of the root verses, catalogued under the title of P. L. Vaidya's edition with Prajñākaramati's commentary (Mithila Institute, 1960) and drawn from the Digital Sanskrit Buddhist Canon collection. The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p414beb44]
+      A Buddhist Digital Resource Center e-text of the root verses, whose record names P. L. Vaidya's edition (Mithila Institute, 1960), drawn from the Digital Sanskrit Buddhist Canon collection. The text was rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p414beb44]
   - ref: bdrc:PB997E889
     history: >-
       A Buddhist Digital Resource Center e-text drawn from the GRETIL collection, with data entry credited to members of the Digital Sanskrit Buddhist Canon Input Project; it carries the Sanskrit text in romanised form.[^bdrc-pb997e889]
@@ -51,8 +51,8 @@ editions:
       A Buddhist Digital Resource Center e-text of the Sanskrit text in Devanāgarī; its record gives only the label "7E92", with no printed edition or data entry.[^bdrc-i1187c7c4]
   - ref: bdrc:PA6676F62
     history: >-
-      A Buddhist Digital Resource Center e-text of the root verses in Devanāgarī, catalogued under the title of Vaidya's edition with Prajñākaramati's commentary; its record names no printed edition. The text was rebuilt from the Devanāgarī Digital Sanskrit Buddhist Canon file.[^bdrc-pa6676f62]
-updated: 2026-12-02
+      A Buddhist Digital Resource Center e-text of the root verses in Devanāgarī; its record names no printed edition. The text was rebuilt from the Devanāgarī Digital Sanskrit Buddhist Canon file.[^bdrc-pa6676f62]
+updated: 2026-12-05
 ---
 The *Bodhicaryāvatāra* ("Entering the Conduct of Awakening", commonly rendered in English as *The Way of the Bodhisattva*) is a Sanskrit poem in ten chapters, which leads the reader through the path of becoming a bodhisattva. In its most widely known form it has just over 900 verses.[^iep] It is sometimes also cited under the variant title *Bodhisattvacaryāvatāra*.
 
@@ -75,5 +75,5 @@ The most important Sanskrit commentary is Prajñākaramati's *Bodhicaryāvatāra
 [^bdrc-p414beb44]: Buddhist Digital Resource Center. (n.d.). *Bodhicaryāvatāra of Śāntideva with the Commentary Panjika of Prajnakaramati* (P414BEB44) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P414BEB44.md
 [^bdrc-pb997e889]: Buddhist Digital Resource Center. (n.d.). *Bodhicaryāvatāra* (PB997E889) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB997E889.md
 [^bdrc-pf0e2adc8]: Buddhist Digital Resource Center. (n.d.). *Bodhicaryāvatāra* (PF0E2ADC8) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PF0E2ADC8.md
-[^bdrc-i1187c7c4]: Buddhist Digital Resource Center. (n.d.). *7E92* (I1187C7C4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/I1187C7C4.md
+[^bdrc-i1187c7c4]: Buddhist Digital Resource Center. (n.d.). *Bodhicaryāvatāra* (I1187C7C4) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/I1187C7C4.md
 [^bdrc-pa6676f62]: Buddhist Digital Resource Center. (n.d.). *Bodhicaryāvatāra of Śāntideva with the Commentary Panjika of Prajnakaramati* (PA6676F62) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PA6676F62.md

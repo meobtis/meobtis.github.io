@@ -27,7 +27,7 @@ editions:
   - ref: bdrc:PE5FCCD8C
     history: >-
       The Devanāgarī Buddhist Digital Resource Center e-text of the Nepalese edition, rebuilt from the DSBC Devanāgarī file.[^bdrc-pe5fccd8c]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Āryaśrīgrahamātṛkā nāma dhāraṇī* is a short Sanskrit Buddhist protective text. It opens with a salutation to the liberated Grahamātṛkā and the formula "Thus have I heard", placing the Buddha in the great city of Aḍakavatī among gods, nāgas, yakṣas and the planetary deities, together with a great assembly of bodhisattvas headed by Vajrapāṇi.[^dsbc862]
@@ -40,5 +40,5 @@ The digital texts derive from two printed editions, a Nepalese one named in the 
 [^dsbc863]: University of the West. (n.d.). *Āryaśrīgrahamātṛkā nāma dhāraṇī* [Devanagari version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/863
 [^gretil-grahamatrka]: Göttingen State and University Library. (n.d.). *Grahamātṛkādhāraṇī* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_grahamAtRkAdhAraNI.xml
 [^bdrc-pcdefedfb]: Buddhist Digital Resource Center. (n.d.). *Āryaśrīgrahamātṛkā nāma dhāraṇī* (PCDEFEDFB) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PCDEFEDFB.md
-[^bdrc-pe5fccd8c-iast]: Buddhist Digital Resource Center. (n.d.). *आर्यश्री ग्रहमातृका नाम धारणी* (PE5FCCD8C) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE5FCCD8C.md
+[^bdrc-pe5fccd8c-iast]: Buddhist Digital Resource Center. (n.d.). *Āryaśrī grahamātṛkā nāma dhāraṇī* (PE5FCCD8C) [E-text, transliteration]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE5FCCD8C.md
 [^bdrc-pe5fccd8c]: Buddhist Digital Resource Center. (n.d.). *आर्यश्री ग्रहमातृका नाम धारणी* (PE5FCCD8C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/devanagari/PE5FCCD8C.md

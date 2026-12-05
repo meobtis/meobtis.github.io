@@ -32,7 +32,7 @@ editions:
   - ref: bdrc:PB7EBD2BC
     history: >-
       A Buddhist Digital Resource Center e-text of Pandey's text (1994), of DSBC origin; the text shown here is rebuilt from the romanised DSBC file.[^bdrc-pb7ebd2bc]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Śatapañcāśatka*, "the hundred and fifty [verses]", also titled *Adhyardhaśataka* ("one and a half hundred") and *Prasādapratibhodbhava* ("inspired by faith"), is a hymn in praise of the Buddha attributed to the poet Mātṛceṭa; the GRETIL text is headed with both the first and the last of these names.[^gretil-sata][^khoroche][^jayaswal1973] Despite the title the work has 152 verses, or 153 in some versions, and it survives in Sanskrit, Tibetan and Chinese.[^dhammika1989][^khoroche]
@@ -59,4 +59,4 @@ Jens-Uwe Hartmann observes that hymns to the Buddha were very popular in the mon
 [^hartmann2002stotra]: Hartmann, J.-U. (2002). Buddhastotras by Mātṛceṭa. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 2, pp. 305–311). Hermes Publishing. https://hermesorder.no/docs/BMSC_2_2002.pdf
 [^hartmann2016ppu]: Hartmann, J.-U. (2016). Another fragment of Mātṛceṭa's Prasādapratibhodbhava. In J. Braarvig (Ed.), *Buddhist manuscripts in the Schøyen Collection* (Vol. 4, pp. 359–360). Hermes Publishing. https://hermesorder.no/docs/BMSC_4_2016.pdf
 [^bdrc-pdd211c38]: Buddhist Digital Resource Center. (n.d.). *Mātṛceṭa: Śatapañcāśatka* (PDD211C38) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PDD211C38.md
-[^bdrc-pb7ebd2bc]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (PB7EBD2BC) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB7EBD2BC.md
+[^bdrc-pb7ebd2bc]: Buddhist Digital Resource Center. (n.d.). *Adhyardhaśatakaṃ nāma stotram* (PB7EBD2BC) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PB7EBD2BC.md

@@ -21,6 +21,8 @@ alsoIndexed:
   - sa_harSadeva-nAgAnanda
   # Jñānaśrīmitra's Vṛttamālāstuti
   - sa_jJAnazrImitra-vRttamAlAstuti
+  # The medical Yogaśataka ascribed to Nāgārjuna, which DSBC also has
+  - sa_yogazataka
 ---
 
 Text from GRETIL, the Göttingen Register of Electronic Texts in Indian Languages, maintained by the Göttingen State and University Library (SUB Göttingen), and its contributors named in the edition details.

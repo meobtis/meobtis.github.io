@@ -23,14 +23,14 @@ editions:
   - ref: bdrc:P949AF17B-iast
     history: >-
       A machine transliteration (Aksharamukha 2.3) into IAST of the Devanāgarī e-text rebuilt from DSBC; the Devanāgarī text is the authoritative one.[^bdrc-p949af17b]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Mañjuvajramukhyākhyāna* is a Sanskrit ritual manual belonging to the Jñānapāda school of the *Guhyasamāja Tantra*, as the subtitle of Kimiaki Tanaka's 2018 study describes it. His book gives an introduction, the Sanskrit text in roman script and related studies, with a section on a Cambridge manuscript.[^tanaka2018] The Digital Sanskrit Buddhist Canon, which takes its text from this book, files the work among the commentaries on Mahāyoga tantras.[^dsbc854]
 
 The Jñānapada tradition is one of the two main commentarial traditions on the *Guhyasamāja Tantra*. Its central deity is the yellow Mañjuvajra, a form of Mañjuśrī, in a maṇḍala of nineteen deities.[^wiki-gst]
 
-The text opens with a salutation to Vajrasattva and a verse of homage, and then sets out the practice in brief prose and mantras. It covers purification with syllables and coloured light, purification of the hands, the consecration of the conch, the cultivation of goodwill, compassion, happiness for others and equanimity, a protective ground, wall and canopy of vajras, entry into emptiness, and the construction of a square palace with four doors. The practitioner visualises Mañjuvajra with three faces and six arms, joined with his consort. The placing (*nyāsa*) of Buddhas, collections and elements on the body, the repetition of mantras and offerings of food (*bali*) follow.[^dsbc854]
+The text opens with a salutation to Vajrasattva and a verse of homage, and then sets out the practice in brief prose and mantras. It covers purification with syllables and coloured light, purification of the hands, the consecration of the conch, the cultivation of goodwill, compassion, happiness for others and equanimity, a protective ground, wall and canopy of vajras, entry into emptiness, and the construction of a square palace with four doors. The practitioner visualises Mañjuvajra with three faces and six arms, joined with his consort. The placing (*nyāsa*) of Buddhas, collections and components on the body, the repetition of mantras and offerings of food (*bali*) follow.[^dsbc854]
 
 Several passages recur in a second form with different spellings. Closing lines naming the work as completed are followed by further matter on the maṇḍala, and the digital copy breaks off in the middle of a word.[^dsbc854]
 

@@ -31,7 +31,7 @@ editions:
   - ref: bdrc:P8DF835E8
     history: >-
       A Buddhist Digital Resource Center e-text that BDRC records as coming from GRETIL, with data entry by members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-p8df835e8]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Tarkabhāṣā* is a short Sanskrit handbook of Buddhist epistemology and logic (*pramāṇa*), attributed to the monk and scholar Mokṣākaragupta. Its opening verse pays homage to the teacher and the Lord of the World (Lokeśa) and states that the work is composed so that the view of Dharmakīrti may be heard by beginners of modest intelligence.[^gretil-tarkabhasa] It is therefore a primer in the tradition of Dharmakīrti rather than an independent treatise.

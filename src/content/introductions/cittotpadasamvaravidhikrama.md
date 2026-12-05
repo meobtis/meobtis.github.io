@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PA16C5351
     history: >-
       A Buddhist Digital Resource Center e-text of the text as in GRETIL; its record credits the data entry to members of the Digital Sanskrit Buddhist Canon Input Project.[^bdrc-pa16c5351]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Cittotpādasaṃvaravidhikrama* ("The Procedure for Generating the Aspiration and Taking the Vow") is a short Sanskrit prose work, with a few verses, that sets out a liturgy for giving rise to the aspiration to awakening (*bodhicitta*) and then receiving the bodhisattva vows. Both digital editions attribute it to Dīpaṃkaraśrījñāna, the Bengali master better known as Atīśa.[^gretil-citto][^dsbc264] The text opens with a salutation to Mañjuśrī and two introductory verses, and then moves through the stages of the ceremony.[^gretil-citto]
@@ -34,9 +34,12 @@ A second part sets out how to receive the bodhisattva vow from a qualified spiri
 
 Atīśa (c. 982–1054) is generally said to have travelled from Vikramaśīla to Tibet in 1040.[^wiki-atisa] The closing lines of the text record that it was translated by the monk Kuśalamati (dGe ba'i blo gros) together with the Indian preceptor, and later revised by the monk Jayaśīla (Tshul khrims rgyal ba), a note that belongs to its Tibetan translation.[^gretil-citto] The Digital Sanskrit Buddhist Canon takes its text from Negi's edition of the *Ekādaśagrantha*, "eleven works" of Atīśa.[^dsbc264]
 
+The Sanskrit read here is not transmitted from an Indian manuscript: it belongs to the volume of eleven treatises by Atiśa that Ramesh Chandra Negi restored into Sanskrit, translated and edited, and published at Sarnath in 1992.[^cinii-negi]
+
 [^gretil-citto]: Göttingen State and University Library. (n.d.). *Cittotpādasaṃvaravidhikrama* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dIpaMkarazrIjJAna-cittotpAdasaMvaravidhikrama.xml
 [^dsbc264]: University of the West. (n.d.). *Cittotpādasaṃvaravidhikramaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/264
 [^dsbc551]: University of the West. (n.d.). *चित्तोत्पादसंवरविधिक्रमः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/551
 [^wiki-atisa]: Wikipedia contributors. (n.d.). Atiśa. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Ati%C5%9Ba
-[^bdrc-p3a11a079]: Buddhist Digital Resource Center. (n.d.). *Atisha-virachita Ekadasagrantha* (P3A11A079) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P3A11A079.md
+[^bdrc-p3a11a079]: Buddhist Digital Resource Center. (n.d.). *Cittotpādasaṃvaravidhikramaḥ* (P3A11A079) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P3A11A079.md
 [^bdrc-pa16c5351]: Buddhist Digital Resource Center. (n.d.). *Cittotpādasaṃvaravidhikrama* (PA16C5351) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PA16C5351.md
+[^cinii-negi]: Atīśa. (1992). *Atīśaviracitā ekādaśagranthāḥ* [Eleven treatises by Atiśa] (R. C. Negi, Ed. & Trans.; Bhoṭa-Bhāratīya-granthamālā 24). Central Institute of Higher Tibetan Studies. https://ci.nii.ac.jp/ncid/BA22822029

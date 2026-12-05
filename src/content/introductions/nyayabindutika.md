@@ -11,7 +11,7 @@ editions:
   - ref: bdrc:PE6C8C44B
     history: >-
       A Buddhist Digital Resource Center e-text of the same combined text from the GRETIL collection, with data entry credited to members of the Digital Sanskrit Buddhist Canon Input Project; it names no printed edition.[^bdrc-pe6c8c44b]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Nyāyabindu* ("Drop of Reasoning") is a short treatise by the Buddhist epistemologist Dharmakīrti.[^tillemans2011] In Erich Frauwallner's proposed order of Dharmakīrti's works, as summarised in the Stanford Encyclopedia of Philosophy, the root text follows the *Pramāṇavārttika* and *Pramāṇaviniścaya* and precedes the *Hetubindu* and the *Vādanyāya*.[^tillemans2011]
@@ -22,5 +22,5 @@ Dharmottara opens with a verse praising the words of the Sugata, the conqueror o
 
 [^gretil-nyayabindu-comm]: Göttingen State and University Library. (n.d.). *Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-nyAyabinduprakaraNa-comm.xml
 [^tillemans2011]: Tillemans, T. (2026). Dharmakīrti. In E. N. Zalta & U. Nodelman (Eds.), *The Stanford encyclopedia of philosophy*. Stanford University. Retrieved November 13, 2026, from https://plato.stanford.edu/entries/dharmakiirti/
-[^bdrc-pe6c8c44b]: Buddhist Digital Resource Center. (n.d.). *Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and* (PE6C8C44B) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE6C8C44B.md
+[^bdrc-pe6c8c44b]: Buddhist Digital Resource Center. (n.d.). *Nyāyabinduprakaraṇa with Vinītadeva's Nyāyabinduvistaraṭīkā (Śiṣyahita) and Dharmottara's Nyāyabinduṭīkā* (PE6C8C44B) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PE6C8C44B.md
 [^east-vinitadeva]: EAST: Epistemology and Argumentation in South Asia and Tibet. (n.d.). *Nyāyabinduṭīkā by Vinītadeva*. Retrieved December 2, 2026, from https://east.ikga.oeaw.ac.at/data/11/28

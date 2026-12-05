@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:PACCFC1EF
     history: >-
       A Buddhist Digital Resource Center e-text rebuilt from the romanised Digital Sanskrit Buddhist Canon file; its record names Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, part 1 (1961).[^bdrc-paccfc1ef]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Dharmasaṃgraha* is a short Sanskrit compilation of Buddhist technical terms. In the form printed by P. L. Vaidya it consists of 140 numbered entries, each a list of items, introduced by a brief verse of homage to the Three Jewels, and it closes with a colophon stating that this *Dharmasaṃgraha* was composed by Nāgārjuna.[^gretil-dhs] Kenjiu Kasawara prepared an edition, completed after his death by F. Max Müller and H. Wenzel and published at Oxford in 1885, with prefatory matter and notes in English.[^nii1885]
@@ -36,4 +36,4 @@ The entries are enumerations in the manner of an abhidharmic or lexical handbook
 [^nii1885]: Kasawara, K., Müller, F. M., & Wenzel, H. (Eds.). (1885). *The Dharma-saṃgraha: An ancient collection of Buddhist technical terms* (Anecdota Oxoniensia, Aryan Series, Vol. 1, Pt. 5). Clarendon Press. https://ci.nii.ac.jp/ncid/BA05345502
 [^wiki-nagarjuna]: Wikipedia contributors. (n.d.). Nagarjuna. In *Wikipedia*. Retrieved December 2, 2026, from https://en.wikipedia.org/wiki/Nagarjuna
 [^bdrc-p7545482f]: Buddhist Digital Resource Center. (n.d.). *Dharmasaṃgraha* (P7545482F) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P7545482F.md
-[^bdrc-paccfc1ef]: Buddhist Digital Resource Center. (n.d.). *Mahāyāna-sūtra-saṃgrahaḥ ( part 1)* (PACCFC1EF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PACCFC1EF.md
+[^bdrc-paccfc1ef]: Buddhist Digital Resource Center. (n.d.). *Dharmasaṃgrahaḥ* (PACCFC1EF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PACCFC1EF.md

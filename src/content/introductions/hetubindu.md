@@ -3,6 +3,7 @@ title: Hetubindu
 englishTitle: Drop of Logical Reasons
 refs:
   - gretil:sa_dharmakIrti-hetubindu-edsteinkellner
+  - gretil:sa_dharmakIrti-hetubindu
   - dsbc:288
   - dsbc:525
   - bdrc:P83B58385
@@ -12,6 +13,9 @@ editions:
   - ref: gretil:sa_dharmakIrti-hetubindu-edsteinkellner
     history: >-
       The GRETIL text follows the Sanskrit reconstruction in Ernst Steinkellner's edition of the Tibetan text and reconstructed Sanskrit (Vienna, 1967). It was keyed by Motoi Ono and normalised and converted to TEI by Reinhold Grünendahl and Maximilian Mehner.[^gretil-hetubindu]
+  - ref: gretil:sa_dharmakIrti-hetubindu
+    history: >-
+      A second GRETIL text gives as its source P. P. Gokhale's *Hetubindu of Dharmakirti* (Delhi: Sri Satguru Publications, 1997), pp. 1–94, with numbered paragraphs. It was keyed and contributed by members of the Digital Sanskrit Buddhist Canon Input Project; Reinhold Grünendahl made the initial normalisation and conversion, and Maximilian Mehner the TEI-conformant markup.[^gretil-hetubindu-gokhale]
   - ref: dsbc:288
     history: >-
       The romanised DSBC text is recorded as based on P. P. Gokhale's *Hetubindu of Dharmakirti* (Sri Satguru Publications, India, 1997). It was input by DSBC staff in 2007 and proofread by Miroj Shakya.[^dsbc288]
@@ -24,7 +28,7 @@ editions:
   - ref: bdrc:PD87EB27B
     history: >-
       A Buddhist Digital Resource Center e-text of Gokhale's 1997 publication, recorded as coming from the Digital Sanskrit Buddhist Canon; its text is taken from the romanised DSBC file.[^bdrc-pd87eb27b]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Hetubindu* ("Drop of Logical Reasons") is a work on logic and epistemology by Dharmakīrti. It is one of seven treatises attributed to him, and in the order of composition worked out by Frauwallner it comes after the *Nyāyabindu* and before the *Vādanyāya*.[^tillemans] The publisher of the recent Sanskrit edition places it in Dharmakīrti's middle period, around 600 CE.[^steinkellner2016]
@@ -42,3 +46,4 @@ Dharmakīrti's own dates remain debated, with proposals including 600–660 (Fra
 [^dsbc525]: University of the West. (n.d.). *हेतुबिन्दुः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/525
 [^bdrc-p83b58385]: Buddhist Digital Resource Center. (n.d.). *Hetubindu* (P83B58385) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P83B58385.md
 [^bdrc-pd87eb27b]: Buddhist Digital Resource Center. (n.d.). *Hetubindu of Dharmakirti* (PD87EB27B) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/PD87EB27B.md
+[^gretil-hetubindu-gokhale]: Göttingen State and University Library. (n.d.). *Hetubindu (Gokhale edition)* [TEI XML]. GRETIL. Retrieved December 5, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmakIrti-hetubindu.xml

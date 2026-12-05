@@ -10,8 +10,8 @@ editions:
       The romanised text was input and proofread by Miroj Shakya in 2023, supplied by the Nagarjuna Institute of Buddhist Studies and sponsored by the University of the West. The record gives no printed edition, editor or publisher.[^dsbc915]
   - ref: dsbc:914
     history: >-
-      The Devanāgarī version has the same input and proofreading credits (Miroj Shakya, 2023; supplier Nagarjuna Institute of Buddhist Studies; sponsor University of the West) and likewise names no printed source. Its title renders the English-language form of the romanised title in Devanāgarī script.[^dsbc914]
-updated: 2026-12-02
+      The Devanāgarī version has the same input and proofreading credits (Miroj Shakya, 2023; supplier Nagarjuna Institute of Buddhist Studies; sponsor University of the West) and likewise names no printed source.[^dsbc914]
+updated: 2026-12-05
 ---
 
 The *Niṣpannakrama* ("completion process") of the *Vajrācāryanayottama* is a Sanskrit treatise in prose and verse that the Digital Sanskrit Buddhist Canon files under commentaries on Mahāyoga tantras. Its closing lines mark the end of the *Vajrācāryanayottama* and name it as a work of the master of the maṇḍala, the paṇḍita Rāhulagupta. The record gives no printed edition, editor or publisher.[^dsbc915]

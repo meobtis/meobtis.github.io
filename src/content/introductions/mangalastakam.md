@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:P2DE1D2CF
     history: >-
       A Buddhist Digital Resource Center e-text of Pandey's edition (Motilal Banarsidass, 1994), rebuilt from the romanised DSBC file.[^bdrc-p2de1d2cf]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Maṅgalāṣṭakam* ("Eight Verses of Auspiciousness") is a short Sanskrit stotra, or hymn of praise. The Digital Sanskrit Buddhist Canon files it among the hymns to the eight great bodhisattvas and gives as its source Janardan Shastri Pandey's *Bauddha Stotra Saṃgraha*, published by Motilal Banarsidass in 1994.[^dsbc117]
@@ -26,4 +26,4 @@ The text closes with its title and names no author. In the last verse the editio
 
 [^dsbc117]: University of the West. (n.d.). *Maṅgalāṣṭakam*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/117
 [^dsbc626]: University of the West. (n.d.). *मङ्गलाष्टकम्*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/626
-[^bdrc-p2de1d2cf]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P2DE1D2CF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2DE1D2CF.md
+[^bdrc-p2de1d2cf]: Buddhist Digital Resource Center. (n.d.). *Maṅgalāṣṭakam* (P2DE1D2CF) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P2DE1D2CF.md

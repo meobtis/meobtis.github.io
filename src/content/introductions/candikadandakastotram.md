@@ -15,7 +15,7 @@ editions:
   - ref: bdrc:P4F817591
     history: >-
       A Buddhist Digital Resource Center e-text of the hymn, rebuilt from the romanised Digital Sanskrit Buddhist Canon file; its record names Pandey's *Bauddha Stotra Saṃgraha* (1994).[^bdrc-p4f817591]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Caṇḍikādaṇḍakastotram* ("hymn to Caṇḍikā in the daṇḍaka style") is a brief stotra, or hymn of praise, in nine verses. It opens with a homage to the goddess Caṇḍikā (*om namaḥ śrīcaṇḍikāyai*) and closes with a colophon marking the end of the hymn. In the Digital Sanskrit Buddhist Canon it is filed under the stotra section, in a group of hymns to Ugratārā.[^dsbc200]
@@ -24,4 +24,4 @@ The text describes a fearsome goddess, addressed variously as Caṇḍī, Ugraca
 
 [^dsbc200]: University of the West. (n.d.). *Caṇḍikādaṇḍakastotram*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/200
 [^dsbc635]: University of the West. (n.d.). *चण्डिकादण्डकस्तोत्रम्* [Devanāgarī version]. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/635
-[^bdrc-p4f817591]: Buddhist Digital Resource Center. (n.d.). *Bauddha Stotra Saṃgraha* (P4F817591) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4F817591.md
+[^bdrc-p4f817591]: Buddhist Digital Resource Center. (n.d.). *Caṇḍikādaṇḍakastotram* (P4F817591) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4F817591.md

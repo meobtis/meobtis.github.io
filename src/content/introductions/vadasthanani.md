@@ -12,7 +12,7 @@ editions:
   - ref: sarit:vadasthana-iast
     history: >-
       A machine transliteration into IAST of the Devanāgarī SARIT edition of the same text; the Devanāgarī version is the authoritative one.[^sarit-vadasthana]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Vādasthānāni* ("Topics of Debate") is a short Sanskrit work attributed to Jitāri, a Buddhist philosopher of the Dharmakīrti tradition who is placed in the later tenth century and is said to have been associated with Vikramaśilā.[^wiki-jitari] It opens with a verse saying that, out of deference to the buddhas and according to the author's understanding, learning and memory, some topics of debate are to be written down.[^sarit-vadasthana]
@@ -22,4 +22,4 @@ The surviving text has two main refutations. The first rejects the real universa
 According to a summary of Junjie Chu's work on Jitāri, the *Vādasthānāni* follows Dharmakīrti's consciousness-only system and mainly refutes non-Buddhist theories from a Yogācāra standpoint.[^wiki-jitari]
 
 [^sarit-vadasthana]: SARIT. (n.d.). *Vādasthānāni* [TEI XML, sarit-corpus]. GitHub. Retrieved November 13, 2026, from https://github.com/sarit/SARIT-corpus/blob/1eac9ee0b055c8d11147edac4a75c76008ccc363/vadasthana.xml
-[^wiki-jitari]: Wikipedia contributors. (n.d.). Jitāri. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Jit%C4%81ri
+[^wiki-jitari]: Wikipedia contributors. (n.d.). Jitāri. In *Wikipedia*. Retrieved November 13, 2026, from https://en.wikipedia.org/wiki/Jitari

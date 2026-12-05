@@ -23,7 +23,7 @@ editions:
   - ref: bdrc:P9773819C
     history: >-
       Buddhist Digital Resource Center e-text P9773819C, recorded as taken from the GRETIL collection, with data entry credited to Richard Mahoney.[^bdrc-p9773819c]
-updated: 2026-12-02
+updated: 2026-12-05
 ---
 
 The *Lokātītastava* ("Hymn to the One Who Has Transcended the World") is a Sanskrit hymn of twenty-eight verses addressed to the Buddha, whom the opening words salute as *lokātīta*, "gone beyond the world".[^gretil-lokatita] It is widely attributed to Nāgārjuna as one of the four hymns of the *Catuḥstava* ("Four Hymns"), the others being the *Niraupamyastava*, the *Acintyastava* and the *Paramārthastava*.[^wiki-nagarjuna]
@@ -40,7 +40,7 @@ A Sanskrit commentary on the hymns, the *Catuḥstotravivaraṇa*, survives in a
 [^gretil-lokatita]: Göttingen State and University Library. (n.d.). *Lokātītastava* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-lokAtItastava.xml
 [^dsbc153]: University of the West. (n.d.). *Lokātītastavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/153
 [^dsbc670]: University of the West. (n.d.). *लोकातीतस्तवः*. Digital Sanskrit Buddhist Canon. Retrieved December 2, 2026, from https://www.dsbcproject.org/canon-text/book/670
-[^iriab-cstv1]: MEOBTIS. (n.d.). *Catuḥstotravivaraṇa* (ARIRIAB 24) [Digital edition record]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/catuhstotravivarana-fols-1v-5v.md
-[^iriab-cstv2]: MEOBTIS. (n.d.). *Catuḥstotravivaraṇa* (ARIRIAB 26) [Digital edition record]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/catuhstotravivarana-part-xxvi.md
+[^iriab-cstv1]: MEOBTIS. (n.d.). *Catuḥstotravivaraṇa (fols. 1v1–5v5, on Lokātītastava 1–13; colophon 47r–v)* [Digital edition record]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/catuhstotravivarana-fols-1v-5v.md
+[^iriab-cstv2]: MEOBTIS. (n.d.). *Catuḥstotravivaraṇa (folios 6r1–13r5): Commentary on Lokātītastava 14–28* [Digital edition record]. GitHub. Retrieved December 1, 2026, from https://github.com/meobtis/iriab/blob/main/texts/romanized/catuhstotravivarana-part-xxvi.md
 [^bdrc-p4eca41d8]: Buddhist Digital Resource Center. (n.d.). *Lokātītastavaḥ* (P4ECA41D8) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P4ECA41D8.md
 [^bdrc-p9773819c]: Buddhist Digital Resource Center. (n.d.). *Lokātītastava* (P9773819C) [E-text, Markdown conversion]. GitHub. Retrieved December 2, 2026, from https://github.com/meobtis/bdrc/blob/main/texts/romanized/P9773819C.md

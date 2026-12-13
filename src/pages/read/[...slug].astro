@@ -107,7 +107,6 @@ const jsonLd = {
 		description: intro
 			? descriptions.text('descriptionWithIntroduction', { summary: intro.data.summary })
 			: descriptions.text('description'),
-		tableOfContents: false,
 		pagefind: searchable,
 		editUrl: false,
 		lastUpdated: false,
@@ -118,6 +117,14 @@ const jsonLd = {
 			{ tag: 'script', attrs: { type: 'application/ld+json' }, content: JSON.stringify(jsonLd) },
 		],
 	}}
+	headings={
+		intro
+			? [
+					{ depth: 2, slug: 'introduction', text: 'Introduction' },
+					{ depth: 2, slug: 'text', text: 'Text' },
+				]
+			: []
+	}
 >
 	<div class="meta" data-pagefind-ignore>
 		{intro?.data.englishTitle && <p class="english-title">{intro.data.englishTitle}</p>}

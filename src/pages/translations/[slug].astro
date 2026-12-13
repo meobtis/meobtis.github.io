@@ -31,10 +31,17 @@ const description = text.text('description');
 	frontmatter={{
 		title: item.title,
 		description,
-		tableOfContents: false,
 		editUrl: false,
 		lastUpdated: false,
 	}}
+	headings={
+		intro
+			? [
+					{ depth: 2, slug: 'introduction', text: 'Introduction' },
+					{ depth: 2, slug: 'text', text: 'Translation' },
+				]
+			: []
+	}
 >
 	<TranslationView slug={item.slug} />
 </StarlightPage>

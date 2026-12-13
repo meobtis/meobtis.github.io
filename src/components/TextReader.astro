@@ -37,7 +37,7 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 	import { Marked } from 'marked';
 	import markedFootnote from 'marked-footnote';
 	import { parse as parseYaml } from 'yaml';
-	import { scrollToAnchor } from '../lib/reader';
+	import { scrollToAnchor, syncPageToc } from '../lib/reader';
 
 	// Labels for the front-matter fields worth showing; others are listed under their own names.
 	const FIELDS: Record<string, string> = {
@@ -237,6 +237,7 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 					.replace(/(data-note-backref[^>]*>)↩/g, '$1↑');
 				body.append(inSections(DOMPurify.sanitize(html, { RETURN_DOM_FRAGMENT: true })));
 				this.buildToc(body);
+				syncPageToc();
 				status.remove();
 				scrollToAnchor(body);
 			} catch (err) {

@@ -51,7 +51,7 @@ const switchId = 'interlinear-switch';
 	import DOMPurify from 'dompurify';
 	import { Marked, type MarkedExtension } from 'marked';
 	import markedFootnote from 'marked-footnote';
-	import { scrollToAnchor } from '../lib/reader';
+	import { scrollToAnchor, syncPageToc } from '../lib/reader';
 
 	const headings: MarkedExtension = {
 		gfm: true,
@@ -256,7 +256,10 @@ const switchId = 'interlinear-switch';
 				}
 				view.loading = false;
 				showStatus();
-				if (view.loaded && view === selected) scrollToAnchor(view.element);
+				if (view.loaded && view === selected) {
+					syncPageToc();
+					scrollToAnchor(view.element);
+				}
 			};
 
 			const apply = (showInterlinear: boolean, syncUrl: boolean) => {
@@ -271,7 +274,8 @@ const switchId = 'interlinear-switch';
 				if (il) il.hidden = !useIl;
 
 				selected = useIl ? ilView! : enView;
-				void load(selected);
+				if (selected.loaded) syncPageToc();
+				else void load(selected);
 				showStatus();
 
 				if (syncUrl && input) {

@@ -5,6 +5,7 @@ The repository must be human editable and maintainable.
 - All content is Markdown in `src/content`, with YAML front matter for structured fields: page prose, titles,
   descriptions, notes, curated lists and their order. `src/content/README.md` says which file holds what.
 - Order is set in front matter that a person edits, never in code.
+- Never order texts alphabetically — always follow a logical, canonical, or chronological sequence (in `src/content/orders/` and `src/content/docs/path.mdx`), and never offer an A–Z order toggle on category pages.
 - Components, pages and scripts hold layout and logic only. Short interface labels may stay in components.
 - `src/data/` holds only generated indexes; never edit them by hand.
 

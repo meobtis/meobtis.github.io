@@ -1,6 +1,7 @@
-// Optional reading orders for a category (src/content/orders): a curated sequence of works in groups, shown on its own
-// page beside the default A–Z list. Works are named by any edition reference, so the files stay valid when titles
-// change. Unplaced works follow, A–Z, under "Other works".
+// Reading orders for a category (src/content/orders): a curated logical sequence of works in groups.
+// The first order (lowest `order` number) is shown directly on /texts/<group>/<category>/; any additional
+// orders for the same category get their own page at /texts/<group>/<category>/<id>/. Works are named by
+// any edition reference, so the files stay valid when titles change. Unplaced works follow under "Other works".
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { marked } from 'marked';
 import { catalog, type Work } from './catalog';
@@ -67,6 +68,11 @@ export async function ordersOf(categoryKey: string, works: Work[]): Promise<Orde
 		});
 		const rest = works.filter((w) => !placed.has(w));
 		if (rest.length) groups.push({ heading: 'Other works', works: rest, badges: new Map() });
-		return { id: o.id, label: o.label, note: marked.parseInline(entry.body?.trim() ?? '') as string, groups };
+		return {
+			id: o.id,
+			label: o.label,
+			note: marked.parseInline(entry.body?.trim() ?? '') as string,
+			groups,
+		};
 	});
 }

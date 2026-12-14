@@ -15,7 +15,7 @@ front matter at the top of each file (between the `---` lines); running text is 
 | The wording of each source's link to its original, or no link | `links` in [pages/reader-terms.md](pages/reader-terms.md) |
 | **The order of the section headings** within a category (the tantra classes) | `sections` in [pages/category.md](pages/category.md) |
 | The footer, the line under an introduction, search descriptions, the site's full name and the picture credit | [pages/](pages) |
-| A reading order within a category | [orders/](orders) (one file per order) |
+| A reading order within a category (the first order is shown by default; never offer A–Z) | [orders/](orders) (one file per order) |
 | Which texts a commentary belongs to, and **the order of the commentaries** | [catalogue/commentaries.md](catalogue/commentaries.md) |
 | Categories and their order | [categories/](categories) (one file per group) |
 | A source's name, credit, terms and links, and the order of editions | [sources/](sources) |

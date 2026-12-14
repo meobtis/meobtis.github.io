@@ -31,7 +31,8 @@ interface Props {
 const { group, category, orderId } = Astro.props;
 const works = worksIn(group, category);
 const orders = await ordersOf(`${group.id}/${category.id}`, works);
-const order = orders.find((o) => o.id === orderId);
+const order = orderId ? orders.find((o) => o.id === orderId) : orders[0];
+const altLabel = orderId && order ? order.label.toLowerCase() : undefined;
 const editions = works.reduce((n, w) => n + w.editions.length, 0);
 // Only the sources that have an edition of a work in this category, in the catalogue's order.
 const present = new Set(works.flatMap((w) => w.editions.map((e) => e.source)));
@@ -88,10 +89,10 @@ const jsonLd = {
 
 <StarlightPage
 	frontmatter={{
-		title: order ? `${category.label}: ${order.label.toLowerCase()}` : category.label,
+		title: altLabel ? `${category.label}: ${altLabel}` : category.label,
 		description: text.text('description'),
 		head: [
-			{ tag: 'title', content: `${category.label}${order ? ` (${order.label.toLowerCase()})` : ''}: Buddhist texts in Sanskrit | MEOBTIS` },
+			{ tag: 'title', content: `${category.label}${altLabel ? ` (${altLabel})` : ''}: Buddhist texts in Sanskrit | MEOBTIS` },
 			{ tag: 'script', attrs: { type: 'application/ld+json' }, content: JSON.stringify(jsonLd) },
 		],
 	}}
@@ -99,7 +100,7 @@ const jsonLd = {
 >
 	<p set:html={text.inline()} />
 	<p class="breadcrumb"><a href="/texts/">Texts</a> › {group.label}</p>
-	{orders.length > 0 && <OrderSwitch group={group} category={category} orders={orders} current={order} />}
+	{orders.length > 1 && <OrderSwitch group={group} category={category} orders={orders} current={order} />}
 	{order && <p class="order-note" set:html={order.note} />}
 	{
 		order

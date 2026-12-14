@@ -78,7 +78,7 @@ export const collections = {
 			/** The last part of the order's address. */
 			id: z.string(),
 			label: z.string(),
-			/** Where a category has several orders, which comes first. */
+			/** Where a category has several orders, which comes first (the first is the category's default page). */
 			order: z.number(),
 			groups: z.array(
 				z.strictObject({

@@ -83,10 +83,10 @@ export function syncPageToc() {
 	if (!hosts.length || !main) return;
 
 	const minH = parseInt(hosts[0].dataset.minH || '2', 10);
-	const maxH = parseInt(hosts[0].dataset.maxH || '3', 10);
+	const maxH = parseInt(hosts[0].dataset.maxH || '6', 10);
 	const selector = Array.from({ length: maxH - minH + 1 }, (_, i) => `h${minH + i}`).join(',');
 	const headings = [...main.querySelectorAll<HTMLElement>(selector)].filter(
-		(h) => !h.closest('[hidden]') && !h.closest('nav'),
+		(h) => !h.closest('[hidden]') && !h.closest('nav') && !h.closest('details:not([open])'),
 	);
 
 	const usedIds = new Set(

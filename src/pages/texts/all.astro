@@ -36,8 +36,12 @@ const text = await page('texts-all', { total: catalog.works.length });
 	frontmatter={{
 		title: text.text('title'),
 		description: text.text('description'),
-		tableOfContents: false,
 	}}
+	headings={sorted.map(([l, works]) => ({
+		depth: 2,
+		slug: id(l),
+		text: `${l === '#' ? '0–9' : l} (${works.length})`,
+	}))}
 >
 	<p set:html={text.inline()} />
 	<nav class="letters" aria-label="Jump to letter">

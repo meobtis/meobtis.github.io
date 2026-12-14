@@ -3,6 +3,7 @@
 // used, why MEOBTIS does not index it, and links. Content: src/content/other-collections.
 // The groups and collections are the files of src/content/other-collections.
 import { getCollection } from 'astro:content';
+import { slugify } from '../lib/catalog';
 
 const entries = await getCollection('otherCollections');
 const byOrder = (a: (typeof entries)[number], b: (typeof entries)[number]) => a.data.order - b.data.order;
@@ -23,13 +24,13 @@ const groups = entries
 <div class="collections not-content">
 	{
 		groups.map((g) => (
-			<section id={g.id}>
-				<h2>{g.label}</h2>
+			<section>
+				<h2 id={g.id}>{g.label}</h2>
 				<p class="group-desc">{g.description}</p>
 				<ul>
 					{g.items.map((c) => (
 						<li class="collection">
-							<h3>{c.name}</h3>
+							<h3 id={slugify(c.name)}>{c.name}</h3>
 							<p>{c.summary}</p>
 							<dl>
 								<dt>Access</dt>
@@ -67,6 +68,11 @@ const groups = entries
 		))
 	}
 </div>
+
+<script>
+	import { syncPageToc } from '../lib/reader';
+	syncPageToc();
+</script>
 
 <style>
 	.collections h2 {

@@ -9,6 +9,12 @@ const total = catalog.works.length;
 const editions = catalog.works.reduce((n, w) => n + w.editions.length, 0);
 const groups = catalog.groups.filter((g) => g.count > 0);
 const text = await page('texts', { total, editions, sources: catalog.sources.length });
+const headings = groups.flatMap((g) => [
+	{ depth: 2, slug: slugify(g.label), text: `${g.label} (${g.count})` },
+	...g.categories
+		.filter((c) => c.count > 0)
+		.map((c) => ({ depth: 3, slug: `${g.id}-${c.id}`, text: `${c.label} (${c.count})` })),
+]);
 ---
 
 <StarlightPage
@@ -16,7 +22,7 @@ const text = await page('texts', { total, editions, sources: catalog.sources.len
 		title: text.text('title'),
 		description: text.text('description'),
 	}}
-	headings={groups.map((g) => ({ depth: 2, slug: slugify(g.label), text: g.label }))}
+	headings={headings}
 >
 	<Fragment set:html={text.html()} />
 
@@ -41,7 +47,7 @@ const text = await page('texts', { total, editions, sources: catalog.sources.len
 					{g.categories
 						.filter((c) => c.count > 0)
 						.map((c) => (
-							<li>
+							<li id={`${g.id}-${c.id}`}>
 								<a href={categoryUrl(g, c)}>{c.label}</a> <span class="count">({c.count})</span>
 								<span class="desc"> — {c.description}</span>
 							</li>

@@ -48,9 +48,30 @@ const sections = order ? order.groups : sectionsOf(withoutNested(works), text.da
 // Works as the page lists them (A–Z: each text followed by its commentaries), for the structured data.
 const nested = (w: Work): Work[] => [w, ...commentariesOf(w).flatMap(nested)];
 const listed = order ? order.groups.flatMap((g) => g.works) : [...new Set(sections.flatMap((s) => s.works.flatMap(nested)))];
-const headings = sections
-	.filter((s) => s.heading)
-	.map((s) => ({ depth: 2, slug: slugify(s.heading!), text: `${s.heading} (${s.works.length})` }));
+const usedSlugs = new Set<string>();
+const uniqueSlug = (base: string) => {
+	const clean = base || 'section';
+	let slug = clean;
+	for (let n = 2; usedSlugs.has(slug); n++) slug = `${clean}-${n}`;
+	usedSlugs.add(slug);
+	return slug;
+};
+const sectionIds = new Map<(typeof sections)[number], string>();
+const workIds = new Map<Work, string>();
+const headings: { depth: number; slug: string; text: string }[] = [];
+for (const s of sections) {
+	if (s.heading) {
+		const sSlug = uniqueSlug(slugify(s.heading));
+		sectionIds.set(s, sSlug);
+		headings.push({ depth: 2, slug: sSlug, text: `${s.heading} (${s.works.length})` });
+	}
+	const workDepth = s.heading ? 3 : 2;
+	for (const w of s.works) {
+		const wSlug = uniqueSlug(slugify(w.title));
+		workIds.set(w, wSlug);
+		headings.push({ depth: workDepth, slug: wSlug, text: w.title });
+	}
+}
 
 // SEO: a collection page with breadcrumbs (Texts › group › category) and its list of works.
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
@@ -106,19 +127,19 @@ const jsonLd = {
 		order
 			? order.groups.map((g) => (
 					<>
-						<h2 id={slugify(g.heading)}>{g.heading}</h2>
+						<h2 id={sectionIds.get(g)}>{g.heading}</h2>
 						{g.note && <p class="group-note">{g.note}</p>}
-						<WorkList works={g.works} badges={g.badges} />
+						<WorkList works={g.works} badges={g.badges} workIds={workIds} headingLevel={3} />
 					</>
 				))
 			: sections.map((s) =>
 					s.heading ? (
 						<>
-							<h2 id={slugify(s.heading)}>{s.heading}</h2>
-							<WorkList works={s.works} nest />
+							<h2 id={sectionIds.get(s)}>{s.heading}</h2>
+							<WorkList works={s.works} workIds={workIds} headingLevel={3} nest />
 						</>
 					) : (
-						<WorkList works={s.works} nest />
+						<WorkList works={s.works} workIds={workIds} headingLevel={2} nest />
 					),
 				)
 	}

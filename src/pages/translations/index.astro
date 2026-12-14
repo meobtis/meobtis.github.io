@@ -14,10 +14,14 @@ const text = await page('translations');
 	frontmatter={{
 		title: text.text('title'),
 		description: text.text('description'),
-		tableOfContents: false,
 		editUrl: false,
 		lastUpdated: false,
 	}}
+	headings={translations.map((item, idx) => ({
+		depth: 2,
+		slug: item.slug,
+		text: `${idx + 1}. ${item.title}`,
+	}))}
 >
 	<Fragment set:html={text.html()} />
 
@@ -29,7 +33,7 @@ const text = await page('translations');
 				return (
 					<li class="work">
 						<div class="work-main">
-							<div class="work-title">
+							<h2 id={item.slug} class="work-title">
 								<span class="badge">{idx + 1}</span>
 								<span class="iast" lang="sa-Latn">
 									{item.title}
@@ -39,7 +43,7 @@ const text = await page('translations');
 										{item.work.titleDeva}
 									</span>
 								)}
-							</div>
+							</h2>
 							{(item.englishTitle ?? intro?.data.englishTitle) && (
 								<div class="english">{item.englishTitle ?? intro?.data.englishTitle}</div>
 							)}
@@ -82,6 +86,9 @@ const text = await page('translations');
 		min-width: 0;
 	}
 	.work-title {
+		margin: 0;
+		font-size: inherit;
+		line-height: inherit;
 		display: flex;
 		flex-wrap: wrap;
 		align-items: baseline;

@@ -31,6 +31,7 @@ const description = text.text('description');
 	frontmatter={{
 		title: item.title,
 		description,
+		tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 6 },
 		editUrl: false,
 		lastUpdated: false,
 	}}
@@ -40,7 +41,7 @@ const description = text.text('description');
 					{ depth: 2, slug: 'introduction', text: 'Introduction' },
 					{ depth: 2, slug: 'text', text: 'Translation' },
 				]
-			: []
+			: [{ depth: 2, slug: 'text', text: 'Translation' }]
 	}
 >
 	<TranslationView slug={item.slug} />

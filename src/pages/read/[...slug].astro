@@ -107,6 +107,7 @@ const jsonLd = {
 		description: intro
 			? descriptions.text('descriptionWithIntroduction', { summary: intro.data.summary })
 			: descriptions.text('description'),
+		tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 6 },
 		pagefind: searchable,
 		editUrl: false,
 		lastUpdated: false,
@@ -123,7 +124,7 @@ const jsonLd = {
 					{ depth: 2, slug: 'introduction', text: 'Introduction' },
 					{ depth: 2, slug: 'text', text: 'Text' },
 				]
-			: []
+			: [{ depth: 2, slug: 'text', text: 'Text' }]
 	}
 >
 	<div class="meta" data-pagefind-ignore>

@@ -5,11 +5,12 @@ description: Selected Buddhist Sanskrit texts translated into English, with an o
 # Reading order, on this page and in the sidebar. Move a line to move a translation. Each entry is the last part of the
 # translation's address (/translations/<name>/). A translation not listed here follows the others, A–Z.
 order:
-  - pratityasamutpadamahayanasutra
-  - satyasutra
   - catusparisat-sutram
-  - ajitasenavyakarana
+  - mahavadanasutra
+  - satyasutra
   - salistambasutram
+  - pratityasamutpadamahayanasutra
+  - ajitasenavyakarana
   - prajnaparamitahrdayasutram-samksiptamatrka
   - mulamadhyamakakarika
 ---

@@ -37,7 +37,7 @@ parallels:
     ref: SA 298 (T 99)
     title: 雜阿含經
     url: https://cbetaonline.dila.edu.tw/en/T0099_012
-updated: 2026-12-05
+updated: 2026-12-22
 ---
 
 The *Pratītyasamutpādavibhaṅgasūtra*, also titled *Pratītyasamutpādādivibhaṅganirdeśasūtra*, is a short discourse of the Buddha on contingent coarising (*pratītyasamutpāda*), the chain of twelve links from ignorance to ageing and death. In the 84000 translation it is *Teaching the Fundamental Exposition and Detailed Analysis of Dependent Arising*, Toh 211 in the General Sūtra section of the Degé Kangyur, with the Tibetan title *rten cing 'brel par 'byung ba dang po dang rnam par dbye ba bstan pa*.[^84000toh211]

@@ -78,6 +78,17 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Prat%C4%ABtyasamutp%C4%81damah%C4%81y%C4%81nas%C5%ABtra.md"
 		},
 		{
+			"slug": "pratityasamutpadavibhangasutra",
+			"title": "Pratītyasamutpādavibhaṅgasūtra",
+			"englishTitle": "Teaching the Fundamental Exposition and Detailed Analysis of Contingent Coarising",
+			"gretil_id": "sa_pratItyasamutpAdavibhaGgasUtra",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pratItyasamutpAdavibhaGgasUtra.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Prat%C4%ABtyasamutp%C4%81davibha%E1%B9%85gas%C5%ABtra.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Prat%C4%ABtyasamutp%C4%81davibha%E1%B9%85gas%C5%ABtra.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Prat%C4%ABtyasamutp%C4%81davibha%E1%B9%85gas%C5%ABtra.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Prat%C4%ABtyasamutp%C4%81davibha%E1%B9%85gas%C5%ABtra.md"
+		},
+		{
 			"slug": "salistambasutram",
 			"title": "Śālistambasūtra",
 			"englishTitle": "The Sūtra of the Rice Stalk",

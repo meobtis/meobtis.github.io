@@ -1,5 +1,6 @@
 ---
 title: Mahāparinirvāṇasūtra
+englishTitle: The Great Final Extinguishment Sūtra
 refs:
   - gretil:sa_mahAparinirvANasUtra
   - dsbc:48
@@ -40,12 +41,16 @@ parallels:
     ref: T 7
     title: 大般涅槃經
     url: https://cbetaonline.dila.edu.tw/en/T0007_001
-updated: 2026-12-05
+updated: 2026-12-22
 ---
 
 The *Mahāparinirvāṇasūtra* given here is the Sanskrit account of the Buddha's last journey, illness and death. It is not the Mahāyāna *Mahāparinirvāṇa Sūtra* with its teaching on buddha-nature, although the Digital Sanskrit Buddhist Canon files it among the Mahāyāna sūtras.[^wiki-mahayana][^dsbc48] It opens at Rājagṛha, where King Ajātaśatru, who is at odds with the Vṛjis, sends the brahmin minister Varṣākāra to the Buddha, and the Buddha speaks of the conditions under which the Vṛjis, and then the monks, will prosper and not decline.[^gretil-mps] In the numbering of the edition the narrative runs to fifty-one sections and ends with the sharing out of the relics and the monuments raised over them. The text has many gaps and restorations, marked by brackets, and German notes record passages found only in the Tibetan or Chinese versions.[^gretil-mps] It is the counterpart of the Pāli *Mahāparinibbāna Sutta* (Dīghanikāya 16).[^wiki-pali]
 
 In the Sanskrit *Dīrgha-āgama* of the (Mūla-)Sarvāstivādins it is the sixth discourse, the last of the opening *Ṣaṭsūtraka-nipāta*, placed after the *Catuṣpariṣat-sūtra* and the *Mahāvadāna-sūtra*.[^analayo2017a] Bucknell pairs it with DN 16 in his comparison of the two collections.[^bucknell2014] Hartmann describes the *Catuṣpariṣat*, *Mahāvadāna* and *Mahāparinirvāṇa* as a deliberately arranged consecutive biography of the Buddha, ending with this account of his last days.[^hartmann2014] Anālayo notes that it may originally have been a Vinaya narrative that was later moved into the discourse collection. Among its Chinese counterparts is the second discourse of the Chinese *Dīrgha-āgama* (DĀ 2, T 1), and there are separate translations in the Taishō canon (T 5, T 6 and T 7).[^analayo2017a]
+
+### Contents
+
+In Waldschmidt's fifty-one numbered sections (*Vorgänge*), the sūtra follows the Buddha's final journey from Rājagṛha to Kuśinagarī. After Varṣākāra's visit and the sets of seven principles of non-decline for the Vṛjis and the bhikṣus (1–2), the Buddha travels through Pāṭaligrāma, crosses the Ganges and proceeds via Koṭigrāma and Nādikā to Vaiśālī, where he meets the Licchavis and accepts Āmrapālī's meal (3–13). At Veṇugrāmaka he falls gravely ill during the rains retreat, then at the Cāpāla shrine accepts Māra's request and relinquishes his life-force; he teaches the eight assemblies and the four great references (*mahāpadeśa*), and receives his last meal from Cunda at Pāpā (14–27). After converting Putkasa and arriving at the twin śāla trees of Kuśinagarī (28–33), he recounts the former splendour of Kuśāvatī under King Mahāsudarśana, instructs Ānanda on funeral honours and stūpas, summons the Mallas, and ordains Subhadra as his last direct disciple (34–40). The closing sections give his final instructions to the bhikṣus, his attainment of final extinguishment (*parinirvāṇa*), Mahākāśyapa's arrival, the cremation, and the division of the relics into eight shares by the brāhmaṇa of the Dhūmra clan (41–51).[^gretil-mps]
 
 ### Manuscripts in the Schøyen Collection
 

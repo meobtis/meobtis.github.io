@@ -7,6 +7,7 @@ description: Selected Buddhist Sanskrit texts translated into English, with an o
 order:
   - catusparisat-sutram
   - mahavadanasutra
+  - mahaparinirvanasutra
   - satyasutra
   - salistambasutram
   - pratityasamutpadamahayanasutra

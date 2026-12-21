@@ -10,6 +10,7 @@ order:
   - mahaparinirvanasutra
   - satyasutra
   - pratityasamutpadavibhangasutra
+  - nagaropamasutra
   - salistambasutram
   - pratityasamutpadamahayanasutra
   - ajitasenavyakarana

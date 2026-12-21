@@ -56,6 +56,17 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/mulamadhyamakakarika-ye-2011.md"
 		},
 		{
+			"slug": "nagaropamasutra",
+			"title": "Nagaropamasūtra",
+			"englishTitle": "The Discourse on the Simile of the City",
+			"gretil_id": "sa_nagaropamasUtra",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nagaropamasUtra.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Nagaropamas%C5%ABtra.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Nagaropamas%C5%ABtra.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Nagaropamas%C5%ABtra.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Nagaropamas%C5%ABtra.md"
+		},
+		{
 			"slug": "prajnaparamitahrdayasutram-samksiptamatrka",
 			"title": "Prajñāpāramitāhṛdayasūtra",
 			"englishTitle": "The Heart of the Perfection of Wisdom",

@@ -1,5 +1,6 @@
 ---
 title: Nagaropamasūtra
+englishTitle: The Discourse on the Simile of the City
 refs:
   - gretil:sa_nagaropamasUtra
 summary: A Sanskrit sūtra, preserved in Central Asian manuscripts, in which the Buddha recounts how he discovered contingent coarising before his awakening, using the image of an ancient city.
@@ -36,12 +37,14 @@ parallels:
     ref: T 715
     title: 佛說舊城喻經
     url: https://cbetaonline.dila.edu.tw/en/T0715_001
-updated: 2026-12-02
+updated: 2026-12-22
 ---
 
 The *Nagaropamasūtra* ("Discourse on the Simile of the City") is a short Sanskrit sūtra preserved in manuscripts from Central Asia. The GRETIL text reconstructs it according to one of its manuscript traditions, that of the Pelliot/Stein manuscript, reunited from collections in London and Paris, with notes on other fragments. The first part of an appendix is adapted from the Petrovsky manuscript, the only surviving one that preserves almost the whole of the part missing from the Pelliot/Stein manuscript.[^gretil-nag] The edition from which it derives describes the work as an apotropaic text from the *Saṃyuktāgama*.[^gretil-nag]
 
 The sūtra opens at Śrāvastī, in the Jeta Grove. The Buddha tells the monks how, before his awakening, he reflected on ageing and death and asked in turn what is the cause of each member of the chain: the cause of ageing and death is birth, the cause of birth is existence, then in order fuel, craving, feeling, contact, the six sense bases and phenomenal objects. Phenomenal objects depend on consciousness, and consciousness in turn on phenomenal objects, so that the sequence turns back at this point.[^gretil-nag] This is a teaching of contingent coarising. The Pāli parallel is the *Nagara Sutta* (Saṃyutta Nikāya 12.65). Anālayo lists its further parallels as SĀ 287, EĀ 38.4 and the separately translated T 713, T 714 and T 715, together with a Sanskrit fragment edited by Bongard-Levin and others.[^analayo2016]
+
+In the Central Asian manuscripts, the canonical discourse (Part I, §§1–40) is followed by a protective appendix (Part II, §§1–32) in which Brahmā Sanatkumāra and the four great kings (Dhṛtarāṣṭra, Virūḍhaka, Virūpākṣa and Vaiśravaṇa) approach the Buddha at night, praise the *Nagaropama* exposition and offer protective incantations (*mantrapada*) and guardian deities for those who learn, retain and recite it.[^gretil-nag]
 
 [^gretil-nag]: Göttingen State and University Library. (n.d.). *Nagaropamasūtra* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nagaropamasUtra.xml
 [^analayo2016]: Anālayo. (2016). *Ekottarika-āgama studies*. Dharma Drum Publishing Corporation. https://www.buddhismuskunde.uni-hamburg.de/pdf/5-personen/analayo/ekottarikastudies.pdf

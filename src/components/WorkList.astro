@@ -6,6 +6,7 @@
 import { commentariesOf, readerUrl, sourceById, textOf, type Work } from '../lib/catalog';
 import { introductions } from '../lib/introductions';
 import { originalLink } from '../lib/pages';
+import { translations, type TranslationItem } from '../lib/translations';
 
 interface Props {
 	works: Work[];
@@ -21,11 +22,19 @@ interface Props {
 	nest?: boolean;
 	/** Set on the list of commentaries under a work. */
 	under?: Work;
+	/** Show a button linking to the English translation where one exists. */
+	showTranslations?: boolean;
 }
 
-const { works, categoryLabels, badges, workIds, headingLevel, nest, under } = Astro.props;
+const { works, categoryLabels, badges, workIds, headingLevel, nest, under, showTranslations = false } = Astro.props;
 const TitleTag = headingLevel === 2 ? 'h2' : headingLevel === 3 ? 'h3' : 'div';
 const intros = await introductions();
+const translationByWork = new Map<Work, TranslationItem>();
+if (showTranslations) {
+	for (const t of translations) {
+		if (t.work && !translationByWork.has(t.work)) translationByWork.set(t.work, t);
+	}
+}
 // The ↗ links to the originals, worded as set in src/content/pages/reader-terms.md.
 const originals = new Map(
 	await Promise.all(works.flatMap((w) => w.editions).map(async (e) => [e.ref, await originalLink(e)] as const)),
@@ -92,11 +101,22 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 						</details>
 					)}
 				</div>
-				<a class="read" href={readerUrl(w.editions[0])} aria-label={`Read ${w.title} (${w.editions[0].label})`}>
-					Read
-				</a>
+				<div class="work-actions">
+					{showTranslations && translationByWork.has(w) && (
+						<a
+							class="read translate"
+							href={`/translations/${translationByWork.get(w)!.slug}/`}
+							aria-label={`Read English translation of ${w.title}`}
+						>
+							Translation
+						</a>
+					)}
+					<a class="read" href={readerUrl(w.editions[0])} aria-label={`Read ${w.title} (${w.editions[0].label})`}>
+						Read
+					</a>
+				</div>
 				{nest && w.commentaries && (
-					<Astro.self works={commentariesOf(w)} categoryLabels={categoryLabels} nest under={w} />
+					<Astro.self works={commentariesOf(w)} categoryLabels={categoryLabels} nest under={w} showTranslations={showTranslations} />
 				)}
 			</li>
 		))
@@ -184,6 +204,12 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 		font-size: var(--sl-text-sm);
 		color: var(--sl-color-gray-3);
 	}
+	.work-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		align-items: center;
+	}
 	.read {
 		display: inline-flex;
 		align-items: center;
@@ -200,6 +226,15 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 	.read:hover,
 	.read:focus-visible {
 		background: var(--sl-color-accent);
+		color: var(--sl-color-black);
+	}
+	.read.translate {
+		background: var(--sl-color-accent);
+		color: var(--sl-color-black);
+	}
+	.read.translate:hover,
+	.read.translate:focus-visible {
+		background: var(--sl-color-accent-high);
 		color: var(--sl-color-black);
 	}
 	.all-editions {

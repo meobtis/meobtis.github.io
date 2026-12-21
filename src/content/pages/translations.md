@@ -15,6 +15,7 @@ order:
   - pratityasamutpadamahayanasutra
   - ajitasenavyakarana
   - prajnaparamitahrdayasutram-samksiptamatrka
+  - prajnaparamitahrdayasutram-vistaramatrka
   - mulamadhyamakakarika
 ---
 

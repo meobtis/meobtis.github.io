@@ -36,7 +36,7 @@ editions:
   - ref: bdrc:P9495C957
     history: >-
       A Buddhist Digital Resource Center e-text of the long version in Vaidya's edition (1961), rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p9495c957]
-updated: 2026-12-05
+updated: 2026-12-22
 ---
 
 The Heart of the Perfection of Wisdom (*Prajñāpāramitāhṛdaya*), widely known as the Heart Sūtra, is one of the

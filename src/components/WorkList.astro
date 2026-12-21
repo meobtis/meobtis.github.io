@@ -24,17 +24,26 @@ interface Props {
 	under?: Work;
 	/** Show a button linking to the English translation where one exists. */
 	showTranslations?: boolean;
+	/** Map an edition-scoped work entry back to its base catalogue work for introduction lookup. */
+	introOf?: Map<Work, Work>;
 }
 
-const { works, categoryLabels, badges, workIds, headingLevel, nest, under, showTranslations = false } = Astro.props;
+const { works, categoryLabels, badges, workIds, headingLevel, nest, under, showTranslations = false, introOf } = Astro.props;
 const TitleTag = headingLevel === 2 ? 'h2' : headingLevel === 3 ? 'h3' : 'div';
 const intros = await introductions();
 const translationByWork = new Map<Work, TranslationItem>();
+const translationByRef = new Map<string, TranslationItem>();
 if (showTranslations) {
 	for (const t of translations) {
+		if (t.edition) translationByRef.set(t.edition.ref, t);
 		if (t.work && !translationByWork.has(t.work)) translationByWork.set(t.work, t);
 	}
 }
+const introFor = (w: Work) => intros.get(introOf?.get(w) ?? w);
+const translationFor = (w: Work) =>
+	translationByRef.get(w.editions[0].ref) ?? (introOf?.has(w) ? undefined : translationByWork.get(w));
+const englishTitleFor = (w: Work) =>
+	(introOf?.has(w) ? translationFor(w)?.englishTitle : undefined) ?? introFor(w)?.data.englishTitle;
 // The ↗ links to the originals, worded as set in src/content/pages/reader-terms.md.
 const originals = new Map(
 	await Promise.all(works.flatMap((w) => w.editions).map(async (e) => [e.ref, await originalLink(e)] as const)),
@@ -66,8 +75,8 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 							</span>
 						)}
 					</TitleTag>
-					{intros.get(w)?.data.englishTitle && <div class="english">{intros.get(w)!.data.englishTitle}</div>}
-					{intros.get(w) && <p class="summary">{intros.get(w)!.data.summary}</p>}
+					{englishTitleFor(w) && <div class="english">{englishTitleFor(w)}</div>}
+					{introFor(w) && <p class="summary">{introFor(w)!.data.summary}</p>}
 					<div class="work-meta">
 						{w.author && <span lang="sa-Latn">{w.author}</span>}
 						{categoryLabels && <span>{categoryLabels[w.category]}</span>}
@@ -102,10 +111,10 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 					)}
 				</div>
 				<div class="work-actions">
-					{showTranslations && translationByWork.has(w) && (
+					{showTranslations && translationFor(w) && (
 						<a
 							class="read translate"
-							href={`/translations/${translationByWork.get(w)!.slug}/`}
+							href={`/translations/${translationFor(w)!.slug}/`}
 							aria-label={`Read English translation of ${w.title}`}
 						>
 							Translation

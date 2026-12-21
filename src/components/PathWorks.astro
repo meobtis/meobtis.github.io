@@ -2,7 +2,7 @@
 // The texts of one stage of the reading path (src/content/docs/path.mdx), named by edition reference,
 // shown as the usual list of works with links to the category pages for more.
 import WorkList from './WorkList.astro';
-import { catalog, type Work } from '../lib/catalog';
+import { catalog, type Edition, type Work } from '../lib/catalog';
 
 interface Props {
 	refs: string[];
@@ -10,16 +10,37 @@ interface Props {
 }
 
 const { refs, more = [] } = Astro.props;
-const byRef = new Map<string, Work>();
-for (const w of catalog.works) for (const e of w.editions) byRef.set(e.ref, w);
-const works = refs.map((ref) => {
-	const w = byRef.get(ref);
-	if (!w) throw new Error(`PathWorks: unknown edition "${ref}"`);
-	return w;
+const byRef = new Map<string, { work: Work; edition: Edition }>();
+for (const w of catalog.works) for (const e of w.editions) byRef.set(e.ref, { work: w, edition: e });
+
+// Count how many refs point to each work; when two refs name distinct versions of the same work
+// (e.g. short and extended Heart Sūtra), show each version as its own edition-scoped entry.
+const resolved = refs.map((ref) => {
+	const match = byRef.get(ref);
+	if (!match) throw new Error(`PathWorks: unknown edition "${ref}"`);
+	return match;
+});
+const workCounts = new Map<Work, number>();
+for (const { work } of resolved) workCounts.set(work, (workCounts.get(work) ?? 0) + 1);
+
+const introOf = new Map<Work, Work>();
+const works: Work[] = resolved.map(({ work, edition }) => {
+	if ((workCounts.get(work) ?? 0) <= 1) return work;
+	const counterpart = edition.counterpart
+		? work.editions.find((e) => e.ref === edition.counterpart)
+		: undefined;
+	const scoped: Work = {
+		...work,
+		title: edition.title,
+		titleDeva: counterpart?.script === 'deva' ? counterpart.title : undefined,
+		editions: counterpart ? [edition, counterpart] : [edition],
+	};
+	introOf.set(scoped, work);
+	return scoped;
 });
 ---
 
-<WorkList works={works} showTranslations />
+<WorkList works={works} introOf={introOf} showTranslations />
 {
 	more.length > 0 && (
 		<p class="more not-content">

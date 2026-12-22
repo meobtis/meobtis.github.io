@@ -131,6 +131,28 @@
 			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Satyas%C5%ABtra.md",
 			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Satyas%C5%ABtra.md",
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Satyas%C5%ABtra.md"
+		},
+		{
+			"slug": "vajracchedika-prajnaparamita",
+			"title": "Vajracchedikā Prajñāpāramitā",
+			"englishTitle": "The Diamond Cutter Perfection of Wisdom",
+			"gretil_id": "sa_vajracchedikA-prajJApAramitA-frag",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vajracchedikA-prajJApAramitA-frag.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Vajracchedika%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Vajracchedika%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Vajracchedika%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Vajracchedika%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md"
+		},
+		{
+			"slug": "vajracchedika-prajnaparamita-gilgit",
+			"title": "Vajracchedikā Prajñāpāramitā",
+			"englishTitle": "The Diamond Cutter Perfection of Wisdom (Gilgit)",
+			"gretil_id": "sa_vajracchedikA-prajJApAramitA-gilgit",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vajracchedikA-prajJApAramitA-gilgit.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Vajracchedik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81-Gilgit.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Vajracchedik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81-Gilgit.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Vajracchedik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81-Gilgit.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Vajracchedik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81-Gilgit.md"
 		}
 	]
 }

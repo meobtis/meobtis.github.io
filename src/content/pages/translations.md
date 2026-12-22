@@ -13,6 +13,7 @@ order:
   - nagaropamasutra
   - nidanasamyukta
   - samyuktagama
+  - pravrajyavastu
   - salistambasutram
   - pratityasamutpadamahayanasutra
   - ajitasenavyakarana

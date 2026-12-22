@@ -122,6 +122,17 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Prat%C4%ABtyasamutp%C4%81davibha%E1%B9%85gas%C5%ABtra.md"
 		},
 		{
+			"slug": "pravrajyavastu",
+			"title": "Pravrajyāvastu",
+			"englishTitle": "The Chapter on Going Forth",
+			"gretil_id": "sa_pravrajyAvastu",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_pravrajyAvastu.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Pravrajy%C4%81vastu.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Pravrajy%C4%81vastu.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Pravrajy%C4%81vastu.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Pravrajy%C4%81vastu.md"
+		},
+		{
 			"slug": "salistambasutram",
 			"title": "Śālistambasūtra",
 			"englishTitle": "The Sūtra of the Rice Stalk",

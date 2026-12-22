@@ -24,6 +24,17 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/catu%E1%B9%A3pari%E1%B9%A3at%20s%C5%ABtram.md"
 		},
 		{
+			"slug": "dhvajagrasutra",
+			"title": "Dhvajāgrasūtra",
+			"englishTitle": "The Discourse on the Top of the Banner",
+			"gretil_id": "sa_dhvajAgrasUtra",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dhvajAgrasUtra.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Dhvaj%C4%81gras%C5%ABtra.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Dhvaj%C4%81gras%C5%ABtra.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Dhvaj%C4%81gras%C5%ABtra.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Dhvaj%C4%81gras%C5%ABtra.md"
+		},
+		{
 			"slug": "mahaparinirvanasutra",
 			"title": "Mahāparinirvāṇasūtra",
 			"englishTitle": "The Great Final Extinguishment Sūtra",

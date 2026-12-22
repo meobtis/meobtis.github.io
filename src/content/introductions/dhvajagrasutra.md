@@ -2,7 +2,7 @@
 title: Dhvajāgrasūtra
 refs:
   - gretil:sa_dhvajAgrasUtra
-summary: A very short sūtra in which the Buddha tells monks who feel fear in the wilderness to recall the Buddha, comparing this to the gods recalling the banner of Śakra in their battle with the asuras.
+summary: A very short sūtra in which the Buddha tells bhikṣus who feel fear in the wilderness to recall the Buddha, comparing this to the devas recalling the banner of Śakra in their battle with the asuras.
 editions:
   - ref: gretil:sa_dhvajAgrasUtra
     history: >-
@@ -24,10 +24,10 @@ parallels:
     ref: EA 24.1 (T 125)
     title: 增壹阿含經
     url: https://cbetaonline.dila.edu.tw/en/T0125_014
-updated: 2026-12-02
+updated: 2026-12-23
 ---
 
-In Sanskrit the *Dhvajāgrasūtra* ("Discourse on the Top of the Banner") is a very short discourse, set at Śrāvastī in the Jetavana. The Buddha tells the monks that if fear, trembling or horripilation arises while they are in the forest, at the foot of a tree or in an empty dwelling, they should recall him through the traditional epithets of a Buddha.[^gretil-dhvajagra]
+In Sanskrit the *Dhvajāgrasūtra* ("Discourse on the Top of the Banner") is a very short discourse, set at Śrāvastī in the Jetavana. The Buddha tells the bhikṣus that if fear, trepidation or hair standing on end arises while they are in the forest, at the foot of a tree or in an empty dwelling, they should recall him through the traditional epithets of a Buddha.[^gretil-dhvajagra] An English translation and four-line interlinear grammatical analysis of this Sanskrit text (`gretil:sa_dhvajAgrasUtra`) is available in the [translations section](/translations/dhvajagrasutra/).
 
 He illustrates this with an old story: when the gods and asuras were about to fight, Śakra, lord of the gods, told the Trāyastriṃśa gods to recall the banner of Vaijayanta if they felt fear. The Buddha then explains why recalling him is the better refuge. Śakra is still subject to passion, hatred, delusion and dissatisfaction, and so can himself be afraid, whereas the Buddha is free of them and fearless.[^gretil-dhvajagra]
 

@@ -67,6 +67,17 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Nagaropamas%C5%ABtra.md"
 		},
 		{
+			"slug": "nidanasamyukta",
+			"title": "Nidānasaṃyukta",
+			"englishTitle": "Connected Discourses on Causation",
+			"gretil_id": "sa_nidAnasaMyukta",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nidAnasaMyukta.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Nid%C4%81nasa%E1%B9%83yukta.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Nid%C4%81nasa%E1%B9%83yukta.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Nid%C4%81nasa%E1%B9%83yukta.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Nid%C4%81nasa%E1%B9%83yukta.md"
+		},
+		{
 			"slug": "prajnaparamitahrdayasutram-samksiptamatrka",
 			"title": "Prajñāpāramitāhṛdayasūtra",
 			"englishTitle": "The Heart of the Perfection of Wisdom",

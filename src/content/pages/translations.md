@@ -11,9 +11,12 @@ order:
   - satyasutra
   - pratityasamutpadavibhangasutra
   - nagaropamasutra
+  - nidanasamyukta
   - salistambasutram
   - pratityasamutpadamahayanasutra
   - ajitasenavyakarana
+  - vajracchedika-prajnaparamita
+  - vajracchedika-prajnaparamita-gilgit
   - prajnaparamitahrdayasutram-samksiptamatrka
   - prajnaparamitahrdayasutram-vistaramatrka
   - mulamadhyamakakarika

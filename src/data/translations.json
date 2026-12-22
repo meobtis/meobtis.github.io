@@ -133,6 +133,17 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/%C5%9A%C4%81listambas%C5%ABtram.md"
 		},
 		{
+			"slug": "samyuktagama",
+			"title": "Saṃyuktāgama",
+			"englishTitle": "The Connected Discourses (Saṃyuktāgama 966–972)",
+			"gretil_id": "sa_saMyuktAgama-966-972-according-to-the-chinese-canon",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saMyuktAgama-966-972-according-to-the-chinese-canon.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Sa%E1%B9%83yukt%C4%81gama%20(966-972%20according%20to%20the%20Chinese%20canon).md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Sa%E1%B9%83yukt%C4%81gama%20(966-972%20according%20to%20the%20Chinese%20canon).md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Sa%E1%B9%83yukt%C4%81gama%20(966-972%20according%20to%20the%20Chinese%20canon).md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Sa%E1%B9%83yukt%C4%81gama%20(966-972%20according%20to%20the%20Chinese%20canon).md"
+		},
+		{
 			"slug": "satyasutra",
 			"title": "Satyasūtra",
 			"englishTitle": "The Discourse on the Truths",

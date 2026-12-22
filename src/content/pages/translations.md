@@ -12,6 +12,7 @@ order:
   - pratityasamutpadavibhangasutra
   - nagaropamasutra
   - nidanasamyukta
+  - samyuktagama
   - salistambasutram
   - pratityasamutpadamahayanasutra
   - ajitasenavyakarana

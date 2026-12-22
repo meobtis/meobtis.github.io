@@ -65,6 +65,10 @@ export async function introductions(): Promise<Map<Work, Introduction>> {
 export const editionHistory = (intro: Introduction | undefined, ref: string) =>
 	intro?.data.editions.find((e) => e.ref === ref)?.history;
 
+/** One-line summary for one edition, falling back to the work's summary. */
+export const editionSummary = (intro: Introduction | undefined, ref?: string) =>
+	(ref ? intro?.data.editions.find((e) => e.ref === ref)?.summary : undefined) ?? intro?.data.summary;
+
 /**
  * Markdown for the introduction as shown with one edition: the description, then that
  * edition's history, then only the references cited in those two parts (so footnotes are

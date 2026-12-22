@@ -112,9 +112,16 @@ export const collections = {
 			/** One sentence shown under the title in text lists and used as the page description. */
 			summary: z.string().min(20).max(300),
 			/** History of particular editions: what each digital text is based on and how it came about.
-			 *  May cite the body's footnotes, e.g. "… (Darbhanga, 1961).[^vaidya1961]" */
+			 *  May cite the body's footnotes, e.g. "… (Darbhanga, 1961).[^vaidya1961]"
+			 *  An optional `summary` overrides the work's summary when that edition is listed on its own. */
 			editions: z
-				.array(z.strictObject({ ref: editionRef, history: z.string().min(20) }))
+				.array(
+					z.strictObject({
+						ref: editionRef,
+						history: z.string().min(20),
+						summary: z.string().min(20).max(300).optional(),
+					}),
+				)
 				.default([]),
 			/** Pāli and Chinese parallels (e.g. "DN 14", "DA 1 (T 1)"), each linking to the text itself. */
 			parallels: z

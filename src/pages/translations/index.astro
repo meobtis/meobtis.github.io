@@ -2,7 +2,7 @@
 // Overview of all Sanskrit-to-English translations indexed from meobtis/meobtis-en.
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { readerUrl, sourceById } from '../../lib/catalog';
-import { introductions } from '../../lib/introductions';
+import { editionSummary, introductions } from '../../lib/introductions';
 import { translations } from '../../lib/translations';
 import { page } from '../../lib/pages';
 
@@ -47,7 +47,7 @@ const text = await page('translations');
 							{(item.englishTitle ?? intro?.data.englishTitle) && (
 								<div class="english">{item.englishTitle ?? intro?.data.englishTitle}</div>
 							)}
-							{intro && <p class="summary">{intro.data.summary}</p>}
+							{editionSummary(intro, item.edition?.ref) && <p class="summary">{editionSummary(intro, item.edition?.ref)}</p>}
 							<div class="work-meta">
 								{source && <span>{source.label}</span>}
 								{item.edition && <a href={readerUrl(item.edition)}>Sanskrit edition</a>}

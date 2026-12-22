@@ -7,7 +7,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { Aside } from '@astrojs/starlight/components';
 import Introduction from '../../components/Introduction.astro';
 import TextReader from '../../components/TextReader.astro';
-import { introductions, referencesOf } from '../../lib/introductions';
+import { editionSummary, introductions, referencesOf } from '../../lib/introductions';
 import {
 	catalog,
 	categoryOf,
@@ -48,6 +48,7 @@ const scripts = [
 const devaSource = edition.transliterated ? work.editions.find((e) => e.ref === edition.transliteratedFrom) : undefined;
 const script = edition.script === 'deva' ? 'Devanāgarī' : 'IAST';
 const intro = (await introductions()).get(work);
+const summary = editionSummary(intro, edition.ref);
 // Index an introduction once in the site search: on the reader page of the work's first edition.
 const searchable = Boolean(intro) && edition === work.editions[0];
 
@@ -80,7 +81,7 @@ const jsonLd = {
 	'@id': `${pageUrl}#text`,
 	url: pageUrl,
 	name: work.title,
-	...(intro && { description: intro.data.summary }),
+	...(summary && { description: summary }),
 	...(intro?.data.englishTitle && { alternativeHeadline: intro.data.englishTitle }),
 	...(intro && { citation: referencesOf(intro) }),
 	...(work.titleDeva && { alternateName: work.titleDeva }),
@@ -104,8 +105,8 @@ const jsonLd = {
 <StarlightPage
 	frontmatter={{
 		title: work.title,
-		description: intro
-			? descriptions.text('descriptionWithIntroduction', { summary: intro.data.summary })
+		description: summary
+			? descriptions.text('descriptionWithIntroduction', { summary })
 			: descriptions.text('description'),
 		tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 6 },
 		pagefind: searchable,

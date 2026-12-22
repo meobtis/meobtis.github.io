@@ -16,24 +16,31 @@ editions:
     history: >-
       GRETIL's record does not name the printed edition this text was taken from, and its data entry is credited to "n.n." It was normalised for GRETIL by Reinhold Grünendahl and converted to TEI-conformant markup by Maximilian Mehner.[^gretil-hrdaya]
   - ref: gretil:sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA
+    summary: The short version (saṃkṣiptamātṛkā) of the Heart Sūtra, presenting Avalokiteśvara's teaching on emptiness and the closing mantra without a narrative frame; the recension most widely recited in East Asia.
     history: >-
       The short version (*saṃkṣiptamātṛkā*), from P. L. Vaidya's edition in *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Buddhist Sanskrit Texts 17; Darbhanga: Mithila Institute, 1961).[^vaidya1961] It was keyed and contributed to GRETIL by the Digital Sanskrit Buddhist Canon Input Project, normalised by Reinhold Grünendahl and converted to TEI by Maximilian Mehner.[^gretil-short]
   - ref: gretil:sa_prajJApAramitAhRdayasUtravistaramAtRkA
+    summary: The extended version (vistaramātṛkā) of the Heart Sūtra, framing Avalokiteśvara's teaching on emptiness with a conventional sūtra opening on Vulture Peak and the Buddha's closing approval; the recension favoured in Tibet.
     history: >-
       The long version (*vistaramātṛkā*), from P. L. Vaidya's edition in *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Buddhist Sanskrit Texts 17; Darbhanga: Mithila Institute, 1961).[^vaidya1961] It was keyed and contributed to GRETIL by the Digital Sanskrit Buddhist Canon Input Project, normalised by Reinhold Grünendahl and converted to TEI by Maximilian Mehner.[^gretil-long]
   - ref: dsbc:70
+    summary: The short version (saṃkṣiptamātṛkā) of the Heart Sūtra, presenting Avalokiteśvara's teaching on emptiness and the closing mantra without a narrative frame; the recension most widely recited in East Asia.
     history: >-
       The short version (*saṃkṣiptamātṛkā*), based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Darbhanga: Mithila Institute, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by Miroj Shakya; supplied by the Nagarjuna Institute of Exact Methods with the sponsorship of the University of the West.[^dsbc70]
   - ref: dsbc:71
+    summary: The extended version (vistaramātṛkā) of the Heart Sūtra, framing Avalokiteśvara's teaching on emptiness with a conventional sūtra opening on Vulture Peak and the Buddha's closing approval; the recension favoured in Tibet.
     history: >-
       The long version (*vistaramātṛkā*), based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Darbhanga: Mithila Institute, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by Miroj Shakya; supplied by the Nagarjuna Institute of Exact Methods with the sponsorship of the University of the West.[^dsbc71]
   - ref: dsbc:400
+    summary: The extended version (vistaramātṛkā) of the Heart Sūtra, framing Avalokiteśvara's teaching on emptiness with a conventional sūtra opening on Vulture Peak and the Buddha's closing approval; the recension favoured in Tibet.
     history: >-
       The long version in Devanāgarī, based on P. L. Vaidya's *Mahāyāna-sūtra-saṃgrahaḥ*, Part 1 (Darbhanga, 1961).[^vaidya1961] Input by DSBC staff in 2004 and proof-read by Miroj Shakya; DSBC lists it as the parallel of its romanised long version.[^dsbc400]
   - ref: dsbc:401
+    summary: The short version (saṃkṣiptamātṛkā) of the Heart Sūtra, presenting Avalokiteśvara's teaching on emptiness and the closing mantra without a narrative frame; the recension most widely recited in East Asia.
     history: >-
       The short version in Devanāgarī. DSBC's bibliographic fields for this file are empty, but it is recorded as the parallel of the romanised short version,[^dsbc401] which is based on Vaidya's 1961 edition.[^dsbc70] Input by DSBC staff in 2004 and proof-read by Miroj Shakya.[^dsbc401]
   - ref: bdrc:P9495C957
+    summary: The extended version (vistaramātṛkā) of the Heart Sūtra, framing Avalokiteśvara's teaching on emptiness with a conventional sūtra opening on Vulture Peak and the Buddha's closing approval; the recension favoured in Tibet.
     history: >-
       A Buddhist Digital Resource Center e-text of the long version in Vaidya's edition (1961), rebuilt from the romanised Digital Sanskrit Buddhist Canon file.[^bdrc-p9495c957]
 updated: 2026-12-22

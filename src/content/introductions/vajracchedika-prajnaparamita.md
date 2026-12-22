@@ -14,9 +14,11 @@ editions:
     history: >-
       Keyed from P. L. Vaidya's edition in the Mahāyāna-sūtra-saṃgrahaḥ, part 1 (Darbhanga, Mithila Institute, 1961; Buddhist Sanskrit Texts 17). The data entry was done by members of the Digital Sanskrit Buddhist Canon Input Project, and the file was later normalised and converted to TEI by Reinhold Grünendahl and Maximilian Mehner.[^gretil-vajra]
   - ref: gretil:sa_vajracchedikA-prajJApAramitA-frag
+    summary: The Schøyen Collection manuscript of the Diamond Sūtra (MS 2385, edited by Harrison and Watanabe), one of the earliest surviving Sanskrit witnesses, preserving the opening through section 16.
     history: >-
       A transcription of the fragmentary manuscript published by Paul Harrison and Shogo Watanabe in Buddhist Manuscripts, vol. 3, edited by Jens Braarvig (Oslo, 2006; Manuscripts in the Schøyen Collection), pp. 89–132. The text is divided into numbered sections that cite the folios of the manuscript. Klaus Wille keyed it for GRETIL.[^gretil-frag]
   - ref: gretil:sa_vajracchedikA-prajJApAramitA-gilgit
+    summary: The Gilgit manuscript of the Diamond Sūtra (edited by Schopen), preserving the second half of the sūtra from folio 5 (section 13) to the final colophon.
     history: >-
       A transcription of the Gilgit manuscript as edited by Gregory Schopen in "The Manuscript of the Vajracchedikā Found at Gilgit" (in Gómez & Silk (Eds.), Studies in the Literature of the Great Vehicle, Ann Arbor, 1989, pp. 89–141). It marks the folios of the manuscript and gives concordances to other editions. Klaus Wille keyed it for GRETIL.[^gretil-gilgit]
   - ref: dsbc:76

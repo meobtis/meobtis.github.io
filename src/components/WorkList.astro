@@ -4,7 +4,7 @@
 // Works with several editions list them all, with a link to the original where there is one, in a <details> disclosure.
 // With `nest`, the commentaries on a work are listed under it; otherwise a commentary names its text.
 import { commentariesOf, readerUrl, sourceById, textOf, type Work } from '../lib/catalog';
-import { introductions } from '../lib/introductions';
+import { editionSummary, introductions } from '../lib/introductions';
 import { originalLink } from '../lib/pages';
 import { translations, type TranslationItem } from '../lib/translations';
 
@@ -44,6 +44,8 @@ const translationFor = (w: Work) =>
 	translationByRef.get(w.editions[0].ref) ?? (introOf?.has(w) ? undefined : translationByWork.get(w));
 const englishTitleFor = (w: Work) =>
 	(introOf?.has(w) ? translationFor(w)?.englishTitle : undefined) ?? introFor(w)?.data.englishTitle;
+const summaryFor = (w: Work) =>
+	introOf?.has(w) ? editionSummary(introFor(w), w.editions[0].ref) : introFor(w)?.data.summary;
 // The ↗ links to the originals, worded as set in src/content/pages/reader-terms.md.
 const originals = new Map(
 	await Promise.all(works.flatMap((w) => w.editions).map(async (e) => [e.ref, await originalLink(e)] as const)),
@@ -76,7 +78,7 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 						)}
 					</TitleTag>
 					{englishTitleFor(w) && <div class="english">{englishTitleFor(w)}</div>}
-					{introFor(w) && <p class="summary">{introFor(w)!.data.summary}</p>}
+					{summaryFor(w) && <p class="summary">{summaryFor(w)}</p>}
 					<div class="work-meta">
 						{w.author && <span lang="sa-Latn">{w.author}</span>}
 						{categoryLabels && <span>{categoryLabels[w.category]}</span>}

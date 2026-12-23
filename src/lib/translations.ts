@@ -3,7 +3,7 @@
 // dynamically in the browser from raw.githubusercontent.com by TranslationReader.
 import data from '../data/translations.json';
 import { catalog, type Edition, type Work } from './catalog';
-import { inReadingOrder } from './content.mjs';
+import { inReadingOrder, readContent } from './content.mjs';
 
 export interface TranslationRecord {
 	slug: string;
@@ -21,6 +21,8 @@ export interface TranslationRecord {
 }
 
 export interface TranslationItem extends TranslationRecord {
+	/** Sidebar and heading label (distinguishes editions when a work has more than one translation). */
+	label: string;
 	work?: Work;
 	edition?: Edition;
 }
@@ -39,12 +41,15 @@ function editionRefOf(record: TranslationRecord): string | undefined {
 	return undefined;
 }
 
+const labels: Record<string, string> = readContent('pages/translations.md').data.labels ?? {};
+
 // In the reading order of src/content/pages/translations.md.
 export const translations: TranslationItem[] = inReadingOrder((data as { items: TranslationRecord[] }).items).map((record) => {
 	const ref = editionRefOf(record);
 	const match = ref ? workByRef.get(ref) : undefined;
 	return {
 		...record,
+		label: labels[record.slug] ?? record.title,
 		work: match?.work,
 		edition: match?.edition,
 	};

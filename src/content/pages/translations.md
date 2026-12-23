@@ -23,6 +23,12 @@ order:
   - prajnaparamitahrdayasutram-samksiptamatrka
   - prajnaparamitahrdayasutram-vistaramatrka
   - mulamadhyamakakarika
+# Optional sidebar and heading labels where several editions of the same work are translated.
+labels:
+  vajracchedika-prajnaparamita: Vajracchedikā Prajñāpāramitā (Schøyen)
+  vajracchedika-prajnaparamita-gilgit: Vajracchedikā Prajñāpāramitā (Gilgit)
+  prajnaparamitahrdayasutram-samksiptamatrka: Prajñāpāramitāhṛdayasūtra (saṃkṣiptamātṛkā)
+  prajnaparamitahrdayasutram-vistaramatrka: Prajñāpāramitāhṛdayasūtra (vistaramātṛkā)
 ---
 
 Selected Sanskrit-to-English interlinear translations (stored in the [meobtis-en](https://github.com/meobtis/meobtis-en) repository), listed in reading order. Each page displays the English translation and includes a switch to show the four-line interlinear view (Sanskrit, grammatical analysis, word-by-word gloss, and translation).

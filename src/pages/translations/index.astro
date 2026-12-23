@@ -20,7 +20,7 @@ const text = await page('translations');
 	headings={translations.map((item, idx) => ({
 		depth: 2,
 		slug: item.slug,
-		text: `${idx + 1}. ${item.title}`,
+		text: `${idx + 1}. ${item.label}`,
 	}))}
 >
 	<Fragment set:html={text.html()} />
@@ -36,7 +36,7 @@ const text = await page('translations');
 							<h2 id={item.slug} class="work-title">
 								<span class="badge">{idx + 1}</span>
 								<span class="iast" lang="sa-Latn">
-									{item.title}
+									{item.label}
 								</span>
 								{item.work?.titleDeva && (
 									<span class="deva" lang="sa-Deva">

@@ -10,6 +10,7 @@ sidebar:
       - { label: About MEOBTIS, slug: about }
       - { label: Sources, slug: about/sources }
       - { label: Other collections, slug: about/collections }
+  - { label: Reading path, slug: path }
   - label: Translations
     items:
       - { label: Overview, link: /translations/ }
@@ -17,7 +18,6 @@ sidebar:
   - label: Texts
     items:
       - { label: Overview, link: /texts/ }
-      - { label: Reading path, link: /path/ }
       - { label: All texts A–Z, link: /texts/all/, badge: '{works}' }
       - categories
 ---

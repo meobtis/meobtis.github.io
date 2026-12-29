@@ -40,10 +40,9 @@ function sidebarItems(item) {
 }
 
 // The sidebar's groups, entries and order are edited in src/content/pages/sidebar.md.
-const sidebar = field('pages/sidebar.md', 'sidebar', 'list').map((group) => ({
-	label: group.label,
-	items: group.items.flatMap(sidebarItems),
-}));
+const sidebar = field('pages/sidebar.md', 'sidebar', 'list').flatMap((entry) =>
+	entry.items ? [{ label: entry.label, items: entry.items.flatMap(sidebarItems) }] : sidebarItems(entry)
+);
 
 const SITE = 'https://meobtis.github.io';
 // The site's name in full, its description and its picture credit are edited in src/content/pages/site.md.

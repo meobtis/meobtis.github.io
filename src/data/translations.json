@@ -13,6 +13,18 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Ajitasenavy%C4%81kara%E1%B9%87am.md"
 		},
 		{
+			"slug": "astasahasrika-prajnaparamita",
+			"title": "Aṣṭasāhasrikā Prajñāpāramitā",
+			"englishTitle": "The Perfection of Wisdom in Eight Thousand Lines",
+			"ref": "bdrc:P7EA81115",
+			"gretil_id": "sa_aSTasAhasrikA-prajJApAramitA",
+			"source_url": "https://github.com/Openpecha-Data/P7EA81115",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/A%E1%B9%A3%E1%B9%ADas%C4%81hasrik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/A%E1%B9%A3%E1%B9%ADas%C4%81hasrik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/A%E1%B9%A3%E1%B9%ADas%C4%81hasrik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/A%E1%B9%A3%E1%B9%ADas%C4%81hasrik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md"
+		},
+		{
 			"slug": "catusparisat-sutram",
 			"title": "Catuṣpariṣatsūtra",
 			"englishTitle": "The Four Assemblies Sūtra",

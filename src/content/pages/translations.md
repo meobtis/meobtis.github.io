@@ -18,6 +18,7 @@ order:
   - salistambasutram
   - pratityasamutpadamahayanasutra
   - ajitasenavyakarana
+  - astasahasrika-prajnaparamita
   - vajracchedika-prajnaparamita
   - vajracchedika-prajnaparamita-gilgit
   - prajnaparamitahrdayasutram-samksiptamatrka

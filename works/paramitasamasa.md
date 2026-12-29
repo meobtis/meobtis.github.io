@@ -8,7 +8,7 @@ refs:
   - iriab:paramitasamasa-gilgit-fol-57
   - bdrc:P76772A64
   - bdrc:PBF7B78C7
-summary: A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's training through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.
+summary: A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's progress through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.
 updated: 2026-12-30
 ---
 

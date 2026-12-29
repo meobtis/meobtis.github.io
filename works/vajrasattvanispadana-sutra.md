@@ -7,7 +7,7 @@ refs:
   - bdrc:PD2856120
   - bdrc:PFCED252A-iast
   - bdrc:PFCED252A
-summary: A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the meditation and thirty-two-deity maṇḍala of Vajrasattva.
+summary: A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the visualisation and thirty-two-deity maṇḍala of Vajrasattva.
 updated: 2026-12-30
 ---
 

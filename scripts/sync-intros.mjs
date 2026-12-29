@@ -69,6 +69,7 @@ const AVOID_PROSE = [
 	{ name: 'Blessed One / Venerable', rx: /\b(?:Blessed\s+One|Venerable)\b/ },
 	{ name: 'loving-kindness / holy life / mindfulness', rx: /\b(?:loving-kindness|holy\s+life|mindfulness)\b/i },
 	{ name: 'training', rx: /\btrainings?\b/i },
+	{ name: 'meditation/meditative/meditate', rx: /\bmeditat\w*\b/i },
 ];
 const OPINION_PROSE = [
 	{ name: 'evaluative adjective', rx: /\b(?:famous(?:ly)?|celebrated|influential|foundational|best-known|widely\s+(?:known|recited|influential|read)|remarkable|remarkably|striking(?:ly)?|exemplary|masterpiece|surpassing|monumental|seminal|impressive|expansive)\b/i },

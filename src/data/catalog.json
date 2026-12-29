@@ -1,5 +1,5 @@
 {
-	"generated": "2026-12-29T21:12:14.318Z",
+	"generated": "2026-12-29T22:39:54.143Z",
 	"sources": [
 		{
 			"id": "gretil",
@@ -713,7 +713,7 @@
 		{
 			"title": "Abhidharmakośa",
 			"englishTitle": "Treasury of the Abhidharma",
-			"summary": "Vasubandhu's verse treatise in eight chapters and 598 verses presenting the Kashmiri Vaibhāṣika system of Sarvāstivāda Abhidharma across components, faculties, worlds, action, latent tendencies, the path and persons, knowledge, and meditative attainments.",
+			"summary": "Vasubandhu's verse treatise in eight chapters and 598 verses presenting the Kashmiri Vaibhāṣika system of Sarvāstivāda Abhidharma across components, faculties, worlds, action, latent tendencies, the path and persons, knowledge, and mental attainments.",
 			"author": "Vasubandhu",
 			"category": "sastra/abhidharma",
 			"editions": [
@@ -2710,7 +2710,7 @@
 			"title": "Ālokamālā",
 			"titleDeva": "आलोकमाला",
 			"englishTitle": "Garland of Light",
-			"summary": "Kambala's verse treatise (281 numbered stanzas, with four omitted in the witness) expounding mind-only (cittamātra), store-consciousness, the three intrinsic natures, emptiness, meditative cultivation, and the conduct of a bodhisattva.",
+			"summary": "Kambala's verse treatise (281 numbered stanzas, with four omitted in the witness) expounding mind-only (cittamātra), store-consciousness, the three intrinsic natures, emptiness, mental cultivation, and the conduct of a bodhisattva.",
 			"category": "sastra/yogacara",
 			"editions": [
 				{
@@ -5440,8 +5440,8 @@
 		{
 			"title": "Bhāvanākrama",
 			"titleDeva": "भावनाक्रमः",
-			"englishTitle": "Stages of Meditation",
-			"summary": "A trilogy of Sanskrit treatises by Kamalaśīla setting out a gradual Mahāyāna path of meditation grounded in compassion, the awakening mind, and the union of calm abiding and insight.",
+			"englishTitle": "Stages of Cultivation",
+			"summary": "A trilogy of Sanskrit treatises by Kamalaśīla setting out a gradual Mahāyāna path of cultivation grounded in compassion, the awakening mind, and the union of calm abiding and insight.",
 			"author": "Kamalaśīla",
 			"category": "sastra/madhyamaka-yogacara",
 			"editions": [
@@ -5882,7 +5882,7 @@
 		{
 			"title": "Bhramaharanāma Hevajrasādhana",
 			"englishTitle": "Hevajra Sādhana Called Dispeller of Delusion",
-			"summary": "A tantric meditation manual by Ratnākaraśānti setting out the generation-stage practice of the eight-faced, sixteen-armed Hevajra in union with Nairātmyā, from preliminary protection and mind-only contemplation to the deity mandala, mantra repetition, and daily and nightly conduct.",
+			"summary": "A tantric visualisation manual by Ratnākaraśānti setting out the generation-stage practice of the eight-faced, sixteen-armed Hevajra in union with Nairātmyā, from preliminary protection and mind-only contemplation to the deity mandala, mantra repetition, and daily and nightly conduct.",
 			"author": "Ratnākaraśānti",
 			"category": "tantra/sadhana",
 			"editions": [
@@ -5905,7 +5905,7 @@
 			"title": "Bodhicaryāvatāra",
 			"titleDeva": "बोधिचर्यावतारः",
 			"englishTitle": "Entering the Conduct of Awakening",
-			"summary": "Śāntideva's Mahāyāna verse treatise in ten chapters and 913 verses on the bodhisattva path, moving from praising and taking up bodhicitta through awareness, endurance, effort, and meditative disposition to Madhyamaka wisdom and the dedication of merit.",
+			"summary": "Śāntideva's Mahāyāna verse treatise in ten chapters and 913 verses on the bodhisattva path, moving from praising and taking up bodhicitta through awareness, endurance, effort, and mental disposition to Madhyamaka wisdom and the dedication of merit.",
 			"author": "Śāntideva",
 			"category": "sastra/madhyamaka-yogacara",
 			"editions": [
@@ -6432,7 +6432,7 @@
 			"title": "Bodhisattvādikarmikamārgāvatāradeśanā",
 			"titleDeva": "बोधिसत्त्वादिकर्मिकमार्गावतारदेशना",
 			"englishTitle": "Instruction on Entering the Path for a Beginner Bodhisattva",
-			"summary": "A short treatise attributed to Atīśa Dīpaṃkaraśrījñāna that outlines the daily routine, preliminary observances, meditation, and mealtime discipline of a beginner bodhisattva.",
+			"summary": "A short treatise attributed to Atīśa Dīpaṃkaraśrījñāna that outlines the daily routine, preliminary observances, mental cultivation, and mealtime discipline of a beginner bodhisattva.",
 			"author": "Dīpaṃkaraśrījñāna [= Atīśa]",
 			"category": "sastra/madhyamaka-yogacara",
 			"editions": [
@@ -7237,7 +7237,7 @@
 		},
 		{
 			"title": "Buddhist yoga manual",
-			"summary": "A fragmentary meditation manual on breath awareness, the six components, the five collections, the twelve sense bases, contingent coarising, goodwill, compassion, empathetic joy, equanimity, and recollection of the Buddha, Dharma, Saṅgha, virtue, and devas.",
+			"summary": "A fragmentary visualisation manual on breath awareness, the six components, the five collections, the twelve sense bases, contingent coarising, goodwill, compassion, empathetic joy, equanimity, and recollection of the Buddha, Dharma, Saṅgha, virtue, and devas.",
 			"category": "sastra/sastra-other",
 			"editions": [
 				{
@@ -7905,7 +7905,7 @@
 			"title": "Caryāsaṃgrahapradīpa",
 			"titleDeva": "चर्यासङ्ग्रहप्रदीपः",
 			"englishTitle": "A Lamp Summarising Conduct",
-			"summary": "A twenty-two-verse Sanskrit manual attributed to Dīpaṃkaraśrījñāna (Atiśa) setting out the daily conduct, ethical restraint, meditation, meals, offerings, and sleep of a bodhisattva practising the perfection path.",
+			"summary": "A twenty-two-verse Sanskrit manual attributed to Dīpaṃkaraśrījñāna (Atiśa) setting out the daily conduct, ethical restraint, mental cultivation, meals, offerings, and sleep of a bodhisattva practising the perfection path.",
 			"author": "Dīpaṃkara",
 			"category": "sastra/madhyamaka-yogacara",
 			"editions": [
@@ -11930,7 +11930,7 @@
 			"title": "Hevajrasādhanopāyikā",
 			"titleDeva": "हेवज्रसाधनोपायिका",
 			"englishTitle": "Means of Accomplishing Hevajra",
-			"summary": "A Sanskrit tantric manual attributed to Saroruhavajra setting out the meditative visualisation of Hevajra in union with Nairātmyā amid an eight-goddess maṇḍala, together with preliminaries, empowerment, subtle-centre placement, mantra recitation, and bali offerings.",
+			"summary": "A Sanskrit tantric manual attributed to Saroruhavajra setting out the visualisation of Hevajra in union with Nairātmyā amid an eight-goddess maṇḍala, together with preliminaries, empowerment, subtle-centre placement, mantra recitation, and bali offerings.",
 			"category": "tantra/sadhana",
 			"editions": [
 				{
@@ -12509,7 +12509,7 @@
 			"title": "Jñānasiddhi",
 			"titleDeva": "ज्ञानसिद्धिः",
 			"englishTitle": "Accomplishment of Knowledge",
-			"summary": "A Vajrayāna treatise in twenty chapters ascribed to Indrabhūti, teaching the nature of awakened knowledge (jñāna), refuting mistaken forms of meditation, and setting out the vows, deity symbolism, and consecration of a practitioner.",
+			"summary": "A Vajrayāna treatise in twenty chapters ascribed to Indrabhūti, teaching the nature of awakened knowledge (jñāna), refuting mistaken forms of contemplation, and setting out the vows, deity symbolism, and consecration of a practitioner.",
 			"category": "tantra/tantra-commentary",
 			"section": "Mahāyoga tantra",
 			"editions": [
@@ -15614,7 +15614,7 @@
 			"title": "Mahāmāyāsādhanam",
 			"titleDeva": "महामायासाधनम्",
 			"englishTitle": "The Sādhana of Mahāmāyā",
-			"summary": "A Sanskrit meditation manual for the Mahāmāyā maṇḍala, outlining preliminaries, three stages of focus (anādiyoga, maṇḍalarājāgrī, karmarājāgrī) in which the four directional ḍākinīs sing in Apabhraṃśa to arouse Heruka and Buddhaḍākinī, subtle bindu yoga, and mantra recitation.",
+			"summary": "A Sanskrit visualisation manual for the Mahāmāyā maṇḍala, outlining preliminaries, three stages of focus (anādiyoga, maṇḍalarājāgrī, karmarājāgrī) in which the four directional ḍākinīs sing in Apabhraṃśa to arouse Heruka and Buddhaḍākinī, subtle bindu yoga, and mantra recitation.",
 			"category": "tantra/sadhana",
 			"editions": [
 				{
@@ -15651,7 +15651,7 @@
 			"title": "Mahāmāyāsādhanopāyikā",
 			"titleDeva": "महामायासाधनोपायिका",
 			"englishTitle": "Means of Accomplishing Mahāmāyā",
-			"summary": "A short tantric meditation manual attributed to Kukkuripāda setting out the visualisation of Karuṇācalavajra surrounded by four ḍākinīs, preceded by syllable contemplation, emptiness meditation, and an Apabhraṃśa arousal song.",
+			"summary": "A short tantric visualisation manual attributed to Kukkuripāda setting out the visualisation of Karuṇācalavajra surrounded by four ḍākinīs, preceded by syllable contemplation, contemplation of emptiness, and an Apabhraṃśa arousal song.",
 			"category": "tantra/sadhana",
 			"editions": [
 				{
@@ -18398,7 +18398,7 @@
 		{
 			"title": "Mṛtyuvañcanatārāsādhana",
 			"englishTitle": "Sādhana of Tārā for Cheating Death",
-			"summary": "A six-verse sādhana of White Tārā in which the practitioner, after meditating on emptiness as before, visualises the goddess with an eight-spoked wheel at her heart and recites her ten-syllable mantra for six months to avert death.",
+			"summary": "A six-verse sādhana of White Tārā in which the practitioner, after contemplating emptiness as before, visualises the goddess with an eight-spoked wheel at her heart and recites her ten-syllable mantra for six months to avert death.",
 			"category": "tantra/sadhana",
 			"editions": [
 				{
@@ -18419,7 +18419,7 @@
 		{
 			"title": "Mṛtyuvañcanopadeśa",
 			"englishTitle": "Treatise on Cheating Death",
-			"summary": "A four-chapter verse treatise of 380 stanzas by Vāgīśvarakīrti detailing external and internal signs of approaching death and outer ritual and inner meditative methods for lengthening life.",
+			"summary": "A four-chapter verse treatise of 380 stanzas by Vāgīśvarakīrti detailing external and internal signs of approaching death and outer ritual and inner contemplative methods for lengthening life.",
 			"author": "Vāgīśvarakīrti",
 			"category": "tantra/sadhana",
 			"editions": [
@@ -21063,7 +21063,7 @@
 		{
 			"title": "Poṣadhavastu",
 			"englishTitle": "The Chapter on the Restoration Rite",
-			"summary": "The second chapter of the Mūlasarvāstivāda Vinayavastu, setting out rules for meditation practice, meditation halls, monastic boundaries, and the fortnightly poṣadha recitation of the Prātimokṣasūtra.",
+			"summary": "The second chapter of the Mūlasarvāstivāda Vinayavastu, setting out rules for contemplative practice, practice halls, monastic boundaries, and the fortnightly poṣadha recitation of the Prātimokṣasūtra.",
 			"category": "vinaya/vinayavastu",
 			"editions": [
 				{
@@ -21378,7 +21378,7 @@
 		{
 			"title": "Prajñāpāramitāratnaguṇasaṃcayagāthāvyākhyā",
 			"englishTitle": "Commentary on the Verses that Summarise the Perfection of Wisdom",
-			"summary": "A surviving Sanskrit fragment of a prose commentary ascribed to Haribhadra on the closing two chapters (31 and 32) of the Ratnaguṇasaṃcayagāthā, explaining generosity, dedication of merit, the bodhisattva grounds, and meditative progress.",
+			"summary": "A surviving Sanskrit fragment of a prose commentary ascribed to Haribhadra on the closing two chapters (31 and 32) of the Ratnaguṇasaṃcayagāthā, explaining generosity, dedication of merit, the bodhisattva grounds, and mental progress.",
 			"author": "Haribhadra",
 			"category": "sastra/prajnaparamita-sastra",
 			"editions": [
@@ -23097,7 +23097,7 @@
 			"title": "Ratnakaraṇḍodghāṭa - madhyamanāmopadeśaḥ",
 			"titleDeva": "रत्नकरण्डोद्घाट - मध्यमनामोपदेशः",
 			"englishTitle": "Opening the Jewel Casket — Instruction Called the Middle",
-			"summary": "An instruction manual on Nāgārjuna's Middle Way lineage by Atiśa (Dīpaṃkaraśrījñāna), setting out moral discipline, the cultivation of awakening mind, meditation on the luminous, unarisen nature of mind, daily session practice, and the boundaries between sūtra and tantric vows.",
+			"summary": "An instruction manual on Nāgārjuna's Middle Way lineage by Atiśa (Dīpaṃkaraśrījñāna), setting out moral discipline, the cultivation of awakening mind, contemplation of the luminous, unarisen nature of mind, daily session practice, and the boundaries between sūtra and tantric vows.",
 			"author": "Dīpaṃkaraśrījñāna (Atiśa)",
 			"category": "sastra/madhyamaka-yogacara",
 			"editions": [
@@ -24028,7 +24028,7 @@
 		{
 			"title": "Saddharmasmṛtyupasthānasūtra",
 			"titleDeva": "सद्धर्मस्मृत्युपस्थानसूत्रम्",
-			"summary": "The second chapter of the Saddharmasmṛtyupasthānasūtra (sections 1.1–10.6), setting out how a meditative practitioner examines sense-driven mental movements, the six components, feelings, apperception, karmic ripening, and ten progressive meditation grounds.",
+			"summary": "The second chapter of the Saddharmasmṛtyupasthānasūtra (sections 1.1–10.6), setting out how a contemplative practitioner examines sense-driven mental movements, the six components, feelings, apperception, karmic ripening, and ten progressive contemplative grounds.",
 			"category": "sutra/mahayana-sutra",
 			"editions": [
 				{
@@ -24997,7 +24997,7 @@
 			"title": "Samāhitā Bhūmi",
 			"titleDeva": "समाहिता भूमिः",
 			"englishTitle": "The Foundation on Focus",
-			"summary": "The fourth surviving book of the Basic Section of the Yogācārabhūmi, classifying mental dispositions, releases, focus and attainments, forty-seven kinds of mental attention, meditative signs and sūtra passages on focus.",
+			"summary": "The fourth surviving book of the Basic Section of the Yogācārabhūmi, classifying mental dispositions, releases, focus and attainments, forty-seven kinds of mental attention, signs of focus and sūtra passages on focus.",
 			"category": "sastra/yogacara",
 			"editions": [
 				{
@@ -28488,7 +28488,7 @@
 			"title": "Śrāvakabhūmi",
 			"titleDeva": "श्रावकभूमिः",
 			"englishTitle": "The Level of the Hearers",
-			"summary": "The thirteenth level of the Basic Section of the Yogācārabhūmi, organised in four yogasthānas setting out the disciple's lineage, entry, renunciation, classification of practitioners, meditative progress, and mundane and supramundane paths to liberation.",
+			"summary": "The thirteenth level of the Basic Section of the Yogācārabhūmi, organised in four yogasthānas setting out the disciple's lineage, entry, renunciation, classification of practitioners, mental progress, and mundane and supramundane paths to liberation.",
 			"author": "Asaṅga",
 			"category": "sastra/yogacara",
 			"editions": [
@@ -33225,7 +33225,7 @@
 			"title": "Vajrasattvaniṣpādanasūtra",
 			"titleDeva": "वज्रसत्त्वनिष्पादनसूत्रम्",
 			"englishTitle": "Summary on Accomplishing Vajrasattva",
-			"summary": "A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the meditation and thirty-two-deity maṇḍala of Vajrasattva.",
+			"summary": "A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the visualisation and thirty-two-deity maṇḍala of Vajrasattva.",
 			"author": "Candrakīrti",
 			"category": "tantra/sadhana",
 			"editions": [
@@ -35570,7 +35570,7 @@
 			"title": "Yogāvatāra",
 			"titleDeva": "योगावतारः",
 			"englishTitle": "Entry into Yoga",
-			"summary": "A nine-verse treatise on meditative practice attributed to Dignāga, opening with homage to Tārā and outlining contemplation from a mind-only perspective through non-apprehension to the perfection of wisdom and action for beings.",
+			"summary": "A nine-verse treatise on contemplative practice attributed to Dignāga, opening with homage to Tārā and outlining contemplation from a mind-only perspective through non-apprehension to the perfection of wisdom and action for beings.",
 			"author": "Dignāga",
 			"category": "sastra/yogacara",
 			"editions": [

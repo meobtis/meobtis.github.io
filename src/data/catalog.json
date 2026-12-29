@@ -1,5 +1,5 @@
 {
-	"generated": "2026-12-29T22:39:54.143Z",
+	"generated": "2026-12-29T22:50:14.187Z",
 	"sources": [
 		{
 			"id": "gretil",
@@ -20832,7 +20832,7 @@
 		},
 		{
 			"title": "Patna Dharmapada",
-			"summary": "A Middle Indic anthology of 414 Buddhist verses arranged in twenty-two chapters from Yamaka to Uraga, closely paralleling the Pāli Dhammapada and the Sanskrit Udānavarga.",
+			"summary": "A Middle Indic verse anthology of 414 verses in twenty-two chapters from Yamaka to Uraga, affiliated with the Sāṃmitīya school and paralleling the Pāli Dhammapada and Sanskrit Udānavarga.",
 			"category": "sutra/agama",
 			"editions": [
 				{
@@ -32126,7 +32126,7 @@
 		{
 			"title": "Udānavarga",
 			"englishTitle": "Chapters of Inspired Utterances",
-			"summary": "A Sarvāstivāda anthology of Buddhist verses in thirty-three topical chapters, opening with impermanence and closing with the brahmin, closely parallel to the Pāli Dhammapada and Udāna.",
+			"summary": "A Sarvāstivāda and Mūlasarvāstivāda verse anthology in thirty-three topical chapters, opening with impermanence and closing with the brahmin, paralleling the Pāli Dhammapada and Udāna.",
 			"category": "sutra/agama",
 			"editions": [
 				{

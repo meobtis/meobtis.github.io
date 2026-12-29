@@ -9,7 +9,9 @@ Some of these texts are translated into English for the first time.
 The collection aims to present Buddhism as a broad movement spanning multiple perspectives and views that have evolved
 over time — shaped from the beginning by soteriological aims, community support, competition with other beliefs and the
 continuous need for patronage — rather than a simple divide between "early teachings" and "later additions" or a single
-"true" or "pure" version of the Buddha's teachings (see the [reading path](https://meobtis.github.io/path/)).
+"true" or "pure" version of the Buddha's teachings. The site presents a non-sectarian view of Buddhism, taking a Middle
+Way that avoids the extremes of Pāli and Theravādin conservatism as well as the exclusionist and revisionist
+perspectives of various schools and modern Buddhism (see the [reading path](https://meobtis.github.io/path/)).
 
 Each collection is converted to Markdown in its own repository in the
 [meobtis](https://github.com/meobtis) organisation. This repository is the website that

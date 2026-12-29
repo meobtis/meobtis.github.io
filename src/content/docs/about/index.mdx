@@ -21,6 +21,13 @@ index to all of them, and a reader for every text in it. It also has
 The index currently lists **{catalog.works.length} texts** with **{editions} Markdown editions**
 from {catalog.sources.length} [sources](/about/sources/): {listOf(catalog.sources.map((s) => s.label))}.
 
+MEOBTIS aims to present Buddhism as a broad movement spanning multiple perspectives and views
+that have evolved over time. Buddhism cannot simply be divided into "early teachings" and
+"later additions": from the beginning it has evolved to meet multiple needs — soteriological
+aims alongside community support, competition with other beliefs, and the continuous need for
+patronage. There is no single "true" Buddhism or "pure" version of the Buddha's teachings. The
+[reading path](/path/) traces this breadth across the texts indexed here.
+
 ## Why Markdown?
 
 Markdown is plain text with light formatting for headings, verses and notes. A Markdown
@@ -43,7 +50,7 @@ time:
 <ul>
 	{translations.map((t) => (
 		<li>
-			<a href={`/translations/${t.slug}/`}>{t.title}</a>
+			<a href={`/translations/${t.slug}/`}>{t.label}</a>
 			{t.englishTitle && ` (${t.englishTitle})`}
 		</li>
 	))}

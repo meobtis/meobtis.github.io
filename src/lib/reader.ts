@@ -1,5 +1,44 @@
 // Shared by the readers that fetch Markdown in the browser (TextReader, TranslationReader).
 
+const SECTION_CHARS = 6000;
+
+/**
+ * Laying out a very long text all at once freezes the page. Its blocks are therefore grouped into sections whose
+ * off-screen chunks are marked `content-visibility: auto`, so each is laid out only as it comes near the screen
+ * (the whole text stays in the page for links, Contents and find-in-page). The first section stays un-deferred so
+ * above-the-fold content renders immediately; short texts are left as they are.
+ */
+export function inSections(blocks: DocumentFragment): Node {
+	if ((blocks.textContent?.length ?? 0) <= SECTION_CHARS) return blocks;
+	const sections = document.createDocumentFragment();
+	let section = document.createElement('div');
+	let chars = 0;
+	let lines = 0;
+	let isFirst = true;
+	const close = () => {
+		if (!section.hasChildNodes()) return;
+		if (!isFirst) {
+			section.className = 'text-section';
+			// A rough height, used only until the section has first been laid out.
+			section.style.setProperty('contain-intrinsic-block-size', `auto ${lines * 28}px`);
+		}
+		isFirst = false;
+		sections.append(section);
+		section = document.createElement('div');
+		chars = lines = 0;
+	};
+	for (const node of [...blocks.childNodes]) {
+		const length = node.textContent?.length ?? 0;
+		chars += length;
+		// Wrapped lines, forced breaks and rows, and the gap after the block.
+		if (node instanceof Element) lines += Math.ceil(length / 70) + node.querySelectorAll('br, li, tr').length + 1;
+		section.append(node);
+		if (chars >= SECTION_CHARS) close();
+	}
+	close();
+	return sections;
+}
+
 /**
  * The browser looks for a link's #anchor before the content has been fetched, so once it is in the page, scroll to the
  * anchor if it names something in `container`.

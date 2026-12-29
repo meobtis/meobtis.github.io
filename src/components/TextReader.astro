@@ -8,12 +8,17 @@ interface Props {
 	githubUrl: string;
 	/** Language tag of the text: "sa-Latn" or "sa-Deva". */
 	lang: string;
+	/** Whether the fetched Markdown file carries its own standalone `## Introduction`. */
+	hasIntro?: boolean;
 }
 
-const { rawUrl, githubUrl, lang } = Astro.props;
+const { rawUrl, githubUrl, lang, hasIntro = false } = Astro.props;
 ---
 
 <meobtis-text data-raw-url={rawUrl} data-github-url={githubUrl} data-lang={lang} data-pagefind-ignore>
+	<div class="dynamic-intro sl-markdown-content" hidden></div>
+	<h2 id="text" class="text-heading" hidden={!hasIntro}>Text</h2>
+	<slot name="before-text" />
 	<details class="source-meta" hidden>
 		<summary>Edition details</summary>
 		<dl></dl>
@@ -36,7 +41,7 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 	import DOMPurify from 'dompurify';
 	import { Marked } from 'marked';
 	import markedFootnote from 'marked-footnote';
-	import { parse as parseYaml } from 'yaml';
+	import { parseMarkdownDocument, renderIntroFragment } from '../lib/markdown-intro';
 	import { inSections, scrollToAnchor, syncPageToc } from '../lib/reader';
 
 	// Labels for the front-matter fields worth showing; others are listed under their own names.
@@ -100,6 +105,11 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 	// Fields for the catalogue and the reader itself.
 	const SKIP = new Set([
 		'title',
+		'english_title',
+		'summary',
+		'summary_override',
+		'parallels',
+		'intro_updated',
 		'category',
 		'category_path',
 		'section',
@@ -184,28 +194,32 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 		async connectedCallback() {
 			const status = this.querySelector<HTMLElement>('.status')!;
 			const body = this.querySelector<HTMLElement>('.text-body')!;
+			const introBox = this.querySelector<HTMLElement>('.dynamic-intro')!;
+			const textHeading = this.querySelector<HTMLElement>('.text-heading');
 			status.hidden = false;
 			try {
 				const res = await fetch(this.dataset.rawUrl!);
 				if (!res.ok) throw new Error(`GitHub returned ${res.status}`);
 				const markdown = await res.text();
 
-				// Front matter → "Edition details".
-				const fm = markdown.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
-				const meta = fm ? (parseYaml(fm[1]) ?? {}) : {};
-				if (fm) this.showMeta(meta);
-				let content = fm ? markdown.slice(fm[0].length) : markdown;
-				// Drop the leading "# Title", which repeats the page title.
-				content = content.replace(/^\s*#\s+[^\n]*\n/, '');
+				const doc = parseMarkdownDocument(markdown);
+				if (Object.keys(doc.meta).length > 0) this.showMeta(doc.meta);
 
-				const html = (meta.plain ? plainToHtml(content) : await marked.parse(content))
+				const introFrag = await renderIntroFragment(doc, this.dataset.githubUrl!);
+				if (introFrag) {
+					introBox.replaceChildren(introFrag);
+					introBox.hidden = false;
+					if (textHeading) textHeading.hidden = false;
+				}
+
+				const html = (doc.meta.plain ? plainToHtml(doc.bodyMarkdown) : await marked.parse(doc.bodyMarkdown))
 					// Back-links: "↑" (in Noto Sans) instead of "↩", which falls back to an emoji font.
 					.replace(/(data-note-backref[^>]*>)↩/g, '$1↑');
 				body.append(inSections(DOMPurify.sanitize(html, { RETURN_DOM_FRAGMENT: true })));
 				this.buildToc(body);
 				syncPageToc();
 				status.remove();
-				scrollToAnchor(body);
+				scrollToAnchor(this);
 			} catch (err) {
 				status.textContent = '';
 				status.append(
@@ -260,6 +274,62 @@ const { rawUrl, githubUrl, lang } = Astro.props;
 	meobtis-text {
 		display: block;
 		margin-top: 1.5rem;
+	}
+	.dynamic-intro :global(.introduction) {
+		margin-top: 0;
+		margin-bottom: 2rem;
+	}
+	.dynamic-intro :global(.footnotes) {
+		margin-top: 1.5rem;
+		font-size: var(--sl-text-sm);
+	}
+	.dynamic-intro :global(.footnotes ol) {
+		padding-inline-start: 1.5rem;
+	}
+	.dynamic-intro :global(.footnotes li) {
+		overflow-wrap: anywhere;
+	}
+	.dynamic-intro :global(.footnotes li p) {
+		margin: 0.25rem 0;
+	}
+	.dynamic-intro :global(sup a[data-intro-ref-ref]) {
+		text-decoration: none;
+		padding-inline: 0.1em;
+	}
+	.dynamic-intro :global(a[data-intro-ref-backref]) {
+		text-decoration: none;
+		margin-inline-start: 0.25em;
+	}
+	.dynamic-intro :global(.parallels ul) {
+		list-style: none;
+		padding: 0;
+		margin: 0.5rem 0 0;
+		display: grid;
+		gap: 0.25rem;
+	}
+	.dynamic-intro :global(.parallels li) {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0 0.75rem;
+	}
+	.dynamic-intro :global(.tradition) {
+		min-width: 4.5rem;
+		font-size: var(--sl-text-xs);
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+		color: var(--sl-color-gray-3);
+	}
+	.dynamic-intro :global(.host) {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.dynamic-intro :global(.intro-status) {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.text-heading {
+		margin-top: 2rem;
 	}
 	.source-meta,
 	.text-toc details {

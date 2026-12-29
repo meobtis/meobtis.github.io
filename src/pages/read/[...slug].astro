@@ -5,9 +5,7 @@
 // in this repository or in the built site.
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { Aside } from '@astrojs/starlight/components';
-import Introduction from '../../components/Introduction.astro';
 import TextReader from '../../components/TextReader.astro';
-import { editionSummary, introductions, referencesOf } from '../../lib/introductions';
 import {
 	catalog,
 	categoryOf,
@@ -47,13 +45,11 @@ const scripts = [
 ] as const;
 const devaSource = edition.transliterated ? work.editions.find((e) => e.ref === edition.transliteratedFrom) : undefined;
 const script = edition.script === 'deva' ? 'Devanāgarī' : 'IAST';
-const intro = (await introductions()).get(work);
-const summary = editionSummary(intro, edition.ref);
-// Index an introduction once in the site search: on the reader page of the work's first edition.
-const searchable = Boolean(intro) && edition === work.editions[0];
+const hasDynamicIntro = Boolean(edition.hasIntro);
+const summary = edition.summary ?? work.summary;
 
 // SEO: several editions share a work title, so the <title> names the edition too.
-const english = intro?.data.englishTitle;
+const english = work.englishTitle;
 const pageTitle = `${work.title}${english ? ` (${english})` : ''} – ${edition.label}`;
 const pageUrl = new URL(Astro.url.pathname, Astro.site).href;
 
@@ -82,8 +78,7 @@ const jsonLd = {
 	url: pageUrl,
 	name: work.title,
 	...(summary && { description: summary }),
-	...(intro?.data.englishTitle && { alternativeHeadline: intro.data.englishTitle }),
-	...(intro && { citation: referencesOf(intro) }),
+	...(english && { alternativeHeadline: english }),
 	...(work.titleDeva && { alternateName: work.titleDeva }),
 	...(work.author && { author: { '@type': 'Person', name: work.author } }),
 	inLanguage: edition.script === 'deva' ? 'sa-Deva' : 'sa-Latn',
@@ -109,7 +104,7 @@ const jsonLd = {
 			? descriptions.text('descriptionWithIntroduction', { summary })
 			: descriptions.text('description'),
 		tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 6 },
-		pagefind: searchable,
+		pagefind: false,
 		editUrl: false,
 		lastUpdated: false,
 		head: [
@@ -120,7 +115,7 @@ const jsonLd = {
 		],
 	}}
 	headings={
-		intro
+		hasDynamicIntro
 			? [
 					{ depth: 2, slug: 'introduction', text: 'Introduction' },
 					{ depth: 2, slug: 'text', text: 'Text' },
@@ -129,7 +124,7 @@ const jsonLd = {
 	}
 >
 	<div class="meta" data-pagefind-ignore>
-		{intro?.data.englishTitle && <p class="english-title">{intro.data.englishTitle}</p>}
+		{english && <p class="english-title">{english}</p>}
 		{work.titleDeva && <p class="deva" lang="sa-Deva">{work.titleDeva}</p>}
 		<dl>
 			{
@@ -229,24 +224,26 @@ const jsonLd = {
 		}
 	</div>
 
-	{intro && <Introduction intro={intro} editionRef={edition.ref} editionLabel={edition.label} />}
+	<TextReader
+		rawUrl={edition.rawUrl}
+		githubUrl={edition.url}
+		lang={edition.script === 'deva' ? 'sa-Deva' : 'sa-Latn'}
+		hasIntro={hasDynamicIntro}
+	>
+		<div slot="before-text" data-pagefind-ignore>
+			{
+				edition.transliterated && (
+					<Aside type="note" title={transliterated.text('title')}>
+						<Fragment set:html={transliterated.html()} />
+					</Aside>
+				)
+			}
 
-	{intro && <h2 id="text">Text</h2>}
-	<div data-pagefind-ignore>
-	{
-		edition.transliterated && (
-			<Aside type="note" title={transliterated.text('title')}>
-				<Fragment set:html={transliterated.html()} />
+			<Aside type="note" title={terms.text('title')}>
+				<Fragment set:html={terms.html()} />
 			</Aside>
-		)
-	}
-
-	<Aside type="note" title={terms.text('title')}>
-		<Fragment set:html={terms.html()} />
-	</Aside>
-	</div>
-
-	<TextReader rawUrl={edition.rawUrl} githubUrl={edition.url} lang={edition.script === 'deva' ? 'sa-Deva' : 'sa-Latn'} />
+		</div>
+	</TextReader>
 </StarlightPage>
 
 <style>

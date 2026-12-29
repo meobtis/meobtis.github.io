@@ -63,6 +63,9 @@ export function sourceDir(repo, cacheDir, offline) {
 /** Lists of the repository's texts, which are not texts. */
 const INDEX_FILES = new Set(['CATALOG.md', 'TRANSLITERATED.md']);
 
+/** Lightweight introduction metadata cached per file path during readTexts(dir) (no prose in catalog.json). */
+const introMetaCache = new Map();
+
 /** All Markdown files under `dir/texts`, except catalogue files, with parsed front matter. */
 function readTexts(dir) {
 	const out = [];
@@ -72,9 +75,20 @@ function readTexts(dir) {
 			if (entry.isDirectory()) walk(p);
 			else if (entry.name.endsWith('.md') && !INDEX_FILES.has(entry.name)) {
 				// A byte-order mark and Windows line ends are accepted.
-				const m = readFileSync(p, 'utf8').match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/);
-				if (m) out.push({ path: relative(dir, p).split('\\').join('/'), data: parseYaml(m[1]) });
-				else console.warn(`${p}: no front matter, so it is not indexed`);
+				const raw = readFileSync(p, 'utf8');
+				const m = raw.match(/^\uFEFF?---\r?\n([\s\S]*?)\r?\n---/);
+				if (m) {
+					const data = parseYaml(m[1]) ?? {};
+					const body = raw.slice(m[0].length);
+					const rel = relative(dir, p).split('\\').join('/');
+					const meta = {};
+					if (typeof data.english_title === 'string' && data.english_title.trim()) meta.englishTitle = data.english_title.trim();
+					if (typeof data.summary === 'string' && data.summary.trim()) meta.summary = data.summary.trim();
+					if (data.summary_override) meta.summaryOverride = true;
+					if (data.intro_updated && /^##[ \t]+Introduction[ \t]*$/m.test(body)) meta.hasIntro = true;
+					introMetaCache.set(join(dir, rel), meta);
+					out.push({ path: rel, data });
+				} else console.warn(`${p}: no front matter, so it is not indexed`);
 			}
 		}
 	};
@@ -410,7 +424,17 @@ export const SOURCES = listContent('sources').map(({ id, data, body }) => {
 		if (!known.includes(key)) throw new Error(`src/content/sources/${id}.md: unknown field "${key}"`);
 	const { label, name, homepage, repo, publisher, terms, termsUrl } = data;
 	const info = { id, label, name, homepage, repo, publisher, credit: body, terms, termsUrl };
-	return { ...info, load: (dir) => adapter.load(dir, data) };
+	return {
+		...info,
+		load: (dir) => {
+			const res = adapter.load(dir, data);
+			for (const r of res.records) {
+				const meta = introMetaCache.get(join(dir, r.path));
+				if (meta) Object.assign(r, meta);
+			}
+			return res;
+		},
+	};
 });
 for (const id of Object.keys(ADAPTERS))
 	if (!SOURCES.some((s) => s.id === id)) throw new Error(`No src/content/sources/${id}.md for the ${id} adapter`);

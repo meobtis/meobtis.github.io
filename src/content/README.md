@@ -8,7 +8,7 @@ front matter at the top of each file (between the `---` lines); running text is 
 | The home page, About, Sources, Other collections, the reading path | [docs/](docs) |
 | The home page's **"Start with"** cards and their order | `start` in [docs/index.mdx](docs/index.mdx) |
 | The **sidebar**: its groups, entries and order | [pages/sidebar.md](pages/sidebar.md) |
-| A work's introduction, English title, edition histories, parallels | [introductions/](introductions) (one file per work) |
+| A work's canonical introduction (`Background`, `Summary`, `parallels`, APA 7 footnotes) | [../works/](../works) (one file per work, synced into standalone edition and translation files by `pnpm run sync-intros`) |
 | The translations overview: its text, and the **order of the translations** (`order`) | [pages/translations.md](pages/translations.md) |
 | The text lists: opening paragraphs of Texts, All texts and the category pages | [pages/](pages): `texts.md`, `texts-all.md`, `category.md` |
 | The notes above a text (source and terms, transliteration) | [pages/](pages): `reader-terms.md`, `reader-transliterated.md` |

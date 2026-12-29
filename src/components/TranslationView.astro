@@ -1,10 +1,8 @@
 ---
-// Renders the metadata header, work introduction, and TranslationReader for a translation page.
-// The translation text itself is fetched dynamically from meobtis/meobtis-en on GitHub.
-import Introduction from './Introduction.astro';
+// Renders the metadata header and TranslationReader for a translation page.
+// The standalone introduction and translation text are fetched dynamically from meobtis/meobtis-en on GitHub.
 import TranslationReader from './TranslationReader.astro';
 import { categoryOf, categoryUrl, readerUrl, sourceById } from '../lib/catalog';
-import { introductions } from '../lib/introductions';
 import { getTranslation } from '../lib/translations';
 
 interface Props {
@@ -13,9 +11,8 @@ interface Props {
 
 const { slug } = Astro.props;
 const item = getTranslation(slug);
-const intros = await introductions();
-const intro = item.work ? intros.get(item.work) : undefined;
-const english = item.englishTitle ?? intro?.data.englishTitle;
+const hasDynamicIntro = Boolean(item.hasIntro);
+const english = item.englishTitle ?? item.work?.englishTitle;
 const source = item.edition ? sourceById[item.edition.source] : undefined;
 const place = item.work ? categoryOf(item.work) : undefined;
 const sourceUrl = item.source_url;
@@ -63,25 +60,12 @@ const sourceUrl = item.source_url;
 	</dl>
 </div>
 
-{
-	intro && (
-		<div data-pagefind-ignore>
-			<Introduction
-				intro={intro}
-				editionRef={item.edition?.ref ?? ''}
-				editionLabel={item.edition?.label ?? ''}
-			/>
-		</div>
-	)
-}
-
-{intro && <h2 id="text">Translation</h2>}
-
 <TranslationReader
 	enRawUrl={item.enRawUrl}
 	enGithubUrl={item.enUrl}
 	interlinearRawUrl={item.interlinearRawUrl}
 	interlinearGithubUrl={item.interlinearUrl}
+	hasIntro={hasDynamicIntro}
 />
 
 <style>

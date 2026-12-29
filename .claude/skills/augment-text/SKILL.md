@@ -3,15 +3,14 @@ name: augment-text
 description: Research a Buddhist Sanskrit text in the MEOBTIS index on the web and write its introduction — its best-known English title and a few paragraphs describing the work and the history of each digital edition, citing sources as APA 7 Markdown footnotes — as a sidecar file in src/content/introductions/, which the site shows above the text. Use when asked to augment, introduce, describe or research a text (by title, edition ref like dsbc:22, or reader URL), or to add introductions for the next N texts in a category.
 ---
 
-# Augment a text with a researched introduction
+# Augment a text with a researched introduction (Legacy — superseded)
 
-MEOBTIS keeps the converted Markdown texts **pure**: they live untouched in the source
-repositories (`meobtis/gretil`, `meobtis/dsbc`, …). Researched information lives in **this**
-repository as one sidecar Markdown file per *work* in `src/content/introductions/`. The site
-validates it against `src/content.config.ts` and shows it on the work's reader pages
-(and its summary in the text lists).
+> **Superseded (2026-12-30):** Standalone introductions now live directly in each Markdown file across the source repositories and `meobtis-en`, synced from canonical work files in `works/<slug>.md`. Use the three replacement skills instead:
+> - `research-work` (`works/<slug>.md`: shared `### Background`, strictly literal `### Summary`, verified `parallels:`)
+> - `document-edition` (`### About this edition` in each Sanskrit edition `.md` file)
+> - `document-translation` (`### About this translation` in `meobtis-en/en/*.md`, mirrored to `interlinear/*.md`)
 
-Never edit the source repositories or the texts, and never write introductions anywhere else.
+MEOBTIS previously kept converted Markdown texts separate from sidecar files in `src/content/introductions/`. The instructions below remain only for reference during migration.
 
 ## 1. Identify the work
 

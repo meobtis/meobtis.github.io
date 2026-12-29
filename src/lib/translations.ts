@@ -9,6 +9,8 @@ export interface TranslationRecord {
 	slug: string;
 	title: string;
 	englishTitle?: string;
+	summary?: string;
+	hasIntro?: boolean;
 	/** The translated edition, "<source>:<id>", where the front matter names it as `edition`. */
 	ref?: string;
 	book_id?: number | string;

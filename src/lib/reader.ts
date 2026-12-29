@@ -75,7 +75,7 @@ const headingSlug = (text: string) =>
 /** Heading text without footnote reference numbers. */
 function headingLabel(heading: HTMLElement): string {
 	const copy = heading.cloneNode(true) as HTMLElement;
-	for (const a of copy.querySelectorAll('a[data-note-ref], a[data-ref-ref], a[data-il-note-ref]')) {
+	for (const a of copy.querySelectorAll('a[data-note-ref], a[data-ref-ref], a[data-il-note-ref], a[data-intro-ref-ref]')) {
 		(a.closest('sup') ?? a).remove();
 	}
 	return copy.textContent?.trim() ?? '';

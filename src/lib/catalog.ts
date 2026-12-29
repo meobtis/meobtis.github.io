@@ -2,7 +2,7 @@
 import data from '../data/catalog.json';
 
 export interface Edition {
-	/** Stable reference "<source>:<sourceId>", used by introductions (src/content/introductions). */
+	/** Stable reference "<source>:<sourceId>", used by work introductions (works/*.md). */
 	ref: string;
 	source: string;
 	sourceId: string;
@@ -16,6 +16,10 @@ export interface Edition {
 	counterpart?: string;
 	/** Publisher of this edition, where it differs between the editions of a source. */
 	publisher?: string;
+	/** Whether the standalone Markdown file carries its own `## Introduction` section. */
+	hasIntro?: boolean;
+	/** Edition-specific summary override (for partial witnesses), read from front matter. */
+	summary?: string;
 	title: string;
 	/** Reader page path segment: "<source>/<sourceId>", see readerUrl(). */
 	slug: string;
@@ -30,6 +34,10 @@ export interface Edition {
 export interface Work {
 	title: string;
 	titleDeva?: string;
+	/** English title from edition front matter. */
+	englishTitle?: string;
+	/** One-line work summary from edition front matter. */
+	summary?: string;
 	author?: string;
 	/** "group/category", e.g. "sutra/prajnaparamita". */
 	category: string;

@@ -10,7 +10,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "catalog": "node scripts/catalog/build.mjs",
-    "intros": "node scripts/introductions.mjs",
+    "intros": "node scripts/sync-intros.mjs --check",
+    "sync-intros": "node scripts/sync-intros.mjs",
     "translations": "node scripts/translations.mjs",
     "clean": "rm -rf dist .astro node_modules .netlify",
     "refresh": "pnpm dlx @astrojs/upgrade; pnpm up -L"

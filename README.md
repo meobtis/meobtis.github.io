@@ -124,55 +124,52 @@ entries that name an edition no source has.
 
 ### Introductions
 
-Researched introductions to works, covering what a text is and the history of each digital
-edition, live in **this** repository as sidecar files, one per work, in
-`src/content/introductions/`. The texts in the source repositories stay untouched. This is
-deliberate:
+Every standalone Markdown file in the source repositories and `meobtis/meobtis-en` carries
+its own `## Introduction` section and lightweight front matter (`english_title`, `summary`,
+`parallels`, `intro_updated`) so each file is self-sufficient when read directly on GitHub or
+offline. The website itself renders introductions dynamically in the browser from the
+fetched Markdown (`src/lib/markdown-intro.ts`, `TextReader.astro`, `TranslationReader.astro`)
+and stores zero introduction prose in the static HTML or generated JSON indexes.
 
-- **Not in the texts' front matter:** that would change the converted texts, and mix
-  researched prose with the metadata copied from GRETIL or the DSBC.
-- **Not beside the texts in the source repositories:** an introduction describes a *work*,
-  which this site defines by merging editions, while its editions are spread across
-  several repositories.
-- **Rendered at build time,** unlike the texts, so introductions are in the static HTML and
-  can be found by search engines and the site search.
-
-Each file is validated against the schema in `src/content.config.ts`:
+Canonical work-level introductions (`### Background`, `### Summary`, `parallels:`, and APA 7
+footnotes) are edited in one place under [`works/`](works) (one Markdown file per work):
 
 ```markdown
 ---
 title: Prajñāpāramitāhṛdayasūtra
-englishTitle: The Heart Sūtra            # best-known English title
-refs: [gretil:sa_…, dsbc:70, dsbc:71]    # editions of the work; all must be in one work
-summary: One sentence, shown in text lists and as the page description.
-editions:                                # optional history of individual editions
-  - ref: dsbc:70
-    history: Based on P. L. Vaidya's edition (1961).[^vaidya1961] …
-updated: 2026-11-13
+english_title: The Heart Sūtra
+refs: [gretil:sa_…, dsbc:70, dsbc:71]
+summary: One plain, literal sentence, shown in text lists and page metadata.
+parallels:
+  - tradition: chinese
+    ref: T 251
+    title: 般若波羅蜜多心經
+    url: https://cbetaonline.dila.edu.tw/en/T0251_001
+updated: 2026-12-30
 ---
 
-A few paragraphs describing the work, citing sources as footnotes.[^nattier1992]
+### Background
+
+External historical, canonical and scholarly context for the work itself.[^nattier1992]
+
+### Summary
+
+Overall structure, participants and key teachings derived directly from the text on disk.
 
 [^nattier1992]: Nattier, J. (1992). The Heart Sūtra: A Chinese apocryphal text? *Journal of the International Association of Buddhist Studies, 15*(2), 153–223. https://…
-[^vaidya1961]: Vaidya, P. L. (Ed.). (1961). *Mahāyāna-sūtra-saṃgrahaḥ* (Pt. 1; Buddhist Sanskrit Texts 17). Mithila Institute …
 ```
 
-The body describes the work. Sources are cited as **Markdown footnotes** whose
-definitions, at the end of the body, are full **APA 7** references, one line each; edition histories cite
-the same footnotes. Reader pages show the English title under the
-Sanskrit title, and the introduction above the text: the description, the history of the
-edition being read, and a numbered **References** list of only the sources cited there
-(rendered with `marked-footnote`), with a note that introductions are based on internet
-research and may be inaccurate (explained on the About page). Text lists show the English
-title and the summary. The build fails if an introduction names an unknown edition, spans
-two works, duplicates another, has a misspelt key, cites a footnote without a reference, or defines a
-reference it never cites, twice or over two lines; `pnpm intros check` also checks the APA 7 shape of each reference.
+`pnpm run sync-intros` (`scripts/sync-intros.mjs`, automated via
+`.github/workflows/sync-intros.yml`) propagates each `works/*.md` file's shared sections,
+front-matter fields, and cited APA 7 footnotes into every Sanskrit edition file and
+`meobtis-en/{en,interlinear}/*.md`, while preserving each target file's own
+`### About this edition`, `### About this translation`, witness-specific `summary_override`,
+and byte-for-byte text body. `pnpm run intros` (`scripts/sync-intros.mjs --check`) validates
+front matter, APA 7 citations, terminology rules, parallel hosts, and zero drift.
 
-Introductions are written with the **`augment-text`** Claude Code skill
-(`.claude/skills/augment-text/`). It finds the work and its editions, reads each edition's
-own metadata, researches the work on the web, and writes the file with the English title
-and an APA 7 footnote for every claim. Run it with `/augment-text <title>`, or ask for, e.g.,
-"introductions for the next 5 texts in sutra/prajnaparamita".
+Work introductions, edition notes, and translation notes are authored with three skills in
+`.claude/skills/` and `.agents/skills/`: `research-work`, `document-edition`, and
+`document-translation`.
 
 ### Taxonomy
 
@@ -218,6 +215,7 @@ listed after the others; place it with the `order` list in `src/content/pages/tr
 ```
 .
 ├── .github/workflows/deploy.yml   # rebuild the indexes, build and deploy to GitHub Pages
+├── .github/workflows/sync-intros.yml # sync works/*.md into source and translation repositories
 ├── scripts/catalog/               # catalogue builder
 │   ├── build.mjs                  #   entry point: load → merge → classify → write
 │   ├── sources.mjs                #   one adapter per source repository
@@ -227,30 +225,29 @@ listed after the others; place it with the `order` list in `src/content/pages/tr
 │   ├── overrides.mjs              #   reads the corrections in src/content/catalogue
 │   └── text.mjs                   #   Devanāgarī → IAST, title normalisation
 ├── scripts/translations.mjs       # translation index builder
-├── .claude/skills/augment-text/   # Claude Code skill that writes introductions
-├── scripts/introductions.mjs      # find/missing/check/status helper for introductions
+├── scripts/sync-intros.mjs        # sync & validate works/*.md into standalone edition & translation files
+├── works/                         # canonical work-level introductions (Background, Summary, parallels)
+├── .claude/skills/                # research-work, document-edition, document-translation (mirrored in .agents/skills/)
 ├── src/
-│   ├── content/                   # all hand-written content, in Markdown (see its README)
+│   ├── content/                   # all hand-written site content, in Markdown (see its README)
 │   │   ├── docs/                  #   home page, About, Sources, reading path (MDX)
-│   │   ├── introductions/         #   researched introductions, one file per work
 │   │   ├── pages/                 #   text of the pages built in code; translation order
 │   │   ├── catalogue/             #   merges, splits, titles, categories and their rules, commentaries, default editions
 │   │   └── …                      #   categories, sources, orders, sites, other collections
 │   ├── data/catalog.json          # generated catalogue (committed)
 │   ├── data/translations.json     # generated translation index (committed)
-│   ├── lib/                       # typed access to the catalogue, translations, introductions, pages and orders
+│   ├── lib/                       # typed access to the catalogue, translations, dynamic markdown intros, pages and orders
 │   ├── components/
 │   │   ├── CategoryView.astro     # a category page, in A–Z or a reading order
 │   │   ├── CollectionList.astro   # the list of other collections
 │   │   ├── Footer.astro           # Starlight footer plus source credits
 │   │   ├── Head.astro             # adds the Noto fonts (Astro Fonts API)
-│   │   ├── Introduction.astro     # introduction section on reader pages
 │   │   ├── OrderSwitch.astro      # switch between a category's orders
 │   │   ├── PathWorks.astro        # the texts of a step of the reading path
 │   │   ├── SiteCards.astro        # the "Related sites" cards
 │   │   ├── StartWith.astro        # the home page's "Start with" cards
-│   │   ├── TextReader.astro       # fetches and renders an edition's Markdown in the browser
-│   │   ├── TranslationReader.astro # fetches and renders a translation, plain or interlinear
+│   │   ├── TextReader.astro       # fetches and renders an edition's Markdown (and its intro) in the browser
+│   │   ├── TranslationReader.astro # fetches and renders a translation (and its intro), plain or interlinear
 │   │   ├── TranslationView.astro  # a translation's page
 │   │   └── WorkList.astro         # list of works with their edition links
 │   ├── pages/texts/               # /texts/, /texts/all/, /texts/<group>/<category>/
@@ -275,10 +272,8 @@ Devanagari and Noto Sans Mono fonts.
 | `MEOBTIS_SOURCES_DIR=.. pnpm run catalog` | Regenerate from local checkouts, `<dir>/<source>` (`../gretil`, `../dsbc`, …), as they are: nothing is fetched or changed |
 | `pnpm run translations` | Fetch `meobtis-en` and regenerate `src/data/translations.json` (`--offline` as above) |
 | `MEOBTIS_SOURCES_DIR=.. pnpm run translations` | The same from `<dir>/meobtis-en`; `MEOBTIS_EN_DIR=<checkout>` names it directly |
-| `pnpm intros find <title>` | Show a work's edition refs and Markdown URLs (for introductions) |
-| `pnpm intros missing [group/category]` | List works without an introduction |
-| `pnpm intros check` | Validate all introductions |
-| `pnpm intros status` | Introduction coverage by category |
+| `MEOBTIS_SOURCES_DIR=.. pnpm run sync-intros` | Sync canonical `works/*.md` into standalone source and translation Markdown files |
+| `MEOBTIS_SOURCES_DIR=.. pnpm run intros` | Validate all `works/*.md` and check zero drift across standalone files |
 | `pnpm dev` | Start the dev server at `localhost:4321` |
 | `pnpm build` | Build the site to `./dist/`, including the search index |
 | `pnpm preview` | Preview the build locally (search works only in a build) |

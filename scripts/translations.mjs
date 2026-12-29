@@ -89,6 +89,9 @@ for (const enPath of enFiles) {
 	if (ref && !workTitle.has(ref)) console.warn(`${rel}: no edition "${ref}" in the catalogue`);
 	const title = workTitle.get(ref) ?? name;
 	const englishTitle = String(data.english_title ?? headingTitle(raw) ?? '').trim();
+	const summary = typeof data.summary === 'string' && data.summary.trim() ? data.summary.trim() : '';
+	const bodyAfterFm = fm ? raw.slice(fm[0].length) : raw;
+	const hasIntro = Boolean(data.intro_updated) && /^##[ \t]+Introduction[ \t]*$/m.test(bodyAfterFm);
 
 	const enRepoPath = `en/${rel}`;
 	const enEncoded = encodePath(enRepoPath);
@@ -96,6 +99,8 @@ for (const enPath of enFiles) {
 		slug,
 		title,
 		...(englishTitle ? { englishTitle } : {}),
+		...(summary ? { summary } : {}),
+		...(hasIntro ? { hasIntro: true } : {}),
 		...(named ? { ref: named } : {}),
 		...(data.book_id != null && data.book_id !== '' ? { book_id: data.book_id } : {}),
 		...(typeof data.gretil_id === 'string' && data.gretil_id ? { gretil_id: data.gretil_id } : {}),

@@ -2,11 +2,9 @@
 // Overview of all Sanskrit-to-English translations indexed from meobtis/meobtis-en.
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { readerUrl, sourceById } from '../../lib/catalog';
-import { editionSummary, introductions } from '../../lib/introductions';
 import { translations } from '../../lib/translations';
 import { page } from '../../lib/pages';
 
-const intros = await introductions();
 const text = await page('translations');
 ---
 
@@ -28,8 +26,9 @@ const text = await page('translations');
 	<ol class="works not-content">
 		{
 			translations.map((item, idx) => {
-				const intro = item.work ? intros.get(item.work) : undefined;
 				const source = item.edition ? sourceById[item.edition.source] : undefined;
+				const english = item.englishTitle ?? item.work?.englishTitle;
+				const summary = item.summary ?? item.edition?.summary ?? item.work?.summary;
 				return (
 					<li class="work">
 						<div class="work-main">
@@ -44,10 +43,8 @@ const text = await page('translations');
 									</span>
 								)}
 							</h2>
-							{(item.englishTitle ?? intro?.data.englishTitle) && (
-								<div class="english">{item.englishTitle ?? intro?.data.englishTitle}</div>
-							)}
-							{editionSummary(intro, item.edition?.ref) && <p class="summary">{editionSummary(intro, item.edition?.ref)}</p>}
+							{english && <div class="english">{english}</div>}
+							{summary && <p class="summary">{summary}</p>}
 							<div class="work-meta">
 								{source && <span>{source.label}</span>}
 								{item.edition && <a href={readerUrl(item.edition)}>Sanskrit edition</a>}

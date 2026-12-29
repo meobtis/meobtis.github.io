@@ -1,0 +1,69 @@
+name: Sync introductions to source and translation repos
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'works/**'
+      - 'scripts/sync-intros.mjs'
+  workflow_dispatch:
+    inputs:
+      work:
+        description: 'Optional single work slug to sync (leave empty for all)'
+        required: false
+        default: ''
+
+concurrency:
+  group: sync-intros
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout meobtis.github.io
+        uses: actions/checkout@v7
+
+      - name: Setup pnpm & Node
+        uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+
+      - name: Clone sibling repositories
+        env:
+          GH_TOKEN: ${{ secrets.MEOBTIS_SYNC_TOKEN || secrets.MEOBTIS_DISPATCH_TOKEN }}
+        run: |
+          mkdir -p ../sources
+          for repo in meobtis-en gretil dsbc bdrc iriab nagarjuna mahavastu sarit schoyen titus wikisource; do
+            git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/meobtis/${repo}.git" "../sources/${repo}"
+          done
+
+      - name: Sync canonical works/*.md into standalone Markdown files
+        run: |
+          if [ -n "${{ inputs.work }}" ]; then
+            MEOBTIS_SOURCES_DIR=../sources node scripts/sync-intros.mjs --work "${{ inputs.work }}"
+          else
+            MEOBTIS_SOURCES_DIR=../sources node scripts/sync-intros.mjs
+          fi
+          MEOBTIS_SOURCES_DIR=../sources node scripts/sync-intros.mjs --check
+
+      - name: Commit and push updated Markdown files to owning repos
+        run: |
+          for repo in meobtis-en gretil dsbc bdrc iriab nagarjuna mahavastu sarit schoyen titus wikisource; do
+            cd "../sources/${repo}"
+            if ! git diff --quiet; then
+              git config user.name "github-actions[bot]"
+              git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+              git add -u
+              git commit -m "Sync shared work introductions from meobtis.github.io/works"
+              git push origin main
+              echo "Pushed synced introductions to meobtis/${repo}"
+            fi
+            cd - >/dev/null
+          done

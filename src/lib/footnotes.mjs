@@ -1,6 +1,5 @@
-// The footnotes of an introduction, read the same way by the site (src/lib/introductions.ts) and by
-// scripts/introductions.mjs. A reference is one line, "[^key]: …"; every other "[^key]" is a citation, also one followed
-// by a colon in the middle of a sentence.
+// The footnotes of an introduction, used by scripts/sync-intros.mjs. A reference is one line,
+// "[^key]: …"; every other "[^key]" is a citation, also one followed by a colon in the middle of a sentence.
 
 const DEFINITION = /^\[\^([^\]\s]+)\]:[ \t]*(.*)$/;
 const MARKER = /\[\^([^\]\s]+)\]/g;

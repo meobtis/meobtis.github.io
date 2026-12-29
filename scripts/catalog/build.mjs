@@ -224,6 +224,8 @@ for (const eds of groups.values()) {
 			...(e.transliterated && { transliterated: true, transliteratedFrom: e.transliteratedFrom }),
 			...(counterpart.has(e.ref) && { counterpart: counterpart.get(e.ref) }),
 			...(e.publisher && { publisher: e.publisher }),
+			...(e.hasIntro && { hasIntro: true }),
+			...(e.summaryOverride && e.summary && { summary: e.summary }),
 			slug: e.slug,
 			url: e.url,
 			rawUrl: e.rawUrl,
@@ -244,9 +246,14 @@ for (const eds of groups.values()) {
 	// The best edition goes first: it is the one the Read button opens.
 	editionsOut.sort((a, b) => BEST.has(b.ref) - BEST.has(a.ref));
 
+	const englishTitle = eds.find((e) => e.englishTitle)?.englishTitle;
+	const summary = (eds.find((e) => !e.summaryOverride && e.summary) ?? eds.find((e) => e.summary))?.summary;
+
 	works.push({
 		title,
 		...(titleDeva && { titleDeva }),
+		...(englishTitle && { englishTitle }),
+		...(summary && { summary }),
 		...(author && { author }),
 		category: placement.category,
 		...(placement.section && { section: placement.section }),

@@ -4,7 +4,6 @@
 // Works with several editions list them all, with a link to the original where there is one, in a <details> disclosure.
 // With `nest`, the commentaries on a work are listed under it; otherwise a commentary names its text.
 import { commentariesOf, readerUrl, sourceById, textOf, type Work } from '../lib/catalog';
-import { editionSummary, introductions } from '../lib/introductions';
 import { originalLink } from '../lib/pages';
 import { translations, type TranslationItem } from '../lib/translations';
 
@@ -30,7 +29,6 @@ interface Props {
 
 const { works, categoryLabels, badges, workIds, headingLevel, nest, under, showTranslations = false, introOf } = Astro.props;
 const TitleTag = headingLevel === 2 ? 'h2' : headingLevel === 3 ? 'h3' : 'div';
-const intros = await introductions();
 const translationByWork = new Map<Work, TranslationItem>();
 const translationByRef = new Map<string, TranslationItem>();
 if (showTranslations) {
@@ -39,13 +37,16 @@ if (showTranslations) {
 		if (t.work && !translationByWork.has(t.work)) translationByWork.set(t.work, t);
 	}
 }
-const introFor = (w: Work) => intros.get(introOf?.get(w) ?? w);
 const translationFor = (w: Work) =>
 	translationByRef.get(w.editions[0].ref) ?? (introOf?.has(w) ? undefined : translationByWork.get(w));
 const englishTitleFor = (w: Work) =>
-	(introOf?.has(w) ? translationFor(w)?.englishTitle : undefined) ?? introFor(w)?.data.englishTitle;
+	(introOf?.has(w) ? translationFor(w)?.englishTitle : undefined) ??
+	w.englishTitle ??
+	introOf?.get(w)?.englishTitle;
 const summaryFor = (w: Work) =>
-	introOf?.has(w) ? editionSummary(introFor(w), w.editions[0].ref) : introFor(w)?.data.summary;
+	introOf?.has(w)
+		? (w.editions[0].summary ?? translationFor(w)?.summary ?? introOf.get(w)?.summary)
+		: w.summary;
 // The ↗ links to the originals, worded as set in src/content/pages/reader-terms.md.
 const originals = new Map(
 	await Promise.all(works.flatMap((w) => w.editions).map(async (e) => [e.ref, await originalLink(e)] as const)),

@@ -6,9 +6,10 @@ interface Props {
 	enGithubUrl: string;
 	interlinearRawUrl?: string;
 	interlinearGithubUrl?: string;
+	hasIntro?: boolean;
 }
 
-const { enRawUrl, enGithubUrl, interlinearRawUrl, interlinearGithubUrl } = Astro.props;
+const { enRawUrl, enGithubUrl, interlinearRawUrl, interlinearGithubUrl, hasIntro = false } = Astro.props;
 const switchId = 'interlinear-switch';
 ---
 
@@ -19,6 +20,8 @@ const switchId = 'interlinear-switch';
 	data-il-github-url={interlinearGithubUrl}
 	data-pagefind-ignore
 >
+	<div class="dynamic-intro sl-markdown-content" hidden></div>
+	<h2 id="text" class="text-heading" hidden={!hasIntro}>Translation</h2>
 	{
 		interlinearRawUrl && (
 			<div class="view-controls not-content">
@@ -51,6 +54,7 @@ const switchId = 'interlinear-switch';
 	import DOMPurify from 'dompurify';
 	import { Marked, type MarkedExtension } from 'marked';
 	import markedFootnote from 'marked-footnote';
+	import { parseMarkdownDocument, renderIntroFragment, type ParsedDocument } from '../lib/markdown-intro';
 	import { inSections, scrollToAnchor, syncPageToc } from '../lib/reader';
 
 	const headings: MarkedExtension = {
@@ -63,17 +67,9 @@ const switchId = 'interlinear-switch';
 	const footnotes = (prefixId: string) =>
 		markedFootnote({ description: 'Notes', headingClass: 'notes-heading', prefixId });
 	const marked = new Marked(headings).use(footnotes('note-'));
-	// For the introduction repeated in the interlinear view: its note ids must differ from the English view's.
-	const introMarked = new Marked(headings).use(footnotes('il-note-'));
 	// For single lines of the interlinear view. The footnote extension cannot be used here: its inline part fails
 	// outside a whole document.
 	const lineMarked = new Marked({ gfm: true });
-
-	function stripFrontmatterAndTitle(markdown: string): string {
-		const fm = markdown.match(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/);
-		const content = fm ? markdown.slice(fm[0].length) : markdown;
-		return content.replace(/^\s*#\s+[^\n]*\n+/, '');
-	}
 
 	function escapeHtml(text: string): string {
 		return text
@@ -86,42 +82,22 @@ const switchId = 'interlinear-switch';
 	/** Back-links: "↑" (in Noto Sans) instead of "↩", which falls back to an emoji font. */
 	const upArrows = (html: string) => html.replace(/(data-(?:il-)?note-backref[^>]*>)↩/g, '$1↑');
 
-	async function renderTranslationHtml(markdown: string): Promise<string> {
-		return upArrows(await marked.parse(stripFrontmatterAndTitle(markdown)));
-	}
-
-	const INTRODUCTION = /^(#{2,6})[ \t]+Introduction[ \t]*$/m;
-
-	/**
-	 * The "Introduction" section of the English translation, if it has one: from its heading to the next heading of the
-	 * same or a higher level, followed by the file's footnote definitions (only those it cites are shown).
-	 */
-	function introductionOf(markdown: string): string {
-		const body = stripFrontmatterAndTitle(markdown);
-		const start = body.match(INTRODUCTION);
-		if (!start) return '';
-		const rest = body.slice(start.index! + start[0].length);
-		const next = rest.search(new RegExp(`^#{1,${start[1].length}}[ \\t]`, 'm'));
-		const section = `${start[0]}${next < 0 ? rest : rest.slice(0, next)}`;
-		const definitions = body.match(/^\[\^[^\]\n]+\]:.*(?:\n(?: {4}|\t).*)*/gm) ?? [];
-		return `${section.replace(/^\[\^[^\]\n]+\]:.*(?:\n(?: {4}|\t).*)*/gm, '').trim()}\n\n${definitions.join('\n')}\n`;
+	async function renderTranslationHtml(bodyMarkdown: string): Promise<string> {
+		return upArrows(await marked.parse(bodyMarkdown));
 	}
 
 	const parseInlineSync = (line: string): string => lineMarked.parseInline(line, { async: false }) as string;
 
-	/** The interlinear view, opening with the English translation's introduction unless the file has its own. */
-	async function renderInterlinearHtml(markdown: string, english: string): Promise<string> {
-		const body = stripFrontmatterAndTitle(markdown);
+	/** The interlinear view body (its standalone `## Introduction` is rendered above the switch). */
+	function renderInterlinearHtml(bodyMarkdown: string): string {
 		// Blocks are separated by empty lines. Within a segment, a line holding only spaces is an empty analysis line.
-		const blocks = body
+		const blocks = bodyMarkdown
 			.split(/(?:\r?\n){2,}/)
 			.flatMap((b) => (/^\s*\d+\.\d+\b/.test(b) ? [b] : b.split(/\r?\n\s*\r?\n/)))
 			.map((b) => b.trim())
 			.filter(Boolean);
 
 		const parts: string[] = [];
-		const introduction = INTRODUCTION.test(body) ? '' : introductionOf(english);
-		if (introduction) parts.push(upArrows(await introMarked.parse(introduction)));
 		for (const block of blocks) {
 			const headingMatch = block.match(/^(#{1,6})\s+(.+)$/);
 			if (headingMatch && !block.includes('\n')) {
@@ -168,7 +144,7 @@ const switchId = 'interlinear-switch';
 		element: HTMLElement;
 		githubUrl: string;
 		loadingMessage: string;
-		html: () => Promise<string>;
+		loadDoc: () => Promise<{ doc: ParsedDocument; html: string }>;
 		loaded?: boolean;
 		loading?: boolean;
 		error?: Error;
@@ -177,9 +153,12 @@ const switchId = 'interlinear-switch';
 	class MeobtisTranslation extends HTMLElement {
 		connectedCallback() {
 			const input = this.querySelector<HTMLInputElement>('input[type="checkbox"][switch]');
+			const introBox = this.querySelector<HTMLElement>('.dynamic-intro')!;
+			const textHeading = this.querySelector<HTMLElement>('.text-heading');
 			const en = this.querySelector<HTMLElement>('.translation-en')!;
 			const il = this.querySelector<HTMLElement>('.translation-interlinear');
 			const status = this.querySelector<HTMLElement>('.status')!;
+			let introRendered = false;
 
 			if (input && !('switch' in HTMLInputElement.prototype)) {
 				input.classList.add('switch-fallback');
@@ -191,7 +170,6 @@ const switchId = 'interlinear-switch';
 				if (!res.ok) throw new Error(`GitHub returned ${res.status}`);
 				return res.text();
 			};
-			// Both views use the English file (the interlinear view for its introduction), so it is fetched once.
 			let englishFile: Promise<string> | undefined;
 			const english = () =>
 				(englishFile ??= fetchText(this.dataset.enRawUrl!).catch((err) => {
@@ -203,7 +181,10 @@ const switchId = 'interlinear-switch';
 				element: en,
 				githubUrl: this.dataset.enGithubUrl!,
 				loadingMessage: 'Loading translation from GitHub…',
-				html: async () => renderTranslationHtml(await english()),
+				loadDoc: async () => {
+					const doc = parseMarkdownDocument(await english());
+					return { doc, html: await renderTranslationHtml(doc.bodyMarkdown) };
+				},
 			};
 			const ilView: View | undefined =
 				il && this.dataset.ilRawUrl
@@ -211,13 +192,15 @@ const switchId = 'interlinear-switch';
 							element: il,
 							githubUrl: this.dataset.ilGithubUrl || this.dataset.enGithubUrl!,
 							loadingMessage: 'Loading interlinear translation from GitHub…',
-							html: async () => {
-								const [markdown, englishMarkdown] = await Promise.all([
-									fetchText(this.dataset.ilRawUrl!),
-									// Without the English file the view lacks only the introduction.
-									english().catch(() => ''),
-								]);
-								return renderInterlinearHtml(markdown, englishMarkdown);
+							loadDoc: async () => {
+								const doc = parseMarkdownDocument(await fetchText(this.dataset.ilRawUrl!));
+								// If an older interlinear file lacks its own Introduction, fall back to the English file's.
+								let introDoc = doc;
+								if (!doc.introMarkdown && doc.parallels.length === 0) {
+									const enRaw = await english().catch(() => '');
+									if (enRaw) introDoc = parseMarkdownDocument(enRaw);
+								}
+								return { doc: introDoc, html: renderInterlinearHtml(doc.bodyMarkdown) };
 							},
 						}
 					: undefined;
@@ -247,11 +230,17 @@ const switchId = 'interlinear-switch';
 				view.error = undefined;
 				showStatus();
 				try {
-					const rawHtml = await view.html();
-					const content = DOMPurify.sanitize(rawHtml, { RETURN_DOM_FRAGMENT: true });
-					// The introduction's notes go to the end of the interlinear view.
-					const notes = view === ilView ? content.querySelector('section.footnotes') : null;
-					if (notes) content.append(notes);
+					const { doc, html } = await view.loadDoc();
+					if (!introRendered) {
+						const introFrag = await renderIntroFragment(doc, this.dataset.enGithubUrl!);
+						if (introFrag) {
+							introBox.replaceChildren(introFrag);
+							introBox.hidden = false;
+							if (textHeading) textHeading.hidden = false;
+							introRendered = true;
+						}
+					}
+					const content = DOMPurify.sanitize(html, { RETURN_DOM_FRAGMENT: true });
 					view.element.replaceChildren(inSections(content));
 					view.loaded = true;
 				} catch (err) {
@@ -261,7 +250,7 @@ const switchId = 'interlinear-switch';
 				showStatus();
 				if (view.loaded && view === selected) {
 					syncPageToc();
-					scrollToAnchor(view.element);
+					scrollToAnchor(this);
 				}
 			};
 
@@ -305,6 +294,62 @@ const switchId = 'interlinear-switch';
 	meobtis-translation {
 		display: block;
 		margin-top: 1.5rem;
+	}
+	.dynamic-intro :global(.introduction) {
+		margin-top: 0;
+		margin-bottom: 2rem;
+	}
+	.dynamic-intro :global(.footnotes) {
+		margin-top: 1.5rem;
+		font-size: var(--sl-text-sm);
+	}
+	.dynamic-intro :global(.footnotes ol) {
+		padding-inline-start: 1.5rem;
+	}
+	.dynamic-intro :global(.footnotes li) {
+		overflow-wrap: anywhere;
+	}
+	.dynamic-intro :global(.footnotes li p) {
+		margin: 0.25rem 0;
+	}
+	.dynamic-intro :global(sup a[data-intro-ref-ref]) {
+		text-decoration: none;
+		padding-inline: 0.1em;
+	}
+	.dynamic-intro :global(a[data-intro-ref-backref]) {
+		text-decoration: none;
+		margin-inline-start: 0.25em;
+	}
+	.dynamic-intro :global(.parallels ul) {
+		list-style: none;
+		padding: 0;
+		margin: 0.5rem 0 0;
+		display: grid;
+		gap: 0.25rem;
+	}
+	.dynamic-intro :global(.parallels li) {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0 0.75rem;
+	}
+	.dynamic-intro :global(.tradition) {
+		min-width: 4.5rem;
+		font-size: var(--sl-text-xs);
+		text-transform: uppercase;
+		letter-spacing: 0.04em;
+		color: var(--sl-color-gray-3);
+	}
+	.dynamic-intro :global(.host) {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.dynamic-intro :global(.intro-status) {
+		font-size: var(--sl-text-xs);
+		color: var(--sl-color-gray-3);
+	}
+	.text-heading {
+		margin-top: 2rem;
 	}
 	.view-controls {
 		margin-bottom: 1.5rem;

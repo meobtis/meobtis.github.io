@@ -31,7 +31,7 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Pāramitāsamāsa*, known in English as the *Compendium of the Perfections*, is a Sanskrit verse work attributed to Āryaśūra. It has six chapters, one for each of the six perfections: giving (*dāna*), virtue (*śīla*), patience (*kṣānti*), vigour (*vīrya*), mental disposition (*dhyāna*) and wisdom (*prajñā*).[^dsbc280] It opens with a homage to the Buddha and verses on taking refuge in the Three Jewels and fixing the mind on awakening before turning to the practice of giving. In the GRETIL numbering the chapters have 61, 65, 40, 44, 79 and 74 verses.[^gretil-ps]
+The *Pāramitāsamāsa*, known in English as the *Compendium of the Perfections*, is a Sanskrit verse work attributed to Āryaśūra. It has six chapters, one for each of the six perfections: giving (*dāna*), virtue (*śīla*), patience (*kṣānti*), vigour (*vīrya*), mental disposition (*dhyāna*) and wisdom (*prajñā*).[^dsbc280] It opens with a homage to the Buddha and verses on taking refuge in the Three Jewels and fixing the mind on awakening before turning to the cultivation of giving. In the GRETIL numbering the chapters have 61, 65, 40, 44, 79 and 74 verses.[^gretil-ps]
 
 An author named Āryaśūra wrote the *Jātakamālā* ("Garland of Birth Stories"), a celebrated work of Sanskrit poetry dated to the fourth century; it was translated into Chinese in 434.[^wiki-jataka] The Indian master Vairocanavajra, active in the twelfth century, is credited with a Tibetan translation of Āryaśūra's *Pāramitāsamāsa*.[^wiki-vairocanavajra]
 

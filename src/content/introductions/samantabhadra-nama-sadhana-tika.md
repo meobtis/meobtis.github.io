@@ -5,7 +5,7 @@ refs:
   - dsbc:757
   - bdrc:PD70799DF-iast
   - bdrc:PD70799DF
-summary: A Sanskrit commentary (ṭīkā) on the Samantabhadra sādhana of Buddhajñānapāda, a manual of tantric practice, edited by Kimiaki Tanaka.
+summary: A Sanskrit commentary (ṭīkā) on the Samantabhadra sādhana of Buddhajñānapāda, a manual of tantric ritual, edited by Kimiaki Tanaka.
 editions:
   - ref: dsbc:756
     history: >-
@@ -22,9 +22,9 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Samantabhadra nāma sādhana ṭīkā* is a Sanskrit commentary on the *Samantabhadra-nāma-sādhana* of Buddhajñānapāda, a *sādhana* being a manual of tantric practice. Kimiaki Tanaka published a study of the commentary, with romanised Sanskrit and English translation, in Tokyo in 2017.[^tanaka2017] The Digital Sanskrit Buddhist Canon (DSBC) classes it among the commentarial literature of the *yogottaratantras*.[^dsbc756]
+The *Samantabhadra nāma sādhana ṭīkā* is a Sanskrit commentary on the *Samantabhadra-nāma-sādhana* of Buddhajñānapāda, a *sādhana* being a manual of tantric ritual. Kimiaki Tanaka published a study of the commentary, with romanised Sanskrit and English translation, in Tokyo in 2017.[^tanaka2017] The Digital Sanskrit Buddhist Canon (DSBC) classes it among the commentarial literature of the *yogottaratantras*.[^dsbc756]
 
-The e-text begins within the discussion of the first limb of practice, called service (*sevā*), with the statement that the exhaustion of all reflection on existence and non-existence is what is called extinguishment, supported by a saying ascribed to the Bhagavān that the Lord of the World taught a non-extinguishment as extinguishment, like a knot made in space and untied by space itself. It goes on through the further limbs, and one section closes by saying that the first focus (*samādhi*), called the first yoga (*ādiyoga*), has now been explained. Towards its end it glosses, term by term, verses of praise from the seventeenth chapter of the *Guhyasamāja Tantra*, and it breaks off in the course of that explanation.[^dsbc756]
+The e-text begins within the discussion of the first limb of training, called service (*sevā*), with the statement that the exhaustion of all reflection on existence and non-existence is what is called extinguishment, supported by a saying ascribed to the Bhagavān that the Lord of the World taught a non-extinguishment as extinguishment, like a knot made in space and untied by space itself. It goes on through the further limbs, and one section closes by saying that the first focus (*samādhi*), called the first yoga (*ādiyoga*), has now been explained. Towards its end it glosses, term by term, verses of praise from the seventeenth chapter of the *Guhyasamāja Tantra*, and it breaks off in the course of that explanation.[^dsbc756]
 
 The e-text does not name the commentator.[^dsbc756]
 

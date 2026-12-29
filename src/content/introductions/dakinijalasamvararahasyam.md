@@ -4,7 +4,7 @@ refs:
   - dsbc:104
   - dsbc:456
   - bdrc:PF48C8681
-summary: A short Sanskrit Buddhist tantric work, ascribed in its heading to Anaṅgayogin, on the secret practice of the Ḍākinījālasaṃvara, with verses and prose comment on the four consecrations and the stages of yoga.
+summary: A short Sanskrit Buddhist tantric work, ascribed in its heading to Anaṅgayogin, on the secret sādhana of the Ḍākinījālasaṃvara, with verses and prose comment on the four consecrations and the stages of yoga.
 editions:
   - ref: dsbc:104
     history: >-
@@ -20,7 +20,7 @@ updated: 2026-12-02
 
 The *Ḍākinījālasaṃvararahasya* ("the secret of the Ḍākinījālasaṃvara") is a short Sanskrit Buddhist tantric text. Its heading names Anaṅgayogin as its author and it opens with homage to the glorious Vajrayoginī; the opening verse says that the secret is written down by Anaṅgayogin.[^dsbc104] The Digital Sanskrit Buddhist Canon files it among commentarial works on the *advayatantra* (non-dual tantra) literature, in a single chapter.[^dsbc104]
 
-The work presents verses with prose exposition. It distinguishes worldly accomplishment (*siddhi*), attained through a happiness (*sukha*) that passes away, from the supreme and unchanging one, and explains four consecrations (*abhiṣeka*), the last of them the one of unchanging happiness, in the coded "twilight" language of the tantras. It pairs them with the cultivation of goodwill, compassion, happiness for others and equanimity.[^dsbc104] A long central discussion sets out a yoga of six limbs, namely withdrawal of the senses, mental disposition (*dhyāna*), breath control, retention, recollection and focus (*samādhi*), with the signs, such as smoke and a mirage, that appear in practice. The argument is supported by quotations from tantric scriptures, among them the *Hevajra*, the *Saṃvara* and the *Vajrapañjara*, and from Mahāyāna sūtras, and the work closes with verses on devotion to the teacher.[^dsbc104]
+The work presents verses with prose exposition. It distinguishes worldly accomplishment (*siddhi*), attained through a happiness (*sukha*) that passes away, from the supreme and unchanging one, and explains four consecrations (*abhiṣeka*), the last of them the one of unchanging happiness, in the coded "twilight" language of the tantras. It pairs them with the cultivation of goodwill, compassion, happiness for others and equanimity.[^dsbc104] A long central discussion sets out a yoga of six limbs, namely withdrawal of the senses, mental disposition (*dhyāna*), breath control, retention, recollection and focus (*samādhi*), with the signs, such as smoke and a mirage, that appear in contemplation. The argument is supported by quotations from tantric scriptures, among them the *Hevajra*, the *Saṃvara* and the *Vajrapañjara*, and from Mahāyāna sūtras, and the work closes with verses on devotion to the teacher.[^dsbc104]
 
 The digital text rests on the 1990 Sarnath edition by Samdong Rinpoche and Vajravallabhi Dwivedi.[^dsbc104]
 

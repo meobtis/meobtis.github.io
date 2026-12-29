@@ -7,7 +7,7 @@ refs:
   - bdrc:P4214711B
   - bdrc:P2C6C60E2-iast
   - bdrc:P2C6C60E2
-summary: A late Buddhist Yoginītantra in which Vajrasattva, as the wrathful Acala, teaches his consort the four joys, the stages of practice, and a range of ritual and magical procedures.
+summary: A late Buddhist Yoginītantra in which Vajrasattva, as the wrathful Acala, teaches his consort the four joys, the stages of training, and a range of ritual and magical procedures.
 editions:
   - ref: dsbc:762
     history: >-
@@ -29,7 +29,7 @@ updated: 2026-12-02
 
 The *Caṇḍamahāroṣaṇa tantra* ("The Tantra of the Fierce Great Wrath") is a Buddhist tantra of the Unexcelled Yoga class, listed as Toh 431 in the Degé Kangyur. It is presented as revealed teaching: the Bhagavān Vajrasattva speaks in the form of Acala to his consort Vajradhātvīśvarī, and the human author is anonymous.[^84000toh431] The opening lines of the Sanskrit show this setting, with Vajrasattva dwelling among a retinue of vajra-yogins and yoginīs and uttering a verse on the four joys. The text given here has the first eight chapters, and the colophon of the eighth calls the work *Caṇḍamahāroṣaṇatantra* with the further title *Ekalavīra* ("the solitary hero").[^dsbc762]
 
-The soteriological part of the work, roughly its first sixteen chapters, is centred on the four joys. After the opening chapters on the introduction, the maṇḍala, empowerments and the deity, it covers development-stage and completion-stage practice, and later chapters turn to mantras, magical rites (above all rites of enthralment), materia medica and unusual practices. Chapter 13 treats inverted conduct.[^84000toh431] The deity is the wrathful Acala, who also appears in earlier literature such as the *Acalakalpa*, and the tantra is a primary source for his iconography.[^84000toh431][^wiki-acala]
+The soteriological part of the work, roughly its first sixteen chapters, is centred on the four joys. After the opening chapters on the introduction, the maṇḍala, empowerments and the deity, it covers development-stage and completion-stage training, and later chapters turn to mantras, magical rites (above all rites of enthralment), materia medica and unusual observances. Chapter 13 treats inverted conduct.[^84000toh431] The deity is the wrathful Acala, who also appears in earlier literature such as the *Acalakalpa*, and the tantra is a primary source for his iconography.[^84000toh431][^wiki-acala]
 
 The translator's introduction to the English version classes the text as a late Yoginītantra and dates it to about the tenth or eleventh century, with evidence pointing to Nepal, probably a Newar milieu. It draws on the *Guhyasamāja*, *Hevajra* and *Siddhaikavīra* tantras and on Āryadeva's *Cittaviśuddhiprakaraṇa*, and it influenced the *Vidyādharavinoda*.[^84000toh431]
 

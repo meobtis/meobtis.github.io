@@ -5,7 +5,7 @@ refs:
   - dsbc:85
   - dsbc:377
   - bdrc:P4017BDA1
-summary: A short Buddhist tantric manual in Sanskrit verse attributed to the yoginī Lakṣmīṅkarā, setting out a brief practice of Vajrasattva and the non-dual accomplishment (advayasiddhi).
+summary: A short Buddhist tantric manual in Sanskrit verse attributed to the yoginī Lakṣmīṅkarā, setting out a brief sādhana of Vajrasattva and the non-dual accomplishment (advayasiddhi).
 editions:
   - ref: gretil:sa_lakSmINkarA-advayasiddhi
     history: >-
@@ -22,7 +22,7 @@ editions:
 updated: 2026-12-05
 ---
 
-The *Advayasiddhi* ("Accomplishment of Non-duality") is a short Sanskrit work of Buddhist tantra attributed to the yoginī Lakṣmīṅkarā. It opens with a salutation to Vajrasattva and announces a concise supreme practice (*sādhana*) of that deity which dispenses with the usual apparatus of place, time, lunar day, asterism and maṇḍala.[^gretil-advayasiddhi] A recent Bengali translation describes it as a brief tantric manual of thirty-six verses,[^chakraborty2025] the number in the GRETIL text; the verses in the Digital Sanskrit Buddhist Canon text are numbered to thirty-five.[^gretil-advayasiddhi][^dsbc85]
+The *Advayasiddhi* ("Accomplishment of Non-duality") is a short Sanskrit work of Buddhist tantra attributed to the yoginī Lakṣmīṅkarā. It opens with a salutation to Vajrasattva and announces a concise supreme sādhana (*sādhana*) of that deity which dispenses with the usual apparatus of place, time, lunar day, asterism and maṇḍala.[^gretil-advayasiddhi] A recent Bengali translation describes it as a brief tantric manual of thirty-six verses,[^chakraborty2025] the number in the GRETIL text; the verses in the Digital Sanskrit Buddhist Canon text are numbered to thirty-five.[^gretil-advayasiddhi][^dsbc85]
 
 The Digital Sanskrit Buddhist Canon files it under the *yogottara* tantras.[^dsbc85] The opening verses deny that success comes from vows, fasts or the mere recitation of syllables, and go on to prescribe worship through contemplation of reality (*tattva*) and through the union of wisdom (*prajñā*) and method (*upāya*).[^gretil-advayasiddhi] The Bengali translation's abstract describes the text as antinomian, mentioning taboo substances and discussing the status of women and other groups.[^chakraborty2025]
 

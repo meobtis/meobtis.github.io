@@ -26,9 +26,9 @@ editions:
 updated: 2026-12-05
 ---
 
-The *Kalpoktamārīcīsādhana* ("The Mārīcī Practice Taught in the Kalpa") is a Sanskrit ritual manual that the Digital Sanskrit Buddhist Canon places in its section on commentarial works of the Kriyā tantras. Its closing words name the paṇḍita and master Garbhapāda as author.[^dsbc728] The Tibetan canon contains a work with the same Sanskrit title (Toh 3228).[^84000toh3228]
+The *Kalpoktamārīcīsādhana* ("The Mārīcī Sādhana Taught in the Kalpa") is a Sanskrit ritual manual that the Digital Sanskrit Buddhist Canon places in its section on commentarial works of the Kriyā tantras. Its closing words name the paṇḍita and master Garbhapāda as author.[^dsbc728] The Tibetan canon contains a work with the same Sanskrit title (Toh 3228).[^84000toh3228]
 
-The opening verse pays homage to Mārīcī, born of the family of Vairocana, and announces that the sequence of her practice will be explained according to the procedure taught in the *kalpa*. The practitioner, who has received initiation into the maṇḍala of Mārīcī and keeps his pledges, purifies himself, enters the shrine, invites the goddess into her painted image and worships her.[^dsbc728]
+The opening verse pays homage to Mārīcī, born of the family of Vairocana, and announces that the sequence of her sādhana will be explained according to the procedure taught in the *kalpa*. The practitioner, who has received initiation into the maṇḍala of Mārīcī and keeps his pledges, purifies himself, enters the shrine, invites the goddess into her painted image and worships her.[^dsbc728]
 
 Around her, in the four directions, are placed the attendant goddesses Varttālī, Vadālī, Varālī and Varāhamukhī, who are visualised as attracting, silencing, immobilising and subjugating.[^dsbc728] The manual gives an incantation for removing obstacles, beginning *oṃ mārīcyai huṃ*, a visualisation of the goddess arising from a seed syllable, the incantations that accompany the offerings of flowers, incense and water, verses of taking refuge and of arousing the mind of awakening (*bodhicitta*), and finally the incantation for the *bali* offering to beings, with which they are asked to bring peace.[^dsbc728]
 

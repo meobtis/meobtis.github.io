@@ -6,7 +6,7 @@ refs:
   - bdrc:PBEC98756
   - bdrc:P4BD475FE-iast
   - bdrc:P4BD475FE
-summary: A Buddhist yoginītantra, here a Sanskrit text of chapters 9 to 14 only, covering ascetic conduct, rites, mantra practice and purification.
+summary: A Buddhist yoginītantra, here a Sanskrit text of chapters 9 to 14 only, covering ascetic conduct, rites, mantra recitation and purification.
 editions:
   - ref: dsbc:797
     history: >-

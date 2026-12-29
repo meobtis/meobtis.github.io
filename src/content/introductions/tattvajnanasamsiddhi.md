@@ -18,7 +18,7 @@ editions:
 updated: 2026-12-05
 ---
 
-The *Tattvajñānasaṃsiddhi* ("Accomplishment of the Knowledge of Reality") is a short Sanskrit work of Buddhist tantric ritual setting out the practice of the goddess Vajravārāhī.[^gretil-tjs] GRETIL names its author as Śūnyasamādhipāda;[^gretil-tjs] the commentary in the Digital Sanskrit Buddhist Canon calls him the teacher Śūnyatāsamādhivajra, who composed it as a *sādhana* (practice manual) of Vajradevī.[^dsbc800]
+The *Tattvajñānasaṃsiddhi* ("Accomplishment of the Knowledge of Reality") is a short Sanskrit work of Buddhist tantric ritual setting out the cultivation of the goddess Vajravārāhī.[^gretil-tjs] GRETIL names its author as Śūnyasamādhipāda;[^gretil-tjs] the commentary in the Digital Sanskrit Buddhist Canon calls him the teacher Śūnyatāsamādhivajra, who composed it as a *sādhana* (sādhana manual) of Vajradevī.[^dsbc800]
 
 The five verses that stand first in the digital texts of the work do not belong to the root text. They are the opening of the commentary, in which a monk, whose name the digital texts give differently (Jñānendra in one, Dhyānacandra in another), announces that he will explain a sādhana of Vajravārāhī. In the commentary these verses are followed by the remark that Śūnyatāsamādhivajra began his own work with two verses of blessing, which start *udyātā talacakrato*.[^gretil-tjs][^dsbc800][^dsbc834]
 

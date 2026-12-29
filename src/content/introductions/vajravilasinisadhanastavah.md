@@ -3,7 +3,7 @@ title: Vajravilāsinīsādhanāstavaḥ
 refs:
   - dsbc:213
   - dsbc:680
-summary: A short Sanskrit hymn of seven allusive verses on the yogic practice of Vajravilāsinī, a form of the goddess Vajrayoginī.
+summary: A short Sanskrit hymn of seven allusive verses on the yogic training of Vajravilāsinī, a form of the goddess Vajrayoginī.
 editions:
   - ref: dsbc:213
     history: >-
@@ -14,9 +14,9 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Vajravilāsinīsādhanāstava* ("Praise Concerning the Practice of Vajravilāsinī") is a short Sanskrit hymn of seven verses, which the Digital Sanskrit Buddhist Canon places among the hymns to Vajrayoginī.[^dsbc213]
+The *Vajravilāsinīsādhanāstava* ("Praise Concerning the Sādhana of Vajravilāsinī") is a short Sanskrit hymn of seven verses, which the Digital Sanskrit Buddhist Canon places among the hymns to Vajrayoginī.[^dsbc213]
 
-The verses are ornate and allusive. They begin with images of sun and moon, a lotus with its filaments and pericarp, and a bee drinking nectar at the midnight festival, pass to the rising and setting of the two luminaries, the submarine fire and Rāhu swallowing sun and moon, and then name stages of the yogic practice, the first member and those that follow it up to a fourth and to the innate (*sahaja*). The last verse says that whoever has received the well-taught Vajravilāsinī from the mouth of a teacher sees reality and can decide what is highest, middling and lowest.[^dsbc213] No author is named. The digital text is based on the anthology *Bauddha Stotra Saṃgraha*, edited by Janardan Shastri Pandey (Motilal Banarsidass, 1994).[^dsbc213]
+The verses are ornate and allusive. They begin with images of sun and moon, a lotus with its filaments and pericarp, and a bee drinking nectar at the midnight festival, pass to the rising and setting of the two luminaries, the submarine fire and Rāhu swallowing sun and moon, and then name stages of the yogic training, the first member and those that follow it up to a fourth and to the innate (*sahaja*). The last verse says that whoever has received the well-taught Vajravilāsinī from the mouth of a teacher sees reality and can decide what is highest, middling and lowest.[^dsbc213] No author is named. The digital text is based on the anthology *Bauddha Stotra Saṃgraha*, edited by Janardan Shastri Pandey (Motilal Banarsidass, 1994).[^dsbc213]
 
 [^dsbc213]: University of the West. (n.d.). *Vajravilāsinīsādhanāstavaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/213
 [^dsbc680]: University of the West. (n.d.). *वज्रविलासिनीसाधनास्तवः*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/680

@@ -13,7 +13,7 @@ updated: 2026-12-02
 
 The *Satyasūtra* ("The Discourse on the Truths") is a very short Sanskrit discourse, divided into nine numbered sentences in the digital text. It begins by giving Śrāvastī as its setting and states that all monks who rightly go forth from home into homelessness out of confidence do so for the sake of knowing the four realisations: dissatisfaction, its origin, its cessation and the path leading to its cessation.[^gretil-satyasutra]
 
-It then says that, in order to realise these four where they have not yet been realised, one should practise with intense zeal, effort, exertion and perseverance, with awareness and clear comprehension. The four are listed again, and the text ends with a damaged colophon naming it a *satyasūtra*, followed by a wish for protection (*rakṣā*) and the remains of a formula ending in *svāhā*.[^gretil-satyasutra]
+It then says that, in order to realise these four where they have not yet been realised, one should cultivate with intense zeal, effort, exertion and perseverance, with awareness and clear comprehension. The four are listed again, and the text ends with a damaged colophon naming it a *satyasūtra*, followed by a wish for protection (*rakṣā*) and the remains of a formula ending in *svāhā*.[^gretil-satyasutra]
 
 The text is known here from Ernst Waldschmidt's publication, under the German title "Kleine Brāhmī-Schriftrolle" ("small Brāhmī scroll"), of 1959. The transcription keeps editorial signs for restored or doubtful letters and for lost syllables, especially in the closing lines, and at one point records the manuscript's reading beside a proposed correction.[^gretil-satyasutra]
 

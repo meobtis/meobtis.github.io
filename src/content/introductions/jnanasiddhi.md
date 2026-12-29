@@ -6,7 +6,7 @@ refs:
   - bdrc:P235363F4
   - bdrc:P006821F7
   - bdrc:P006821F7-iast
-summary: A Sanskrit Vajrayāna treatise in twenty chapters, ascribed to Indrabhūti, on realising knowledge (jñāna) through the practice taught in the yoga tantras.
+summary: A Sanskrit Vajrayāna treatise in twenty chapters, ascribed to Indrabhūti, on realising knowledge (jñāna) through the methods taught in the yoga tantras.
 editions:
   - ref: dsbc:860
     history: >-
@@ -26,7 +26,7 @@ editions:
 updated: 2026-12-05
 ---
 
-The *Jñānasiddhi* ("Accomplishment of Knowledge") is a Sanskrit treatise on Vajrayāna practice in twenty chapters (*paricchedas*). It opens with homage to Vajrasattva and to the "protector of the world" (*jagannātha*) and announces that it will teach the supreme means of accomplishment, the unsurpassed Vajrayāna declared in all the yoga tantras. Its colophon calls it a method of practice (*sādhanopāyikā*) named *Jñānasiddhi* that issued from Oḍiyāna, and names Indrabhūti as author.[^dsbc860]
+The *Jñānasiddhi* ("Accomplishment of Knowledge") is a Sanskrit treatise on Vajrayāna ritual in twenty chapters (*paricchedas*). It opens with homage to Vajrasattva and to the "protector of the world" (*jagannātha*) and announces that it will teach the supreme means of accomplishment, the unsurpassed Vajrayāna declared in all the yoga tantras. Its colophon calls it a sādhana method (*sādhanopāyikā*) named *Jñānasiddhi* that issued from Oḍiyāna, and names Indrabhūti as author.[^dsbc860]
 
 The chapter endings show the course of the argument. After a first chapter on the teaching of reality, the text rejects meditation on material form and meditation both with and without an image, and goes on to reject the meditation of the deluded, the idea that the breath is reality and counterfeits of great happiness (*mahāsukha*). It then treats the means of acquiring the accumulations of merit and knowledge, the arising and destruction of evil and merit, ideas of the pure and impure and of what may and may not be approached, and the establishment of reality. Later chapters describe the marks of the guru and of the disciple, quote passages of the tantras, set out the means and the rite of the vajra knowledge consecration, and give instructions suited to those of sharp, middling and weaker faculties.[^dsbc860]
 

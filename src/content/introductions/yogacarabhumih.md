@@ -4,7 +4,7 @@ englishTitle: The Yogācārabhūmi
 refs:
   - dsbc:341
   - dsbc:574
-summary: A very large Yogācāra compendium on the stages of practice, represented here by its opening part in Sanskrit, covering the first five of its seventeen stages.
+summary: A very large Yogācāra compendium on the stages of training, represented here by its opening part in Sanskrit, covering the first five of its seventeen stages.
 editions:
   - ref: dsbc:341
     history: >-
@@ -15,7 +15,7 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Yogācārabhūmi* (also known as the *Yogācārabhūmi-śāstra*, "Treatise on the Stages of Yogic Practice") is a very large Mahāyāna doctrinal compendium associated with the Yogācāra school. It is divided into a Basic Section of fourteen books, which treat seventeen stages (*bhūmi*), and a Supplementary Section of four compendia.[^wiki-ybh]
+The *Yogācārabhūmi* (also known as the *Yogācārabhūmi-śāstra*, "Treatise on the Stages of Yogic Training") is a very large Mahāyāna doctrinal compendium associated with the Yogācāra school. It is divided into a Basic Section of fourteen books, which treat seventeen stages (*bhūmi*), and a Supplementary Section of four compendia.[^wiki-ybh]
 
 The Sanskrit text begins with a summary verse and a list of the seventeen stages. They open with the stage connected with the five kinds of sense consciousness, the stage of mind (*manas*), and three stages distinguished by the presence or absence of thinking and examining (*vitarka*, *vicāra*), and continue with the concentrated and unconcentrated states, those with and without mind, those made of hearing, reflection and cultivation, the stages of the śrāvaka, the pratyekabuddha and the bodhisattva, and the states with and without a remainder.[^dsbc341]
 

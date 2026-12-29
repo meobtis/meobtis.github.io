@@ -14,7 +14,7 @@ editions:
 updated: 2026-12-05
 ---
 
-The *Mahāmāyāsādhanopāyikā* ("Means of Accomplishing Mahāmāyā") is a very short Sanskrit prose manual of the *sādhana* type, a practice text for visualising a tantric deity. Its heading and its colophon ascribe it to Kukkuripāda, and the Digital Sanskrit Buddhist Canon classes it among the commentaries on the yoginītantras.[^dsbc346] Practice manuals on the *Mahāmāyātantra* by Kukkuripa are also mentioned in the introduction to the 84000 translation of that tantra.[^84000toh425]
+The *Mahāmāyāsādhanopāyikā* ("Means of Accomplishing Mahāmāyā") is a very short Sanskrit prose manual of the *sādhana* type, a sādhana text for visualising a tantric deity. Its heading and its colophon ascribe it to Kukkuripāda, and the Digital Sanskrit Buddhist Canon classes it among the commentaries on the yoginītantras.[^dsbc346] Sādhana manuals on the *Mahāmāyātantra* by Kukkuripa are also mentioned in the introduction to the 84000 translation of that tantra.[^84000toh425]
 
 After the preliminaries of washing, worship, confession, rejoicing in merit, its dedication and going for refuge, the practitioner glosses the sounds that make up the name Heruka: each stands for a characteristic of all phenomena, for instance that they are free of causes, that they are like an echo, or that by nature they are unarisen. He contemplates emptiness, dispels obstacles and visualises a vajra enclosure and, among eight cremation grounds, a red four-petalled lotus.[^dsbc346] Four goddesses, embodying goodwill, compassion, happiness for others and equanimity, rouse the deity with a song in Apabhraṃśa.[^dsbc346]
 

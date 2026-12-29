@@ -6,7 +6,7 @@ refs:
   - bdrc:P1545B659
   - bdrc:P949AF17B
   - bdrc:P949AF17B-iast
-summary: A Sanskrit ritual manual of the Jñānapāda school of the Guhyasamāja tantra for the practice of the deity Mañjuvajra, edited by Kimiaki Tanaka in 2018.
+summary: A Sanskrit ritual manual of the Jñānapāda school of the Guhyasamāja tantra for the cultivation of the deity Mañjuvajra, edited by Kimiaki Tanaka in 2018.
 editions:
   - ref: dsbc:854
     history: >-
@@ -30,7 +30,7 @@ The *Mañjuvajramukhyākhyāna* is a Sanskrit ritual manual belonging to the Jñ
 
 The Jñānapada tradition is one of the two main commentarial traditions on the *Guhyasamāja Tantra*. Its central deity is the yellow Mañjuvajra, a form of Mañjuśrī, in a maṇḍala of nineteen deities.[^wiki-gst]
 
-The text opens with a salutation to Vajrasattva and a verse of homage, and then sets out the practice in brief prose and mantras. It covers purification with syllables and coloured light, purification of the hands, the consecration of the conch, the cultivation of goodwill, compassion, happiness for others and equanimity, a protective ground, wall and canopy of vajras, entry into emptiness, and the construction of a square palace with four doors. The practitioner visualises Mañjuvajra with three faces and six arms, joined with his consort. The placing (*nyāsa*) of Buddhas, collections and components on the body, the repetition of mantras and offerings of food (*bali*) follow.[^dsbc854]
+The text opens with a salutation to Vajrasattva and a verse of homage, and then sets out the sādhana in brief prose and mantras. It covers purification with syllables and coloured light, purification of the hands, the consecration of the conch, the cultivation of goodwill, compassion, happiness for others and equanimity, a protective ground, wall and canopy of vajras, entry into emptiness, and the construction of a square palace with four doors. The practitioner visualises Mañjuvajra with three faces and six arms, joined with his consort. The placing (*nyāsa*) of Buddhas, collections and components on the body, the repetition of mantras and offerings of food (*bali*) follow.[^dsbc854]
 
 Several passages recur in a second form with different spellings. Closing lines naming the work as completed are followed by further matter on the maṇḍala, and the digital copy breaks off in the middle of a word.[^dsbc854]
 

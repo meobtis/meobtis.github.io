@@ -5,7 +5,7 @@ refs:
   - dsbc:82
   - dsbc:374
   - bdrc:P01DBCE0C
-summary: A collection of twenty-one short Sanskrit works on Buddhist philosophy and tantric practice attributed to the Indian master Advayavajra (Maitrīpa), edited from a Nepalese manuscript in 1927.
+summary: A collection of twenty-one short Sanskrit works on Buddhist philosophy and tantric ritual attributed to the Indian master Advayavajra (Maitrīpa), edited from a Nepalese manuscript in 1927.
 editions:
   - ref: dsbc:82
     history: >-
@@ -19,7 +19,7 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Advayavajrasaṅgraha* ("Collection of Advayavajra") is a compilation of short Sanskrit treatises, mostly on Buddhist philosophy and tantric practice, ascribed to the master Advayavajra. It was edited by Haraprasad Shastri and issued in 1927 as volume XL of Gaekwad's Oriental Series; a publisher's description counts about twenty-one or twenty-two short works.[^exotic] The Tokyo manuscript catalogue likewise describes the edition as containing 21 works by Advayavajra.[^iic]
+The *Advayavajrasaṅgraha* ("Collection of Advayavajra") is a compilation of short Sanskrit treatises, mostly on Buddhist philosophy and tantric ritual, ascribed to the master Advayavajra. It was edited by Haraprasad Shastri and issued in 1927 as volume XL of Gaekwad's Oriental Series; a publisher's description counts about twenty-one or twenty-two short works.[^exotic] The Tokyo manuscript catalogue likewise describes the edition as containing 21 works by Advayavajra.[^iic]
 
 The romanised text divides the collection into twenty-one sections, among them the *Kudṛṣṭinirghātana*, the *Tattvaratnāvalī*, the *Caturmudrā*, the *Tattvaprakāśa*, the *Yuganaddhaprakāśa*, the *Mahāsukhaprakāśa*, the *Tattvaviṃśikā*, the *Mahāyānaviṃśikā*, the *Tattvadaśaka* and the *Amanasikārādhāra*.[^dsbc82] The titles show a mix of doctrinal verse sets (of five, six, ten or twenty verses) and short prose or mixed treatises on initiation, the four seals and non-conceptual realisation.
 

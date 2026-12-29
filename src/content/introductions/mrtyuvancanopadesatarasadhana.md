@@ -2,7 +2,7 @@
 title: Mṛtyuvañcanopadeśatārāsādhana
 refs:
   - gretil:sa_mRtyuvaJcanopadezatArAsAdhana
-summary: A short Sanskrit verse sādhana of the goddess Tārā, a practice for cheating death, edited by Johannes Schneider from the work of Vāgīśvarakīrti.
+summary: A short Sanskrit verse sādhana of the goddess Tārā, a sādhana for cheating death, edited by Johannes Schneider from the work of Vāgīśvarakīrti.
 editions:
   - ref: gretil:sa_mRtyuvaJcanopadezatArAsAdhana
     history: >-

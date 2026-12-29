@@ -6,7 +6,7 @@ refs:
   - dsbc:595
   - bdrc:P4A366CDD
   - bdrc:PB094143D
-summary: A Sanskrit practice manual (sādhana) in verse for the Guhyasamāja tantra, attributed to Nāgārjuna and transmitted as the first stage of his Pañcakrama.
+summary: A Sanskrit sādhana manual (sādhana) in verse for the Guhyasamāja tantra, attributed to Nāgārjuna and transmitted as the first stage of his Pañcakrama.
 editions:
   - ref: gretil:sa_nAgArjuna-piNDIkrama
     history: >-
@@ -26,11 +26,11 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Piṇḍīkrama*, also known as the *Piṇḍīkṛtasādhana*, is a Sanskrit practice manual (*sādhana*) for the Guhyasamāja tantra, attributed to Nāgārjuna.[^sayer2010] Both digital traditions head it as composed by the master (*ācārya*) Nāgārjuna, run to 226 numbered verses and end by calling it the *piṇḍīkrama* practice (*piṇḍīkramasādhana*).[^gretil-pindikrama][^dsbc356]
+The *Piṇḍīkrama*, also known as the *Piṇḍīkṛtasādhana*, is a Sanskrit sādhana manual (*sādhana*) for the Guhyasamāja tantra, attributed to Nāgārjuna.[^sayer2010] Both digital traditions head it as composed by the master (*ācārya*) Nāgārjuna, run to 226 numbered verses and end by calling it the *piṇḍīkrama* sādhana (*piṇḍīkramasādhana*).[^gretil-pindikrama][^dsbc356]
 
 After an opening verse of homage to the body of the Conquerors, the author announces that he will explain the *piṇḍīkrama*, for the benefit of all beings, on the basis of an understanding of the "six-fold" (*ṣaṭkoṭi*) meanings of the Samāja tantra, that is, the Guhyasamāja.[^gretil-pindikrama] The Digital Sanskrit Buddhist Canon files the work among the commentarial literature (*ṭīkā*) on the Yogottara tantras.[^dsbc356]
 
-A study by Rhonwen Sayer, based on a correlated translation of the Sanskrit and Tibetan versions, reviews opinions that date the *sādhana* between about 800 and 950, and follows how later commentators altered its philosophical background and how the practice has continued to the present.[^sayer2010] The printed edition by Tripathi presents it together with the *Pañcakrama*, and the GRETIL heading describes it as transmitted as the first stage (*krama*) of that work.[^gretil-pindikrama]
+A study by Rhonwen Sayer, based on a correlated translation of the Sanskrit and Tibetan versions, reviews opinions that date the *sādhana* between about 800 and 950, and follows how later commentators altered its philosophical background and how the ritual has continued to the present.[^sayer2010] The printed edition by Tripathi presents it together with the *Pañcakrama*, and the GRETIL heading describes it as transmitted as the first stage (*krama*) of that work.[^gretil-pindikrama]
 
 [^gretil-pindikrama]: Göttingen State and University Library. (n.d.). *Piṇḍīkrama (transmitted as the first krama of Nāgārjuna's Pañcakrama)* [TEI XML]. GRETIL. Retrieved November 13, 2026, from https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_nAgArjuna-piNDIkrama.xml
 [^dsbc356]: University of the West. (n.d.). *Piṇḍīkramaḥ*. Digital Sanskrit Buddhist Canon. Retrieved November 13, 2026, from https://www.dsbcproject.org/canon-text/book/356

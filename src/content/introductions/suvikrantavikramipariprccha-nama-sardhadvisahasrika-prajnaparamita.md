@@ -25,7 +25,7 @@ updated: 2026-12-05
 
 The *Suvikrāntavikrāmiparipṛcchā nāma sārdhadvisāhasrikā prajñāpāramitā* is a sūtra of the perfection of wisdom whose title names its interlocutor, the bodhisattva Suvikrāntavikrāmin, and a length of two and a half thousand lines. In English it is known as "The Questions of Suvikrāntavikrāmin", the title under which the Tibetan version (Toh 14, in the Perfection of Wisdom section) is catalogued by 84000.[^84000toh14] The Sanskrit text of the Digital Sanskrit Buddhist Canon is divided into seven chapters: *nidāna*, *Ānanda*, *tathatā*, *aupamya*, *Subhūti*, *caryā* and *anuśaṃsā*.[^dsbc74][^vaidya1961]
 
-The text opens in the usual manner of a sūtra: the Buddha is staying in the Bamboo Grove (Veṇuvana) at Rājagṛha with a large assembly of monks and bodhisattvas, and Suvikrāntavikrāmin rises to ask about the perfection of wisdom and how a bodhisattva practises it.[^dsbc74]
+The text opens in the usual manner of a sūtra: the Buddha is staying in the Bamboo Grove (Veṇuvana) at Rājagṛha with a large assembly of monks and bodhisattvas, and Suvikrāntavikrāmin rises to ask about the perfection of wisdom and how a bodhisattva cultivates it.[^dsbc74]
 
 Edward Conze regarded it as the latest of the full-scale Prajñāpāramitā texts and dated it before 625 CE because Candrakīrti quotes it. Ryūshō Hikata placed it no later than the early sixth century on the strength of quotations by Bhāvaviveka, but J. W. de Jong observed that these all come from the third chapter, so that the existence of the whole text at that time does not follow from them.[^dejong]
 

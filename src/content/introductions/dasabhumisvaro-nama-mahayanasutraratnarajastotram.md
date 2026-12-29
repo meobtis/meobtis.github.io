@@ -4,7 +4,7 @@ refs:
   - dsbc:139
   - dsbc:662
   - bdrc:PC330BBB7
-summary: A Sanskrit hymn of 54 verses summarising the ten stages (bhūmi) of the bodhisattva and the perfection practised at each, which its colophon takes from the Bodhisattvacaryāprasthāna.
+summary: A Sanskrit hymn of 54 verses summarising the ten stages (bhūmi) of the bodhisattva and the perfection cultivated at each, which its colophon takes from the Bodhisattvacaryāprasthāna.
 editions:
   - ref: dsbc:139
     history: >-
@@ -20,7 +20,7 @@ updated: 2026-12-05
 
 The *Daśabhūmīśvara* is a short Sanskrit work in verse whose heading and colophon call it a hymn (*stotra*), the "king of jewels among Mahāyāna sūtras". It has fifty-four numbered verses and closes with a brief prose passage.[^dsbc139]
 
-The first thirteen verses describe the noble qualities of those in whom the awakening mind (*bodhicitta*) arises. Verse 14 announces that whoever completes the ten perfections becomes a lord of the ten stages, and the following verses summarise the stages one by one, from Pramuditā, the joyful, to Dharmameghā, the cloud of the Dharma. At each stage the bodhisattva is established in one perfection, beginning with giving, virtue, patience and vigour, is reborn as a ruler of an ever higher realm, from lord of Jambudvīpa to Maheśvara, and leads others to the same practice.[^dsbc139]
+The first thirteen verses describe the noble qualities of those in whom the awakening mind (*bodhicitta*) arises. Verse 14 announces that whoever completes the ten perfections becomes a lord of the ten stages, and the following verses summarise the stages one by one, from Pramuditā, the joyful, to Dharmameghā, the cloud of the Dharma. At each stage the bodhisattva is established in one perfection, beginning with giving, virtue, patience and vigour, is reborn as a ruler of an ever higher realm, from lord of Jambudvīpa to Maheśvara, and leads others to the same conduct.[^dsbc139]
 
 The closing prose says that the son of the Jina has thus briefly set out the ten bodhisattva stages (*daśabodhisattvabhūmi*), whereupon the world system of a thousand times a thousand times a thousand worlds shook and heavenly beings rejoiced. The colophon says that the hymn is taken from the *Bodhisattvacaryāprasthāna*.[^dsbc139] The record names no author or date. Both forms of the Digital Sanskrit Buddhist Canon text go back to Janardan Shastri Pandey's anthology of Buddhist hymns (1994).[^dsbc139]
 

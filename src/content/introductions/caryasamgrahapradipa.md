@@ -6,7 +6,7 @@ refs:
   - dsbc:550
   - bdrc:P8FAE6C0C
   - bdrc:PB519CD94
-summary: A short Sanskrit text of 22 verses, attributed in its colophon to Dīpaṃkaraśrījñāna (Atiśa), summarising the daily conduct of a bodhisattva practising by the perfection (pāramitā) method.
+summary: A short Sanskrit text of 22 verses, attributed in its colophon to Dīpaṃkaraśrījñāna (Atiśa), summarising the daily conduct of a bodhisattva cultivating by the perfection (pāramitā) method.
 editions:
   - ref: gretil:sa_dIpaMkara-caryAsaMgrahapradIpa
     history: >-
@@ -26,7 +26,7 @@ editions:
 updated: 2026-12-05
 ---
 
-The *Caryāsaṃgrahapradīpa* ("Lamp Summarising Conduct") is a very short Sanskrit work of twenty-two numbered verses, opening with a salutation to Lokeśvara (Avalokiteśvara). The author states that awakening is achieved by relying on both the perfection (*pāramitā*) approach and the secret mantra approach, but that he will here set out only, in brief, the conduct of a bodhisattva following the perfection method.[^gretil-csp] The verses then give practical advice: keeping the vows in body, speech and mind, moderation in food, guarding the sense doors, practising yoga in the early and late parts of the night, reciting aspirations, making offerings and gifts, and sleeping with awareness in the lion posture.[^gretil-csp] They also counsel the practitioner to see appearances as illusory, to treat the body as a boat and not feed it for its own sake, to offer part of each meal to the deities and a protector of the Dharma and to share food with all beings, to spend the intervals in walking, recitation or reading, to make images of the Sugata, and to follow the ten kinds of Dharma practice taught by Maitreya.[^gretil-csp] A late verse mentions the land of Nepal.[^gretil-csp]
+The *Caryāsaṃgrahapradīpa* ("Lamp Summarising Conduct") is a very short Sanskrit work of twenty-two numbered verses, opening with a salutation to Lokeśvara (Avalokiteśvara). The author states that awakening is achieved by relying on both the perfection (*pāramitā*) approach and the secret mantra approach, but that he will here set out only, in brief, the conduct of a bodhisattva following the perfection method.[^gretil-csp] The verses then give practical advice: keeping the vows in body, speech and mind, moderation in food, guarding the sense doors, cultivating yoga in the early and late parts of the night, reciting aspirations, making offerings and gifts, and sleeping with awareness in the lion posture.[^gretil-csp] They also counsel the practitioner to see appearances as illusory, to treat the body as a boat and not feed it for its own sake, to offer part of each meal to the deities and a protector of the Dharma and to share food with all beings, to spend the intervals in walking, recitation or reading, to make images of the Sugata, and to follow the ten kinds of Dharma conduct taught by Maitreya.[^gretil-csp] A late verse mentions the land of Nepal.[^gretil-csp]
 
 The colophon ascribes the work to the great scholar and teacher Dīpaṅkara-śrījñāna, that is, the master usually known as Atiśa (c. 982–1054), and a general reference article on Atiśa likewise lists a *Caryāsaṃgrahapradīpa* among his works.[^wiki-atisa]
 

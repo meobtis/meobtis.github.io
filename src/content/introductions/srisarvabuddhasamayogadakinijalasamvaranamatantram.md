@@ -4,7 +4,7 @@ englishTitle: The Higher Tantra of the Deity Ḍākinījālaśaṃvara, Who is t
 refs:
   - dsbc:933
   - dsbc:934
-summary: An early Buddhist tantra, described as a proto-Yoginī tantra, centred on Vajrasattva as the union of all buddhas and on mudrā practice; in Tibet it is preserved as Toh 366.
+summary: An early Buddhist tantra, described as a proto-Yoginī tantra, centred on Vajrasattva as the union of all buddhas and on mudrā ritual; in Tibet it is preserved as Toh 366.
 editions:
   - ref: dsbc:933
     history: >-

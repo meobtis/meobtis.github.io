@@ -6,7 +6,7 @@ refs:
   - dsbc:479
   - bdrc:PB3B7AC47
   - bdrc:PFD34740D
-summary: A Sanskrit anthology of verses on Buddhist ethics and practice in thirty-six sections, introduced as compiled by the monk Avalokitasiṃha from the Saddharmasmṛtyupasthānasūtra.
+summary: A Sanskrit anthology of verses on Buddhist ethics and conduct in thirty-six sections, introduced as compiled by the monk Avalokitasiṃha from the Saddharmasmṛtyupasthānasūtra.
 editions:
   - ref: gretil:sa_dharmasamuccaya
     history: >-
@@ -26,7 +26,7 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Dharmasamuccaya* is a Sanskrit anthology of verses on Buddhist moral and religious practice. The opening of the text names it as put together by the monk (*bhikṣu*) Avalokitasiṃha, and its introductory lines state that the verses are drawn from the vast *Saddharmasmṛtyupasthānasūtra*.[^gretil-dhs] The work is divided into 36 sections (*varga*), beginning with the "Jitavarga" and ending with a section of praise (*stutivarga*).[^dsbc231]
+The *Dharmasamuccaya* is a Sanskrit anthology of verses on Buddhist moral and religious conduct. The opening of the text names it as put together by the monk (*bhikṣu*) Avalokitasiṃha, and its introductory lines state that the verses are drawn from the vast *Saddharmasmṛtyupasthānasūtra*.[^gretil-dhs] The work is divided into 36 sections (*varga*), beginning with the "Jitavarga" and ending with a section of praise (*stutivarga*).[^dsbc231]
 
 The opening verses list themes such as heedfulness, confidence, effort and steadfastness as the six bases of release, and generosity, virtue, restraint, patience and the four immeasurables among the causes of attaining peace, while contrasting them with the causes that lead to hell.[^gretil-dhs] The collection thus functions as a compendium of edifying verse arranged by topic rather than a systematic philosophical treatise.
 

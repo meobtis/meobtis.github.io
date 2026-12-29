@@ -2,7 +2,7 @@
 title: Buddhādipūjāvidhiḥ
 refs:
   - dsbc:923
-summary: A short Sanskrit manual of ritual procedure for worshipping the Buddha and other deities, covering morning practice, purification and the arrangement of offerings.
+summary: A short Sanskrit manual of ritual procedure for worshipping the Buddha and other deities, covering morning observance, purification and the arrangement of offerings.
 editions:
   - ref: dsbc:923
     history: >-

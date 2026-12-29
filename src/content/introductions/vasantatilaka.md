@@ -4,7 +4,7 @@ englishTitle: Vasantatilakā
 refs:
   - dsbc:974-2
   - dsbc:973-2
-summary: A tantric yogic work of Kṛṣṇācārya in ten chapters, on the completion stage practised within the body, given with the Sanskrit commentary Rahasyadīpikā.
+summary: A tantric yogic work of Kṛṣṇācārya in ten chapters, on the completion stage cultivated within the body, given with the Sanskrit commentary Rahasyadīpikā.
 editions:
   - ref: dsbc:974-2
     history: >-

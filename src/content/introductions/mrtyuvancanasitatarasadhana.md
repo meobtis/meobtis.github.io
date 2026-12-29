@@ -10,7 +10,7 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Mṛtyuvañcanasitatārāsādhana* ("Sādhana of White Tārā for Cheating Death") is a short Sanskrit text in fifteen verses, a manual for a practice of visualisation and recitation.[^gretil-mvsts]
+The *Mṛtyuvañcanasitatārāsādhana* ("Sādhana of White Tārā for Cheating Death") is a short Sanskrit text in fifteen verses, a manual for a method of visualisation and recitation.[^gretil-mvsts]
 
 The verses open by stating the aim: the practitioner who meditates on the wheel at the heart of Tārā, intent on it for up to six months, remains untouched by the faults of death and gains all accomplishments. The second verse says that this cultivation of White Tārā, which destroys fear, has been extracted from the "Compendium on Cheating Death" (*mṛtyuvañcanasaṃgraha*), a teaching given by Vāgīśvara. The text then describes seeing a white lotus and moon seat and taking refuge, a brief contemplation of emptiness, and the generation of Tārā, white and sixteen years old, with a white wheel of eight compartments at her heart and a ten-syllable mantra to be recited. The closing verses list the benefits, among them victory over death, ageing, disease and poverty and various accomplishments such as eloquence and wisdom, and dedicate the merit so that the world may become Tārā.[^gretil-mvsts]
 

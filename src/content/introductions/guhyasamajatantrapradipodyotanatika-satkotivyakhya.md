@@ -26,7 +26,7 @@ editions:
 updated: 2026-12-05
 ---
 
-This text is the chapter on the eleventh section (*paṭala*) of the *Guhyasamāja Tantra* from the *Pradīpoddyotana* ("Illuminating Lamp"), a commentary ascribed to the teacher (*ācārya*) Candrakīrti. Its heading names Candrakīrti, and its colophon reads that this is the explanation by six alternatives (*ṣaṭkoṭivyākhyā*) of the eleventh chapter in the *Pradīpoddyotana* commentary. It begins by linking the chapter to the first, where two kinds of deity form were taught for yogins of the two stages of practice.[^dsbc737]
+This text is the chapter on the eleventh section (*paṭala*) of the *Guhyasamāja Tantra* from the *Pradīpoddyotana* ("Illuminating Lamp"), a commentary ascribed to the teacher (*ācārya*) Candrakīrti. Its heading names Candrakīrti, and its colophon reads that this is the explanation by six alternatives (*ṣaṭkoṭivyākhyā*) of the eleventh chapter in the *Pradīpoddyotana* commentary. It begins by linking the chapter to the first, where two kinds of deity form were taught for yogins of the two stages of training.[^dsbc737]
 
 The six alternatives of the title are a set of paired distinctions applied to the tantra's "vajra expressions". In the later Tibetan exposition they are the suggestive meaning on the face of a passage and the meaning it implies; metaphorical and non-metaphorical expression; and expression in conventional language and in terms coined only by buddhas. They are drawn from this commentary, whose author is there distinguished as a second Candrakīrti.[^berzin]
 

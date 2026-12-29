@@ -6,7 +6,7 @@ refs:
   - dsbc:592
   - bdrc:PD56B5DA5
   - bdrc:PF9D94CA8
-summary: A short Sanskrit tantric treatise of twenty verses on the fourth initiation and the goal of practice, which closes by naming the paṇḍita Vāgīśvarakīrti as its author.
+summary: A short Sanskrit tantric treatise of twenty verses on the fourth initiation and the goal of training, which closes by naming the paṇḍita Vāgīśvarakīrti as its author.
 editions:
   - ref: gretil:sa_tattvaratnAvaloka
     history: >-

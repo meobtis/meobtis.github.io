@@ -10,7 +10,7 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Abhiṣeka-vidhiḥ* ("Procedure of Initiation") is a short Sanskrit ritual text of Buddhist tantric practice, filed in the Digital Sanskrit Buddhist Canon under works on one's chosen deity (*sveṣṭadevatā*). It consists of a single section in prose and verse, and the digital text reproduces pages 178 onwards of a volume of the journal *Dhīḥ*.[^dsbc889]
+The *Abhiṣeka-vidhiḥ* ("Procedure of Initiation") is a short Sanskrit ritual text of Buddhist tantric ritual, filed in the Digital Sanskrit Buddhist Canon under works on one's chosen deity (*sveṣṭadevatā*). It consists of a single section in prose and verse, and the digital text reproduces pages 178 onwards of a volume of the journal *Dhīḥ*.[^dsbc889]
 
 After a salutation to Śrī Vajrasattva, the text instructs the officiant on preparing one or more disciples, kneeling and holding flowers, to enter a maṇḍala, not merely for prosperity in this world or the next but to attain the three bodies of a Tathāgata. It then gives verses in which the disciple asks for entry, the pledge (*samaya*), the awakening mind (*bodhicitta*) and the three refuges, followed by the teacher's verses of exhortation.[^dsbc889]
 

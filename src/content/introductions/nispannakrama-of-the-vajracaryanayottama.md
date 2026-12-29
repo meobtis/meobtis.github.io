@@ -16,7 +16,7 @@ updated: 2026-12-05
 
 The *Niṣpannakrama* ("completion process") of the *Vajrācāryanayottama* is a Sanskrit treatise in prose and verse that the Digital Sanskrit Buddhist Canon files under commentaries on Mahāyoga tantras. Its closing lines mark the end of the *Vajrācāryanayottama* and name it as a work of the master of the maṇḍala, the paṇḍita Rāhulagupta. The record gives no printed edition, editor or publisher.[^dsbc915]
 
-The text begins by stating that the protective rites and other practices described earlier cannot succeed without reality (*tattva*), which it identifies with the mind of awakening, unarisen and tranquil, supporting this with quotations that it attributes to the *Caturdevīparipṛcchā* and to the *Samājottara* explanatory tantra.[^dsbc915]
+The text begins by stating that the protective rites and other observances described earlier cannot succeed without reality (*tattva*), which it identifies with the mind of awakening, unarisen and tranquil, supporting this with quotations that it attributes to the *Caturdevīparipṛcchā* and to the *Samājottara* explanatory tantra.[^dsbc915]
 
 It then takes up in turn the isolation of body, speech and mind (*kāyaviveka*, *vāgviveka*, *cittaviveka*), the secret initiation, the stage of self-consecration (*svādhiṣṭhāna*), the stage of clear light (*prabhāsvara*) and the stage of union (*yuganaddha*). Along the way it treats dying, the intermediate state and conception, and it cites the *Guhyasamāja* tantra and the teachers Nāgabuddhi and Āryadeva. It ends by describing the completion process as the attainment of Buddhahood.[^dsbc915]
 

@@ -6,7 +6,7 @@ refs:
   - bdrc:P6B4C62AD
   - bdrc:P8F410404
   - bdrc:P8F410404-iast
-summary: A short Sanskrit tantric text on drawing out and applying the mantras of a generation-stage practice of the Guhyasamāja tantra, attributed in its colophon to Candrakīrti.
+summary: A short Sanskrit tantric text on drawing out and applying the mantras of a generation-stage training of the Guhyasamāja tantra, attributed in its colophon to Candrakīrti.
 editions:
   - ref: dsbc:778
     history: >-
@@ -26,9 +26,9 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Mantroddhāra* ("Extraction of the Mantras") is a short Sanskrit tantric text. Its colophon calls it the extraction of the mantras of a practice of the generation process (*bhavotpattikramasādhana*) in the *Guhyasamāja* great yoga tantra, and names it as a work of the venerable Candrakīrti.[^dsbc778] The Digital Sanskrit Buddhist Canon files it under the commentaries on Yoginī tantras (*yoginītantraṭīkā*), although the text itself belongs to the *Guhyasamāja*; its record is sparse, with the title repeated in the "editor" field and no publisher, place or year.[^dsbc778]
+The *Mantroddhāra* ("Extraction of the Mantras") is a short Sanskrit tantric text. Its colophon calls it the extraction of the mantras of a method of the generation process (*bhavotpattikramasādhana*) in the *Guhyasamāja* great yoga tantra, and names it as a work of the venerable Candrakīrti.[^dsbc778] The Digital Sanskrit Buddhist Canon files it under the commentaries on Yoginī tantras (*yoginītantraṭīkā*), although the text itself belongs to the *Guhyasamāja*; its record is sparse, with the title repeated in the "editor" field and no publisher, place or year.[^dsbc778]
 
-The text introduces itself as showing the order of the practice method of the *Guhyasamāja* and quotes a verse listing four stages: first the determination of the mantras, second the teaching of their placing (*nyāsa*), third the arrangement of the circle of deities, and fourth the seeing of reality (*tattva*). It explains that all the mantra words are first drawn from the parts of the practice and fixed in the mind, and are then placed on the maṇḍala of one's own body, in the collections, components and sense bases, in the forms of Vairocana and the other deities.[^dsbc778]
+The text introduces itself as showing the order of the sādhana method of the *Guhyasamāja* and quotes a verse listing four stages: first the determination of the mantras, second the teaching of their placing (*nyāsa*), third the arrangement of the circle of deities, and fourth the seeing of reality (*tattva*). It explains that all the mantra words are first drawn from the parts of the sādhana and fixed in the mind, and are then placed on the maṇḍala of one's own body, in the collections, components and sense bases, in the forms of Vairocana and the other deities.[^dsbc778]
 
 There follow the mantras themselves, interleaved with brief notes on their use: a protective circle, entry into emptiness, the formation of the four elemental maṇḍalas and the palace, the stages of yoga, the empowerment of body, speech and mind with verses of request, and a list of goddesses, bodhisattvas and wrathful deities. It closes with verses of exhortation that rouse the one who has entered the ultimate, and with praises asking the Buddhas and Vajrasattva to speak the secret.[^dsbc778]
 

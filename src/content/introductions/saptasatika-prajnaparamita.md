@@ -25,7 +25,7 @@ updated: 2026-12-05
 
 The *Saptaśatikā prajñāpāramitā* is a short Mahāyāna sūtra of the Perfection of Wisdom (*prajñāpāramitā*) literature. Its name means "[Perfection of Wisdom] in seven hundred lines", and it is also known as the *Mañjuśrīparivarta*, as the opening lines of the digital editions indicate. Its English translation for 84000 is entitled *The Perfection of Wisdom in Seven Hundred Lines*.[^84000toh24]
 
-The sūtra is set at Jeta's Grove in Śrāvastī and consists chiefly of dialogues among Mañjuśrī, the Buddha and Śāriputra. It develops the practice of the perfection of wisdom through negation, paradox and wordplay, with the themes of non-arising and non-duality, and it presents a samādhi called "the single array".[^84000toh24]
+The sūtra is set at Jeta's Grove in Śrāvastī and consists chiefly of dialogues among Mañjuśrī, the Buddha and Śāriputra. It develops the cultivation of the perfection of wisdom through negation, paradox and wordplay, with the themes of non-arising and non-duality, and it presents a samādhi called "the single array".[^84000toh24]
 
 The date of composition is not known, but the sūtra existed by the early sixth century: the earliest known Chinese version was made then by Mantuoluo (Taishō 232), followed shortly by one by his collaborator Saṅghapāla (Taishō 233) and, in the seventh century, by Xuanzang (Taishō 220).[^84000toh24] Xuanzang's large Prajñāpāramitā collection, begun in 660, is reported to contain a 700-line sūtra among its parts.[^wiki-prajnaparamita]
 

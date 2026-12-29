@@ -6,7 +6,7 @@ refs:
   - bdrc:PEA552C83
   - bdrc:P16B42BAC
   - bdrc:P16B42BAC-iast
-summary: A modern Sanskrit treatise in six chapters by Wangchuk Dorje Negi on the philosophy of the Vajrayāna, its classes of tantra and lineages of practice.
+summary: A modern Sanskrit treatise in six chapters by Wangchuk Dorje Negi on the philosophy of the Vajrayāna, its classes of tantra and lineages of transmission.
 editions:
   - ref: dsbc:832
     history: >-

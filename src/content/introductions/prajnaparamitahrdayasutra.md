@@ -54,7 +54,7 @@ conventional sūtra opening and closing. The short version became the most popul
 Asia; the long version was favoured in Tibet.[^84000toh21]
 
 In the long version, the Buddha is on Vulture Peak near Rājagṛha, and Śāriputra asks the
-bodhisattva Avalokiteśvara how one should practise the perfection of wisdom. Avalokiteśvara
+bodhisattva Avalokiteśvara how one should cultivate the perfection of wisdom. Avalokiteśvara
 explains that the five collections (*skandha*), and with them all phenomena, lack any intrinsic
 nature and are therefore empty (*śūnya*). He then gives a brief mantra to be recited, and the
 Buddha approves his explanation.[^84000toh21] The mantra, *gate gate pāragate pārasaṃgate

@@ -6,7 +6,7 @@ refs:
   - bdrc:PA5BDA4CE
   - bdrc:P78597666
   - bdrc:P78597666-iast
-summary: A Sanskrit commentary on the meditative and ritual practice (abhisamaya) of Śrī Cakrasaṃvara, ascribed in its colophon to Śāśvatavajra.
+summary: A Sanskrit commentary on the meditative and ritual observance (abhisamaya) of Śrī Cakrasaṃvara, ascribed in its colophon to Śāśvatavajra.
 editions:
   - ref: dsbc:735
     history: >-
@@ -26,11 +26,11 @@ editions:
 updated: 2026-12-02
 ---
 
-The *Śrīcakrasambarābhisamayavyākhyā* ("Explanation of the realisation of Śrī Cakrasaṃvara") is a Sanskrit commentary in the Yoginī tantra literature on an *abhisamaya*, a practice of realising the deity. Its colophon ascribes the work to Śāśvatavajra.[^dsbc735]
+The *Śrīcakrasambarābhisamayavyākhyā* ("Explanation of the realisation of Śrī Cakrasaṃvara") is a Sanskrit commentary in the Yoginī tantra literature on an *abhisamaya*, a method of realising the deity. Its colophon ascribes the work to Śāśvatavajra.[^dsbc735]
 
 The text begins with the yogin seated in an elevated place such as a charnel ground or a mountain, hair loosened and facing south, calling to mind the meaning of the four syllables of the name Śrī Heruka. It then explains the cultivation of the four immeasurables on the authority of the guru's instruction, the turn to emptiness to remove the stains of conceptual thought, and the arising of oneself as a two-armed Saṃvara. The five collections (*skandha*) are identified with buddhas, and further parts of the person and their purified forms are matched with deities whose colours, faces and implements are described.[^dsbc735]
 
-Later passages deal with practice through the divisions of the day, including recitation of the hundred-syllable mantra at the junctures and falling asleep while attending to luminosity, and explain the symbolism of ritual attributes such as the *khaṭvāṅga* staff and the hand drum. Death is presented as a conceptual construction of ordinary people and, for the yogin, as no more than moving from one house to another: at that time Heruka, Vārāhī and the heroes and yoginīs lead the practitioner into the state of luminosity.[^dsbc735]
+Later passages deal with conduct through the divisions of the day, including recitation of the hundred-syllable mantra at the junctures and falling asleep while attending to luminosity, and explain the symbolism of ritual attributes such as the *khaṭvāṅga* staff and the hand drum. Death is presented as a conceptual construction of ordinary people and, for the yogin, as no more than moving from one house to another: at that time Heruka, Vārāhī and the heroes and yoginīs lead the practitioner into the state of luminosity.[^dsbc735]
 
 The digital texts are drawn from a printing in the journal *Dhīḥ* dated 2013.[^dsbc735][^dsbc736]
 

@@ -15,6 +15,7 @@ order:
   - samyuktagama
   - dhvajagrasutra
   - pravrajyavastu
+  - sanghabhedavastu
   - dharmaskandha
   - salistambasutram
   - pratityasamutpadamahayanasutra

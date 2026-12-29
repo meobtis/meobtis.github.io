@@ -188,6 +188,18 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Sa%E1%B9%83yukt%C4%81gama%20(966-972%20according%20to%20the%20Chinese%20canon).md"
 		},
 		{
+			"slug": "sanghabhedavastu",
+			"title": "Saṅghabhedavastu",
+			"englishTitle": "Section on Schism in the Saṅgha",
+			"ref": "gretil:sa_saGghabhedavastu",
+			"gretil_id": "sa_saGghabhedavastu",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saGghabhedavastu.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Sa%E1%B9%85ghabhedavastu.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Sa%E1%B9%85ghabhedavastu.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Sa%E1%B9%85ghabhedavastu.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Sa%E1%B9%85ghabhedavastu.md"
+		},
+		{
 			"slug": "satyasutra",
 			"title": "Satyasūtra",
 			"englishTitle": "The Discourse on the Truths",

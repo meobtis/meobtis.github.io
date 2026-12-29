@@ -1,5 +1,6 @@
 ---
 title: Saṅghabhedavastu
+englishTitle: Section on Schism in the Saṅgha
 refs:
   - gretil:sa_saGghabhedavastu
   - bdrc:P45A99B96
@@ -11,10 +12,10 @@ editions:
   - ref: bdrc:P45A99B96
     history: >-
       A Buddhist Digital Resource Center e-text with the earlier part of the section only, from the opening summary verses to the account of Upāli's ordination; its record names no printed edition.[^bdrc-p45a99b96]
-updated: 2026-12-02
+updated: 2026-12-29
 ---
 
-The *Saṅghabhedavastu*, the "section on schism in the Saṅgha", is according to the title of Raniero Gnoli's edition the seventeenth and last section of the Vinaya of the Mūlasarvāstivādins, edited from a Gilgit manuscript.[^gretil-sbv] The Mūlasarvāstivāda Vinaya is one of the three surviving Vinaya lineages, together with those of the Dharmaguptaka and Theravāda schools; it survives in a ninth-century Tibetan translation, an eighth-century Chinese translation and, in part, in the original Sanskrit.[^wiki-msv]
+The *Saṅghabhedavastu*, the "section on schism in the Saṅgha", is according to the title of Raniero Gnoli's edition the seventeenth and last section of the Vinaya of the Mūlasarvāstivādins, edited from a Gilgit manuscript.[^gretil-sbv] The Mūlasarvāstivāda Vinaya is one of the three surviving Vinaya lineages, together with those of the Dharmaguptaka and Theravāda schools; it survives in a ninth-century Tibetan translation, an eighth-century Chinese translation and, in part, in the original Sanskrit.[^wiki-msv] A complete English translation and four-line interlinear grammatical analysis of the Gilgit manuscript (`gretil:sa_saGghabhedavastu`) is available in the [translations section](/translations/sanghabhedavastu/).
 
 Much of the section is narrative. After summary verses (*uddāna*) it recounts the origin of human society and the lines of kings down to the Śākyas, then the Buddha's descent from Tuṣita, birth, youth, going forth, austerities and awakening. It continues with the setting in motion of the wheel of the Dharma, the conversion of Yaśas, the three Kāśyapas, King Bimbisāra and others, the founding of the Jetavana, the return to Kapilavastu and the ordination of Śākyas including Upāli, and tells many stories of previous births along the way.[^gretil-sbv]
 

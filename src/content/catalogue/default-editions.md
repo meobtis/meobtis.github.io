@@ -69,4 +69,4 @@ primary:
 
 The **Read** button opens a work's first edition. By default the order follows the sources (see src/content/sources). List an edition here to put it first. Under `best`, list one edition per work, chosen by comparing the texts: how complete, then how readable. Use `primary` where the default order would put a part, an excerpt or a commentary ahead of the fullest edition.
 
-An edition is named "<source>:<id>", as in its reader address /read/<source>/<id>/. After editing, run `pnpm run catalog` (add `--offline` to use the sources already fetched); the deployed site rebuilds the catalogue on every push.
+An edition is named "`<source>:<id>`", as in its reader address `/read/<source>/<id>/`. After editing, run `pnpm run catalog` (add `--offline` to use the sources already fetched); the deployed site rebuilds the catalogue on every push.

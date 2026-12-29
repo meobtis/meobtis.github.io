@@ -700,4 +700,4 @@ merge:
 
 Each list under `merge` is one work: editions whose titles do not match automatically.
 
-An edition is named "<source>:<id>", as in its reader address /read/<source>/<id>/. After editing, run `pnpm run catalog` (add `--offline` to use the sources already fetched); the deployed site rebuilds the catalogue on every push.
+An edition is named "`<source>:<id>`", as in its reader address `/read/<source>/<id>/`. After editing, run `pnpm run catalog` (add `--offline` to use the sources already fetched); the deployed site rebuilds the catalogue on every push.

@@ -182,4 +182,4 @@ editionTitles:
 
 The title shown for an edition's work (`titles`), its Devanāgarī title (`devanagari`) and, for some commentaries, its author (`authors`). `editionTitles` replaces a damaged title of one edition.
 
-An edition is named "<source>:<id>", as in its reader address /read/<source>/<id>/. After editing, run `pnpm run catalog` (add `--offline` to use the sources already fetched); the deployed site rebuilds the catalogue on every push.
+An edition is named "`<source>:<id>`", as in its reader address `/read/<source>/<id>/`. After editing, run `pnpm run catalog` (add `--offline` to use the sources already fetched); the deployed site rebuilds the catalogue on every push.

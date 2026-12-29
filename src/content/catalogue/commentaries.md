@@ -193,6 +193,6 @@ commentaries:
 Which works are commentaries on which. In the text lists a commentary is shown under its text, and each reader page
 links to the other.
 
-A work is named by any one of its editions, "<source>:<id>", as in its reader address /read/<source>/<id>/. After
+A work is named by any one of its editions, "`<source>:<id>`", as in its reader address `/read/<source>/<id>/`. After
 editing, run `pnpm run catalog` (add `--offline` to use the sources already fetched); the deployed site rebuilds the
 catalogue on every push.

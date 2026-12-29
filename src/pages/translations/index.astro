@@ -1,11 +1,25 @@
 ---
 // Overview of all Sanskrit-to-English translations indexed from meobtis/meobtis-en.
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
-import { readerUrl, sourceById } from '../../lib/catalog';
-import { translations } from '../../lib/translations';
+import { readerUrl, slugify, sourceById } from '../../lib/catalog';
+import { translationGroups } from '../../lib/translations';
 import { page } from '../../lib/pages';
 
 const text = await page('translations');
+let running = 0;
+const groups = translationGroups.map((g) => ({
+	heading: g.heading,
+	slug: slugify(g.heading),
+	items: g.items.map((item) => ({ item, num: ++running })),
+}));
+const headings = groups.flatMap((g) => [
+	{ depth: 2, slug: g.slug, text: `${g.heading} (${g.items.length})` },
+	...g.items.map(({ item, num }) => ({
+		depth: 3,
+		slug: item.slug,
+		text: `${num}. ${item.label}`,
+	})),
+]);
 ---
 
 <StarlightPage
@@ -15,50 +29,51 @@ const text = await page('translations');
 		editUrl: false,
 		lastUpdated: false,
 	}}
-	headings={translations.map((item, idx) => ({
-		depth: 2,
-		slug: item.slug,
-		text: `${idx + 1}. ${item.label}`,
-	}))}
+	headings={headings}
 >
 	<Fragment set:html={text.html()} />
 
-	<ol class="works not-content">
-		{
-			translations.map((item, idx) => {
-				const source = item.edition ? sourceById[item.edition.source] : undefined;
-				const english = item.englishTitle ?? item.work?.englishTitle;
-				const summary = item.summary ?? item.edition?.summary ?? item.work?.summary;
-				return (
-					<li class="work">
-						<div class="work-main">
-							<h2 id={item.slug} class="work-title">
-								<span class="badge">{idx + 1}</span>
-								<span class="iast" lang="sa-Latn">
-									{item.label}
-								</span>
-								{item.work?.titleDeva && (
-									<span class="deva" lang="sa-Deva">
-										{item.work.titleDeva}
-									</span>
-								)}
-							</h2>
-							{english && <div class="english">{english}</div>}
-							{summary && <p class="summary">{summary}</p>}
-							<div class="work-meta">
-								{source && <span>{source.label}</span>}
-								{item.edition && <a href={readerUrl(item.edition)}>Sanskrit edition</a>}
-								{item.interlinearRawUrl && <span>Interlinear available</span>}
-							</div>
-						</div>
-						<a class="read" href={`/translations/${item.slug}/`} aria-label={`Read translation of ${item.title}`}>
-							Read
-						</a>
-					</li>
-				);
-			})
-		}
-	</ol>
+	{
+		groups.map((g) => (
+			<>
+				<h2 id={g.slug}>{g.heading}</h2>
+				<ol class="works not-content">
+					{g.items.map(({ item, num }) => {
+						const source = item.edition ? sourceById[item.edition.source] : undefined;
+						const english = item.englishTitle ?? item.work?.englishTitle;
+						const summary = item.summary ?? item.edition?.summary ?? item.work?.summary;
+						return (
+							<li class="work">
+								<div class="work-main">
+									<h3 id={item.slug} class="work-title">
+										<span class="badge">{num}</span>
+										<span class="iast" lang="sa-Latn">
+											{item.label}
+										</span>
+										{item.work?.titleDeva && (
+											<span class="deva" lang="sa-Deva">
+												{item.work.titleDeva}
+											</span>
+										)}
+									</h3>
+									{english && <div class="english">{english}</div>}
+									{summary && <p class="summary">{summary}</p>}
+									<div class="work-meta">
+										{source && <span>{source.label}</span>}
+										{item.edition && <a href={readerUrl(item.edition)}>Sanskrit edition</a>}
+										{item.interlinearRawUrl && <span>Interlinear available</span>}
+									</div>
+								</div>
+								<a class="read" href={`/translations/${item.slug}/`} aria-label={`Read translation of ${item.title}`}>
+									Read
+								</a>
+							</li>
+						);
+					})}
+				</ol>
+			</>
+		))
+	}
 </StarlightPage>
 
 <style>

@@ -36,14 +36,31 @@ export function field(path, name, kind) {
 }
 
 /**
- * Translations in the reading order of src/content/pages/translations.md (`order`); any not listed there follow,
- * by title. A name in the list that matches no translation is an error.
+ * Translations grouped and ordered as set in src/content/pages/translations.md (`groups`).
+ * Any translation not listed there follows under "Other translations". Unknown or duplicate slugs fail the build.
  */
+export function inTranslationGroups(items) {
+	const groups = field('pages/translations.md', 'groups', 'list');
+	const bySlug = new Map(items.map((i) => [i.slug, i]));
+	const seen = new Set();
+	const out = [];
+	for (const g of groups) {
+		const resolved = [];
+		for (const slug of g.items ?? []) {
+			const item = bySlug.get(slug);
+			if (!item) throw new Error(`src/content/pages/translations.md: no translation "${slug}" (in "${g.heading}")`);
+			if (seen.has(slug)) throw new Error(`src/content/pages/translations.md: "${slug}" is listed twice`);
+			seen.add(slug);
+			resolved.push(item);
+		}
+		if (resolved.length) out.push({ heading: g.heading, items: resolved });
+	}
+	const rest = items.filter((i) => !seen.has(i.slug)).sort((a, b) => a.title.localeCompare(b.title));
+	if (rest.length) out.push({ heading: 'Other translations', items: rest });
+	return out;
+}
+
+/** Translations in the flat reading order of src/content/pages/translations.md (`groups`). */
 export function inReadingOrder(items) {
-	const order = field('pages/translations.md', 'order', 'list');
-	for (const slug of order)
-		if (!items.some((i) => i.slug === slug))
-			throw new Error(`src/content/pages/translations.md: no translation "${slug}" (in "order")`);
-	const place = (i) => (order.includes(i.slug) ? order.indexOf(i.slug) : order.length);
-	return [...items].sort((a, b) => place(a) - place(b) || a.title.localeCompare(b.title));
+	return inTranslationGroups(items).flatMap((g) => g.items);
 }

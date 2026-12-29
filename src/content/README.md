@@ -9,7 +9,7 @@ front matter at the top of each file (between the `---` lines); running text is 
 | The home page's **"Start with"** cards and their order | `start` in [docs/index.mdx](docs/index.mdx) |
 | The **sidebar**: its groups, entries and order | [pages/sidebar.md](pages/sidebar.md) |
 | A work's canonical introduction (`Background`, `Summary`, `parallels`, APA 7 footnotes) | [../works/](../works) (one file per work, synced into standalone edition and translation files by `pnpm run sync-intros`) |
-| The translations overview: its text, and the **order of the translations** (`order`) | [pages/translations.md](pages/translations.md) |
+| The translations overview: its text, **categories and order** (`groups`), and edition `labels` | [pages/translations.md](pages/translations.md) |
 | The text lists: opening paragraphs of Texts, All texts and the category pages | [pages/](pages): `texts.md`, `texts-all.md`, `category.md` |
 | The notes above a text (source and terms, transliteration) | [pages/](pages): `reader-terms.md`, `reader-transliterated.md` |
 | The wording of each source's link to its original, or no link | `links` in [pages/reader-terms.md](pages/reader-terms.md) |
@@ -37,7 +37,7 @@ English title is the `english_title` of the file's front matter.
 
 Order is always set by hand in front matter:
 
-- translations: the `order` list in `pages/translations.md`;
+- translations: the `groups` list in `pages/translations.md`;
 - the sidebar: the order of the lists in `pages/sidebar.md`;
 - the home page's "Start with" cards: the `start` list in `docs/index.mdx`;
 - section headings within a category: the `sections` list in `pages/category.md`;

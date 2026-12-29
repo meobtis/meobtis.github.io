@@ -17,8 +17,12 @@ export const collections = {
 			title: z.string().optional(),
 			description: z.string().optional(),
 			descriptionWithIntroduction: z.string().optional(),
-			/** translations.md only: the reading order. */
-			order: z.array(z.string()).optional(),
+			/** translations.md only: categories and reading order. */
+			groups: z
+				.array(z.strictObject({ heading: z.string(), items: z.array(z.string()) }))
+				.optional(),
+			/** translations.md only: optional edition-specific sidebar/heading labels. */
+			labels: z.record(z.string(), z.string()).optional(),
 			/** category.md only: the order of the section headings within a category. */
 			sections: z.array(z.string()).optional(),
 			/** reader-terms.md only: the wording of the link to a source's original, by source id (`false`: no link). */

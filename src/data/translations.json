@@ -36,6 +36,18 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/catu%E1%B9%A3pari%E1%B9%A3at%20s%C5%ABtram.md"
 		},
 		{
+			"slug": "dharmaskandha",
+			"title": "Dharmaskandha",
+			"englishTitle": "Collection of Dharmas",
+			"ref": "gretil:sa_dharmaskandha",
+			"gretil_id": "sa_dharmaskandha",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_dharmaskandha.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Dharmaskandha.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Dharmaskandha.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Dharmaskandha.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Dharmaskandha.md"
+		},
+		{
 			"slug": "dhvajagrasutra",
 			"title": "Dhvajāgrasūtra",
 			"gretil_id": "sa_dhvajAgrasUtra",

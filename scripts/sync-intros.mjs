@@ -76,6 +76,7 @@ const OPINION_PROSE = [
 ];
 const REPO_NAMES_RX = /\b(?:GRETIL|DSBC|Digital Sanskrit Buddhist Canon|BDRC|Buddhist Digital Resource Center|TITUS|SARIT|ARIRIAB)\b/;
 const EIGHTYFOUR_RX = /\b84000\b|84000\.co/i;
+const KAVI_RX = /\bkavi\b/i;
 const SELF_LINK_RX = /\/translations\/|translations\s+section/i;
 const PARALLEL_HOSTS = new Set(['tipitaka2500.github.io', 'tidipa.github.io', 'cbetaonline.dila.edu.tw', '84000.co']);
 
@@ -154,6 +155,7 @@ function fallbackEditionNote(data, sourceId) {
 function validateProse(label, text, { allowRepoNames = false, checkOpinions = false } = {}, errors) {
 	if (!text) return;
 	if (EIGHTYFOUR_RX.test(text)) errors.push(`${label}: mentions 84000 in prose (84000 belongs only in parallels:)`);
+	if (KAVI_RX.test(text)) errors.push(`${label}: mentions internal tool "kavi" in prose`);
 	if (SELF_LINK_RX.test(text)) errors.push(`${label}: contains recursive /translations/ link or "translations section"`);
 	if (!allowRepoNames && REPO_NAMES_RX.test(text)) {
 		const hit = text.match(REPO_NAMES_RX)?.[0];

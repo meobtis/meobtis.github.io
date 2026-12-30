@@ -18,4 +18,4 @@ groups:
       - ref: gretil:sa_lalitavistara
 ---
 
-Sūtras on the Buddha's awakening, past buddhas, early community and passing: the three canonical Sanskrit *Dīrgha-āgama* biographical sūtras in their collection sequence, followed by the *Lalitavistara*.
+Sūtras on the Buddha's awakening, past buddhas, community origins and passing: the three canonical Sanskrit *Dīrgha-āgama* biographical sūtras in their collection sequence, followed by the *Lalitavistara*.

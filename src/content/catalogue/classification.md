@@ -42,14 +42,14 @@ rules:
     title: ['dohā', 'dohakoṣa', 'caryāgīti', 'gīti']
 
   # Sūtra literature
-  - category: sutra/early-discourses
+  - category: sutra/core-discourses
     title: ['āgama', 'saṃyukta', 'dharmapada', 'udānavarga', 'nidāna', 'karmavibhaṅga']
   - category: tantra/dharani
     title: ['pratisarā', 'pramardanī', 'mantrānusāriṇī', 'śītavatī', 'sitātapatr', 'pañcarakṣ']
   - category: sutra/prajnaparamita
     title: ['prajñāpāramitā']
     not: ['piṇḍārtha', 'kārikā', 'ālaṃkāra', 'ālaṅkāra', 'ālokā', 'vṛtti', 'ṭīkā', 'vivaraṇ', 'pañjikā', 'samāsa', 'saptati', 'upadeś', 'śāstra']
-  - category: sastra/prajnaparamita-sastra
+  - category: sastra/prajnaparamita
     title: ['abhisamayālaṃk', 'abhisamayālaṅk', 'prajñāpāramit']
   - category: tantra/dharani
     title: ['dhāraṇī', 'dharani', 'rakṣā', 'mahāmāyūrī', 'pratisarā', 'uṣṇīṣavijay', 'hṛdaya\b', 'hṛdayaṃ', 'hṛdayasūtra', 'hrdayasutra']
@@ -78,7 +78,7 @@ rules:
   - category: sastra/yogacara
     author: ['vasubandhu', 'asaṅga', 'asanga', 'sthiramati', 'maitreyanātha', 'maitreya']
     title: ['yogācār', 'vijñapti', 'triṃśikā', 'viṃśatikā', 'viṃśikā', 'trisvabhāva', 'madhyāntavibhāg', 'sūtrālaṃkār', 'sūtrālaṅkār', 'bodhisattvabhūmi', 'śrāvakabhūmi', 'ālambanaparīkṣ', 'ratnagotravibhāg', 'dharmadhātugarbha']
-  - category: sastra/madhyamaka-yogacara
+  - category: sastra/bodhisattva-path
     author: ['śāntarakṣita', 'kamalaśīla', 'atiśa', 'dīpaṅkaraśrījñāna', 'dīpaṃkaraśrījñāna']
     title: ['tattvasaṃgrah', 'bhāvanākram', 'madhyamakāloka', 'madhyamakālaṃkār', 'bodhipathapradīp', 'dīpaṅkar', 'dipankar', 'atiśa']
   - category: sastra/madhyamaka
@@ -90,7 +90,7 @@ rules:
   - category: none
     section: Buddhist Philosophy
     title: &sutra ['sūtra', 'sutra', 'parivarta', 'nirdeśa', 'vyākaraṇa', 'paripṛcchā', 'paryāya', 'vyūha', 'samādhirāj', 'laṅkāvatār', 'lankavatar', 'suvarṇaprabhās', 'saddharmapuṇḍarīk']
-  - category: sutra/mahayana-sutra
+  - category: sutra/bodhisattva
     title: *sutra
 
 # Vinaya texts (those of DSBC's Vinayapiṭaka, and the `vinaya` rule above): the first rule that matches the title; the
@@ -100,5 +100,5 @@ vinaya:
     title: ['vastu']
   - category: vinaya/pratimoksa
     title: ['prātimokṣa', 'pratimoksa', 'karmavāc', 'karmavāk', 'upasa[mṃ]pad', 'poṣadha', 'posadha', 'pravāraṇā']
-  - category: vinaya/vinaya-other
+  - category: vinaya/manuals
 ---

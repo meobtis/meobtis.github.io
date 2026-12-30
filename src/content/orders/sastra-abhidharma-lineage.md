@@ -8,7 +8,7 @@ groups:
     note: "One of the seven canonical treatises of the Sarvāstivāda Abhidharmapiṭaka."
     works:
       - ref: gretil:sa_dharmaskandha
-  - heading: Early treatises and summaries
+  - heading: Compendia and summaries
     works:
       - ref: dsbc:97
       - ref: gretil:sa_harivarman-satyasiddhizAstram
@@ -22,17 +22,10 @@ groups:
       - ref: gretil:sa_yazomitra-sphuTArthA-abhidharmakozavyAkhyA
       - ref: gretil:sa_vimalamitra-abhidharmadIpa
       - ref: gretil:sa_vimalamitra-abhidharmadIpa-comm
-  - heading: Yogācāra Abhidharma
-    note: "Asaṅga's compendium of Mahāyāna Abhidharma and its commentaries."
+  - heading: Dunhuang fragments
     works:
-      - ref: gretil:sa_asaGga-abhidharmasamuccaya
-      - ref: gretil:sa_abhidharmasamuccayabhASya
-      - ref: iriab:abhidharmasamuccayavyakhya-fols-2v4-8v4
-  - heading: Later treatises and fragments
-    works:
-      - ref: gretil:sa_dIpaMkarazrIjJAna-dazAkuzalakarmapathadezanA
       - ref: iriab:dunhuang-sanskrit-fragment-duan-peng
       - ref: iriab:dunhuang-abhidharma-fragments-d0865-d0871
 ---
 
-Abhidharma texts arranged by historical lineage and commentarial cluster, from the canonical Sarvāstivāda *Dharmaskandha* and early manuals through Vasubandhu's *Abhidharmakośa* and Asaṅga's *Abhidharmasamuccaya* to later works and Dunhuang fragments.
+Abhidharma texts arranged by textual cluster, from the canonical Sarvāstivāda *Dharmaskandha* and summary manuals through Vasubandhu's *Abhidharmakośa* and its commentarial debates to Dunhuang fragments.

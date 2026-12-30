@@ -8,9 +8,12 @@ categories:
   - id: vinayavastu
     label: Vinayavastu
     description: Chapters (vastu) of the Mūlasarvāstivāda Vinaya, ordered in canonical sequence.
-  - id: vinaya-other
-    label: Other Vinaya
-    description: Other monastic discipline texts, manuals, and Nepalese pārājikā texts.
+  - id: manuals
+    label: Manuals
+    description: Monastic discipline handbooks, nuns' rules, and Vinaya treatises and commentaries.
+  - id: bodhisattva-vajra
+    label: Bodhisattva & Vajra
+    description: Bodhisattva precepts, lay vows, and Nepalese Vajrayāna pārājikā texts.
 ---
 
-Community organisation, monastic codes, and institutional discipline (Vinaya).
+Community organisation, monastic codes, institutional discipline, and bodhisattva and tantric vows (Vinaya).

@@ -12,6 +12,8 @@ groups:
       - ref: gretil:sa_nAgArjuna-vigrahavyAvartanI
       - ref: gretil:sa_nAgArjuna-zUnyatAsaptati
       - ref: gretil:sa_nAgArjuna-yuktiSaSTikakArikA
+      - ref: nagarjuna:ratnavali-phurtsham
+      - ref: gretil:sa_nAgArjuna-suhRllekha
       - ref: gretil:sa_nAgArjuna-pratItyasamutpAdahRdayakArikA
       - ref: gretil:sa_nAgArjuna-pratItyasamutpAdahRdayavyAkhyAna
       - ref: gretil:sa_nAgArjuna-zAlistambakakArikA
@@ -28,7 +30,7 @@ groups:
       - ref: gretil:sa_hastavAlaprakaraNavRtti
       - ref: dsbc:239
   - heading: Buddhapālita
-    note: The earliest surviving Indian commentary on Nāgārjuna's Mūlamadhyamakakārikā, laying the groundwork for the Prāsaṅgika approach later defended by Candrakīrti.
+    note: The oldest surviving Indian commentary on Nāgārjuna's Mūlamadhyamakakārikā, laying the groundwork for the Prāsaṅgika approach defended by Candrakīrti.
     works:
       - ref: iriab:buddhapalita-vrtti-tibet-manuscripts-part-x
   - heading: Bhāviveka (Bhavya)
@@ -44,8 +46,8 @@ groups:
       - ref: gretil:sa_madhyamakAvatAra-1-5
       - ref: gretil:sa_candrakIrti-bodhisattvayogAcAracatuHzatakaTIkA
       - ref: nagarjuna:yuktisastikavrtti-fragments-li-ye-2014
-  - heading: Kamalaśīla, Atīśa and later Indian masters
-    note: "Later Indian Madhyamaka: Kamalaśīla (8th c.), Atīśa (Dīpaṃkaraśrījñāna, 11th c.), Amṛtākara and Abhayākaragupta (11th–12th c.), followed by Tsongkhapa's Sanskrit praise of dependent arising."
+  - heading: Kamalaśīla, Atīśa and subsequent masters
+    note: "Kamalaśīla (8th c.), Atīśa (Dīpaṃkaraśrījñāna, 11th c.), Amṛtākara and Abhayākaragupta (11th–12th c.), followed by Tsongkhapa's Sanskrit praise of contingent coarising."
     works:
       - ref: gretil:sa_kamalazIla-madhyamakAloka
       - ref: gretil:sa_dIpaMkara-satyadvayAvatAranAma
@@ -57,4 +59,4 @@ groups:
       - ref: dsbc:896
 ---
 
-Madhyamaka texts in the order of their authors, from Nāgārjuna to late Indian and Tibetan masters, so that each later author can be read against the earlier ones. Dates are approximate and are not shown. Several works are attributed to authors whose authorship is disputed; where the introductions say so, the work is placed under the traditional attribution. Texts that fit no author or period are listed last.
+Madhyamaka texts in the order of their authors, from Nāgārjuna through the Indian and Tibetan commentarial lineages. Dates are approximate and are not shown. Several works are attributed to authors whose authorship is disputed; where the introductions say so, the work is placed under the traditional attribution. Texts that fit no author or period are listed last.

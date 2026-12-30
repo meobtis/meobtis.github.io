@@ -42,9 +42,11 @@ groups:
       - ref: bdrc:PE57C5CC9
       - ref: dsbc:308
       - ref: dsbc:282
-  - heading: Later Pramāṇa masters
-    note: "Vikramaśīla and late Indian epistemologists: Jitāri, Paṇḍitāśoka, Ratnākaraśānti, Jñānaśrīmitra, Ratnakīrti, Vidyākaraśānti and Mokṣākaragupta."
+  - heading: Śāntarakṣita, Kamalaśīla and Vikramaśīla masters
+    note: "Śāntarakṣita's encyclopaedic Tattvasaṃgraha with Kamalaśīla's Pañjikā, followed by Vikramaśīla epistemologists: Jitāri, Paṇḍitāśoka, Ratnākaraśānti, Jñānaśrīmitra, Ratnakīrti, Vidyākaraśānti and Mokṣākaragupta."
     works:
+      - ref: gretil:sa_zAntarakSita-tattvasaMgraha
+      - ref: sarit:tattvasangrahapanjika-iast
       - ref: gretil:sa_jitAri-hetutattvopadeza-alt
       - ref: sarit:jitari-isvaravadimatapariksa
       - ref: sarit:jitari-jatinirakrti
@@ -65,4 +67,4 @@ groups:
       - ref: dsbc:323
 ---
 
-Buddhist epistemological and logical treatises arranged in historical sequence, from pre-Dignāga debate manuals through Dignāga and Dharmakīrti (with each of Dharmakīrti's works followed by its commentaries) to the late Indian masters of Vikramaśīla. Anonymous or unattributed treatises follow last.
+Buddhist epistemological and logical treatises arranged by lineage, from pre-Dignāga debate manuals through Dignāga and Dharmakīrti (with each of Dharmakīrti's works followed by its commentaries) to Śāntarakṣita, Kamalaśīla, and the masters of Vikramaśīla. Anonymous or unattributed treatises follow last.

@@ -1,5 +1,5 @@
 {
-	"generated": "2026-12-30T00:15:53.043Z",
+	"generated": "2026-12-30T01:28:15.802Z",
 	"sources": [
 		{
 			"id": "gretil",
@@ -149,45 +149,63 @@
 		{
 			"id": "sutra",
 			"label": "Sūtra",
-			"description": "Discourses attributed to the Buddha, tracing the breadth from awakening and early discourses to the Perfection of Wisdom and Mahāyāna sūtras.",
+			"description": "Discourses attributed to the Buddha, organised across distinct doctrinal and textual strands from foundational discourses and Prajñāpāramitā to Bodhisattva, Yogācāra, Pure Land, and Vajra sūtras.",
 			"categories": [
 				{
 					"id": "buddha-life",
-					"label": "The Buddha's life",
-					"description": "Sūtras on the Buddha's awakening, past buddhas, early community and passing, together with extended sūtra biographies.",
+					"label": "Buddha's life",
+					"description": "Sūtras on the Buddha's awakening, past buddhas, community origins and passing, together with extended sūtra biographies.",
 					"count": 4
 				},
 				{
-					"id": "early-discourses",
-					"label": "Early discourses",
-					"description": "Early discourses from the Āgama collections (excluding verse anthologies).",
-					"count": 19
+					"id": "core-discourses",
+					"label": "Core discourses",
+					"description": "Foundational discourses on the four realisations, contingent coarising, karma, and awareness.",
+					"count": 23
 				},
 				{
 					"id": "prajnaparamita",
 					"label": "Prajñāpāramitā",
-					"description": "The Perfection of Wisdom sūtras, ordered by traditional length.",
-					"count": 17
+					"description": "Perfection of Wisdom sūtras re-examining the core categories through emptiness, ordered by traditional length.",
+					"count": 16
 				},
 				{
-					"id": "mahayana-sutra",
-					"label": "Mahāyāna sūtras",
-					"description": "Narrative, visionary, samādhi, and Pure Land/buddha-field Mahāyāna sūtras.",
-					"count": 48
+					"id": "bodhisattva",
+					"label": "Bodhisattva sūtras",
+					"description": "Ratnakūṭa, Lotus, Avataṃsaka, Samādhi, and narrative Mahāyāna sūtras on the bodhisattva path.",
+					"count": 30
+				},
+				{
+					"id": "yogacara",
+					"label": "Yogācāra",
+					"description": "Mind-only (vijñaptimātra) and Tathāgatagarbha (buddha-nature) sūtras preserved in Sanskrit.",
+					"count": 4
+				},
+				{
+					"id": "pure-land",
+					"label": "Pure Land",
+					"description": "Sūtras on devotion to Amitābha, Bhaiṣajyaguru, Avalokiteśvara, Maitreya, and buddha-fields.",
+					"count": 8
+				},
+				{
+					"id": "vajra",
+					"label": "Vajra",
+					"description": "Sūtras bridging Mahāyāna and Vajrayāna through mantras, vajra symbolism, and esoteric ritual.",
+					"count": 4
 				}
 			],
-			"count": 88
+			"count": 89
 		},
 		{
 			"id": "vinaya",
 			"label": "Vinaya",
-			"description": "Community organisation, monastic codes, and institutional discipline (Vinaya).",
+			"description": "Community organisation, monastic codes, institutional discipline, and bodhisattva and tantric vows (Vinaya).",
 			"categories": [
 				{
 					"id": "pratimoksa",
 					"label": "Prātimokṣa",
 					"description": "Codes of monastic rules (prātimokṣa) and formal procedural scripts (karmavācanā).",
-					"count": 7
+					"count": 6
 				},
 				{
 					"id": "vinayavastu",
@@ -196,10 +214,16 @@
 					"count": 18
 				},
 				{
-					"id": "vinaya-other",
-					"label": "Other Vinaya",
-					"description": "Other monastic discipline texts, manuals, and Nepalese pārājikā texts.",
-					"count": 13
+					"id": "manuals",
+					"label": "Manuals",
+					"description": "Monastic discipline handbooks, nuns' rules, and Vinaya treatises and commentaries.",
+					"count": 7
+				},
+				{
+					"id": "bodhisattva-vajra",
+					"label": "Bodhisattva & Vajra",
+					"description": "Bodhisattva precepts, lay vows, and Nepalese Vajrayāna pārājikā texts.",
+					"count": 7
 				}
 			],
 			"count": 38
@@ -207,7 +231,7 @@
 		{
 			"id": "narratives",
 			"label": "Narratives",
-			"description": "Narrative literature — stories of past lives and exemplary deeds shared across schools and communities.",
+			"description": "Narrative literature — stories of past lives, exemplary deeds, and devotional vows.",
 			"categories": [
 				{
 					"id": "jataka",
@@ -218,8 +242,14 @@
 				{
 					"id": "avadana",
 					"label": "Avadāna",
-					"description": "Edifying narratives of karma, disciples, kings, and exemplary deeds, including later Nepalese avadānas and vrata stories.",
-					"count": 27
+					"description": "Narratives of karma, disciples, kings, and exemplary deeds shared across Buddhist communities.",
+					"count": 20
+				},
+				{
+					"id": "vrata-purana",
+					"label": "Vrata & Purāṇa",
+					"description": "Nepalese devotional vow narratives (vratakathā) and Buddhist purāṇa literature.",
+					"count": 7
 				}
 			],
 			"count": 30
@@ -232,44 +262,44 @@
 				{
 					"id": "abhidharma",
 					"label": "Abhidharma",
-					"description": "Systematic analysis of the discourses, including the Dharmaskandha, Abhidharmakośa, and Abhidharmasamuccaya.",
-					"count": 16
+					"description": "Systematic analysis of the core teachings, including the Dharmaskandha, Abhidharmakośa, and Abhidharmadīpa.",
+					"count": 12
 				},
 				{
 					"id": "madhyamaka",
 					"label": "Madhyamaka",
-					"description": "Works of the Middle Way school, from Nāgārjuna and Āryadeva to Candrakīrti and later masters.",
-					"count": 35
+					"description": "Works of the Middle Way, from Nāgārjuna and Āryadeva to Buddhapālita, Bhāviveka, and Candrakīrti.",
+					"count": 37
 				},
 				{
 					"id": "yogacara",
 					"label": "Yogācāra",
-					"description": "Works of the Yogācāra and Tathāgatagarbha literature, from the Yogācārabhūmi to Vasubandhu and Sthiramati.",
-					"count": 22
+					"description": "Mind-only and Tathāgatagarbha treatises, including the Yogācārabhūmi, Abhidharmasamuccaya, Maitreya, Asaṅga, Vasubandhu, Sthiramati, and Ratnagotravibhāga.",
+					"count": 25
 				},
 				{
-					"id": "madhyamaka-yogacara",
-					"label": "Bodhisattva path",
-					"description": "Works synthesising Madhyamaka and Yogācāra, and treatises on the bodhisattva vows, perfections, and stages of practice.",
-					"count": 18
+					"id": "prajnaparamita",
+					"label": "Prajñāpāramitā",
+					"description": "Commentaries and treatises on the Perfection of Wisdom, including the Abhisamayālaṃkāra literature.",
+					"count": 11
 				},
 				{
 					"id": "pramana",
 					"label": "Pramāṇa",
-					"description": "Buddhist epistemology and logic (pramāṇa, hetuvidyā), from pre-Dignāga manuals through Dharmakīrti to Vikramaśīla.",
-					"count": 52
+					"description": "Buddhist epistemology and logic (pramāṇa, hetuvidyā), from debate manuals through Dignāga, Dharmakīrti, Śāntarakṣita, and Vikramaśīla masters.",
+					"count": 54
 				},
 				{
-					"id": "prajnaparamita-sastra",
-					"label": "Prajñāpāramitā śāstra",
-					"description": "Commentaries and treatises on the Perfection of Wisdom, including the Abhisamayālaṅkāra literature.",
-					"count": 11
+					"id": "bodhisattva-path",
+					"label": "Bodhisattva path",
+					"description": "Treatises on bodhisattva vows, perfections, and cultivation, including Śāntideva, Kamalaśīla, and Atiśa.",
+					"count": 17
 				},
 				{
 					"id": "lekha",
-					"label": "Letters & other",
-					"description": "Epistles, letters of advice (lekha), and other systematic treatises.",
-					"count": 8
+					"label": "Lekha",
+					"description": "Epistles, polemics, and standalone systematic treatises.",
+					"count": 6
 				}
 			],
 			"count": 162
@@ -281,13 +311,13 @@
 			"categories": [
 				{
 					"id": "anthologies",
-					"label": "Verse anthologies",
+					"label": "Anthologies",
 					"description": "Dharmapada-type verse collections (Udānavarga, Patna Dharmapada) and collections of aphorisms and ethical verse (nīti, subhāṣita).",
 					"count": 6
 				},
 				{
 					"id": "kavya",
-					"label": "Poetry & drama",
+					"label": "Kāvya",
 					"description": "Sanskrit court poetry (kāvya) and plays (nāṭaka) on Buddhist themes, including Aśvaghoṣa's Buddhacarita and Saundarananda.",
 					"count": 14
 				},
@@ -306,7 +336,7 @@
 				{
 					"id": "stotra-deity",
 					"label": "Deity hymns",
-					"description": "Devotional hymns praising Tārā, Prajñāpāramitā, Vasudhārā, Vajrayoginī, Cakrasaṃvara, Hevajra, and other deities.",
+					"description": "Tantric and deity hymns praising Tārā, Prajñāpāramitā, Vasudhārā, Vajrayoginī, Cakrasaṃvara, Hevajra, and other deities.",
 					"count": 46
 				}
 			],
@@ -321,12 +351,12 @@
 					"id": "dharani",
 					"label": "Dhāraṇī",
 					"description": "Protective spells (rakṣā) and dhāraṇī texts, including the Pañcarakṣā.",
-					"count": 29
+					"count": 28
 				},
 				{
 					"id": "tantras",
 					"label": "Tantras",
-					"description": "The tantras themselves, grouped by class from Kriyā to Advaya.",
+					"description": "The tantras themselves, grouped by class from Kriyā and Yoga to Yoginī and Advaya.",
 					"count": 14
 				},
 				{
@@ -337,9 +367,9 @@
 				},
 				{
 					"id": "sadhana",
-					"label": "Sādhana & ritual",
+					"label": "Sādhana",
 					"description": "Sādhanas, maṇḍala and initiation manuals, and ritual handbooks.",
-					"count": 32
+					"count": 31
 				},
 				{
 					"id": "giti",
@@ -348,7 +378,7 @@
 					"count": 5
 				}
 			],
-			"count": 110
+			"count": 108
 		},
 		{
 			"id": "other",
@@ -371,10 +401,10 @@
 					"id": "modern",
 					"label": "Modern & misc",
 					"description": "Modern Sanskrit compositions, translations, and miscellaneous manuscript fragments.",
-					"count": 12
+					"count": 13
 				}
 			],
-			"count": 45
+			"count": 46
 		}
 	],
 	"works": [
@@ -852,7 +882,7 @@
 			"englishTitle": "Compendium of Abhidharma",
 			"summary": "A Mahāyāna Abhidharma treatise attributed to Asaṅga in two parts—a Compendium of Characteristics and a Compendium of Determination—analysing the collections, components, sense bases, four realisations, canonical teachings, liberated persons, and rules of debate.",
 			"author": "Asaṅga",
-			"category": "sastra/abhidharma",
+			"category": "sastra/yogacara",
 			"editions": [
 				{
 					"ref": "gretil:sa_asaGga-abhidharmasamuccaya",
@@ -974,7 +1004,7 @@
 			"titleDeva": "अभिधर्मसमुच्चय भाष्य",
 			"englishTitle": "Commentary on the Compendium of Abhidharma",
 			"summary": "A five-chapter Yogācāra commentary explaining Asaṅga's Abhidharmasamuccaya phrase by phrase across characteristics, truths, Dharma, attainment, and analytical discussion.",
-			"category": "sastra/abhidharma",
+			"category": "sastra/yogacara",
 			"editions": [
 				{
 					"ref": "gretil:sa_abhidharmasamuccayabhASya",
@@ -1054,7 +1084,7 @@
 			"englishTitle": "Explanation of the Compendium of Abhidharma",
 			"summary": "An explanation combining Asaṅga's Abhidharmasamuccaya with its Bhāṣya; the surviving Sanskrit portions cover the first chapter, Lakṣaṇasamuccaya, analysing collections, components, sense bases, contingent coarising, causes, association, and possession.",
 			"author": "Sthiramati or Jinaputra",
-			"category": "sastra/abhidharma",
+			"category": "sastra/yogacara",
 			"editions": [
 				{
 					"ref": "iriab:abhidharmasamuccayavyakhya-fols-2v4-8v4",
@@ -1219,7 +1249,7 @@
 			"title": "Abhisamācārikadharma",
 			"englishTitle": "Rules of Proper Conduct",
 			"summary": "A seven-chapter Vinaya code of daily monastic conduct belonging to the Mahāsāṃghika-Lokottaravāda school, regulating observance days, meals, teacher–pupil duties, dwellings, robes, alms rounds, and shared spaces.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/manuals",
 			"editions": [
 				{
 					"ref": "gretil:sa_abhisamAcArikadharma",
@@ -1241,7 +1271,7 @@
 			"englishTitle": "Ornament of Clear Realisation",
 			"summary": "A verse treatise of eight chapters attributed to Maitreya that organises the Prajñāpāramitā sūtras into eight clear realisations—three knowledges, four applications, and the dharmakāya—and seventy subtopics.",
 			"author": "Maitreyanātha",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "gretil:sa_abhisamayAlaMkAra",
@@ -1294,7 +1324,7 @@
 			"englishTitle": "Illumination of the Ornament of Clear Realisation",
 			"summary": "Haribhadra's thirty-two-chapter Sanskrit commentary on the Aṣṭasāhasrikā Prajñāpāramitā, reading the sūtra word by word through the eight subjects and seventy topics of Maitreya's Abhisamayālaṃkāra and closing with a colophon from Dharmapāla's reign.",
 			"author": "Haribhadra",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "dsbc:276",
@@ -1346,7 +1376,7 @@
 			"titleDeva": "अभिसमयालङ्कारविवरणम्",
 			"englishTitle": "Brief Explanation of the Topics Included in the Ornament of Clear Realisation",
 			"summary": "A concise Sanskrit prose handbook that sets out the eight subjects and seventy topics of the Abhisamayālaṅkāra, giving each topic's definition, divisions, and scope along with the corresponding root verses.",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "gretil:sa_abhisamayAlaMkAravivaraNa",
@@ -1426,7 +1456,7 @@
 			"titleDeva": "अभिसमयालङ्कारवृत्तिः स्फुटार्था",
 			"englishTitle": "Clear-Meaning Commentary on the Ornament of Clear Realisation",
 			"summary": "Haribhadra's eight-chapter Sanskrit prose-and-verse commentary on Maitreya's Abhisamayālaṃkāra, explaining each stanza through the eight subjects, seventy topics, and alternate threefold and sixfold summaries, and ending with a Tibetan translation colophon.",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "gretil:sa_abhisamayAlaMkAravRttiH-sphuTArthA",
@@ -1562,7 +1592,7 @@
 			"title": "Adbhutadharmaparyāya",
 			"englishTitle": "The Marvellous Method of Teaching",
 			"summary": "A short Mahāyāna sūtra in which the Buddha tells Ānanda that setting up even a miniature stūpa for a Tathāgata brings far greater merit than offering entire worlds to the saṅgha.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_adbhutadharmaparyAya",
@@ -1584,7 +1614,7 @@
 			"titleDeva": "अद्भुतकुलदीपधर्मराजकथा",
 			"englishTitle": "The Tale of Dharmarāja and the Marvellous Kuladīpa",
 			"summary": "A Sanskrit verse narrative in nineteen chapters, attributed in its colophons to Vikramānanda, teaching the results of wholesome and unwholesome actions and the merit of giving through nested dialogues and the story of Kuladīpa's journey to Yama Dharmarāja's city.",
-			"category": "narratives/avadana",
+			"category": "narratives/vrata-purana",
 			"editions": [
 				{
 					"ref": "wikisource:an-93-mahayan-sutra-iast",
@@ -1718,7 +1748,7 @@
 			"titleDeva": "अध्यर्धशतिका प्रज्ञापारमिता",
 			"englishTitle": "The Perfection of Wisdom in 150 Lines",
 			"summary": "A short tantric Perfection of Wisdom scripture in which Mahāvairocana and other Tathāgatas and bodhisattvas teach successive methods (naya) of the perfection of wisdom, treating passion and ordinary states as pure and closing with seed syllables and mantras.",
-			"category": "sutra/prajnaparamita",
+			"category": "sutra/vajra",
 			"editions": [
 				{
 					"ref": "gretil:adhsatpu",
@@ -2254,7 +2284,7 @@
 			"title": "Ahorātravratacaityasevānuśaṃsāvadāna",
 			"englishTitle": "Avadāna on the Benefits of Serving Caityas in the Day-and-Night Vow",
 			"summary": "A 356-verse avadāna in which Upagupta, answering King Aśoka at the Kukkuṭārāma, recounts the Buddha’s teaching at Jetavana on the rules, ritual procedures, and benefits of the day-and-night vow (ahorātravrata) and caitya worship.",
-			"category": "narratives/avadana",
+			"category": "narratives/vrata-purana",
 			"editions": [
 				{
 					"ref": "gretil:sa_ahorAtravratacaityasevAnuzaMsAvadAna",
@@ -2275,7 +2305,7 @@
 			"title": "Ahoratravratakathā",
 			"englishTitle": "Story of the Day-and-Night Vow",
 			"summary": "Two Sanskrit versions of a narrative text on the day-and-night vow (ahorātravrata) and caitya worship—one in prose with inserted verses set at Kapilavastu, and one in prose and 140 numbered verses set at Śrāvastī.",
-			"category": "narratives/avadana",
+			"category": "narratives/vrata-purana",
 			"editions": [
 				{
 					"ref": "gretil:sa_ahoratravratakathA",
@@ -2310,7 +2340,7 @@
 			"titleDeva": "अजितसेनव्याकरणम्",
 			"englishTitle": "Ajitasena’s Prediction",
 			"summary": "A sūtra in prose and verse set in Śrāvastī and Magadha in which the Buddha teaches on giving alms-food, hearing the Buddha’s name and the sound of the gong, predictions of buddhahood for a beggar woman, King Ajitasena, and Nandimitra, and the results of upholding or rejecting the text.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_ajitasenavyAkaraNa",
@@ -2468,7 +2498,7 @@
 			"title": "Akṣayamatinirdeśa",
 			"englishTitle": "The Teaching of Akṣayamati",
 			"summary": "A Mahāyāna sūtra belonging to the Mahāsaṃnipāta collection, set at Rājagṛha, in which the bodhisattva Akṣayamati answers Śāradvatīputra by expounding eighty imperishable qualities and practices of the bodhisattva path.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "bdrc:P2FFF2552",
@@ -2697,7 +2727,7 @@
 			"title": "Alpadevatāsūtra",
 			"englishTitle": "The Shorter Devatā Sūtra",
 			"summary": "A fragmentary short discourse in which a radiant deity visits the Bhagavān at night in the Jetavana at Śrāvastī and asks in verse what conduct leads wise people to heaven, before the reply breaks off.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_alpadevatAsUtra",
@@ -2859,7 +2889,7 @@
 			"titleDeva": "आर्यामोघपाशहृदय नाम महायानसूत्रम्",
 			"englishTitle": "The Heart of Amoghapāśa",
 			"summary": "A dhāraṇī sūtra set on Mount Potalaka in which Avalokiteśvara teaches the heart mantra of Amoghapāśa, detailing how reciting it purifies grave karma, brings twenty present benefits and eight deathbed qualities, and supports protective and healing rites.",
-			"category": "tantra/dharani",
+			"category": "sutra/vajra",
 			"editions": [
 				{
 					"ref": "gretil:sa_amoghapAzahRdayasUtra-mz",
@@ -3024,7 +3054,7 @@
 			"englishTitle": "The Discourse of Aniruddha",
 			"summary": "The opening of an Āgama discourse in which a group of bhikṣus at Śrāvastī visit the elder Aniruddha and ask which qualities he developed to attain his supernormal abilities.",
 			"author": "unknown (Āgama sūtra)",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "iriab:st-petersburg-aniruddhasutra-fragment",
@@ -3046,7 +3076,7 @@
 			"titleDeva": "अनित्यतासूत्रम्",
 			"englishTitle": "The Sūtra on Impermanence",
 			"summary": "A short discourse in which the Buddha tells the bhikṣus at Śrāvastī that all mental constructions are impermanent and that every being, from wealthy householders and deities to arhats, pratyekabuddhas, and tathāgatas, is subject to death or the laying down of the body.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_anityatAsUtra",
@@ -3343,7 +3373,7 @@
 			"titleDeva": "अपरिमितायुः नाम महायान सूत्र",
 			"englishTitle": "The Aparimitāyurjñāna Sūtra",
 			"summary": "A short sūtra in which the Buddha teaches Mañjuśrī the name and dhāraṇī of the tathāgata Aparimitāyurjñānasuviniścitatejorāja and describes the long life, protection, and merit gained by writing, reciting, and honouring the text.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/pure-land",
 			"editions": [
 				{
 					"ref": "gretil:sa_aparimitAyuHsUtra",
@@ -3409,7 +3439,7 @@
 			"englishTitle": "Ritual for the Confession of Downfalls",
 			"summary": "A brief liturgical manual attributed to Dīpaṃkaraśrījñāna (Atiśa) giving a three-part confession formula for transgressions of the prātimokṣa, bodhisattva, and tantric commitments, together with brief responses for the officiant and saṃgha.",
 			"author": "Dīpaṃkaraśrījñāna [= Atīśa]",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_dIpaMkarazrIjJAna-ApattidezanAvidhi",
@@ -3539,7 +3569,7 @@
 			"titleDeva": "अर्थविनिश्चयसूत्रम्",
 			"englishTitle": "Distinctly Ascertaining the Meanings",
 			"summary": "A discourse in which the Buddha sets out twenty-seven numbered groups of doctrinal and contemplative categories, from the five collections to the eighty secondary marks of a buddha.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_arthavinizcayasUtra",
@@ -4455,7 +4485,7 @@
 			"title": "Āyuḥparyantasūtra",
 			"englishTitle": "The Limits of Life",
 			"summary": "A sūtra in prose and verse in which the Buddha sets out for the bhikṣus at Śrāvastī the lifespans of beings across the hells, pretas, animals, the four human continents, and the deva realms of desire, form, and formlessness.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_AyuHparyantasUtra",
@@ -4594,7 +4624,7 @@
 			"titleDeva": "बलिराजसंबोधनकथा",
 			"englishTitle": "The Story of Lokeśvara's Instruction of King Bali",
 			"summary": "A bilingual Sanskrit-verse and Newar-prose retelling in which the Buddha Śākyasiṃha recounts Lokeśvara's descent to the underworld to instruct the demon king Bali in taking refuge in the Three Jewels, offering alms, exchanging self and others, patience, and striving.",
-			"category": "narratives/avadana",
+			"category": "narratives/vrata-purana",
 			"editions": [
 				{
 					"ref": "wikisource:an-95-bali-raja-sambodan-katha-iast",
@@ -5122,7 +5152,7 @@
 			"englishTitle": "The Sūtra of the Fortunate Aeon",
 			"summary": "A Mahāyāna sūtra on a focus (samādhi), groups of the six perfections, and the Buddhas of the present aeon; the Sanskrit text on disk is a single broken leaf listing successive sixfold groups of perfections.",
 			"author": "unknown (Mahāyāna sūtra)",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "iriab:bhadrakalpikasutra-or8212-1695",
@@ -5226,7 +5256,7 @@
 			"titleDeva": "भैषज्यगुरुवैदूर्यप्रभराजसूत्रम्",
 			"englishTitle": "The Medicine Buddha Sūtra",
 			"summary": "A Mahāyāna sūtra set at Vaiśālī in which Śākyamuni teaches Mañjuśrī and Ānanda about Bhaiṣajyaguruvaiḍūryaprabha, his twelve vows, his buddhafield Vaidūryanirbhāsā, ritual worship, nine untimely deaths, and the protective pledge of twelve yakṣa generals.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/pure-land",
 			"editions": [
 				{
 					"ref": "gretil:sa_bhaiSajyaguruvaidUryaprabharAjasUtra",
@@ -5393,7 +5423,7 @@
 			"englishTitle": "Stages of Cultivation",
 			"summary": "A trilogy of Sanskrit treatises by Kamalaśīla setting out a gradual Mahāyāna path of cultivation grounded in compassion, the awakening mind, and the union of calm abiding and insight.",
 			"author": "Kamalaśīla",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_kamalazIla-bhAvanAkrama",
@@ -5472,7 +5502,7 @@
 			"titleDeva": "भवसङ्क्रान्तिसूत्रम्",
 			"englishTitle": "The Sūtra on Transmigration Through Existences",
 			"summary": "A short Mahāyāna sūtra in prose and seven closing verses in which the Buddha answers King Bimbisāra's question about how past actions ripen at death when all mental constructions are empty.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_bhavasaMkrAntisUtra",
@@ -5769,7 +5799,7 @@
 			"titleDeva": "भिक्षुणी विनय",
 			"englishTitle": "Monastic Code for Bhikṣuṇīs",
 			"summary": "The monastic code for bhikṣuṇīs of the Mahāsāṃghika-Lokottaravāda school, covering Mahāprajāpatī Gautamī's request and the eight rules of respect, dual ordination, a rule-by-rule commentary on the code, a miscellany for bhikṣuṇīs, and a summary of the bhikṣu miscellany.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/manuals",
 			"editions": [
 				{
 					"ref": "gretil:sa_bhikSuNIvinaya",
@@ -5857,7 +5887,7 @@
 			"englishTitle": "Entering the Conduct of Awakening",
 			"summary": "Śāntideva's Mahāyāna verse treatise in ten chapters and 913 verses on the bodhisattva path, moving from praising and taking up bodhicitta through awareness, endurance, effort, and mental disposition to Madhyamaka wisdom and the dedication of merit.",
 			"author": "Śāntideva",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_zAntideva-bodhicaryAvatAra",
@@ -6042,7 +6072,7 @@
 			"englishTitle": "Commentary on the Difficult Points of the Bodhicaryāvatāra",
 			"summary": "Prajñākaramati's Sanskrit prose commentary explaining chapters 1 to 9 of Śāntideva's Bodhicaryāvatāra word by word alongside the root verses and extensive sūtra and śāstra quotations, followed by the uncommented verses of chapter 10.",
 			"author": "Prajñākaramati",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_prajJAkaramati-bodhicaryAvatArapaJjikA",
@@ -6225,7 +6255,7 @@
 			"englishTitle": "A Lamp for the Path to Awakening",
 			"summary": "A verse treatise of sixty-nine stanzas attributed to Atiśa that classifies practitioners into three scopes and outlines the Mahāyāna path from refuge and bodhisattva vows through calm abiding, wisdom, and tantric initiation.",
 			"author": "Atiśa",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_atiza-bodhipathapradIpa",
@@ -6384,7 +6414,7 @@
 			"englishTitle": "Instruction on Entering the Path for a Beginner Bodhisattva",
 			"summary": "A short treatise attributed to Atīśa Dīpaṃkaraśrījñāna that outlines the daily routine, preliminary observances, mental cultivation, and mealtime discipline of a beginner bodhisattva.",
 			"author": "Dīpaṃkaraśrījñāna [= Atīśa]",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_dIpaMkarazrIjJAna-bodhisattvAdikarmikamArgAvatAradezanA",
@@ -6463,7 +6493,7 @@
 			"titleDeva": "बोधिसत्त्वप्रातिमोक्षसूत्रम्",
 			"englishTitle": "The Bodhisattva Prātimokṣa Sūtra",
 			"summary": "A short ritual manual setting out the formal procedure for a layperson or renunciant to receive the three bodies of bodhisattva virtue, either from a qualified bodhisattva teacher or directly before an image of the Tathāgata.",
-			"category": "vinaya/pratimoksa",
+			"category": "vinaya/bodhisattva-vajra",
 			"editions": [
 				{
 					"ref": "gretil:sa_bodhisattvaprAtimokSasUtra",
@@ -6563,7 +6593,7 @@
 			"title": "Bodhisatvapiṭaka",
 			"englishTitle": "The Collected Teachings on the Bodhisatva",
 			"summary": "A partial Sanskrit version of the Ratnakūṭa sūtra on the bodhisattva path, preserving sections on the Buddha's teachings to the householder Bhadrapāla, the fourth mental disposition, and wisdom's four reliances and two collections.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "bdrc:PFCF2244E",
@@ -6585,7 +6615,7 @@
 			"titleDeva": "बोध्यापत्तिदेशनावृत्तिः",
 			"englishTitle": "Commentary on the Confession of Bodhisattva Offences",
 			"summary": "A Sanskrit commentary attributed to Nāgārjuna on the confession of bodhisattva offences in the Triskandha passage, explaining the four powers of purification and prostration before the thirty-five buddhas.",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "dsbc:262",
@@ -6623,7 +6653,7 @@
 			"titleDeva": "आर्याबुद्धबलाधानप्रातिहार्यविकुर्वणनिर्देशना",
 			"englishTitle": "Teaching on the Extraordinary Display of the Miracle of Attaining the Buddha's Powers",
 			"summary": "A Mahāyāna sūtra set by the Nairañjanā river and in Vārāṇasī, where Avalokiteśvara and Vajrapāṇi rouse beings across world systems and the Buddha and Mañjuśrī explain the skilful means behind a Tathāgata's appearance and extinguishment.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_buddhabalAdhAnaprAtihAryavikurvANanirdezasUtra",
@@ -7168,7 +7198,7 @@
 			"title": "Buddhist Sanskrit fragments recently found in Xinjiang Province",
 			"summary": "Twenty Sanskrit fragments from Xinjiang preserving portions of the Avadānaśataka, Lotus Sūtra, Suvarṇabhāsottamasūtra, Pañcaviṃśatisāhasrikā Prajñāpāramitā, Suvikrāntavikrāmiparipṛcchā, and the Sadāprarudita story, plus three unidentified pieces.",
 			"author": "various (as identified by the editor)",
-			"category": "sutra/mahayana-sutra",
+			"category": "other/modern",
 			"editions": [
 				{
 					"ref": "iriab:xinjiang-sanskrit-fragments-ye-xiii",
@@ -7626,7 +7656,7 @@
 			"title": "Candrasūtra",
 			"englishTitle": "The Discourse on the Moon",
 			"summary": "A short sūtra, preserved in Sanskrit fragments, in which the frightened moon deity takes refuge in the Buddha at Śrāvastī when the asura Rāhu covers the moon, and Rāhu swiftly releases it on hearing the Buddha's verse.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_candrasUtra",
@@ -7857,7 +7887,7 @@
 			"englishTitle": "A Lamp Summarising Conduct",
 			"summary": "A twenty-two-verse Sanskrit manual attributed to Dīpaṃkaraśrījñāna (Atiśa) setting out the daily conduct, ethical restraint, mental cultivation, meals, offerings, and sleep of a bodhisattva practising the perfection path.",
 			"author": "Dīpaṃkara",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_dIpaMkara-caryAsaMgrahapradIpa",
@@ -8127,7 +8157,7 @@
 			"titleDeva": "आर्यचतुर्धर्मनिर्देशसूत्रम्",
 			"englishTitle": "The Sūtra Teaching the Four Factors",
 			"summary": "A short Mahāyāna sūtra in which the Buddha, in the Sudharmā assembly hall, teaches Maitreya four factors by which a bodhisattva overcomes negative deeds already committed and accumulated.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_caturdharmanirdezasUtra",
@@ -8495,7 +8525,7 @@
 			"englishTitle": "Graded Ritual for Generating the Aspiration and Taking the Vow",
 			"summary": "A short Sanskrit ritual manual by Dīpaṃkaraśrījñāna (Atīśa) setting out the liturgy for generating the aspiration to awakening (bodhicitta) and receiving the bodhisattva vows.",
 			"author": "Dīpaṃkaraśrījñāna [= Atīśa]",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_dIpaMkarazrIjJAna-cittotpAdasaMvaravidhikrama",
@@ -8882,7 +8912,7 @@
 			"title": "Daśabalasūtra",
 			"englishTitle": "The Sūtra on the Ten Powers",
 			"summary": "Four related Sanskrit sūtras on the ten powers (daśabala) of a Tathāgata, setting out the ten knowledges, their link to contingent coarising and effort, the distinction between a Tathāgata and an arhat, and how the Tathāgata answers questions.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_dazabalasUtra-1-4",
@@ -8904,7 +8934,7 @@
 			"titleDeva": "दशभूमिकसूत्रम्",
 			"englishTitle": "The Ten Stages Sūtra",
 			"summary": "A Mahāyāna sūtra in which the bodhisattva Vajragarbha, prompted by Vimukticandra in the Paranirmitavaśavartin heaven, expounds the ten stages (bhūmi) of the bodhisattva path in prose and verse, followed by the entrusting of the scripture.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_dazabhUmikasUtra",
@@ -9036,7 +9066,7 @@
 			"englishTitle": "Instruction on the Ten Non-Virtuous Courses of Action",
 			"summary": "A short Sanskrit verse-and-prose treatise attributed to Dīpaṃkaraśrījñāna (Atīśa) that defines the ten non-virtuous courses of bodily, verbal, and mental action and cites the Āryasaddharmasmṛtyupasthāna on their consequence of rebirth in the great hells.",
 			"author": "Dīpaṃkaraśrījñāna [= Atīśa]",
-			"category": "sastra/abhidharma",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_dIpaMkarazrIjJAna-dazAkuzalakarmapathadezanA",
@@ -9217,7 +9247,7 @@
 			"title": "Devatāsūtra",
 			"englishTitle": "The Devatā Sūtra",
 			"summary": "A short sūtra in which a radiant deity visits the Bhagavān at night in the Jetavana at Śrāvastī and exchanges twenty-three verses on virtue, merit, and release.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_devatAsUtra",
@@ -9937,7 +9967,7 @@
 			"title": "Dhvajāgrasūtra",
 			"englishTitle": "The Discourse on the Top of the Banner",
 			"summary": "A short sūtra in which the Buddha tells bhikṣus who feel fear in a forest, at the root of a tree, or in an empty dwelling to recollect him by his qualities, comparing this to the Thirty-three devas recollecting Śakra's victorious banner in battle.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_dhvajAgrasUtra",
@@ -10263,7 +10293,7 @@
 			"title": "Ekottarāgama",
 			"englishTitle": "The Numerical Discourses",
 			"summary": "Surviving Sanskrit sections of the Ekottarāgama, corresponding to parts of sections 2 to 36 of the numerical discourse collection, covering cultivating the mind, hindrances, views, assemblies, pairs of qualities, and disciplinary offences.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_ekottarAgamafragments",
@@ -10348,7 +10378,7 @@
 			"titleDeva": "गण्डव्यूहः सूत्रम्",
 			"englishTitle": "The Stem Array",
 			"summary": "A Mahāyāna sūtra forming the final chapter of the Buddhāvataṃsaka, in which the youth Sudhana travels at Mañjuśrī's prompting to consult a succession of spiritual friends on bodhisattva conduct, culminating with Maitreya and Samantabhadra.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_gaNDavyUhasUtra",
@@ -10517,7 +10547,7 @@
 			"titleDeva": "गर्भ-सङ्ग्रहः",
 			"englishTitle": "Compendium of the Essence",
 			"summary": "Fourteen Sanskrit verses attributed to Atiśa Dīpaṃkaraśrījñāna on dissatisfaction, dualistic apprehension, the mind of awakening (bodhicitta), the Mahāyāna path, and relying on a good friend.",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_garbhasaMgrahaH",
@@ -10952,7 +10982,7 @@
 			"title": "Guṇakāraṇḍavyūhasūtra",
 			"titleDeva": "गुणकारण्डव्यूहः सूत्रम्",
 			"summary": "A twenty-chapter Nepalese verse sūtra in which Upagupta recounts to King Aśoka how the Buddha Śākyamuni, questioned by Sarvanīvaraṇaviṣkambhin, taught the qualities and deeds of the bodhisattva Avalokiteśvara (Lokeśvara).",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/pure-land",
 			"editions": [
 				{
 					"ref": "gretil:sa_guNakAraNDavyUhasUtra",
@@ -12323,7 +12353,7 @@
 			"titleDeva": "आर्यसर्वबुद्धविषयावतारज्ञानालोकालंकारनाम महायानसूत्रम्",
 			"englishTitle": "The Ornament of the Light of Knowledge That Enters the Domain of All Buddhas",
 			"summary": "A Mahāyāna sūtra set on Vulture Peak in which the Buddha explains to Mañjuśrī, through nine analogies and teachings on awakening, how the Tathāgata appears and teaches without arising or ceasing.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/yogacara",
 			"editions": [
 				{
 					"ref": "gretil:sa_jJAnAlokAlaMkArasUtra",
@@ -13031,7 +13061,7 @@
 			"titleDeva": "कारण्डव्यूहः सूत्रम्",
 			"englishTitle": "The Basket's Display",
 			"summary": "A twenty-four-chapter Mahāyāna prose sūtra set at Jetavana in which Śākyamuni describes Avalokiteśvara's rescue of beings across cosmic realms, worlds within his pores, the six-syllable mantra oṃ maṇipadme hūṃ, and monastic discipline.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/pure-land",
 			"editions": [
 				{
 					"ref": "gretil:sa_kAraNDavyUha",
@@ -13146,7 +13176,7 @@
 			"title": "Karmavibhaṅga",
 			"englishTitle": "The Exposition of Actions",
 			"summary": "A prose discourse with verse and narrative illustrations in which the Buddha explains to the brahmin youth Śuka Taudeyaputra how actions divide beings into varied states and lists specific deeds alongside their corresponding results.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAkarmavibhaGga",
@@ -13462,7 +13492,7 @@
 			"titleDeva": "करुणापुण्डरीकसूत्रम्",
 			"englishTitle": "The White Lotus of Compassion",
 			"summary": "A Mahāyāna sūtra in six chapters in which Śākyamuni explains how, in a past life as the court brahmin Samudrareṇu, he moved King Araṇemin and his assembly to form aspirations for pure and impure buddha-fields while taking the vow to awaken in a degenerate world.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/pure-land",
 			"editions": [
 				{
 					"ref": "gretil:sa_karuNApuNDarIkasUtra",
@@ -13527,7 +13557,7 @@
 			"titleDeva": "काश्यपपरिवर्त सूत्रम्",
 			"englishTitle": "The Discourse for Kāśyapa",
 			"summary": "An early Mahāyāna sūtra of the Ratnakūṭa collection, set on Vulture Peak at Rājagṛha, in which the Bhagavān instructs āyuṣmān Mahākāśyapa and the bodhisattva Samantāloka on bodhisattva conduct, the middle way, emptiness, and the Dharma-boat.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_kAzyapaparivartasUtra",
@@ -14479,7 +14509,7 @@
 			"title": "Lokeśvara-pārājikā",
 			"titleDeva": "लोकेश्वर-पाराजिका",
 			"summary": "A Sanskrit omen and pacification manual from Nepal in which Lokeśvara answers Tārā's question about portents, listing numbered cases up to sixty-three of auspicious and inauspicious signs together with the rites, offerings, and donations prescribed to avert their harm.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/bodhisattva-vajra",
 			"editions": [
 				{
 					"ref": "dsbc:776",
@@ -14859,7 +14889,7 @@
 			"titleDeva": "मध्यमकशालिस्तम्बसूत्रम्",
 			"englishTitle": "The Madhyamaka Discourse on the Rice Seedling",
 			"summary": "A text combining the Rice Seedling Sūtra's analysis of outer and inner contingent coarising with Madhyamaka verses and reasoning on non-arising and emptiness.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_madhyamakazAlistambasUtra",
@@ -15742,7 +15772,7 @@
 			"titleDeva": "महामेघसूत्रम्",
 			"englishTitle": "The Great Cloud Sūtra",
 			"summary": "The rainmaking chapters of the Great Cloud Sūtra, set in the palace of the nāga kings Nanda and Upananda, where the Buddha teaches goodwill, a dhāraṇī, Buddha names, and blue-canopied ritual instructions for relieving the nāgas' dissatisfaction and bringing timely rain.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/yogacara",
 			"editions": [
 				{
 					"ref": "dsbc:47",
@@ -15835,7 +15865,7 @@
 			"englishTitle": "The Mahāyāna Mahāparinirvāṇa Sūtra",
 			"summary": "Fragments of a Mahāyāna sūtra near Kuśinagarī in which beings gather before the Buddha's final extinguishment, Cunda offers a last meal, the Buddha teaches Mañjuśrī that the Tathāgata is not constructed, and he entrusts the teaching before showing himself ill.",
 			"author": "unknown (Mahāyāna Mahāparinirvāṇa-mahāsūtra)",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/yogacara",
 			"editions": [
 				{
 					"ref": "iriab:mahaparinirvana-mahasutra-petrovsky",
@@ -15922,7 +15952,7 @@
 			"titleDeva": "महाप्रतिहार्यसूत्र",
 			"englishTitle": "The Sūtra of the Great Miracle",
 			"summary": "An incomplete sūtra recounting how Māra provokes six rival teachers in Rājagṛha to challenge the Buddha to a contest of miraculous powers, their search for allies, the appeal for the mutilated Prince Kāla, and the opening of the contest before King Prasenajit.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "dsbc:967",
@@ -16154,7 +16184,7 @@
 			"titleDeva": "महासन्निपातरत्नकेतुधारणी सूत्रम्",
 			"englishTitle": "The Ratnaketu Dhāraṇī",
 			"summary": "A Mahāyāna sūtra of the Mahāsaṃnipāta collection, set at Rājagṛha, combining narratives of Māra's defeat and the going forth of Upatiṣya and Kolita with teachings on non-conceptuality, dhāraṇīs, past-life accounts, and the protection of the Dharma.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAsaMnipAtaratnaketudhAraNIsUtra",
@@ -16766,7 +16796,7 @@
 			"englishTitle": "Compendium of Accomplishing the Mahāyāna Path",
 			"summary": "A short Sanskrit treatise of ten verses, attributed to Atiśa (Dīpaṃkaraśrījñāna), outlining the sequential practice of the Mahāyāna path from taking refuge and upholding virtue to arousing bodhicitta, progressing in the six perfections, and reaching Buddhahood.",
 			"author": "Dīpaṃkaraśrījñāna [= Atīśa]",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_dIpaMkarazrIjJAna-mahAyAnapathasAdhanasaMgraha",
@@ -17245,7 +17275,7 @@
 			"titleDeva": "आर्यमैत्रेयव्याकरणम्",
 			"englishTitle": "The Prophecy of Maitreya",
 			"summary": "A short verse sūtra in which Śākyamuni, questioned by Śāriputra, foretells the prosperous age, birth, renunciation, awakening, and teaching of the future Buddha Maitreya.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/pure-land",
 			"editions": [
 				{
 					"ref": "gretil:sa_maitreyavyAkaraNa-alt",
@@ -17450,7 +17480,7 @@
 		{
 			"title": "Māṇavikā (Mūlasarvāstivāda Vinaya)",
 			"summary": "A fragmentary Sanskrit chapter of the Mūlasarvāstivāda Uttaragrantha in which āyuṣmān Upālin questions the Buddha on medicines, robes, the kaṭhina, community splits, and valid formal acts.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/manuals",
 			"editions": [
 				{
 					"ref": "bdrc:P80484769",
@@ -17796,7 +17826,7 @@
 			"title": "Mañjuśrīpārājikā",
 			"titleDeva": "मञ्जुश्रीपाराजिका",
 			"summary": "A verse manual from Nepal in which the Buddha instructs Mañjuśrī on life-cycle rites, going forth, daily purity and bathing, death pollution, funeral rice-ball offerings, grave offences, and expiation.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/bodhisattva-vajra",
 			"editions": [
 				{
 					"ref": "dsbc:772",
@@ -18780,7 +18810,7 @@
 			"title": "Nagaropamasūtra",
 			"englishTitle": "The Discourse on the Simile of the City",
 			"summary": "A sūtra in two parts in which the Buddha recounts his pre-awakening discovery of contingent coarising and the eightfold path through the simile of an ancient city, followed by a protective appendix of verses and incantations spoken by Brahmā Sanatkumāra and the four great kings.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_nagaropamasUtra",
@@ -18840,7 +18870,7 @@
 			"titleDeva": "नैरात्म्यपरिपृच्छा नाम महायानसूत्रम्",
 			"englishTitle": "Questions on Not-Self",
 			"summary": "A short Mahāyāna dialogue in prose and twenty-six verses in which Mahāyāna speakers answer non-Buddhist questioners on how emotions and actions occur without a supreme self, distinguishing convention from the ultimate and urging cultivation of the luminous mind of awakening.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_nairAtmyaparipRcchAmahAyAnasUtra",
@@ -19247,7 +19277,7 @@
 			"englishTitle": "Nine Verses",
 			"summary": "A fourteen-verse Sanskrit treatise attributed to Kambalāmbarapāda, presenting the essential meaning of the Perfection of Wisdom in Eight Thousand Lines through four opening verses, nine numbered verses of similes for empty experience, and a closing verse.",
 			"author": "Kambalapāda",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "gretil:sa_kambalapAda-navazlokI",
@@ -19269,7 +19299,7 @@
 			"title": "Nidānasaṃyukta",
 			"englishTitle": "Connected Discourses on Causation",
 			"summary": "Twenty-five discourses from the Sanskrit Saṃyuktāgama in which the Buddha and senior disciples explain contingent coarising, its twelve links, its cessation, and the middle way through similes and dialogues.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_nidAnasaMyukta",
@@ -20084,7 +20114,7 @@
 			"englishTitle": "Teaching the Five Perfections",
 			"summary": "A Sanskrit fragment of the Pañcapāramitānirdeśasūtra in which the Buddha questions Śāradvatīputra on the strength of a non-regressing bodhisattva's mind compared with arhats and Māra's armies.",
 			"author": "unknown (Mahāyāna sūtra)",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "iriab:mannerheim-pancaparamitanirdesasutra-fragment",
@@ -20603,7 +20633,7 @@
 			"englishTitle": "Compendium of the Perfections",
 			"summary": "A six-chapter Sanskrit verse work attributed to Āryaśūra setting out the bodhisattva's progress through the six perfections—giving, virtue, patience, vigour, mental disposition, and wisdom.",
 			"author": "Āryaśūra",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_AryazUra-pAramitAsamAsa",
@@ -21087,7 +21117,7 @@
 			"titleDeva": "प्रहाणपूरकशतवन्दनानाम महायानसूत्रम्",
 			"englishTitle": "Calling Witness with a Hundred Prostrations",
 			"summary": "A Mahāyāna liturgy of 108 numbered homages to Buddhas, scriptural divisions, bodhisattvas, and disciples, followed by offerings, confession of misdeeds, taking refuge, generating the awakening mind, and deathbed aspirations.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "dsbc:906",
@@ -21125,7 +21155,7 @@
 			"englishTitle": "Explanation of the Heart of Wisdom",
 			"summary": "Atiśa's prose commentary on the extended Heart Sūtra, drawing on Vimalamitra and Dignāga to read the sūtra as a graded progress across five paths for duller faculties and as a secret mantra for keen faculties.",
 			"author": "Dīpaṃkaraśrījñāna (Atiśa)",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "dsbc:904",
@@ -21294,7 +21324,7 @@
 			"englishTitle": "Summary of the Perfection of Wisdom",
 			"summary": "A fifty-eight-verse Sanskrit digest attributed to Dignāga that organises the Aṣṭasāhasrikā Prajñāpāramitā into thirty-two topics, sixteen modes of emptiness, and ten distractions using the Yogācāra three-natures framework.",
 			"author": "Dignāga",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "gretil:sa_dignAga-prajJApAramitApiNDArtha",
@@ -21330,7 +21360,7 @@
 			"englishTitle": "Commentary on the Verses that Summarise the Perfection of Wisdom",
 			"summary": "A surviving Sanskrit fragment of a prose commentary ascribed to Haribhadra on the closing two chapters (31 and 32) of the Ratnaguṇasaṃcayagāthā, explaining generosity, dedication of merit, the bodhisattva grounds, and mental progress.",
 			"author": "Haribhadra",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "iriab:ratnagunasamcayagathavyakhya-fragment",
@@ -22478,7 +22508,7 @@
 			"titleDeva": "आर्यप्रतीत्यसमुत्पादो नाम महायानसूत्रम्",
 			"englishTitle": "The Mahāyāna Sūtra on Contingent Coarising",
 			"summary": "A short Mahāyāna sūtra in which Avalokiteśvara asks the Buddha for a teaching, and the Buddha recites the verse on contingent coarising (ye dharmā hetuprabhavā), identifies contingent coarising with the dharmakāya, and states the merit of making a miniature shrine and reciting the verse.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_pratItyasamutpAdamahAyAnasUtra",
@@ -22567,7 +22597,7 @@
 			"titleDeva": "प्रतीत्यसमुत्पादविभङ्गसूत्रम्",
 			"englishTitle": "The Discourse on the Analysis of Contingent Coarising",
 			"summary": "A short sūtra set at Jeta's Grove in Śrāvastī in which the Bhagavān states the general principle and twelve links of contingent coarising, then defines each link in turn from ignorance to ageing and death.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_pratItyasamutpAdavibhaGgasUtra",
@@ -22773,7 +22803,7 @@
 			"titleDeva": "आर्यराष्ट्रपालपरिपृच्छा नाम महायानसूत्रम्",
 			"englishTitle": "The Questions of Rāṣṭrapāla",
 			"summary": "A two-chapter Mahāyāna sūtra in which the newly ordained bhikṣu Rāṣṭrapāla questions the Buddha on bodhisattva conduct, answered with sets of fourfold teachings, warnings of future decline, and the past-life story of Prince Puṇyaraśmi.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_rASTrapAlaparipRcchA",
@@ -22837,7 +22867,7 @@
 			"title": "Rāṣṭrapālasūtra",
 			"englishTitle": "The Discourse on Rāṣṭrapāla",
 			"summary": "Fragmentary remains of an early Āgama discourse in which the householder's son Rāṣṭrapāla fasts for his parents' leave to go forth and later turns aside his family's wealth, his former wives, and King Kauravya's questions.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_rASTrapAlasUtra",
@@ -23049,7 +23079,7 @@
 			"englishTitle": "Opening the Jewel Casket — Instruction Called the Middle",
 			"summary": "An instruction manual on Nāgārjuna's Middle Way lineage by Atiśa (Dīpaṃkaraśrījñāna), setting out moral discipline, the cultivation of awakening mind, contemplation of the luminous, unarisen nature of mind, daily session practice, and the boundaries between sūtra and tantric vows.",
 			"author": "Dīpaṃkaraśrījñāna (Atiśa)",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "dsbc:892-iast",
@@ -23255,7 +23285,7 @@
 			"englishTitle": "The Heap of Jewels Sūtra",
 			"summary": "A Central Asian Sanskrit fragment of the fourth chapter of the Ratnarāśisūtra, presenting the Buddha's warning to Mahākāśyapa against misusing monastic or stūpa property and his praise of restraint by monastic administrators.",
 			"author": "unknown (Mahāyāna sūtra)",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "iriab:st-petersburg-ratnarasisutra-fragment",
@@ -23278,7 +23308,7 @@
 			"englishTitle": "The Precious Garland",
 			"summary": "A five-chapter Sanskrit verse treatise attributed to Nāgārjuna, addressed to a king, pairing practical ethics, statecraft, and generosity with Madhyamaka analysis of emptiness, the bodhisattva path, and monastic conduct.",
 			"author": "Nāgārjuna",
-			"category": "sastra/lekha",
+			"category": "sastra/madhyamaka",
 			"editions": [
 				{
 					"ref": "nagarjuna:ratnavali-phurtsham",
@@ -23519,7 +23549,7 @@
 			"title": "Sabhikasaugataśāsanapravrajyāvratacaraṇaparivarta",
 			"englishTitle": "Chapter on Sabhika's Taking Up the Observance of Going Forth in the Buddha's Teaching",
 			"summary": "A Sanskrit verse avadāna framed by Upagupta and King Aśoka, recounting the birth and upbringing of the debater Sabhika, his encounter with the Buddha at the Deer Park in Vārāṇasī, Uttara's definitions of religious titles, and Sabhika's going forth.",
-			"category": "narratives/avadana",
+			"category": "narratives/vrata-purana",
 			"editions": [
 				{
 					"ref": "gretil:sa_sabhikasaugatazAsanapravrajyAvratacaraNaparivarta",
@@ -23578,7 +23608,7 @@
 			"title": "Saddharma-pārājikā",
 			"titleDeva": "सद्धर्म-पाराजिका",
 			"summary": "A short Sanskrit work mostly in verse framed as a dialogue between Mañjuśrī and Śrī Bhagavān on expiation of grave misdeeds, graded periods of penance, devotional purifications, and preparation of the five cow products (pañcagavya).",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/bodhisattva-vajra",
 			"editions": [
 				{
 					"ref": "dsbc:766",
@@ -23659,7 +23689,7 @@
 			"titleDeva": "सद्धर्मलङ्कावतारसूत्रम्",
 			"englishTitle": "The Laṅkāvatāra Sūtra",
 			"summary": "A Mahāyāna sūtra in ten chapters in which the Buddha teaches the bodhisattva Mahāmati at Laṅkā on mind-only (cittamātra), the eight consciousnesses including ālayavijñāna, tathāgatagarbha, the three intrinsic natures, and refraining from meat.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/yogacara",
 			"editions": [
 				{
 					"ref": "gretil:sa_saddharmalaGkAvatArasUtra",
@@ -23752,7 +23782,7 @@
 			"titleDeva": "सद्धर्मपुण्डरीकसूत्रम्",
 			"englishTitle": "The Lotus Sūtra",
 			"summary": "A Mahāyāna sūtra in 27 chapters set on Vulture Peak, teaching that the three vehicles are skilful means leading into a single Buddha-vehicle (ekayāna), revealing Śākyamuni's immeasurably long lifespan, and illustrating the path through parables and bodhisattva acts.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_saddharmapuNDarIkasUtra",
@@ -23979,7 +24009,7 @@
 			"title": "Saddharmasmṛtyupasthānasūtra",
 			"titleDeva": "सद्धर्मस्मृत्युपस्थानसूत्रम्",
 			"summary": "The second chapter of the Saddharmasmṛtyupasthānasūtra (sections 1.1–10.6), setting out how a contemplative practitioner examines sense-driven mental movements, the six components, feelings, apperception, karmic ripening, and ten progressive contemplative grounds.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "dsbc:813",
@@ -24179,7 +24209,7 @@
 			"titleDeva": "आर्यसागरनागराजपरिपृच्छा नाम महायानसूत्रम्",
 			"englishTitle": "The Questions of the Nāga King Sāgara",
 			"summary": "A short Mahāyāna sūtra in which the Buddha tells the nāga king Sāgara that speaking four Dharma summaries is equivalent to speaking all 84,000 collections of the Dharma; the Sanskrit text is a restoration from Tibetan.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_sAgaranAgarAjaparipRcchAmahAyAnasUtra",
@@ -24750,7 +24780,7 @@
 			"titleDeva": "शालिस्तम्बसूत्रम्",
 			"englishTitle": "The Discourse on the Rice Seedling",
 			"summary": "A Mahāyāna sūtra in which the bodhisattva Maitreya explains to Śāriputra the Buddha's statement on contingent coarising, outlining both external contingent coarising through a rice seedling and internal contingent coarising through the twelve links.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_zAlistambasUtra",
@@ -24818,7 +24848,7 @@
 			"titleDeva": "समाधिराजसूत्रम्",
 			"englishTitle": "The King of Samādhis Sūtra",
 			"summary": "A forty-chapter sūtra in prose and verse, spoken by the Buddha to Candraprabha Kumārabhūta on Vulture Peak, on the samādhi that is the sameness of the intrinsic nature of all phenomena, emptiness, bodhisattva conduct, and past-life stories.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_samAdhirAjasUtra",
@@ -24897,7 +24927,7 @@
 			"englishTitle": "Chapter on the Accumulations for Focus",
 			"summary": "A twelve-verse tantric manual attributed to Dīpaṃkaraśrījñāna (Atīśa) outlining the bodhicitta foundation, reliance on a guru, initiations, and the limbs of focus and their opposites.",
 			"author": "Dīpaṃkaraśrījñāna [= Atīśa]",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_dIpaMkarazrIjJAna-samAdhisaMbhAraparivarta",
@@ -25288,7 +25318,7 @@
 			"title": "*Saṃbādhāvakāśasūtra",
 			"summary": "The opening portion of a Sanskrit discourse on the six recollections, presenting the complete recollection of the Buddha and the first half of the recollection of the Dharma.",
 			"author": "unknown (sūtra)",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "iriab:sambadhavakasasutra-schoyen-fragment",
@@ -25471,7 +25501,7 @@
 			"titleDeva": "आर्यसंघाटसूत्रम्",
 			"englishTitle": "The Saṃghāṭa Sūtra",
 			"summary": "A Mahāyāna sūtra set on Vulture Peak near Rājagṛha in which the Bhagavān teaches Sarvaśūra, Maitreya, and Bhaiṣajyasena on the karmic effects of hearing or rejecting the sūtra, the eradication of grave misdeeds, and the perils of ageing, illness, and death.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_saMghATasUtra",
@@ -25831,7 +25861,7 @@
 			"title": "Saṃyuktāgama",
 			"englishTitle": "The Connected Discourses (Parivrājakasaṃyukta, Sūtras 966–972)",
 			"summary": "Seven discourses from the Parivrājakasaṃyukta section of the Saṃyuktāgama (corresponding to Chinese SĀ 966–972), recording exchanges with non-Buddhist renunciants on views, the undeclared questions, feelings, rival claims, and three truths of the brahmins.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_saMyuktAgama-966-972-according-to-the-chinese-canon",
@@ -26493,7 +26523,7 @@
 			"englishTitle": "The Quintessential Commentary",
 			"summary": "Ratnākaraśānti's thirty-two-chapter Sanskrit commentary (pañjikā) on the Aṣṭasāhasrikā Prajñāpāramitā, reading the sūtra step by step through Maitreya's Abhisamayālaṃkāra and the Yogācāra three-nature framework.",
 			"author": "Ratnākaraśānti",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "gretil:sa_ratnAkarazAnti-sAratama",
@@ -26639,7 +26669,7 @@
 			"title": "Sarvadharmāpravṛttinirdeśa",
 			"englishTitle": "The Teaching on the Non-Arising of All Phenomena",
 			"summary": "A Mahāyāna sūtra, surviving in fragmentary Sanskrit and Śāntideva's quotations, in which Siṃhavikrāntagāmin and Mañjuśrī question the Buddha on the non-arising and non-duality of all phenomena, the conduct of bodhisattvas, and karmic obstructions.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "schoyen:sarvadharmapravrttinirdesa",
@@ -26894,7 +26924,7 @@
 			"titleDeva": "सर्वतथागताधिष्ठानव्यूहम् सूत्रम्",
 			"englishTitle": "The Display of the Sustaining Power of All Tathāgatas",
 			"summary": "A seven-chapter Mahāyāna dhāraṇī sūtra set on Mount Potalaka, in which the Bhagavān, Vajrapāṇi, Avalokiteśvara, and three yakṣiṇīs deliver protective dhāraṇī mantras, ritual procedures, and promises of karmic purification and birth in Sukhāvatī.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/vajra",
 			"editions": [
 				{
 					"ref": "gretil:sa_sarvatathAgatAdhiSThAnavyUhasUtra",
@@ -27547,7 +27577,7 @@
 			"title": "Satyasūtra",
 			"englishTitle": "The Discourse on the Truths",
 			"summary": "A very short sūtra set in Śrāvastī and addressed to bhikṣus, stating that all who rightly go forth with confidence do so for knowledge of the four realisations, exhorting intense effort with awareness and clear comprehension, and closing with a wish for protection and svāhā.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_satyasUtra",
@@ -27902,7 +27932,7 @@
 			"englishTitle": "Compendium of Practice",
 			"summary": "A prose-and-verse Mahāyāna manual in nineteen chapters, attributed to Śāntideva, that organises the bodhisattva's progress around twenty-seven root verses and long quotations from sūtras.",
 			"author": "Śāntideva",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "dsbc:269",
@@ -27995,7 +28025,7 @@
 			"titleDeva": "शिक्षासमुच्चय कारिका",
 			"englishTitle": "Root Verses of the Compendium of Practice",
 			"summary": "The twenty-seven root verses of Śāntideva's Śikṣāsamuccaya, presenting the bodhisattva's progress as the protection, purification, and increase of bodily form, possessions, and merit so they can be given to all beings.",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/bodhisattva-path",
 			"editions": [
 				{
 					"ref": "gretil:sa_zikSAsamuccayakArikA",
@@ -28378,7 +28408,7 @@
 			"englishTitle": "Clear Meaning Commentary on the Compendium of Novice Conduct",
 			"summary": "Jayarakṣita's Sanskrit prose commentary on the Śrīghanācārasaṃgraha, explaining the ten precepts and supplementary monastic etiquette for novices (śrāmaṇera) within a Mahāsāṃghika lineage.",
 			"author": "Jayarakṣita",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/manuals",
 			"editions": [
 				{
 					"ref": "gretil:sa_jayarakSita-sphuTArthA-zrIghanAcArasaMgrahaTIkA",
@@ -28600,7 +28630,7 @@
 			"title": "Śrīghanācārasaṃgraha",
 			"englishTitle": "Compendium of the Conduct of Novices",
 			"summary": "A Sanskrit verse manual in four chapters on the conduct and daily discipline of a Buddhist novice (śrāmaṇera), covering going for refuge, the ten precepts, and etiquette toward senior bhikṣus.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/manuals",
 			"editions": [
 				{
 					"ref": "gretil:sa_zrIghanAcArasaMgraha",
@@ -28786,7 +28816,7 @@
 			"titleDeva": "श्रीलोकेश्वरभाषितपराजिका",
 			"englishTitle": "The Pārājikā Spoken by Glorious Lokeśvara",
 			"summary": "A Sanskrit verse manual from Nepal in which Tārā asks Lokeśvara how to judge portents and pacify their harm, setting out numbered and unnumbered omens with their foretold calamities and the rites, offerings, and donations prescribed to avert them.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/bodhisattva-vajra",
 			"editions": [
 				{
 					"ref": "dsbc:768",
@@ -29209,7 +29239,7 @@
 			"englishTitle": "Letter to a Friend",
 			"summary": "A 123-verse letter of counsel attributed to Nāgārjuna (in a modern Sanskrit restoration from Tibetan), advising a king on lay virtue, sense restraint, the perils of saṃsāra, the four realisations, contingent coarising, and the aspiration to buddhahood.",
 			"author": "Nāgārjuna",
-			"category": "sastra/lekha",
+			"category": "sastra/madhyamaka",
 			"editions": [
 				{
 					"ref": "gretil:sa_nAgArjuna-suhRllekha",
@@ -29288,7 +29318,7 @@
 			"titleDeva": "सुखावतीव्यूहः (संक्षिप्तमातृका)",
 			"englishTitle": "The Shorter Sukhāvatīvyūha Sūtra",
 			"summary": "The shorter sūtra on Sukhāvatī, in which the Buddha describes to Śāriputra the pure realm of Amitāyus (Amitābha), the conditions for appearing there through undistracted recollection of his name, and the confirmation of this teaching by buddhas in six directions.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/pure-land",
 			"editions": [
 				{
 					"ref": "gretil:sa_smaller-sukhAvatIvyUha",
@@ -29367,7 +29397,7 @@
 			"titleDeva": "सुखावतीव्यूहः (विस्तरमातृका)",
 			"englishTitle": "The Longer Sukhāvatīvyūha Sūtra",
 			"summary": "The longer sūtra on Sukhāvatī, in which the Buddha tells Ānanda and Ajita (Maitreya) how the past bhikṣu Dharmākara made forty-six vows to establish Amitābha's buddha-field, describes its qualities, and explains how doubt or confidence shapes birth there.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/pure-land",
 			"editions": [
 				{
 					"ref": "dsbc:59",
@@ -29756,7 +29786,7 @@
 			"titleDeva": "सुवर्णप्रभाससूत्रम्",
 			"englishTitle": "The Sūtra of Golden Light",
 			"summary": "A twenty-one-chapter Mahāyāna sūtra on the immeasurable lifespan of the Tathāgata, Ruciraketu's dream of the golden confession drum, emptiness, the protection of rulers and realms by deities, the physician Jalavāhana, and the prince who gives his body to a tigress.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_suvarNaprabhAsasUtra",
@@ -30012,7 +30042,7 @@
 		{
 			"title": "Svāgatasūtra",
 			"summary": "A short Sanskrit sūtra in seven sections in which the Bhagavān welcomes the bhikṣus, notes the rarity of a fully endowed human birth and the appearance of a Buddha, and teaches contingent coarising.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_svAgatasUtra",
@@ -30342,7 +30372,7 @@
 			"titleDeva": "स्वयम्भूपुराण",
 			"englishTitle": "The Svayambhū Purāṇa",
 			"summary": "A ten-chapter Sanskrit chronicle of the Newar Buddhist tradition recounting the arising of the self-existent Svayambhū light in the Kathmandu Valley, the draining of its primordial lake by Mañjuśrī, and the sacred sites and royal legends of Nepal.",
-			"category": "narratives/avadana",
+			"category": "narratives/vrata-purana",
 			"editions": [
 				{
 					"ref": "gretil:sa_svayaMbhupurANa",
@@ -31085,7 +31115,7 @@
 			"title": "Tathāgatabimbakārāpaṇasūtra",
 			"englishTitle": "Discourse on Having Images of the Tathāgata Made",
 			"summary": "A fragmentary discourse on the merit of commissioning, bathing, and honouring images of the Buddha, told through the past life of Prince Suvarṇaprabha and concluding with his going forth and attainment of arhatship.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_tathAgatabimbakArApaNasUtra",
@@ -31477,7 +31507,7 @@
 			"englishTitle": "Compendium of Principles",
 			"summary": "Śāntarakṣita's eighth-century verse treatise of 3,646 verses across twenty-six chapters, examining and refuting rival Indian philosophical doctrines on causality, the self, language, valid knowledge, scripture, and omniscience.",
 			"author": "Śāntarakṣita",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/pramana",
 			"editions": [
 				{
 					"ref": "gretil:sa_zAntarakSita-tattvasaMgraha",
@@ -31515,7 +31545,7 @@
 			"englishTitle": "Commentary on the Compendium of Principles",
 			"summary": "Kamalaśīla's prose commentary on Śāntarakṣita's Tattvasaṃgraha, quoting all 3,646 verses across twenty-six chapters, explaining their arguments word by word, identifying the opposing schools addressed, and expanding the logical proofs.",
 			"author": "Śāntarakṣita; Kamalaśīla",
-			"category": "sastra/madhyamaka-yogacara",
+			"category": "sastra/pramana",
 			"editions": [
 				{
 					"ref": "sarit:tattvasangrahapanjika-iast",
@@ -31762,7 +31792,7 @@
 			"titleDeva": "आर्यत्रिरत्नानुस्मृतिसूत्रम्",
 			"englishTitle": "Sūtra on the Recollection of the Three Jewels",
 			"summary": "A short prose Mahāyāna sūtra presenting the liturgical formulas for recollecting the qualities of the Buddha, the Dharma, and the Saṅgha, without a narrative frame.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "dsbc:33",
@@ -31880,7 +31910,7 @@
 			"englishTitle": "Seventy Verses on the Diamond Sūtra",
 			"summary": "A condensed Sanskrit verse commentary on the Vajracchedikā Prajñāpāramitā (Diamond Sūtra) in seventy-seven verses, attributed in its colophon to Asaṅga, outlining the sūtra's topics from bodhisattva resolve to ninefold examination of constructed phenomena.",
 			"author": "Asaṅga",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "gretil:sa_asaGga-trizatikAyAH-prajJApAramitAyAH-kArikAsaptatiH",
@@ -31916,7 +31946,7 @@
 			"titleDeva": "आर्यत्रिस्कन्धसूत्रम्",
 			"englishTitle": "The Sūtra of the Three Collections",
 			"summary": "A short Mahāyāna liturgy of refuge, homage to thirty-five buddhas, confession of wrongdoing, rejoicing, and dedication of merit.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_triskandhasUtra",
@@ -32227,7 +32257,7 @@
 			"englishTitle": "Commentary on the Eight Verses on the Lay Follower's Vow",
 			"summary": "Sunayaśrī's prose commentary on eight verses about the Buddhist lay follower's vow, distinguishing three kinds of practitioners and covering the three refuges, five precepts, eight-limbed observance day, ten wholesome actions, vow-breaking offences, confession, and active virtue.",
 			"author": "Sunayaśrī",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/bodhisattva-vajra",
 			"editions": [
 				{
 					"ref": "dsbc:902",
@@ -32389,7 +32419,7 @@
 			"title": "Upoṣadhāvadāna",
 			"titleDeva": "उपोषधावदानम्",
 			"summary": "An incomplete Sanskrit verse account of the monthly Upoṣadha observance in which Upagupta tells King Aśoka how the Buddha instructed the brahmin Vasiṣṭha to replace his hundred-year fast with the eight-day Lokeśvara rite.",
-			"category": "narratives/avadana",
+			"category": "narratives/vrata-purana",
 			"editions": [
 				{
 					"ref": "wikisource:an-97-uposadh-badhan-iast",
@@ -32900,7 +32930,7 @@
 			"englishTitle": "Extensive Commentary on the Diamond Cutter Sūtra",
 			"summary": "Kamalaśīla's extensive commentary on the Vajracchedikā Prajñāpāramitā Sūtra, interpreting the sūtra from a Madhyamaka standpoint across five topical heads and eighteen bodhisattva standing-points.",
 			"author": "Kamalaśīla",
-			"category": "sastra/prajnaparamita-sastra",
+			"category": "sastra/prajnaparamita",
 			"editions": [
 				{
 					"ref": "gretil:sa_kamalazIla-vajracchedikATIkA",
@@ -33177,7 +33207,7 @@
 			"englishTitle": "Summary on Accomplishing Vajrasattva",
 			"summary": "A generation-stage ritual manual attributed to Candrakīrti that compiles passages from the first seventeen chapters of the Guhyasamāja Tantra to set out the visualisation and thirty-two-deity maṇḍala of Vajrasattva.",
 			"author": "Candrakīrti",
-			"category": "tantra/sadhana",
+			"category": "sutra/vajra",
 			"editions": [
 				{
 					"ref": "dsbc:818",
@@ -33334,7 +33364,7 @@
 			"titleDeva": "वज्रसत्व-पाराजिका",
 			"englishTitle": "Pārājikā of Vajrasattva",
 			"summary": "A Sanskrit manual from the Newar Buddhist tradition setting out rules of expiation for killing, forbidden relations, and forbidden food, alongside purification after birth or death, ancestral offerings, and the preparation of pañcagavya.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/bodhisattva-vajra",
 			"editions": [
 				{
 					"ref": "dsbc:764",
@@ -34303,7 +34333,7 @@
 			"title": "Vidyāsthānopamasūtra",
 			"englishTitle": "Discourse on the Comparison with the Branches of Knowledge",
 			"summary": "A short sūtra set at Śrāvastī in which the Buddha contrasts worldly skills and branches of knowledge—which cannot end dissatisfaction—with the four realisations and the eightfold path taught by Tathāgatas.",
-			"category": "sutra/early-discourses",
+			"category": "sutra/core-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_vidyAsthAnopamasUtra",
@@ -34536,7 +34566,7 @@
 			"titleDeva": "आर्यविमलकीर्तिनिर्देशो नाम महायानसूत्रम्",
 			"englishTitle": "The Teaching of Vimalakīrti",
 			"summary": "A Mahāyāna sūtra in twelve chapters set in Vaiśālī, where the householder bodhisattva Vimalakīrti uses an assumed illness to teach visitors and debates Mañjuśrī and senior disciples on buddha-fields, skill in means, inconceivable liberation, and non-duality.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_vimalakIrtinirdeza",
@@ -34897,7 +34927,7 @@
 			"title": "Vinayasūtra",
 			"englishTitle": "Aphorisms on the Vinaya",
 			"summary": "Guṇaprabha's digest of Mūlasarvāstivāda monastic discipline in concise Sanskrit aphorisms across seventeen sections, followed by summary verses on Vinaya procedures.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/manuals",
 			"editions": [
 				{
 					"ref": "gretil:sa_vinayasUtra",
@@ -34921,7 +34951,7 @@
 			"title": "Vinayasūtravṛtti",
 			"englishTitle": "Auto-commentary on the Vinayasūtra",
 			"summary": "Guṇaprabha's own prose commentary on the first section (Pravrajyāvastu) of his Vinayasūtra, explaining word by word the rules for novice admission, full ordination, dependency, and bhikṣuṇī discipline.",
-			"category": "vinaya/vinaya-other",
+			"category": "vinaya/manuals",
 			"editions": [
 				{
 					"ref": "gretil:sa_vinayasUtra-1pravrajyAvastu",
@@ -34987,7 +35017,7 @@
 			"titleDeva": "विनयविनिश्चय उपालिपरिपृच्छा",
 			"englishTitle": "Determining the Vinaya: Upāli's Questions",
 			"summary": "An excerpt from the Mahāyāna sūtra Upāli's Questions preserved within the Bodhisattvaprātimokṣasūtra, in which the Buddha explains to Upāli and Mañjuśrī how monastic discipline applies differently to śrāvaka-vehicle and bodhisattva-vehicle practitioners.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/bodhisattva",
 			"editions": [
 				{
 					"ref": "gretil:sa_vinayavinizcayaupAliparipRcchA",

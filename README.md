@@ -182,12 +182,12 @@ Work introductions, edition notes, and translation notes are authored with three
 
 | Group | Categories |
 | :--- | :--- |
-| Sūtra | The Buddha's life · Early discourses · Prajñāpāramitā · Mahāyāna sūtras |
-| Vinaya | Prātimokṣa · Vinayavastu · Other Vinaya |
-| Narratives | Jātaka · Avadāna |
-| Śāstra | Abhidharma · Madhyamaka · Yogācāra · Bodhisattva path · Pramāṇa · Prajñāpāramitā śāstra · Letters & other |
-| Verse & Hymns | Verse anthologies · Poetry & drama · Buddha hymns · Bodhisattva hymns · Deity hymns |
-| Tantra | Dhāraṇī · Tantras · Commentaries · Sādhana & ritual · Songs |
+| Sūtra | Buddha's life · Core discourses · Prajñāpāramitā · Bodhisattva sūtras · Yogācāra · Pure Land · Vajra |
+| Vinaya | Prātimokṣa · Vinayavastu · Manuals · Bodhisattva & Vajra |
+| Narratives | Jātaka · Avadāna · Vrata & Purāṇa |
+| Śāstra | Abhidharma · Madhyamaka · Yogācāra · Prajñāpāramitā · Pramāṇa · Bodhisattva path · Lekha |
+| Verse & Hymns | Anthologies · Kāvya · Buddha hymns · Bodhisattva hymns · Deity hymns |
+| Tantra | Dhāraṇī · Tantras · Commentaries · Sādhana · Songs |
 | Other | Sciences & arts · Inscriptions · Modern & misc |
 
 Empty categories are hidden.

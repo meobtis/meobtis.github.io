@@ -32,8 +32,6 @@ groups:
         label: 500 lines
       - ref: gretil:sa_vajracchedikA-prajJApAramitA
         label: 300 lines
-      - ref: gretil:adhsatpu
-        label: 150 lines
       - ref: gretil:sa_advayazatikA-prajJApAramitA
       - ref: gretil:sa_prajJApAramitAhRdayasUtrasaMkSiptamAtRkA
       - ref: gretil:sa_svalpAkSarA-prajJApAramitA

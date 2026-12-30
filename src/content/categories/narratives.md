@@ -7,7 +7,10 @@ categories:
     description: Stories of the Buddha's previous lives as a bodhisattva.
   - id: avadana
     label: Avadāna
-    description: Edifying narratives of karma, disciples, kings, and exemplary deeds, including later Nepalese avadānas and vrata stories.
+    description: Narratives of karma, disciples, kings, and exemplary deeds shared across Buddhist communities.
+  - id: vrata-purana
+    label: Vrata & Purāṇa
+    description: Nepalese devotional vow narratives (vratakathā) and Buddhist purāṇa literature.
 ---
 
-Narrative literature — stories of past lives and exemplary deeds shared across schools and communities.
+Narrative literature — stories of past lives, exemplary deeds, and devotional vows.

@@ -6,12 +6,12 @@ description: Selected Buddhist Sanskrit texts translated into English, with an o
 # Move a line or group to reorder. Each entry is the last part of the translation's address (/translations/<name>/).
 # Any translation not listed here follows under "Other translations".
 groups:
-  - heading: The Buddha's life
+  - heading: Buddha's life
     items:
       - catusparisat-sutram
       - mahavadanasutra
       - mahaparinirvanasutra
-  - heading: Early discourses
+  - heading: Core discourses
     items:
       - satyasutra
       - pratityasamutpadavibhangasutra
@@ -30,7 +30,7 @@ groups:
       - vajracchedika-prajnaparamita-gilgit
       - prajnaparamitahrdayasutram-samksiptamatrka
       - prajnaparamitahrdayasutram-vistaramatrka
-  - heading: Mahāyāna sūtras
+  - heading: Bodhisattva sūtras
     items:
       - salistambasutram
       - pratityasamutpadamahayanasutra

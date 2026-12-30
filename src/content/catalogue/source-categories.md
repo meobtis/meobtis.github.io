@@ -6,10 +6,10 @@
 dsbc:
   # Categories of the Sūtrapiṭaka. Its "tantra" category is sorted into the tantra classes below.
   sutrapitaka:
-    agama: sutra/early-discourses
-    caturagama: sutra/early-discourses
-    nirdesa: sutra/mahayana-sutra
-    mahayanasutra: sutra/mahayana-sutra
+    agama: sutra/core-discourses
+    caturagama: sutra/core-discourses
+    nirdesa: sutra/bodhisattva
+    mahayanasutra: sutra/bodhisattva
     prajnaparamita: sutra/prajnaparamita
     dharani: tantra/dharani
     avadana: narratives/avadana
@@ -23,12 +23,12 @@ dsbc:
     sautrantika: sastra/abhidharma
     madhyamaka: sastra/madhyamaka
     yogacara: sastra/yogacara
-    madhyamakayogacara: sastra/madhyamaka-yogacara
+    madhyamakayogacara: sastra/bodhisattva-path
     pramana: sastra/pramana
     hetuvidya: sastra/pramana
-    prajnaparamita: sastra/prajnaparamita-sastra
+    prajnaparamita: sastra/prajnaparamita
     lekha: sastra/lekha
-    vinaya: vinaya/vinaya-other
+    vinaya: vinaya/manuals
     vividha: other/modern
     darsana: tantra/sadhana
     svestadevata: tantra/sadhana
@@ -91,7 +91,7 @@ dsbc:
 # SARIT's `category`, as written in the front matter of its texts.
 sarit:
   Buddhist Epistemology and Logic: sastra/pramana
-  Buddhist Philosophy: sastra/madhyamaka-yogacara
+  Buddhist Philosophy: sastra/bodhisattva-path
   Buddhist Tantra: tantra/sadhana
   Poetics: other/sciences
   Buddhist Literature: verse/kavya

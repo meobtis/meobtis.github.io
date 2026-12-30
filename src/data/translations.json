@@ -69,6 +69,18 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Dhvaj%C4%81gras%C5%ABtra.md"
 		},
 		{
+			"slug": "kasyapaparivartasutra",
+			"title": "Kāśyapaparivartasūtra",
+			"englishTitle": "The Discourse for Kāśyapa",
+			"ref": "gretil:sa_kAzyapaparivartasUtra",
+			"gretil_id": "sa_kAzyapaparivartasUtra",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_kAzyapaparivartasUtra.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/K%C4%81%C5%9Byapaparivartas%C5%ABtra.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/K%C4%81%C5%9Byapaparivartas%C5%ABtra.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/K%C4%81%C5%9Byapaparivartas%C5%ABtra.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/K%C4%81%C5%9Byapaparivartas%C5%ABtra.md"
+		},
+		{
 			"slug": "mahaparinirvanasutra",
 			"title": "Mahāparinirvāṇasūtra",
 			"englishTitle": "The Great Final Extinguishment Sūtra",

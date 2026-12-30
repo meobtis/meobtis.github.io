@@ -35,6 +35,7 @@ groups:
       - salistambasutram
       - pratityasamutpadamahayanasutra
       - ajitasenavyakarana
+      - kasyapaparivartasutra
   - heading: Abhidharma
     items:
       - dharmaskandha

@@ -1,16 +1,16 @@
 ---
 label: Other
-order: 8
+order: 7
 categories:
-  - id: modern
-    label: Modern works
-    description: Modern Sanskrit compositions on Buddhism.
+  - id: sciences
+    label: Sciences & arts
+    description: Grammar and lexicons (vyākaraṇa), poetics and metrics (alaṃkāra, chandas), astronomy and Kālacakra calculation (jyotiṣa), medicine (cikitsā), and iconography (śilpa).
   - id: inscriptions
-    label: Inscriptions and colophons
-    description: Donative and dedicatory inscriptions, copper-plate grants and donors’ colophons.
-  - id: miscellaneous
-    label: Miscellaneous
-    description: Works not classified elsewhere.
+    label: Inscriptions
+    description: Dedicatory inscriptions, copper-plate grants, and manuscript colophons recording historical patronage.
+  - id: modern
+    label: Modern & misc
+    description: Modern Sanskrit compositions, translations, and miscellaneous manuscript fragments.
 ---
 
-Modern compositions, inscriptions and miscellaneous works.
+Buddhist contributions to wider Indian sciences and arts, dedicatory inscriptions recording historical patronage, and modern or miscellaneous works.

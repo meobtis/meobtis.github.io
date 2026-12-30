@@ -190,7 +190,7 @@ const ADAPTERS = {
 					path,
 					originalUrl: data.source_url,
 					catalogTitle,
-					gretilSection: data.category,
+					gretilSection: data.source_category ?? data.category,
 				};
 			});
 			return { records, skipped: all.length - indexed.length };
@@ -210,7 +210,7 @@ const ADAPTERS = {
 			const records = indexed.map(({ path, data }) => {
 				const script = scriptOf(data);
 				// A book listed under Devanāgarī names its categories in that script, whatever script its text is in.
-				const parts = String(data.category).split('/').map(devaToIast);
+				const parts = String(data.source_category ?? data.category).split('/').map(devaToIast);
 				return {
 					source: 'dsbc',
 					sourceId: String(data.book_id),
@@ -247,7 +247,7 @@ const ADAPTERS = {
 				script: scriptOf(data),
 				path,
 				originalUrl: data.source_url,
-				saritCategory: data.category,
+				saritCategory: data.source_category ?? data.category,
 				...transliteration(data, 'sarit', idOf(data)),
 			}));
 			return { records, skipped: texts(all) - texts(indexed) };

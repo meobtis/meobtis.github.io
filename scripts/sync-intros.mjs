@@ -206,7 +206,7 @@ function ensureTextDivider(rest, isTranslation) {
 }
 
 function syncOneFile(filePath, workData, workSections, workDefs, opts, errors) {
-	const { isTranslation, sourceLabel, mirrorFromEn } = opts;
+	const { isTranslation, sourceLabel, mirrorFromEn, category, section } = opts;
 	if (!existsSync(filePath)) {
 		errors.push(`missing file: ${filePath}`);
 		return { changed: false };
@@ -285,6 +285,15 @@ function syncOneFile(filePath, workData, workSections, workDefs, opts, errors) {
 	}
 	if (workData.parallels?.length) newData.parallels = workData.parallels;
 	else delete newData.parallels;
+	if (category) {
+		if (newData.source_category == null && data.category != null && data.category !== category) {
+			newData.source_category = data.category;
+		}
+		newData.category = category;
+	}
+	if (section) newData.section = section;
+	delete newData.meobtis_category;
+	delete newData.meobtis_section;
 	if (workData.updated) newData.intro_updated = workData.updated instanceof Date ? workData.updated.toISOString().slice(0, 10) : String(workData.updated);
 
 	const newFm = stringifyYaml(newData, { lineWidth: 0 }).trimEnd();
@@ -377,7 +386,12 @@ function main() {
 				data,
 				workSections,
 				workDefs,
-				{ isTranslation: false, sourceLabel: ed.label },
+				{
+					isTranslation: false,
+					sourceLabel: ed.label,
+					category: catalogWork.category,
+					section: catalogWork.section,
+				},
 				errors,
 			);
 			if (res.changed) {
@@ -397,7 +411,12 @@ function main() {
 				data,
 				workSections,
 				workDefs,
-				{ isTranslation: true, sourceLabel: tr.editionRef ?? tr.title },
+				{
+					isTranslation: true,
+					sourceLabel: tr.editionRef ?? tr.title,
+					category: catalogWork.category,
+					section: catalogWork.section,
+				},
 				errors,
 			);
 			if (enRes.changed) {
@@ -417,6 +436,8 @@ function main() {
 					{
 						isTranslation: true,
 						sourceLabel: tr.editionRef ?? tr.title,
+						category: catalogWork.category,
+						section: catalogWork.section,
 						mirrorFromEn: enRes.sections
 							? {
 									sections: enRes.sections,

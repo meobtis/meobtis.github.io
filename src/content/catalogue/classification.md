@@ -13,15 +13,15 @@
 # Each entry is a regular expression. Write it in single quotes. `(?!\p{L})` means "the word ends here".
 rules:
   # Hymns
-  - category: stotra/stotra-bodhisattva
+  - category: verse/stotra-bodhisattva
     title: &hymn ['stotra', 'stava', 'stuti', 'stutiḥ', 'stotr', 'daṇḍaka', 'aṣṭaka\b', 'śataka', 'śatka', 'pañcāśik', 'gāthā']
     not: &notHymn ['śarīrārthagāthā', 'śatagāthā', 'gurupañcāśik', 'catuḥśatak', 'avadāna', 'sūtra']
     and: ['avalokit', 'lokeśvar', 'mañjuśr', 'mañjughoṣ', 'vāgīśvar', 'bodhisattv']
-  - category: stotra/stotra-deity
+  - category: verse/stotra-deity
     title: *hymn
     not: *notHymn
     and: ['tār[āa]', 'prajñāpāramit', 'vajrayogin', 'heruka', 'saṃvara', 'nairātm', 'vasudhār', 'hārīt', 'mahākāla', 'kurukull', 'uṣṇīṣa', 'devī']
-  - category: stotra/stotra-buddha
+  - category: verse/stotra-buddha
     title: *hymn
     not: *notHymn
 
@@ -42,25 +42,25 @@ rules:
     title: ['dohā', 'dohakoṣa', 'caryāgīti', 'gīti']
 
   # Sūtra literature
-  - category: sutra/agama
+  - category: sutra/early-discourses
     title: ['āgama', 'saṃyukta', 'dharmapada', 'udānavarga', 'nidāna', 'karmavibhaṅga']
-  - category: sutra/dharani
+  - category: tantra/dharani
     title: ['pratisarā', 'pramardanī', 'mantrānusāriṇī', 'śītavatī', 'sitātapatr', 'pañcarakṣ']
   - category: sutra/prajnaparamita
     title: ['prajñāpāramitā']
     not: ['piṇḍārtha', 'kārikā', 'ālaṃkāra', 'ālaṅkāra', 'ālokā', 'vṛtti', 'ṭīkā', 'vivaraṇ', 'pañjikā', 'samāsa', 'saptati', 'upadeś', 'śāstra']
   - category: sastra/prajnaparamita-sastra
     title: ['abhisamayālaṃk', 'abhisamayālaṅk', 'prajñāpāramit']
-  - category: sutra/dharani
+  - category: tantra/dharani
     title: ['dhāraṇī', 'dharani', 'rakṣā', 'mahāmāyūrī', 'pratisarā', 'uṣṇīṣavijay', 'hṛdaya\b', 'hṛdayaṃ', 'hṛdayasūtra', 'hrdayasutra']
     not: ['pratītyasamutpādahṛdaya', 'upāyahṛdaya']
-  - category: sutra/jataka
+  - category: narratives/jataka
     title: ['jātaka']
-  - category: sutra/avadana
+  - category: narratives/avadana
     title: ['vadān', 'vratakath', 'vrata', 'kathā(?!\p{L})', 'māl[āa](?!\p{L})', 'ratnamālā', 'mahā-?vastu']
     # A parikathā is a treatise (Nāgārjuna's Bhavasaṅkrāntiparikathā), and the Ālokamālā is one too.
     not: ['nispannayog', 'niṣpannayog', 'niṣpaṇṇayog', 'parikathā', 'ālokamāl']
-  - category: literature/kavya
+  - category: verse/kavya
     title: ['buddhacarit', 'siddhārthacarit']
   - category: sutra/buddha-life
     title: ['lalitavistara']

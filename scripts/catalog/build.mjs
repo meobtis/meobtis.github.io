@@ -192,7 +192,7 @@ for (const eds of groups.values()) {
 		const p = isVinayaPitaka(e.dsbcCategory)
 			? classifyVinaya(devaToIast((iast ?? e).name))
 			: mapDsbcCategory(e.dsbcCategory);
-		if (p?.category === 'other/miscellaneous') fallback ??= p;
+		if (p?.category === 'other/modern') fallback ??= p;
 		else if (p) placement = p;
 	}
 	for (const e of eds) if (!placement && e.saritCategory) placement = mapSaritCategory(e.saritCategory);
@@ -201,7 +201,7 @@ for (const eds of groups.values()) {
 	if (typeof placement === 'string') placement = { category: placement };
 	if (!placement) {
 		unclassified.push(title);
-		placement = { category: 'other/miscellaneous' };
+		placement = { category: 'other/modern' };
 	}
 
 	// Link labels name the source and script ("GRETIL", "DSBC", "DSBC देवनागरी"). Where one

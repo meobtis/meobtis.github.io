@@ -1,31 +1,28 @@
 ---
 label: Śāstra
-order: 3
+order: 4
 categories:
   - id: abhidharma
     label: Abhidharma
-    description: Abhidharma treatises, including the Abhidharmakośa and its commentaries.
+    description: Systematic analysis of the discourses, including the Dharmaskandha, Abhidharmakośa, and Abhidharmasamuccaya.
   - id: madhyamaka
     label: Madhyamaka
-    description: Works of the Middle Way school.
+    description: Works of the Middle Way school, from Nāgārjuna and Āryadeva to Candrakīrti and later masters.
   - id: yogacara
     label: Yogācāra
-    description: Works of the Yogācāra (Vijñānavāda) school.
+    description: Works of the Yogācāra and Tathāgatagarbha literature, from the Yogācārabhūmi to Vasubandhu and Sthiramati.
   - id: madhyamaka-yogacara
-    label: Madhyamaka–Yogācāra
-    description: Works synthesising Madhyamaka and Yogācāra, and treatises on the bodhisattva path.
+    label: Bodhisattva path
+    description: Works synthesising Madhyamaka and Yogācāra, and treatises on the bodhisattva vows, perfections, and stages of practice.
   - id: pramana
     label: Pramāṇa
-    description: Epistemology and logic (pramāṇa, hetuvidyā).
+    description: Buddhist epistemology and logic (pramāṇa, hetuvidyā), from pre-Dignāga manuals through Dharmakīrti to Vikramaśīla.
   - id: prajnaparamita-sastra
-    label: Prajñāpāramitā commentaries
-    description: Commentaries on the Perfection of Wisdom, including the Abhisamayālaṅkāra literature.
+    label: Prajñāpāramitā śāstra
+    description: Commentaries and treatises on the Perfection of Wisdom, including the Abhisamayālaṅkāra literature.
   - id: lekha
-    label: Lekha
-    description: Epistles and letters of advice.
-  - id: sastra-other
-    label: Other treatises
-    description: Treatises that do not fit the categories above.
+    label: Letters & other
+    description: Epistles, letters of advice (lekha), and other systematic treatises.
 ---
 
-Treatises and commentaries (Śāstrapiṭaka).
+Systematic thought, commentary, and philosophical debate across Buddhist schools (Śāstra).

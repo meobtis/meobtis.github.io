@@ -1,19 +1,22 @@
 ---
 label: Tantra
-order: 4
+order: 6
 categories:
+  - id: dharani
+    label: Dhāraṇī
+    description: Protective spells (rakṣā) and dhāraṇī texts, including the Pañcarakṣā.
   - id: tantras
     label: Tantras
-    description: The tantras themselves, grouped by class.
+    description: The tantras themselves, grouped by class from Kriyā to Advaya.
   - id: tantra-commentary
-    label: Tantra commentaries
+    label: Commentaries
     description: Commentaries (ṭīkā, pañjikā) and treatises on the tantras, grouped by class.
   - id: sadhana
-    label: Sādhana and ritual
+    label: Sādhana & ritual
     description: Sādhanas, maṇḍala and initiation manuals, and ritual handbooks.
   - id: giti
-    label: Songs of realisation
-    description: Dohā and gīti songs.
+    label: Songs
+    description: Tantric songs of realisation (dohā and caryāgīti).
 ---
 
-Tantras, their commentaries and tantric practice texts (Vajrayāna).
+Protective dhāraṇīs, tantras, ritual manuals, and songs of realisation (Vajrayāna).

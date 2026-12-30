@@ -1,5 +1,5 @@
 {
-	"generated": "2026-12-29T22:50:14.187Z",
+	"generated": "2026-12-30T00:15:53.043Z",
 	"sources": [
 		{
 			"id": "gretil",
@@ -149,282 +149,232 @@
 		{
 			"id": "sutra",
 			"label": "Sūtra",
-			"description": "Discourses attributed to the Buddha (Sūtrapiṭaka).",
+			"description": "Discourses attributed to the Buddha, tracing the breadth from awakening and early discourses to the Perfection of Wisdom and Mahāyāna sūtras.",
 			"categories": [
 				{
-					"id": "agama",
-					"label": "Āgama",
-					"description": "Early discourses from the Āgama collections.",
-					"count": 24
+					"id": "buddha-life",
+					"label": "The Buddha's life",
+					"description": "Sūtras on the Buddha's awakening, past buddhas, early community and passing, together with extended sūtra biographies.",
+					"count": 4
 				},
 				{
-					"id": "mahayana-sutra",
-					"label": "Mahāyāna sūtras",
-					"description": "Mahāyāna sūtras other than the Prajñāpāramitā.",
-					"count": 49
+					"id": "early-discourses",
+					"label": "Early discourses",
+					"description": "Early discourses from the Āgama collections (excluding verse anthologies).",
+					"count": 19
 				},
 				{
 					"id": "prajnaparamita",
 					"label": "Prajñāpāramitā",
-					"description": "The Perfection of Wisdom sūtras.",
+					"description": "The Perfection of Wisdom sūtras, ordered by traditional length.",
 					"count": 17
 				},
 				{
-					"id": "dharani",
-					"label": "Dhāraṇī",
-					"description": "Dhāraṇī and protective (rakṣā) texts.",
-					"count": 29
-				},
-				{
-					"id": "avadana",
-					"label": "Avadāna",
-					"description": "Edifying narratives of deeds and their fruits, including later Nepalese avadānas and vrata stories.",
-					"count": 27
-				},
-				{
-					"id": "jataka",
-					"label": "Jātaka",
-					"description": "Stories of the Buddha’s previous lives.",
-					"count": 3
-				},
-				{
-					"id": "buddha-life",
-					"label": "Life of the Buddha",
-					"description": "Biographies of the Buddha in sūtra form.",
-					"count": 0
+					"id": "mahayana-sutra",
+					"label": "Mahāyāna sūtras",
+					"description": "Narrative, visionary, samādhi, and Pure Land/buddha-field Mahāyāna sūtras.",
+					"count": 48
 				}
 			],
-			"count": 149
+			"count": 88
 		},
 		{
 			"id": "vinaya",
 			"label": "Vinaya",
-			"description": "Monastic discipline (Vinayapiṭaka).",
+			"description": "Community organisation, monastic codes, and institutional discipline (Vinaya).",
 			"categories": [
 				{
 					"id": "pratimoksa",
-					"label": "Prātimokṣa and karmavācanā",
-					"description": "Codes of monastic rules and the formulas for monastic procedures.",
+					"label": "Prātimokṣa",
+					"description": "Codes of monastic rules (prātimokṣa) and formal procedural scripts (karmavācanā).",
 					"count": 7
 				},
 				{
 					"id": "vinayavastu",
 					"label": "Vinayavastu",
-					"description": "Sections (vastu) of the Mūlasarvāstivāda Vinaya.",
+					"description": "Chapters (vastu) of the Mūlasarvāstivāda Vinaya, ordered in canonical sequence.",
 					"count": 18
 				},
 				{
 					"id": "vinaya-other",
-					"label": "Other Vinaya texts",
-					"description": "Other Vinaya texts, manuals and Nepalese pārājikā texts.",
+					"label": "Other Vinaya",
+					"description": "Other monastic discipline texts, manuals, and Nepalese pārājikā texts.",
 					"count": 13
 				}
 			],
 			"count": 38
 		},
 		{
+			"id": "narratives",
+			"label": "Narratives",
+			"description": "Narrative literature — stories of past lives and exemplary deeds shared across schools and communities.",
+			"categories": [
+				{
+					"id": "jataka",
+					"label": "Jātaka",
+					"description": "Stories of the Buddha's previous lives as a bodhisattva.",
+					"count": 3
+				},
+				{
+					"id": "avadana",
+					"label": "Avadāna",
+					"description": "Edifying narratives of karma, disciples, kings, and exemplary deeds, including later Nepalese avadānas and vrata stories.",
+					"count": 27
+				}
+			],
+			"count": 30
+		},
+		{
 			"id": "sastra",
 			"label": "Śāstra",
-			"description": "Treatises and commentaries (Śāstrapiṭaka).",
+			"description": "Systematic thought, commentary, and philosophical debate across Buddhist schools (Śāstra).",
 			"categories": [
 				{
 					"id": "abhidharma",
 					"label": "Abhidharma",
-					"description": "Abhidharma treatises, including the Abhidharmakośa and its commentaries.",
+					"description": "Systematic analysis of the discourses, including the Dharmaskandha, Abhidharmakośa, and Abhidharmasamuccaya.",
 					"count": 16
 				},
 				{
 					"id": "madhyamaka",
 					"label": "Madhyamaka",
-					"description": "Works of the Middle Way school.",
+					"description": "Works of the Middle Way school, from Nāgārjuna and Āryadeva to Candrakīrti and later masters.",
 					"count": 35
 				},
 				{
 					"id": "yogacara",
 					"label": "Yogācāra",
-					"description": "Works of the Yogācāra (Vijñānavāda) school.",
+					"description": "Works of the Yogācāra and Tathāgatagarbha literature, from the Yogācārabhūmi to Vasubandhu and Sthiramati.",
 					"count": 22
 				},
 				{
 					"id": "madhyamaka-yogacara",
-					"label": "Madhyamaka–Yogācāra",
-					"description": "Works synthesising Madhyamaka and Yogācāra, and treatises on the bodhisattva path.",
+					"label": "Bodhisattva path",
+					"description": "Works synthesising Madhyamaka and Yogācāra, and treatises on the bodhisattva vows, perfections, and stages of practice.",
 					"count": 18
 				},
 				{
 					"id": "pramana",
 					"label": "Pramāṇa",
-					"description": "Epistemology and logic (pramāṇa, hetuvidyā).",
+					"description": "Buddhist epistemology and logic (pramāṇa, hetuvidyā), from pre-Dignāga manuals through Dharmakīrti to Vikramaśīla.",
 					"count": 52
 				},
 				{
 					"id": "prajnaparamita-sastra",
-					"label": "Prajñāpāramitā commentaries",
-					"description": "Commentaries on the Perfection of Wisdom, including the Abhisamayālaṅkāra literature.",
+					"label": "Prajñāpāramitā śāstra",
+					"description": "Commentaries and treatises on the Perfection of Wisdom, including the Abhisamayālaṅkāra literature.",
 					"count": 11
 				},
 				{
 					"id": "lekha",
-					"label": "Lekha",
-					"description": "Epistles and letters of advice.",
-					"count": 4
-				},
-				{
-					"id": "sastra-other",
-					"label": "Other treatises",
-					"description": "Treatises that do not fit the categories above.",
-					"count": 4
+					"label": "Letters & other",
+					"description": "Epistles, letters of advice (lekha), and other systematic treatises.",
+					"count": 8
 				}
 			],
 			"count": 162
 		},
 		{
+			"id": "verse",
+			"label": "Verse & Hymns",
+			"description": "Poetic, aphoristic, and devotional verse — anthologies, court poetry, drama, and liturgical hymns of praise.",
+			"categories": [
+				{
+					"id": "anthologies",
+					"label": "Verse anthologies",
+					"description": "Dharmapada-type verse collections (Udānavarga, Patna Dharmapada) and collections of aphorisms and ethical verse (nīti, subhāṣita).",
+					"count": 6
+				},
+				{
+					"id": "kavya",
+					"label": "Poetry & drama",
+					"description": "Sanskrit court poetry (kāvya) and plays (nāṭaka) on Buddhist themes, including Aśvaghoṣa's Buddhacarita and Saundarananda.",
+					"count": 14
+				},
+				{
+					"id": "stotra-buddha",
+					"label": "Buddha hymns",
+					"description": "Devotional hymns (stotra, stava) praising Śākyamuni, the five Buddhas, the seven Buddhas, and the Dharmadhātu.",
+					"count": 53
+				},
+				{
+					"id": "stotra-bodhisattva",
+					"label": "Bodhisattva hymns",
+					"description": "Devotional hymns praising Avalokiteśvara, Mañjuśrī, Vajrapāṇi, and other bodhisattvas.",
+					"count": 26
+				},
+				{
+					"id": "stotra-deity",
+					"label": "Deity hymns",
+					"description": "Devotional hymns praising Tārā, Prajñāpāramitā, Vasudhārā, Vajrayoginī, Cakrasaṃvara, Hevajra, and other deities.",
+					"count": 46
+				}
+			],
+			"count": 145
+		},
+		{
 			"id": "tantra",
 			"label": "Tantra",
-			"description": "Tantras, their commentaries and tantric practice texts (Vajrayāna).",
+			"description": "Protective dhāraṇīs, tantras, ritual manuals, and songs of realisation (Vajrayāna).",
 			"categories": [
+				{
+					"id": "dharani",
+					"label": "Dhāraṇī",
+					"description": "Protective spells (rakṣā) and dhāraṇī texts, including the Pañcarakṣā.",
+					"count": 29
+				},
 				{
 					"id": "tantras",
 					"label": "Tantras",
-					"description": "The tantras themselves, grouped by class.",
+					"description": "The tantras themselves, grouped by class from Kriyā to Advaya.",
 					"count": 14
 				},
 				{
 					"id": "tantra-commentary",
-					"label": "Tantra commentaries",
+					"label": "Commentaries",
 					"description": "Commentaries (ṭīkā, pañjikā) and treatises on the tantras, grouped by class.",
 					"count": 30
 				},
 				{
 					"id": "sadhana",
-					"label": "Sādhana and ritual",
+					"label": "Sādhana & ritual",
 					"description": "Sādhanas, maṇḍala and initiation manuals, and ritual handbooks.",
 					"count": 32
 				},
 				{
 					"id": "giti",
-					"label": "Songs of realisation",
-					"description": "Dohā and gīti songs.",
+					"label": "Songs",
+					"description": "Tantric songs of realisation (dohā and caryāgīti).",
 					"count": 5
 				}
 			],
-			"count": 81
-		},
-		{
-			"id": "stotra",
-			"label": "Stotra",
-			"description": "Hymns and praises.",
-			"categories": [
-				{
-					"id": "stotra-buddha",
-					"label": "Hymns to the Buddha",
-					"description": "Hymns to Śākyamuni and the buddhas, the Three Jewels and sacred places.",
-					"count": 53
-				},
-				{
-					"id": "stotra-bodhisattva",
-					"label": "Hymns to bodhisattvas",
-					"description": "Hymns to Avalokiteśvara, Mañjuśrī and other bodhisattvas.",
-					"count": 26
-				},
-				{
-					"id": "stotra-deity",
-					"label": "Hymns to goddesses and deities",
-					"description": "Hymns to Tārā, Prajñāpāramitā, Vajrayoginī and other deities.",
-					"count": 46
-				}
-			],
-			"count": 125
-		},
-		{
-			"id": "literature",
-			"label": "Literature",
-			"description": "Poetry, drama and gnomic verse.",
-			"categories": [
-				{
-					"id": "kavya",
-					"label": "Kāvya",
-					"description": "Ornate poetry.",
-					"count": 10
-				},
-				{
-					"id": "nataka",
-					"label": "Nāṭaka",
-					"description": "Drama.",
-					"count": 4
-				},
-				{
-					"id": "niti",
-					"label": "Nīti and subhāṣita",
-					"description": "Gnomic and didactic verse.",
-					"count": 4
-				}
-			],
-			"count": 18
-		},
-		{
-			"id": "sciences",
-			"label": "Sciences",
-			"description": "Grammar, poetics, astronomy, medicine and the arts.",
-			"categories": [
-				{
-					"id": "vyakarana",
-					"label": "Vyākaraṇa",
-					"description": "Grammar.",
-					"count": 4
-				},
-				{
-					"id": "alamkara",
-					"label": "Alaṃkāra and chandas",
-					"description": "Poetics and metrics.",
-					"count": 4
-				},
-				{
-					"id": "jyotisa",
-					"label": "Jyotiṣa",
-					"description": "Astronomy and astrology.",
-					"count": 3
-				},
-				{
-					"id": "cikitsa",
-					"label": "Cikitsā",
-					"description": "Medicine.",
-					"count": 1
-				},
-				{
-					"id": "silpa",
-					"label": "Śilpa",
-					"description": "Arts, crafts and iconometry.",
-					"count": 6
-				}
-			],
-			"count": 18
+			"count": 110
 		},
 		{
 			"id": "other",
 			"label": "Other",
-			"description": "Modern compositions, inscriptions and miscellaneous works.",
+			"description": "Buddhist contributions to wider Indian sciences and arts, dedicatory inscriptions recording historical patronage, and modern or miscellaneous works.",
 			"categories": [
 				{
-					"id": "modern",
-					"label": "Modern works",
-					"description": "Modern Sanskrit compositions on Buddhism.",
-					"count": 10
+					"id": "sciences",
+					"label": "Sciences & arts",
+					"description": "Grammar and lexicons (vyākaraṇa), poetics and metrics (alaṃkāra, chandas), astronomy and Kālacakra calculation (jyotiṣa), medicine (cikitsā), and iconography (śilpa).",
+					"count": 18
 				},
 				{
 					"id": "inscriptions",
-					"label": "Inscriptions and colophons",
-					"description": "Donative and dedicatory inscriptions, copper-plate grants and donors’ colophons.",
+					"label": "Inscriptions",
+					"description": "Dedicatory inscriptions, copper-plate grants, and manuscript colophons recording historical patronage.",
 					"count": 15
 				},
 				{
-					"id": "miscellaneous",
-					"label": "Miscellaneous",
-					"description": "Works not classified elsewhere.",
-					"count": 2
+					"id": "modern",
+					"label": "Modern & misc",
+					"description": "Modern Sanskrit compositions, translations, and miscellaneous manuscript fragments.",
+					"count": 12
 				}
 			],
-			"count": 27
+			"count": 45
 		}
 	],
 	"works": [
@@ -432,7 +382,7 @@
 			"title": "108 Buddhist stotras",
 			"englishTitle": "108 Buddhist Hymns",
 			"summary": "An anthology of 108 Sanskrit Buddhist praise poems (stotra) dedicated to Buddhas, bodhisattvas, deities, and Buddhist teachings, spanning early devotional hymns, philosophical praises, and tantric litanies.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"editions": [
 				{
 					"ref": "gretil:sa_108-buddhist-stotras",
@@ -1577,7 +1527,7 @@
 			"englishTitle": "Hymn to the Unthinkable One",
 			"summary": "A fifty-nine-verse Sanskrit hymn of praise to the Buddha, attributed to Nāgārjuna, presenting emptiness, contingent coarising, and the absence of intrinsic nature.",
 			"author": "Nāgārjuna",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Madhyamaka",
 			"editions": [
 				{
@@ -1634,7 +1584,7 @@
 			"titleDeva": "अद्भुतकुलदीपधर्मराजकथा",
 			"englishTitle": "The Tale of Dharmarāja and the Marvellous Kuladīpa",
 			"summary": "A Sanskrit verse narrative in nineteen chapters, attributed in its colophons to Vikramānanda, teaching the results of wholesome and unwholesome actions and the merit of giving through nested dialogues and the story of Kuladīpa's journey to Yama Dharmarāja's city.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "wikisource:an-93-mahayan-sutra-iast",
@@ -1975,7 +1925,7 @@
 			"titleDeva": "आदिबुद्धद्वादशकस्तोत्रम्",
 			"englishTitle": "Twelve-Verse Hymn to the Ādibuddha",
 			"summary": "A thirteen-verse hymn in praise of the Ādibuddha, saluting the primordial buddha as the Three Jewels, the physical components, the senses, time, and all worldly and extinguished things, with a closing verse on the fruit of recitation.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Ādibuddha",
 			"editions": [
 				{
@@ -2304,7 +2254,7 @@
 			"title": "Ahorātravratacaityasevānuśaṃsāvadāna",
 			"englishTitle": "Avadāna on the Benefits of Serving Caityas in the Day-and-Night Vow",
 			"summary": "A 356-verse avadāna in which Upagupta, answering King Aśoka at the Kukkuṭārāma, recounts the Buddha’s teaching at Jetavana on the rules, ritual procedures, and benefits of the day-and-night vow (ahorātravrata) and caitya worship.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_ahorAtravratacaityasevAnuzaMsAvadAna",
@@ -2325,7 +2275,7 @@
 			"title": "Ahoratravratakathā",
 			"englishTitle": "Story of the Day-and-Night Vow",
 			"summary": "Two Sanskrit versions of a narrative text on the day-and-night vow (ahorātravrata) and caitya worship—one in prose with inserted verses set at Kapilavastu, and one in prose and 140 numbered verses set at Śrāvastī.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_ahoratravratakathA",
@@ -2481,7 +2431,7 @@
 			"titleDeva": "आकाशगर्भनामाष्टोत्तरशतस्तोत्रम्",
 			"englishTitle": "Hymn of the One Hundred and Eight Names of Ākāśagarbha",
 			"summary": "A sixteen-verse Sanskrit hymn of homage to the bodhisattva Ākāśagarbha, presenting strings of epithets in fifteen verses ending with “homage to you” and a closing verse promising the consecration of all buddhas to whoever bears the names in mind.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Ākāśagarbha",
 			"editions": [
 				{
@@ -2747,7 +2697,7 @@
 			"title": "Alpadevatāsūtra",
 			"englishTitle": "The Shorter Devatā Sūtra",
 			"summary": "A fragmentary short discourse in which a radiant deity visits the Bhagavān at night in the Jetavana at Śrāvastī and asks in verse what conduct leads wise people to heaven, before the reply breaks off.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_alpadevatAsUtra",
@@ -2909,7 +2859,7 @@
 			"titleDeva": "आर्यामोघपाशहृदय नाम महायानसूत्रम्",
 			"englishTitle": "The Heart of Amoghapāśa",
 			"summary": "A dhāraṇī sūtra set on Mount Potalaka in which Avalokiteśvara teaches the heart mantra of Amoghapāśa, detailing how reciting it purifies grave karma, brings twenty present benefits and eight deathbed qualities, and supports protective and healing rites.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_amoghapAzahRdayasUtra-mz",
@@ -3032,7 +2982,7 @@
 			"englishTitle": "The Dhāraṇī of Accomplishing the Boundless Gateways",
 			"summary": "An opening Sanskrit fragment of the Anantamukhanirhāradhāraṇī in which āyuṣmān Śāriputra and a gathering of bhikṣus assemble in the peaked-roofed hall of the Great Forest, and bodhisattvas are instructed to go to buddha-fields.",
 			"author": "unknown (Mahāyāna dhāraṇī)",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "iriab:otani-anantamukhanirharadharani-fragment",
@@ -3052,7 +3002,7 @@
 		{
 			"title": "Anaparāddhastotra, Praṇāmastava and other stotras",
 			"summary": "A modern grouping of Sanskrit Buddhist hymns of praise and short didactic poems, including Mātṛceṭa's Anaparāddhastotra, the Praṇāmastava, Sattvārādhanastava, Munayastava, Rāhulastava, Saṅghastotrastava, Udgatastotra, Brāhmaṇakṛtastava, and Vasantatilakāstava.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"editions": [
 				{
 					"ref": "gretil:sa_buddhist-stotras",
@@ -3074,7 +3024,7 @@
 			"englishTitle": "The Discourse of Aniruddha",
 			"summary": "The opening of an Āgama discourse in which a group of bhikṣus at Śrāvastī visit the elder Aniruddha and ask which qualities he developed to attain his supernormal abilities.",
 			"author": "unknown (Āgama sūtra)",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "iriab:st-petersburg-aniruddhasutra-fragment",
@@ -3096,7 +3046,7 @@
 			"titleDeva": "अनित्यतासूत्रम्",
 			"englishTitle": "The Sūtra on Impermanence",
 			"summary": "A short discourse in which the Buddha tells the bhikṣus at Śrāvastī that all mental constructions are impermanent and that every being, from wealthy householders and deities to arhats, pratyekabuddhas, and tathāgatas, is subject to death or the laying down of the body.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_anityatAsUtra",
@@ -3668,7 +3618,7 @@
 			"titleDeva": "अशोकावदानम्",
 			"englishTitle": "The Legend of King Aśoka",
 			"summary": "A Sanskrit narrative cycle in prose and verse recounting the lives and past deeds of the teacher Upagupta, the Mauryan king Aśoka, his brother Vītaśoka, and his son Kunāla, preserved as four chapters of the Divyāvadāna.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_azokAvadAna",
@@ -3740,7 +3690,7 @@
 			"titleDeva": "अष्टमातृकास्तोत्रम्",
 			"englishTitle": "Hymn to the Eight Mothers",
 			"summary": "An eleven-verse Sanskrit hymn of praise paying homage to Gaṇeśa (Vighneśvara), each of the eight Mātṛkā goddesses in her directional placement, their eight Bhairavas, and the planetary deities and Yama.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Aṣṭamātṛkā",
 			"editions": [
 				{
@@ -3876,7 +3826,7 @@
 			"title": "Ātreyatilakam",
 			"titleDeva": "आत्रेयतिलकम्",
 			"summary": "A Sanskrit verse treatise of 144 stanzas on sacred image proportions (tālamāna), covering units of measurement, facial and bodily dimensions, auspicious and inauspicious features, varied tāla canons, and the disposal and renewal of damaged images.",
-			"category": "sciences/silpa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:312",
@@ -3927,7 +3877,7 @@
 			"englishTitle": "The Avadāna Anthology from Merv",
 			"summary": "A Central Asian Sanskrit collection of 195 avadāna and jātaka outlines—reduced largely to names, brief plot notes, verses, and prompts to expand in full—accompanied by uddāna summary verses and an account of Mahākāśyapa's final extinguishment.",
 			"author": "unknown",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "iriab:merv-avadana-anthology",
@@ -3950,7 +3900,7 @@
 			"englishTitle": "The Wish-Fulfilling Vine of Tales of the Bodhisattva",
 			"summary": "Kṣemendra's eleventh-century Sanskrit verse collection of Buddhist avadāna and jātaka tales in pallava chapters, covering past lives of the Buddha, episodes from his life, accounts of disciples and patrons, and verse teachings on gestation and contingent coarising.",
 			"author": "Kṣemendra",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_kSemendra-avadAnakalpalatA",
@@ -4053,7 +4003,7 @@
 			"titleDeva": "अवदानशतकम्",
 			"englishTitle": "The Hundred Legends",
 			"summary": "A Sanskrit collection of one hundred avadāna stories arranged in ten vargas of ten tales each, linking present events to past-life actions to illustrate paths to buddhahood, pratyekabuddhahood, appearing among hungry ghosts or gods, and the liberated state.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_avadAnazataka",
@@ -4118,7 +4068,7 @@
 			"titleDeva": "अवधानस्तोत्रम्",
 			"englishTitle": "Hymn of Attentive Praise",
 			"summary": "A twelve-verse hymn praising Avalokiteśvara as Lokanātha and the compassionate one, with ten refrain verses describing his appearance and saving activity, a dated petition in verse eleven, and a closing promise of reaching Sukhāvatī.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -4156,7 +4106,7 @@
 			"titleDeva": "अवलोकितेश्वराष्टकस्तोत्रम्",
 			"englishTitle": "Eight-Verse Hymn to Avalokiteśvara",
 			"summary": "An eight-verse hymn to Avalokiteśvara (Lokeśvara, Lokanātha) praising his compassion, saffron-hued form, and retinue of gods and spirits, followed by a ninth verse promising wealth, sons, release, and freedom from disease for daily recitation.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -4194,7 +4144,7 @@
 			"titleDeva": "अवलोकितेश्वरस्तवः",
 			"englishTitle": "Hymn to Avalokiteśvara",
 			"summary": "A nine-verse hymn to Avalokiteśvara attributed to the bhikṣuṇī Candrakāntā, describing his appearance with Amitābha in his crown and a golden lotus in his left hand, and praising his removal of illness, defeat of Māra, and dwelling at Potalaka.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -4232,7 +4182,7 @@
 			"titleDeva": "अवलोकितेश्वरस्तोत्रम्",
 			"englishTitle": "Hymn to Avalokiteśvara (by Carapatipāda)",
 			"summary": "A twenty-five-verse hymn attributed to Carapatipāda in which the speaker confesses bodily, vocal, and mental misdeeds and repeatedly appeals to Avalokiteśvara (Lokeśa) for protection from the cycle of rebirth, disease, and death, closing with a dedication to dwell on Potalaka.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -4284,7 +4234,7 @@
 			"titleDeva": "अवलोकितेश्वरस्तोत्रम्",
 			"englishTitle": "Hymn to Avalokiteśvara (Composed by Vāsuki, King of the Nāgas)",
 			"summary": "A six-verse hymn to Avalokiteśvara attributed to the nāga king Vāsuki, praising his serene appearance, compassion, and limitless arms, with a five-verse refrain bowing to the lord born from the jewel and lotus.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -4322,7 +4272,7 @@
 			"titleDeva": "अवलोकितेश्वराष्टोत्तरशतनामस्तोत्रम्",
 			"englishTitle": "Hymn of the One Hundred and Eight Names of Avalokiteśvara",
 			"summary": "A sixteen-verse hymn of praise listing one hundred and eight vocative epithets of Avalokiteśvara, from Padmasattva to Vajranetra, each stanza closing with homage to him and a final verse stating the worldly sovereignty gained by reciting or contemplating them.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -4441,7 +4391,7 @@
 			"titleDeva": "अविकल्पप्रवेशधारणी",
 			"englishTitle": "The Dhāraṇī \"Entering into Nonconceptuality\"",
 			"summary": "A Mahāyāna sūtra set at Rājagṛha in which the Buddha teaches Avikalpaprabhāsa how bodhisattvas enter the nonconceptual realm by not directing attention to four increasingly subtle levels of conceptual signs.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "dsbc:13",
@@ -4644,7 +4594,7 @@
 			"titleDeva": "बलिराजसंबोधनकथा",
 			"englishTitle": "The Story of Lokeśvara's Instruction of King Bali",
 			"summary": "A bilingual Sanskrit-verse and Newar-prose retelling in which the Buddha Śākyasiṃha recounts Lokeśvara's descent to the underworld to instruct the demon king Bali in taking refuge in the Three Jewels, offering alms, exchanging self and others, patience, and striving.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "wikisource:an-95-bali-raja-sambodan-katha-iast",
@@ -5048,7 +4998,7 @@
 			"titleDeva": "भद्रचरीप्रणिधान",
 			"englishTitle": "The Prayer of Good Conduct",
 			"summary": "A sixty-two-verse aspiration prayer spoken by the bodhisattva Samantabhadra, setting out seven practices of worship and dedication followed by bodhisattva vows and the aspiration to be born in Sukhāvatī.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Sarvatathāgata",
 			"editions": [
 				{
@@ -5194,7 +5144,7 @@
 			"titleDeva": "भगवत्स्तुतिः",
 			"englishTitle": "Praise of the Bhagavān",
 			"summary": "A Sanskrit hymn of praise addressed directly to the Buddha, saluting his mastery in debate, steadfast focus, equanimity toward praise, blame, gain, and loss, wholesome speech, and compassion for beings caught in dissatisfaction.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Bhagavatstutiḥ",
 			"editions": [
 				{
@@ -5390,7 +5340,7 @@
 			"titleDeva": "भक्तिशतकम्",
 			"englishTitle": "Hundred Verses of Devotion",
 			"summary": "A devotional poem of 107 Sanskrit verses in praise of the Buddha, composed in Śrī Laṅkā by the Bengali Brahmin scholar Rāmacandrabhāratī under King Parākramabāhu VI.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -6738,7 +6688,7 @@
 			"titleDeva": "बुद्धभट्टारकस्तोत्रम्",
 			"englishTitle": "Hymn of Praise to the Buddha",
 			"summary": "A nineteen-verse Sanskrit hymn of praise to Śākyamuni Buddha, saluting him with strings of epithets in fifteen verses and concluding with four verses on the worldly and liberating benefits of daily morning recitation.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -6791,7 +6741,7 @@
 			"englishTitle": "Acts of the Buddha",
 			"summary": "Aśvaghoṣa's Sanskrit court epic (mahākāvya) narrating the life of the Buddha, preserved in fourteen cantos in Sanskrit (with a supplement extending to seventeen) and in full twenty-eight-canto Chinese and Tibetan translations.",
 			"author": "Aśvaghoṣa",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "titus:bcar",
@@ -6933,7 +6883,7 @@
 			"titleDeva": "बुद्धगद्यय",
 			"englishTitle": "Prose Praise of the Buddha",
 			"summary": "A forty-one-section Sanskrit hymn from Sri Lanka (also called Buddhagajjaya) praising the Buddha's virtues, compassion, awakening, and teachings in rhythmic, rhyming prose framed by opening and closing verses.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -6971,7 +6921,7 @@
 			"titleDeva": "बुद्धगण्डीस्तवः",
 			"englishTitle": "Praise of the Buddha and the Monastery Gong",
 			"summary": "A thirty-two-verse Sanskrit hymn attributed to Aśvaghoṣa that praises the Buddha's steadiness against Māra's assault and celebrates the monastery wooden gong (gaṇḍī) as the sounding messenger of the Dharma.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Gaṇḍībhaṭṭāraka",
 			"editions": [
 				{
@@ -7181,7 +7131,7 @@
 			"titleDeva": "बुद्धस्तोत्रम्",
 			"englishTitle": "Hymn to the Buddha",
 			"summary": "An eleven-verse Sanskrit hymn in praise of the Buddha Śākyamuni, attributed in its colophon to the goddess Bodhisattvasamuccayā and derived from the closing chapter of the Suvarṇaprabhāsottamasūtra.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -7238,7 +7188,7 @@
 		{
 			"title": "Buddhist yoga manual",
 			"summary": "A fragmentary visualisation manual on breath awareness, the six components, the five collections, the twelve sense bases, contingent coarising, goodwill, compassion, empathetic joy, equanimity, and recollection of the Buddha, Dharma, Saṅgha, virtue, and devas.",
-			"category": "sastra/sastra-other",
+			"category": "sastra/lekha",
 			"editions": [
 				{
 					"ref": "gretil:sa_buddhist-yoga-manual",
@@ -7260,7 +7210,7 @@
 			"titleDeva": "बुद्धोदयकाव्यम्",
 			"englishTitle": "The Dawn of the Buddha",
 			"summary": "A modern Sanskrit poem in ten cantos by Śāntibhikṣu Śāstrī recounting the life, awakening, and teaching of the Buddha, interspersed with vowel-indexed lyrical songs and an autobiographical colophon dated 2514 BE.",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "dsbc:909",
@@ -7297,7 +7247,7 @@
 			"titleDeva": "चैत्यवन्दनास्तोत्रम्",
 			"englishTitle": "Hymn in Homage to Shrines",
 			"summary": "A Sanskrit devotional hymn of five verses paying homage to shrines (caitya) and relic stūpas marking events in the Buddha's life, mythological realms, South, Central, and East Asian lands, and Buddha images everywhere.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Caityabhaṭṭāraka",
 			"editions": [
 				{
@@ -7335,7 +7285,7 @@
 			"titleDeva": "चक्रसंवरस्तुतिः",
 			"englishTitle": "Praise of Cakrasaṃvara",
 			"summary": "A Sanskrit hymn of eighteen verses, also titled Herukaviśuddhistotra, praising Śrī Heruka (Cakrasaṃvara), Vajravārāhī, the goddesses of the twenty-four sacred sites mapped onto the body, and the directional deities.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Cakrasaṃvara",
 			"editions": [
 				{
@@ -7625,7 +7575,7 @@
 			"title": "Caṇḍikādaṇḍakastotram",
 			"titleDeva": "चण्डिकादण्डकस्तोत्रम्",
 			"summary": "A nine-verse Sanskrit stotra praising the fierce goddess Caṇḍikā (Ugracaṇḍī and Siddhicaṇḍī), combining repeated seed syllables and onomatopoeic clusters with descriptions of her weapons, garland of skulls, and victory over Śumbha and Niśumbha.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Ugratārā",
 			"editions": [
 				{
@@ -7676,7 +7626,7 @@
 			"title": "Candrasūtra",
 			"englishTitle": "The Discourse on the Moon",
 			"summary": "A short sūtra, preserved in Sanskrit fragments, in which the frightened moon deity takes refuge in the Buddha at Śrāvastī when the asura Rāhu covers the moon, and Rāhu swiftly releases it on hearing the Buddha's verse.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_candrasUtra",
@@ -7986,7 +7936,7 @@
 			"titleDeva": "चतुःषष्टिसंवरस्तोत्रम्",
 			"englishTitle": "Hymn to the Sixty-Four Saṃvaras",
 			"summary": "A Sanskrit hymn of seventy-five verses praising Heruka and Cakrasaṃvara followed by sixty-four distinct forms of Saṃvara—most named after animal faces—and closing with benefits of recitation.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Cakrasaṃvara",
 			"editions": [
 				{
@@ -8228,7 +8178,7 @@
 			"titleDeva": "चतुष्परिषत्सूत्रम्",
 			"englishTitle": "The Four Assemblies Sūtra",
 			"summary": "The opening awakening section (Varga E) of the Catuṣpariṣatsūtra in romanised Sanskrit, following Waldschmidt’s revised text without restoration brackets.",
-			"category": "sutra/agama",
+			"category": "sutra/buddha-life",
 			"editions": [
 				{
 					"ref": "titus:cps",
@@ -8325,7 +8275,7 @@
 			"title": "Chandoratnākaraḥ",
 			"englishTitle": "Jewel Mine of Prosody",
 			"summary": "A six-chapter Sanskrit treatise on prosody by Ratnākaraśānti with his own prose commentary, setting out syllable-counted and mora-counted metres alongside six combinatorial procedures.",
-			"category": "sciences/alamkara",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:108",
@@ -8361,7 +8311,7 @@
 			"englishTitle": "Characteristics of Painting",
 			"summary": "A three-chapter Sanskrit verse treatise on painting, associated with Nagnajit, setting out the mythic origin of painting, the beginning of image worship, and the proportional measurements of human and divine figures.",
 			"author": "Nagnajit",
-			"category": "sciences/silpa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "gretil:sa_nagnajit-citralakSaNam",
@@ -8852,7 +8802,7 @@
 			"titleDeva": "दण्डिकथा",
 			"englishTitle": "The Tale of Daṇḍin",
 			"summary": "A short Sanskrit prose tale in which a poor brahmin named Daṇḍin is hauled before a king by four complainants over unintended mishaps and walks away acquitted after the king passes paradoxical penalties on accuser and accused alike.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "dsbc:774",
@@ -8932,7 +8882,7 @@
 			"title": "Daśabalasūtra",
 			"englishTitle": "The Sūtra on the Ten Powers",
 			"summary": "Four related Sanskrit sūtras on the ten powers (daśabala) of a Tathāgata, setting out the ten knowledges, their link to contingent coarising and effort, the distinction between a Tathāgata and an arhat, and how the Tathāgata answers questions.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_dazabalasUtra-1-4",
@@ -9033,7 +8983,7 @@
 			"titleDeva": "दशभूमीश्वरो नाम महायानसूत्ररत्न‍राजस्तोत्रम्",
 			"englishTitle": "Hymn to the Lord of the Ten Grounds, Jewel-King among Mahāyāna Sūtras",
 			"summary": "A fifty-four-verse Sanskrit hymn with a short prose closing that praises the arising of the awakening mind and summarises the ten bodhisattva grounds and their corresponding perfections.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Bodhisattvacaryā",
 			"editions": [
 				{
@@ -9230,7 +9180,7 @@
 			"englishTitle": "Praise in the Form of a Confession",
 			"summary": "A fifty-two-verse hymn attributed to Candragomin in which the speaker takes refuge in the Buddha as a physician and confesses how every remedy applied to his own defiled mind turns into another fault.",
 			"author": "Candragomin",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Bodhisattvacaryā",
 			"editions": [
 				{
@@ -9267,7 +9217,7 @@
 			"title": "Devatāsūtra",
 			"englishTitle": "The Devatā Sūtra",
 			"summary": "A short sūtra in which a radiant deity visits the Bhagavān at night in the Jetavana at Śrāvastī and exchanges twenty-three verses on virtue, merit, and release.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_devatAsUtra",
@@ -9290,7 +9240,7 @@
 			"englishTitle": "Hymn on the Superiority over the Gods",
 			"summary": "A twenty-one-verse apologetic hymn, attributed to Bhaṭṭa Varāhasvāmin in Sanskrit and Śaṃkarasvāmin in Tibetan, arguing from conduct and reason that the Buddha is superior to the Hindu gods.",
 			"author": "Bhaṭṭa Varāhasvāmin",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -9328,7 +9278,7 @@
 			"titleDeva": "धारणी-संग्रह",
 			"englishTitle": "Collection of Dhāraṇīs",
 			"summary": "A large Sanskrit compilation of dhāraṇīs, hymns, and short sūtras addressed to buddhas, bodhisattvas, goddesses, and protective deities, arranged across more than a hundred separately closed pieces.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "dsbc:820",
@@ -9526,7 +9476,7 @@
 			"titleDeva": "धर्मधातुनामस्तवः",
 			"englishTitle": "Hymn Entitled the Dharmadhātu",
 			"summary": "A seven-verse Sanskrit hymn of praise saluting the five Tathāgatas—Vairocana, Akṣobhya, Ratnasambhava, Amitābha, and Amoghasiddhi—together with the dharmadhātu and Siddhivajra through their seed syllables and qualities.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Dharmadhātu",
 			"editions": [
 				{
@@ -9564,7 +9514,7 @@
 			"titleDeva": "धर्मधातुस्तव",
 			"englishTitle": "Praise of the Dharmadhātu",
 			"summary": "A Sanskrit verse hymn, traditionally attributed to Nāgārjuna, praising the dharmadhātu as innately pure and present in all beings, using similes and outlining the bodhisattva stages.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Dharmadhātu",
 			"editions": [
 				{
@@ -9632,7 +9582,7 @@
 			"titleDeva": "धर्मधातुवागीश्वरमण्डलस्तोत्रम्",
 			"englishTitle": "Hymn to the Maṇḍala of Dharmadhātuvāgīśvara",
 			"summary": "A forty-five-verse Sanskrit hymn paying homage in turn to Mañjuśrī as Dharmadhātuvāgīśvara and the deities, bodhisattva stages, perfections, protectors, and cosmological retinue of his maṇḍala.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Vāgīśvara",
 			"editions": [
 				{
@@ -9764,7 +9714,7 @@
 			"titleDeva": "धर्मसमुच्चयः",
 			"englishTitle": "Anthology of the Dharma",
 			"summary": "A Sanskrit verse anthology in four udānas and thirty-six sections, compiled by the bhikṣu Avalokitasiṃha from the Saddharmasmṛtyupasthānasūtra, on ethics, action, the destinies of beings, and liberation.",
-			"category": "literature/niti",
+			"category": "verse/anthologies",
 			"editions": [
 				{
 					"ref": "gretil:sa_dharmasamuccaya",
@@ -9953,7 +9903,7 @@
 			"title": "Dhvajāgrakeyūrādhāriṇī",
 			"englishTitle": "The Dhāraṇī of the Banner-Top Armlet",
 			"summary": "A short dhāraṇī taught by the Buddha to Śakra on the Pāṇḍukambala rock for protection and victory in battle, preserved in Sanskrit both with its prose frame and as the protective formula alone.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_dhvajAgrakeyUrAdhAriNI-alt",
@@ -9987,7 +9937,7 @@
 			"title": "Dhvajāgrasūtra",
 			"englishTitle": "The Discourse on the Top of the Banner",
 			"summary": "A short sūtra in which the Buddha tells bhikṣus who feel fear in a forest, at the root of a tree, or in an empty dwelling to recollect him by his qualities, comparing this to the Thirty-three devas recollecting Śakra's victorious banner in battle.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_dhvajAgrasUtra",
@@ -10009,7 +9959,7 @@
 			"titleDeva": "दिव्यावदानम्",
 			"englishTitle": "Divine Stories",
 			"summary": "A Sanskrit anthology of thirty-eight avadāna narratives, many drawn from the Mūlasarvāstivāda Vinaya, illustrating how past-life actions ripen into present fortunes and misfortunes.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_divyAvadAna",
@@ -10072,7 +10022,7 @@
 		{
 			"title": "Dramatic Fragments",
 			"summary": "Surviving Sanskrit and Prakrit dramatic fragments from Central Asia, including parts of Aśvaghoṣa's nine-act Śāriputraprakaraṇa and two other plays featuring allegorical figures and a courtesan.",
-			"category": "literature/nataka",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "gretil:sa_dramatic-fragments-buddhist",
@@ -10094,7 +10044,7 @@
 			"titleDeva": "द्वादशकारनयस्तोत्रम्",
 			"englishTitle": "Hymn on the Method of the Twelve Deeds",
 			"summary": "A short Sanskrit hymn of homage to Śākyamuni Buddha in an opening unnumbered stanza and fourteen numbered verses, praising him through the twelve principal deeds of his life and closing with a dedication of merit.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Ādibuddha",
 			"editions": [
 				{
@@ -10161,7 +10111,7 @@
 			"title": "Dvāviṃśatyavadānakathā",
 			"englishTitle": "Account of the Twenty-Two Avadānas",
 			"summary": "A medieval Sanskrit prose-and-verse collection on the merit of giving and shrine worship, framed as the elder Upagupta recounting twenty-two discourses of the Buddha to King Aśoka, followed by additional giving stories and a closing sūtra.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_dvAviMzatyavadAnakathA",
@@ -10221,7 +10171,7 @@
 			"titleDeva": "एकादशमुखहृदयम्",
 			"englishTitle": "The Eleven-Faced Avalokiteśvara Heart Dhāraṇī Sūtra",
 			"summary": "A dhāraṇī sūtra in which Avalokiteśvara teaches the heart mantra of his eleven-faced form before the Bhagavān at Śrāvastī, listing ten benefits in this life, four after death, and ritual mantras for offerings, fire rites, and protection.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_ekAdazamukha",
@@ -10313,7 +10263,7 @@
 			"title": "Ekottarāgama",
 			"englishTitle": "The Numerical Discourses",
 			"summary": "Surviving Sanskrit sections of the Ekottarāgama, corresponding to parts of sections 2 to 36 of the numerical discourse collection, covering cultivating the mind, hindrances, views, assemblies, pairs of qualities, and disciplinary offences.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_ekottarAgamafragments",
@@ -10376,7 +10326,7 @@
 			"title": "Gaṇapatihṛdayadhāraṇī",
 			"englishTitle": "The Heart Mantra of Gaṇapati",
 			"summary": "A short dhāraṇī discourse set on Vulture Peak near Rājagṛha in which the Buddha teaches Ānanda the heart mantras of Gaṇapati and describes the benefits of reciting them.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_gaNapatihRdaydhAraNI",
@@ -10477,7 +10427,7 @@
 			"titleDeva": "गण्डीस्तवः",
 			"englishTitle": "Hymn of the Monastery Gong",
 			"summary": "A thirty-four-verse Sanskrit hymn attributed in its colophon to Āryadeva, celebrating the monastic wooden gong (gaṇḍī) as the call of the Dharma and praising the Buddha's victory over Māra.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Gaṇḍībhaṭṭāraka",
 			"editions": [
 				{
@@ -10529,7 +10479,7 @@
 			"titleDeva": "गणेशस्तोत्रम्",
 			"englishTitle": "Hymn to Gaṇeśa",
 			"summary": "A fourteen-verse Sanskrit hymn praising Gaṇeśa as the elephant-headed remover of obstacles and concluding with sixteen of his names and the promise of unimpeded success for anyone who recites or hears them.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Gaṇeśa",
 			"editions": [
 				{
@@ -10638,7 +10588,7 @@
 			"title": "Grahamātṛkā, Vasudhārā-nāmāṣṭottaraśataka and Vajravidāraṇā dhāraṇīs",
 			"englishTitle": "Dhāraṇīs of Grahamātṛkā, Vasudhārā, and Vajravidāraṇā",
 			"summary": "Fragmentary, unproofread Sanskrit excerpts from four protective recitations (dhāraṇīs) used in Newar Buddhism—the Grahamātṛkā, Vajravidāraṇā, Gaṇapatihṛdaya, and Vasudhārā-nāmāṣṭottaraśataka.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "wikisource:an-77-bhajan-iast",
@@ -10677,7 +10627,7 @@
 			"titleDeva": "आर्यश्री ग्रहमातृका नाम धारणी",
 			"englishTitle": "The Noble Dhāraṇī Called Mother of the Planets",
 			"summary": "A dhāraṇī discourse set in Aḍakavatī in which the Buddha answers Vajrapāṇi by teaching mantras, maṇḍala placements, offerings, and protections associated with the nine planetary deities (grahas).",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_grahamAtRkAdhAraNI",
@@ -10965,7 +10915,7 @@
 			"titleDeva": "गुह्येश्वरीस्तोत्रम्",
 			"englishTitle": "Hymn to Guhyeśvarī",
 			"summary": "A seven-verse Sanskrit hymn of praise to the goddess Guhyeśvarī, ascribed in its colophon to Mañjunātha and extracted from the Svayambhū Purāṇa, celebrating her cosmic body and promising success to devotees.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Nairātmā",
 			"editions": [
 				{
@@ -11229,7 +11179,7 @@
 			"titleDeva": "गुरुरत्नत्रयस्तोत्रम्",
 			"englishTitle": "Hymn to the Guru and the Three Jewels",
 			"summary": "A seven-verse Sanskrit hymn structured into three pairs of stanzas praising the Buddha, the Dharma, and the Saṅgha, followed by a closing verse identifying the guru with all three and with Vajradhara.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Triratna",
 			"editions": [
 				{
@@ -11267,7 +11217,7 @@
 			"titleDeva": "हारीतीस्तोत्रम्",
 			"englishTitle": "Hymn to Hārītī",
 			"summary": "A nine-verse Sanskrit hymn to the yakṣī Hārītī (spelled Hāratī in the text) praising her as queen of the yakṣas, devoted to the Buddha's teaching, and protector of children from fear and eruptive disease.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Hārītī",
 			"editions": [
 				{
@@ -11411,7 +11361,7 @@
 			"titleDeva": "हयग्रीवविद्या",
 			"englishTitle": "The Protective Spell of Hayagrīva",
 			"summary": "A short protective dhāraṇī and ritual manual centred on the horse-necked deity Hayagrīva as spoken by Avalokiteśvara, preserved in two versions containing mantra invocations against poisons, harmful spirits, and hostile spells along with instructions for protective rites.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "titus:hayagriv",
@@ -12098,7 +12048,7 @@
 			"titleDeva": "जम्भलस्तोत्र",
 			"englishTitle": "Hymn of Praise to Jambhala",
 			"summary": "A nine-verse Sanskrit hymn of praise to Jambhala, attributed in its colophon to Candragomin, pleading for the deity's compassionate gaze and wealth and dedicating the merit so all beings may become generous like him.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vasudhārā",
 			"editions": [
 				{
@@ -12137,7 +12087,7 @@
 			"englishTitle": "Garland of Birth Stories",
 			"summary": "A collection of thirty-four stories in alternating Sanskrit prose and verse, attributed to Āryaśūra, recounting former lives of the Buddha as a bodhisattva across human and animal births to illustrate generosity, virtue, patience, compassion, and truthfulness.",
 			"author": "Āryaśūra",
-			"category": "sutra/jataka",
+			"category": "narratives/jataka",
 			"editions": [
 				{
 					"ref": "gretil:sa_AryazUra-jAtakamAlA",
@@ -12216,7 +12166,7 @@
 			"englishTitle": "Garland of Birth Stories",
 			"summary": "Thirteen Sanskrit birth stories and legends in mixed prose and verse associated with Gopadatta, illustrating generosity, forbearance, devotion to the Buddha, and the consequences of past actions.",
 			"author": "Gopadatta",
-			"category": "sutra/jataka",
+			"category": "narratives/jataka",
 			"editions": [
 				{
 					"ref": "gretil:sa_gopadatta-jAtakamAlA",
@@ -12238,7 +12188,7 @@
 			"englishTitle": "Garland of Birth Stories",
 			"summary": "Mixed prose-and-verse birth stories from Haribhaṭṭa's thirty-five-chapter Jātakamālā, depicting the bodhisattva's practice of the perfections alongside his final life up to his awakening and first teaching.",
 			"author": "Haribhaṭṭa",
-			"category": "sutra/jataka",
+			"category": "narratives/jataka",
 			"editions": [
 				{
 					"ref": "gretil:sa_haribhaTTa-jAtakamAlA1-8--11-12--19-20--22--24--26--32--35",
@@ -12299,7 +12249,7 @@
 			"englishTitle": "Hymn on the Birth Stories",
 			"summary": "A twenty-verse Sanskrit hymn attributed to Jñānayaśas that praises the Buddha by recalling deeds from his former lives as a bodhisattva and dedicating the merit to the welfare of beings.",
 			"author": "Jñānayaśas",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"editions": [
 				{
 					"ref": "gretil:sa_jJAnayazas-jAtakastava",
@@ -12631,7 +12581,7 @@
 			"titleDeva": "कालचक्रगणितोपदेशः",
 			"englishTitle": "Instruction on the Calculations of the Kālacakra",
 			"summary": "A Sanskrit manual of Kālacakra astronomical and calendrical calculation reckoned from an epoch in Śaka 1091 (1169 CE), giving rules for the sixty-year cycle, lunar months, the five calendar limbs, planetary motions, and gnomon observations.",
-			"category": "sciences/jyotisa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:899",
@@ -12668,7 +12618,7 @@
 			"titleDeva": "कालचक्रावतारः",
 			"englishTitle": "Introduction to the Wheel of Time",
 			"summary": "A Sanskrit astronomical manual attributed to Abhayākaragupta that simplifies Kālacakra calendrical calculations for weekdays, lunar days, lunar mansions, planetary positions, eclipses, and gnomon observations.",
-			"category": "sciences/jyotisa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:838",
@@ -12748,7 +12698,7 @@
 			"title": "Kalpadrumāvadānamālā",
 			"englishTitle": "Wish-Fulfilling Tree Garland of Legends",
 			"summary": "A Sanskrit verse garland of Buddhist legends (avadāna) framed as a dialogue between King Aśoka and the elder Upagupta; this section presents the 486-verse Subhūtyavadāna on Subhūti's anger, ordination, teaching of goodwill to nāgas and garuḍas, and past deeds.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_kalpadrumAvadAnamAlA",
@@ -12770,7 +12720,7 @@
 			"englishTitle": "Garland of Examples",
 			"summary": "A fragmentary Sanskrit collection of illustrative narratives (dṛṣṭānta) in mixed prose and ornate verse attributed to Kumāralāta, teaching karma, generosity, ethical restraint, and confidence in the Buddha, Dharma, and Saṅgha.",
 			"author": "Kumāralāta",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_kumAralAta-kalpanAmaNDitikA",
@@ -12874,7 +12824,7 @@
 			"titleDeva": "कल्याणपञ्चविंशतिस्तोत्रम्",
 			"englishTitle": "Twenty-Five Verses of Welfare",
 			"summary": "A Nepalese Buddhist hymn of twenty-five verses, drawn from the Svayambhū Purāṇa tradition, invoking welfare from Svayambhū, the Buddhas, bodhisattvas, goddesses, tantric deities, and the shrines and sacred bathing places of the Kathmandu Valley.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Svayambhū",
 			"editions": [
 				{
@@ -12926,7 +12876,7 @@
 			"titleDeva": "कल्याणत्रिंशतिकास्तोत्रम्",
 			"englishTitle": "Thirty-Verse Hymn on Welfare",
 			"summary": "A thirty-verse Sanskrit hymn of praise in litany form to the goddess Vajradevī, also addressed as Vajrayoginī, celebrating her presence across all realms, protection from dangers, and dwelling within body, speech, and mind.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrayoginī",
 			"editions": [
 				{
@@ -12978,7 +12928,7 @@
 			"titleDeva": "कमलाकरसर्वतथागतस्तोत्रम्",
 			"englishTitle": "The Kamalākara Hymn to All Tathāgatas",
 			"summary": "A thirty-three-verse Sanskrit hymn of praise to all buddhas of the past, future, and present, excerpted from the Suvarṇabhāsottamasūtra, describing a buddha's physical qualities and closing with aspirations for awakening and the rescue of beings.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Sarvatathāgata",
 			"editions": [
 				{
@@ -13196,7 +13146,7 @@
 			"title": "Karmavibhaṅga",
 			"englishTitle": "The Exposition of Actions",
 			"summary": "A prose discourse with verse and narrative illustrations in which the Buddha explains to the brahmin youth Śuka Taudeyaputra how actions divide beings into varied states and lists specific deeds alongside their corresponding results.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAkarmavibhaGga",
@@ -13364,7 +13314,7 @@
 			"titleDeva": "कर्मविभङ्गोपदेशः",
 			"englishTitle": "Instruction on the Analysis of Actions",
 			"summary": "A prose-and-verse commentary accompanying the Karmavibhaṅga that defends offerings at a Tathāgata's stūpa on the grounds that the Buddha's true body is the Dharma, and critiques worship of non-Buddhist deities and Brahmanical creation accounts.",
-			"category": "sastra/sastra-other",
+			"category": "sastra/lekha",
 			"editions": [
 				{
 					"ref": "gretil:sa_karmavibhaGgopadeza",
@@ -13697,7 +13647,7 @@
 			"title": "Kaṭhināvadāna",
 			"titleDeva": "कठिनावदान",
 			"summary": "A Sanskrit compilation combining ritual instructions for lay donors and bhikṣus in the kaṭhina robe-offering ceremony with verses from the Lake Anavatapta gathering, stanzas on the fruits of offerings, and three past-life narratives of the Buddha.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_kaThinAvadAna",
@@ -13834,7 +13784,7 @@
 			"englishTitle": "Mirror of Poetry",
 			"summary": "Daṇḍin's three-chapter Sanskrit treatise on poetics accompanied by the tenth-century commentary Ratnaśrī by the Sinhalese scholar-bhikṣu Ratnaśrījñāna.",
 			"author": "Daṇḍin; Ratnaśrījñāna",
-			"category": "sciences/alamkara",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "sarit:ratnasritika-dn-iast",
@@ -13916,7 +13866,7 @@
 			"englishTitle": "Summary Verses on the Rites",
 			"summary": "Ten Sanskrit verses ascribed in their colophon to Nāgārjuna, listing in sequence the ritual and architectural stages from examining teacher and pupil to consecrating images and worshipping the assembly maṇḍala.",
 			"author": "Nāgārjuna",
-			"category": "sciences/silpa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "gretil:sa_nAgArjuna-kriyAsaMgrahakArikA",
@@ -14309,7 +14259,7 @@
 			"titleDeva": "ललितविस्तरः",
 			"englishTitle": "The Play in Full",
 			"summary": "A Mahāyāna sūtra in twenty-seven chapters recounting the Buddha's career from his stay in Tuṣita heaven and birth through his youth, departure, austerities, victory over Māra, awakening, and first turning of the Dharma wheel.",
-			"category": "sutra/mahayana-sutra",
+			"category": "sutra/buddha-life",
 			"editions": [
 				{
 					"ref": "gretil:sa_lalitavistara",
@@ -14408,7 +14358,7 @@
 			"titleDeva": "लोकनाथस्तोत्रम्",
 			"englishTitle": "Hymn to Lokanātha",
 			"summary": "A seven-verse Sanskrit hymn praising Lokanātha, an epithet of the bodhisattva Avalokiteśvara, as a compassionate protector honoured under solar, brahmanical, and Buddhist titles.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -14447,7 +14397,7 @@
 			"englishTitle": "Hymn to the One Who Has Transcended the World",
 			"summary": "A twenty-eight-verse Sanskrit hymn attributed to Nāgārjuna praising the Buddha as the teacher of emptiness, contingent coarising, and the absence of intrinsic nature across the collections, causality, and the cycle of rebirth.",
 			"author": "Nāgārjuna",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Madhyamaka",
 			"editions": [
 				{
@@ -14610,7 +14560,7 @@
 			"titleDeva": "लोकेश्वरशतकम्",
 			"englishTitle": "Hundred Verses on Lokeśvara",
 			"summary": "An ornate Sanskrit poem of a hundred verses in praise of the bodhisattva Lokeśvara (Avalokiteśvara), plus a closing dedication verse, attributed in its colophon to the poet Vajradatta.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -14662,7 +14612,7 @@
 			"titleDeva": "लोकेश्वरस्तोत्रम्",
 			"englishTitle": "Hymn to Lokeśvara",
 			"summary": "An eleven-verse Sanskrit hymn of praise addressed to Lokeśvara (Lokanātha), describing his appearance, divine retinue, protection from misfortune and illness, and the rewards of recitation.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -14974,7 +14924,7 @@
 			"titleDeva": "मध्यमकशास्त्रस्तुतिः",
 			"englishTitle": "Praise of the Treatise on the Middle Way",
 			"summary": "Fourteen verses ascribed to Candrakīrti praising the Buddha's teaching on delusion and Nāgārjuna's Madhyamaka treatise, listing Nāgārjuna's works, and introducing Candrakīrti's own commentary.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Madhyamaka",
 			"editions": [
 				{
@@ -15374,7 +15324,7 @@
 			"titleDeva": "महाबोधिभट्टारकस्तोत्रम्",
 			"englishTitle": "Hymn to the Lord of Great Awakening",
 			"summary": "An eight-verse Sanskrit hymn bowing to the Buddha as Śākyasiṃha, listing his physical marks and qualities and speaking of leading beings from fear of dissatisfaction to safety through awakening.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Vajrāsana",
 			"editions": [
 				{
@@ -15412,7 +15362,7 @@
 			"titleDeva": "महाबोधिवन्दनाष्टकम्",
 			"englishTitle": "Eight Verses of Homage to Great Awakening",
 			"summary": "An eight-verse Sanskrit hymn of homage to the Buddha as Mahābodhi, praising his lineage, virtue, compassion, mastery over Māra and defilements, sovereignty, and role as the Three Jewels and refuge.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Vajrāsana",
 			"editions": [
 				{
@@ -15450,7 +15400,7 @@
 			"titleDeva": "महाचक्रवर्तिनामाष्टोत्तरशतस्तोत्रम्",
 			"englishTitle": "Hymn of the Hundred and Eight Names of the Great Wheel-Turning Monarch",
 			"summary": "A twenty-verse hymn from the Sarvatathāgatatattvasaṃgraha in which the assembled Tathāgatas praise and entreat Vajrasattva or Vajrapāṇi as the great wheel-turning monarch with one hundred and eight names.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Mahācakravartin",
 			"editions": [
 				{
@@ -15487,7 +15437,7 @@
 			"title": "Mahādaṇḍadhāraṇīśītavatī",
 			"englishTitle": "The Great Staff Dhāraṇī of the Cool Grove",
 			"summary": "A protective dhāraṇī discourse set in the Śītavana charnel ground at Rājagṛha, where the Buddha teaches Rāhula a spell, thread-knot rite, and list of guardian deities to ward off seizing spirits, wild animals, poisons, weapons, and illness.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAdaNDadhAraNIzItavatI",
@@ -15535,7 +15485,7 @@
 			"titleDeva": "महाकालस्तोत्रम्",
 			"englishTitle": "Hymn to Mahākāla",
 			"summary": "A Sanskrit hymn of thirteen verses praising the two-armed protector Mahākāla, describing his wrathful appearance and attributes, and promising freedom from fear and attainment of accomplishment to those who recite it.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Mahākāla",
 			"editions": [
 				{
@@ -15572,7 +15522,7 @@
 			"title": "Mahāmaṇivipulavimānaviśvasupratiṣṭhitaguhyaparamarahasyakalparājadhāraṇī",
 			"englishTitle": "The Sovereign Ritual of the Supreme Secret Dhāraṇī Well-Established in the Great Vast Jewel Pavilion",
 			"summary": "A fragmentary Sanskrit ritual manual containing the close of a maṇḍala consecration chapter, a fourth chapter listing sixteen hand seals (mudrā) with their mantras, and the opening instructions for painting the Buddha flanked by Vajrapāṇi and Maṇivajra.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAmaNivipulavimAnavizvasupratiSThitaguhyaparamarahasyakalparAjadhAraNI",
@@ -15593,7 +15543,7 @@
 			"title": "Mahāmantrānusāriṇī",
 			"englishTitle": "The Great Follower of the Mantra",
 			"summary": "A protective Sanskrit sūtra in which the Buddha sends āyuṣmān Ānanda to the gate of Vaiśālī to recite mantra proclamations and verses of well-being invoking the Buddha's qualities and awakening, thereby stilling a great calamity.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAmantrAnusAriNI",
@@ -15770,7 +15720,7 @@
 			"title": "Mahāmāyūrīvidyārājñī",
 			"englishTitle": "The Queen of Incantations, the Great Peahen",
 			"summary": "A protective dhāraṇī sūtra in which the Buddha teaches Ānanda the Mahāmāyūrī incantation—recounting a past life as the peacock king Suvarṇāvabhāsa and invoking yakṣas, nāgas, deities, and cosmic powers—to cure the bhikṣu Svāti of snakebite and ward off harm.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAmAyUrIvidyArAjJI",
@@ -15907,7 +15857,7 @@
 			"titleDeva": "महापरिनिर्वाणसूत्रम्",
 			"englishTitle": "The Great Final Extinguishment Sūtra",
 			"summary": "A long sūtra recounting the Buddha's final journey from Rājagṛha to Kuśinagarī, his closing instructions to the community, his final extinguishment, cremation, and the division of his relics.",
-			"category": "sutra/agama",
+			"category": "sutra/buddha-life",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAparinirvANasUtra",
@@ -15972,7 +15922,7 @@
 			"titleDeva": "महाप्रतिहार्यसूत्र",
 			"englishTitle": "The Sūtra of the Great Miracle",
 			"summary": "An incomplete sūtra recounting how Māra provokes six rival teachers in Rājagṛha to challenge the Buddha to a contest of miraculous powers, their search for allies, the appeal for the mutilated Prince Kāla, and the opening of the contest before King Prasenajit.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "dsbc:967",
@@ -16023,7 +15973,7 @@
 			"titleDeva": "आर्यमहाप्रतिसराविद्या धारणी",
 			"englishTitle": "The Great Amulet, Great Queen of Spells",
 			"summary": "A dhāraṇī scripture taught by the Buddha on Mount Vajrameru to a vast assembly and a great brahmin, presenting the Mahāpratisarā spell, four heart mantras, nine narratives of protection and rescue, and two ritual manuals for writing and wearing the amulet.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahApratisarAmahAvidyArAjJI",
@@ -16110,7 +16060,7 @@
 			"titleDeva": "महाप्रतिसरास्तोत्रम्",
 			"englishTitle": "Hymn of Praise to Mahāpratisarā",
 			"summary": "A thirty-nine-verse hymn praising the protective goddess and spell Mahāpratisarā, recalling episodes of rescue from her sūtra, listing the dangers and illnesses she wards off, and naming the Buddhas, bodhisattvas, and deities who guard anyone reciting or wearing her.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Pañcarakṣādevī",
 			"editions": [
 				{
@@ -16182,7 +16132,7 @@
 			"title": "Mahāsāhasrapramardanī",
 			"englishTitle": "Destroyer of the Great Trichiliocosm",
 			"summary": "A protective sūtra, set at Rājagṛha and Vaiśālī, in which the four great kings, Brahmā, Śakra, and the Buddha recite mantras, truth-declarations, and ritual remedies to subdue spirits causing illness and disaster.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAsAhasrapramardanI",
@@ -16336,7 +16286,7 @@
 			"titleDeva": "महासत्त्वमणिचूडमहाराजबोधिसत्त्वावदानम्",
 			"englishTitle": "The Maṇicūḍāvadāna",
 			"summary": "A 1,077-verse Sanskrit avadāna from the Mahajjātakamālā in which the arhat Upagupta tells King Aśoka how the bodhisattva king Maṇicūḍa gave away his wealth, family, flesh, and crest jewel for the awakening of all beings.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "dsbc:6",
@@ -16386,7 +16336,7 @@
 			"title": "Mahāsudarśanāvadāna",
 			"englishTitle": "The Legend of King Mahāsudarśana",
 			"summary": "A Sanskrit avadāna in which the speaker recounts to a great king his past life as the universal monarch Mahāsudarśana, describing his Dharma palace, his practice of the mental dispositions and four brahmavihāras, and his attainment of the Brahmā world.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAsudarzanAvadAna",
@@ -16407,7 +16357,7 @@
 			"title": "Mahāvadānasūtra",
 			"englishTitle": "The Great Legend Sūtra",
 			"summary": "A sūtra in prose and verse comparing seven past Buddhas from Vipaśyin to Śākyamuni, recounting Vipaśyin’s life from descent from Tuṣita to his awakening and Prātimokṣa recitation, and describing Śākyamuni’s visit to the Śuddhāvāsa heavens.",
-			"category": "sutra/agama",
+			"category": "sutra/buddha-life",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAvadAnasUtra",
@@ -16466,7 +16416,7 @@
 			"titleDeva": "महावस्तु अवदानम्",
 			"englishTitle": "The Great Story",
 			"summary": "A large Mahāsāṃghika-Lokottaravāda compilation in three parts presenting itself as the opening of the school's Vinayapiṭaka, recounting the bodhisattva's ten stages, past-life jātakas, Śākyamuni's life and awakening, and the ordination of his first disciples.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_mahAvastu-avAdana",
@@ -16750,7 +16700,7 @@
 			"titleDeva": "महाव्युत्पत्ति",
 			"englishTitle": "Great Volume of Precise Understanding",
 			"summary": "A topical Sanskrit lexicon of Buddhist terminology, compiled in imperial Tibet around the early ninth century to standardise scripture translation, listing epithets, doctrines, cosmology, philosophical schools, everyday words, and monastic rules across numbered sections.",
-			"category": "sciences/vyakarana",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:232",
@@ -17205,7 +17155,7 @@
 			"titleDeva": "महोग्रताराष्टकस्तोत्रम्",
 			"englishTitle": "Eight Verses in Praise of Mahogratārā",
 			"summary": "An eight-verse Sanskrit hymn to the fierce goddess Mahogratārā, addressed as Nīlasarasvatī, seeking refuge, fearlessness, and poetic eloquence, followed by three verses on the fruits of recitation.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Ugratārā",
 			"editions": [
 				{
@@ -17257,7 +17207,7 @@
 			"titleDeva": "महोग्रतारास्तुतिः",
 			"englishTitle": "Praise of Mahogratārā",
 			"summary": "A short Sanskrit hymn of praise to the fierce goddess Ugratārā in an opening unnumbered verse and fifteen numbered verses, combining refuge appeals with promised benefits for reciters.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Ugratārā",
 			"editions": [
 				{
@@ -17544,7 +17494,7 @@
 			"titleDeva": "मङ्गलषोडशस्तुतिः",
 			"englishTitle": "Sixteen-Verse Hymn of Blessing",
 			"summary": "Sixteen Sanskrit verses of blessing excerpted from the Bhadrakalpāvadāna, each recalling a deed of Śākyasiṃha—several from his former lives—and closing with a request for his protection.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Svayambhū",
 			"editions": [
 				{
@@ -17582,7 +17532,7 @@
 			"titleDeva": "मङ्गलाष्टकम्",
 			"englishTitle": "Eight Verses of Auspiciousness",
 			"summary": "Eight Sanskrit verses of auspiciousness invoking Buddhas, bodhisattvas, wrathful protectors, goddesses, Buddhist sites, and auspicious emblems, each ending with a refrain asking the bodhisattvas for success and auspiciousness.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Aṣṭamahābodhisattva",
 			"editions": [
 				{
@@ -17809,7 +17759,7 @@
 			"titleDeva": "आर्यमञ्जुश्रीनामाष्टोत्तरशतकस्तोत्रम्",
 			"englishTitle": "Hymn of the One Hundred and Eight Names of Mañjuśrī",
 			"summary": "A nineteen-verse Sanskrit hymn praising the bodhisattva Mañjuśrī through a sequence of epithets proclaimed by the fully awakened Buddhas.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Mañjuśrī",
 			"editions": [
 				{
@@ -17927,7 +17877,7 @@
 			"titleDeva": "मञ्जुश्रीस्तोत्रम्",
 			"englishTitle": "Hymn to Mañjuśrī",
 			"summary": "A nine-verse Sanskrit hymn praising the bodhisattva Mañjuśrī (also invoked as Mañjughoṣa and Mañjunātha) for his youthful form, attributes of sword, book, and blue lotus, and removal of ignorance and dissatisfaction.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Mañjuśrī",
 			"editions": [
 				{
@@ -18047,7 +17997,7 @@
 			"titleDeva": "मञ्जुवज्रस्तोत्रम्",
 			"englishTitle": "Hymn to Mañjuvajra",
 			"summary": "A nine-verse Sanskrit hymn in mālinī metre, ascribed to Mañjugarbha and stated to be drawn from the Svayambhūpurāṇa, praising Mañjughoṣa (Mañjuvajra) and his draining of the valley's waters.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Svayambhū",
 			"editions": [
 				{
@@ -18166,7 +18116,7 @@
 			"titleDeva": "मारविजयस्तोत्रम्",
 			"englishTitle": "Hymn on the Victory over Māra",
 			"summary": "A twelve-verse Sanskrit hymn in the toṭaka metre praising the Buddha's victory over Māra and his daughters, his radiance and speech, and his teaching of the path to release, closing with a dedication of merit.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Vajrāsana",
 			"editions": [
 				{
@@ -18203,7 +18153,7 @@
 			"title": "Mārīcīnāmadhāraṇī",
 			"englishTitle": "The Mārīcī Dhāraṇī",
 			"summary": "A short dhāraṇī sūtra in which the Buddha, staying at Śrāvastī, describes the invisible deity Mārīcī and teaches her protective mantras and heart formula to guard devotees on the road and shield them from harm.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_mArIcInAmadhAraNI",
@@ -18357,7 +18307,7 @@
 			"title": "Mekhalādhāraṇī",
 			"englishTitle": "The Girdle Dhāraṇī",
 			"summary": "A protective dhāraṇī discourse set in Kapilavastu, in which the Bhagavān teaches Ānanda the Mekhalā incantation and ritual thread-binding to guard Rāhula and others against rākṣasīs, hostile spells, and illness.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_mekhalAdhAraNI",
@@ -18766,7 +18716,7 @@
 			"englishTitle": "Joy of the Serpents",
 			"summary": "A five-act Sanskrit play attributed to the seventh-century king Harṣa, opening with a benediction to the Buddha and presenting through its verses the vidyādhara prince Jīmūtavāhana's renunciation of kingship, marriage to Malayavatī, and self-sacrifice to Garuḍa to save the serpent Śaṅkhacūḍa.",
 			"author": "Harṣadeva",
-			"category": "literature/nataka",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "gretil:sa_harSadeva-nAgAnanda",
@@ -18830,7 +18780,7 @@
 			"title": "Nagaropamasūtra",
 			"englishTitle": "The Discourse on the Simile of the City",
 			"summary": "A sūtra in two parts in which the Buddha recounts his pre-awakening discovery of contingent coarising and the eightfold path through the simile of an ancient city, followed by a protective appendix of verses and incantations spoken by Brahmā Sanatkumāra and the four great kings.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_nagaropamasUtra",
@@ -18852,7 +18802,7 @@
 			"titleDeva": "नैरात्माष्टकस्तोत्रम्",
 			"englishTitle": "Eight Verses in Praise of Nairātmā",
 			"summary": "An eight-verse Sanskrit hymn of praise to the tantric goddess Nairātmā, honouring her as supportless, formless, and non-conceptual reality while describing her iconography, her retinue of eight yoginīs, her defeat of the four Māras, and her mantra nature.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Nairātmā",
 			"editions": [
 				{
@@ -18977,7 +18927,7 @@
 			"titleDeva": "नैरात्म्याया भगवत्या आशीःस्तुतिः",
 			"englishTitle": "Hymn of Blessing to Bhagavatī Nairātmyā",
 			"summary": "A seven-verse Sanskrit hymn invoking the protection and blessing of the goddess Nairātmyā, describing her wrathful form, ritual implements, and subtle-body channels.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Nairātmā",
 			"editions": [
 				{
@@ -19015,7 +18965,7 @@
 			"titleDeva": "नालन्दादहनम्",
 			"englishTitle": "The Burning of Nālandā",
 			"summary": "A two-scene Sanskrit dance-drama attributed to Śrī Subrahmaṇya, portraying the residents of Nālandā and its destruction by invading Turkic forces.",
-			"category": "literature/nataka",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "dsbc:272",
@@ -19052,7 +19002,7 @@
 			"titleDeva": "आर्यतारानमस्कारैकविंशतिस्तोत्रम्",
 			"englishTitle": "The Twenty-One Praises of Tārā",
 			"summary": "A twenty-seven-verse Sanskrit hymn attributed in its colophon to Vairocana, comprising twenty-one stanzas of homage to Tārā in peaceful and fierce forms and six closing verses on the fruits of recitation.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Āryatārā",
 			"editions": [
 				{
@@ -19132,7 +19082,7 @@
 			"titleDeva": "नामाष्टशतकय",
 			"englishTitle": "The Hundred and Eight Names of Śākyamuni",
 			"summary": "An eighteen-verse Sanskrit hymn praising Śākyamuni Buddha through a litany of epithets, followed by three verses stating the worldly and spiritual benefits of reciting it daily.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -19208,7 +19158,7 @@
 			"titleDeva": "नरकोद्धारस्तोत्रम्",
 			"englishTitle": "Hymn for Deliverance from Hell",
 			"summary": "A fifteen-verse Sanskrit hymn of confession and appeal in which the speaker admits to grave misdeeds, compares the world to perils and illusions, and pleads with the Tathāgata for rescue from hell.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -19246,7 +19196,7 @@
 			"titleDeva": "नारायणपरिपृच्छा आर्यमहामायाविजयवाहिनी नाम धारणी",
 			"englishTitle": "The Questions of Nārāyaṇa, the Dhāraṇī Called Victorious Army of Great Illusion",
 			"summary": "A short Sanskrit dhāraṇī scripture in which the deity Nārāyaṇa, defeated by the asuras, asks the Buddha for a protective formula for victory in battle and receives the Mahāmāyāvijayavāhinī dhāraṇī with its past-life account and ritual instructions.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "dsbc:18",
@@ -19319,7 +19269,7 @@
 			"title": "Nidānasaṃyukta",
 			"englishTitle": "Connected Discourses on Causation",
 			"summary": "Twenty-five discourses from the Sanskrit Saṃyuktāgama in which the Buddha and senior disciples explain contingent coarising, its twelve links, its cessation, and the middle way through similes and dialogues.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_nidAnasaMyukta",
@@ -19341,7 +19291,7 @@
 			"titleDeva": "निरौपम्यस्तवः",
 			"englishTitle": "Hymn to the Peerless One",
 			"summary": "A twenty-five-verse Sanskrit hymn praising the Buddha's insight into the lack of intrinsic nature, non-duality of the cycle of rebirth and extinguishment, and his body of the teaching.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Madhyamaka",
 			"editions": [
 				{
@@ -19456,7 +19406,7 @@
 			"titleDeva": "नीतिशास्त्रम्",
 			"englishTitle": "Treatise on Prudent Conduct",
 			"summary": "A seven-chapter verse treatise on prudent conduct, friendship, caution, and statecraft attributed to Masūrākṣa, preserved in Tibetan translation and rendered here in modern Sanskrit.",
-			"category": "literature/niti",
+			"category": "verse/anthologies",
 			"editions": [
 				{
 					"ref": "dsbc:274",
@@ -19558,7 +19508,7 @@
 			"titleDeva": "नृत्यप्रसूतिः",
 			"englishTitle": "Origin of the Dance",
 			"summary": "A short Sanskrit dance-drama (nṛtyanāṭaka) attributed to Śrī Subrahmaṇya Dīkṣita, opening with a benediction to the Buddha and dramatising Śiva's destruction of Tripura alongside the origin of expressive acting, tāṇḍava, and lāsya dance.",
-			"category": "literature/nataka",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "dsbc:273",
@@ -19943,7 +19893,7 @@
 			"englishTitle": "Crest-Jewel of Verses (The Deeds of Siddhārtha)",
 			"summary": "A Sanskrit court poem (mahākāvya) in ten cantos, ascribed to Buddhaghoṣa, recounting the life of Siddhārtha from life in Kapilavastu and descent from Tuṣita to his awakening beneath the tree.",
 			"author": "Buddhaghoṣa",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "gretil:sa_buddhaghoSa-siddhArthacaritrakAvya",
@@ -19993,7 +19943,7 @@
 			"title": "Pāṃśupradāna-avadāna",
 			"englishTitle": "The Avadāna of the Gift of Dust",
 			"summary": "A fragmentary Sanskrit avadāna narrative, corresponding to two passages in the Divyāvadāna's twenty-sixth chapter, concerning the sthavira Śāṇavāsin, the perfumer's son Upagupta, the courtesan Vāsavadattā, and Upagupta's encounter with Māra.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_pAMzupradAna-avadAna",
@@ -20096,7 +20046,7 @@
 			"titleDeva": "पञ्चाक्षरस्तोत्रम्",
 			"englishTitle": "Hymn of the Five Syllables",
 			"summary": "A six-verse Sanskrit Buddhist hymn of praise that explains each of the five syllables of the salutation namo buddhāya in one verse and concludes with a verse on the merit of reciting it.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Dharmadhātu",
 			"editions": [
 				{
@@ -20156,7 +20106,7 @@
 			"titleDeva": "पञ्चरक्षा",
 			"englishTitle": "The Five Protectresses",
 			"summary": "An incomplete transcription of the Pañcarakṣā protective collection containing the opening of the Mahāsāhasrapramardanī, sections of the Mahāmāyūrīvidyārājñī, a short Mahāṇībhavatī dhāraṇī, and an incomplete Mahāpratisarā text.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "wikisource:an-89-pancharakshya-path-iast",
@@ -20195,7 +20145,7 @@
 			"titleDeva": "पञ्चरक्षादेवीस्तोत्राणि",
 			"englishTitle": "Hymns to the Five Protective Goddesses",
 			"summary": "Five five-verse Sanskrit hymns of praise addressed to the five protective goddesses of the Pañcarakṣā—Mahāpratisarā, Mahāmantrānusāriṇī, Mahāmāyūrī, Mahāśītavatī, and Mahāsāhasrapramardinī.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Pañcarakṣādevī",
 			"editions": [
 				{
@@ -20408,7 +20358,7 @@
 			"titleDeva": "पञ्चतथागतस्तोत्रम्",
 			"englishTitle": "Hymn to the Five Tathāgatas",
 			"summary": "A five-verse Sanskrit hymn praising the five Tathāgatas through the names of the five families—Buddha, Vajra, Jewel, Lotus, and Universal—asking them to awaken, illuminate, relieve poverty, bring beings to bloom, and train all beings.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Pañcabuddha",
 			"editions": [
 				{
@@ -20446,7 +20396,7 @@
 			"titleDeva": "पञ्चतथागतस्तुतिगाथा",
 			"englishTitle": "Verses in Praise of the Five Tathāgatas",
 			"summary": "Five verses of salutation drawn from the Mañjuśrīnāmasaṃgīti (verses 158–162) that pay homage to the knowledge and qualities of the five Tathāgatas, culminating in the body of knowledge (jñānakāya).",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Pañcabuddha",
 			"editions": [
 				{
@@ -20614,7 +20564,7 @@
 			"titleDeva": "परमार्थस्तवः",
 			"englishTitle": "Hymn to the Ultimate",
 			"summary": "An eleven-verse Sanskrit hymn attributed to Nāgārjuna that praises the Buddha through negations as unarisen, beyond conceptual extremes, and beyond speech, before dedicating the merit of praise.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Madhyamaka",
 			"editions": [
 				{
@@ -20768,7 +20718,7 @@
 			"englishTitle": "Regret",
 			"summary": "A modern Sanskrit poem in fifteen verses by Davuldeṇa Jñāneśvara, in which an eighty-seven-year-old speaker addresses Dharmaratna Mitrācārya and reflects on physical ageing, the loss of his poetic powers, and the imperishable release taught by the Buddha.",
 			"author": "Davuldena Jnanesvara",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "dsbc:874",
@@ -20833,7 +20783,7 @@
 		{
 			"title": "Patna Dharmapada",
 			"summary": "A Middle Indic verse anthology of 414 verses in twenty-two chapters from Yamaka to Uraga, affiliated with the Sāṃmitīya school and paralleling the Pāli Dhammapada and Sanskrit Udānavarga.",
-			"category": "sutra/agama",
+			"category": "verse/anthologies",
 			"editions": [
 				{
 					"ref": "gretil:sa_patna-dharmapada",
@@ -20979,7 +20929,7 @@
 			"titleDeva": "पीठस्तवः",
 			"englishTitle": "Praise of the Seats",
 			"summary": "A sixty-seven-verse Sanskrit hymn praising the eight Mother goddesses at their respective sacred seats, fields, and trees, together with Gaṇapati, Vīrabhadra and the eight Bhairavas, field guardians, and Nātha adepts, closing with the benefits of recitation.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Cakrasaṃvara",
 			"editions": [
 				{
@@ -21099,7 +21049,7 @@
 			"titleDeva": "पोतलकाष्टकम्",
 			"englishTitle": "Eight Verses on Potalaka",
 			"summary": "An eight-verse Sanskrit hymn praising Avalokiteśvara as the compassionate master of Mount Potalaka, describing his lotus seat, ornaments, mountain cave dwelling, and protection from illness and bad destinations.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -21404,7 +21354,7 @@
 			"englishTitle": "Hymn to the Perfection of Wisdom",
 			"summary": "A twenty-one-verse Sanskrit hymn attributed to Rāhulabhadra praising Prajñāpāramitā as non-conceptual, space-like, mother of the buddhas, and the single path to liberation that can only be praised conventionally.",
 			"author": "Rāhulabhadra",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Prajñāpāramitā",
 			"editions": [
 				{
@@ -21456,7 +21406,7 @@
 			"titleDeva": "प्रज्ञापारमितास्तुतिः",
 			"englishTitle": "Praise of the Perfection of Wisdom",
 			"summary": "A five-verse Sanskrit hymn praising Prajñāpāramitā as a goddess who is non-conceptual, unchanging, mother of the buddhas, and embodied in the ten perfections.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Prajñāpāramitā",
 			"editions": [
 				{
@@ -22094,7 +22044,7 @@
 			"titleDeva": "प्रतिमालक्षणविवरणम्",
 			"englishTitle": "Explanation of the Characteristics of Images",
 			"summary": "A prose commentary on the Samyaksaṃbuddhabhāṣitapratimālakṣaṇa setting out the tāla and aṅgula proportions, facial shapes, and iconographic features of buddhas, bodhisattvas, goddesses, and wrathful deities.",
-			"category": "sciences/silpa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:316",
@@ -22318,7 +22268,7 @@
 			"title": "Pratisarākalpadhāraṇī",
 			"englishTitle": "The Ritual Dhāraṇī of Pratisarā",
 			"summary": "A short Sanskrit dhāraṇī presented as a vidyādhara ritual procedure, opening with homage to the Three Jewels and Śākyamuni and invoking the multi-armed goddess Pratisarā through mantras and epithets for protection against enemies, spirits, illness, and karmic obstacles.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_pratisarAkalpadhAraNI",
@@ -22340,7 +22290,7 @@
 			"titleDeva": "प्रतिसरास्तोत्रम्",
 			"englishTitle": "Hymn to Pratisarā",
 			"summary": "A fifteen-verse Sanskrit hymn to the protective goddess Pratisarā, attributed by its colophon to the Bhadrakalpāvadāna and spoken by the unborn child in Yaśodharā's womb for protection from fire, poison, and enemies.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Pañcarakṣādevī",
 			"editions": [
 				{
@@ -22617,7 +22567,7 @@
 			"titleDeva": "प्रतीत्यसमुत्पादविभङ्गसूत्रम्",
 			"englishTitle": "The Discourse on the Analysis of Contingent Coarising",
 			"summary": "A short sūtra set at Jeta's Grove in Śrāvastī in which the Bhagavān states the general principle and twelve links of contingent coarising, then defines each link in turn from ignorance to ageing and death.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_pratItyasamutpAdavibhaGgasUtra",
@@ -22785,7 +22735,7 @@
 			"titleDeva": "रक्षाकरस्तवः",
 			"englishTitle": "Hymn of the Maker of Protection",
 			"summary": "A fifteen-verse Sanskrit hymn of praise and supplication to the bodhisattva Avalokiteśvara as Lokanātha and Lokanāyaka, combining confession of wrongdoing with pleas for protection in Nepal and in the cycle of rebirth.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -22887,7 +22837,7 @@
 			"title": "Rāṣṭrapālasūtra",
 			"englishTitle": "The Discourse on Rāṣṭrapāla",
 			"summary": "Fragmentary remains of an early Āgama discourse in which the householder's son Rāṣṭrapāla fasts for his parents' leave to go forth and later turns aside his family's wealth, his former wives, and King Kauravya's questions.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_rASTrapAlasUtra",
@@ -23232,7 +23182,7 @@
 			"titleDeva": "रत्नमालास्तोत्रम्",
 			"englishTitle": "Garland of Jewels Hymn",
 			"summary": "A twenty-five-verse Sanskrit hymn to Lokeśvara (Avalokiteśvara), attributed in its heading and final verse to Vanaratna, praising his compassionate manifestations and emanation of cosmic deities.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -23283,7 +23233,7 @@
 			"title": "Ratnamālāvadāna",
 			"englishTitle": "A Garland of Precious Gems",
 			"summary": "A Sanskrit verse collection of thirty-eight avadāna tales, framed as King Aśoka questioning the elder Upagupta on the fruits of action and Mahāyāna practice, closing with the observance of Vasudhārā.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_ratnamAlAvadAna",
@@ -23436,7 +23386,7 @@
 			"titleDeva": "रूपस्तवः",
 			"englishTitle": "Hymn to the Form",
 			"summary": "A twenty-four-verse Sanskrit hymn praising the bodily form and features of the Ten-Powered One, closing with a promise of release for those who recite it and a colophon naming Avalokiteśvara.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -23489,7 +23439,7 @@
 			"englishTitle": "Illumination of the Varieties of Words",
 			"summary": "A Sanskrit verse dictionary by Maheśvara in four sections, listing words that occur with variant spellings, alternating b and v, differing sibilants, or multiple grammatical genders.",
 			"author": "Maheśvara",
-			"category": "sciences/vyakarana",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:807",
@@ -23569,7 +23519,7 @@
 			"title": "Sabhikasaugataśāsanapravrajyāvratacaraṇaparivarta",
 			"englishTitle": "Chapter on Sabhika's Taking Up the Observance of Going Forth in the Buddha's Teaching",
 			"summary": "A Sanskrit verse avadāna framed by Upagupta and King Aśoka, recounting the birth and upbringing of the debater Sabhika, his encounter with the Buddha at the Deer Park in Vārāṇasī, Uttara's definitions of religious titles, and Sabhika's going forth.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_sabhikasaugatazAsanapravrajyAvratacaraNaparivarta",
@@ -23591,7 +23541,7 @@
 			"titleDeva": "षडभिज्ञस्तोत्रम्",
 			"englishTitle": "Hymn to the One of Six Experiential Understandings",
 			"summary": "A seven-verse Sanskrit hymn in anuṣṭubh metre praising the Buddha as perfected in the marks of the six sense bases and gone to the far shore of the six perfections, promising liberation to those who recite it three times a day.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Sarvatathāgata",
 			"editions": [
 				{
@@ -24110,7 +24060,7 @@
 			"titleDeva": "षड्गतिकारिकाः",
 			"englishTitle": "Verses on the Six Destinies",
 			"summary": "A ninety-five-verse Sanskrit treatise divided into six sections, attributed to Aśvaghoṣa and drawn from the Saddharmasmṛtyupasthāna, mapping good and bad actions to the six destinies (hells, animals, hungry ghosts, humans, asuras, and gods).",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "dsbc:858",
@@ -24191,7 +24141,7 @@
 			"titleDeva": "षड्गतिस्तोत्रम्",
 			"englishTitle": "Hymn of the Six Destinies",
 			"summary": "A six-verse Sanskrit hymn of praise addressed to Avalokiteśvara as the compassionate one, closing with a verse naming Śaṃkhakarma as composer and promising a heavenly dwelling to diligent reciters.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -24317,7 +24267,7 @@
 			"titleDeva": "शाक्यसिंहस्तोत्रम्",
 			"englishTitle": "Hymn to the Lion of the Śākyas (Composed by Brahmā)",
 			"summary": "A nine-verse Sanskrit hymn praising Śākyamuni under the title Śākyasiṃha, framed as spoken by the god Brahmā and closing with the benefits of reciting it before the Buddha.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -24355,7 +24305,7 @@
 			"titleDeva": "शाक्यसिंहस्तोत्रम्",
 			"englishTitle": "Hymn to the Lion of the Śākyas (Drawn from the Chandomṛta)",
 			"summary": "A nine-verse Sanskrit hymn praising Śākyamuni while weaving the names of classical Sanskrit metres into the verses, framed as an extract from a work called the Chandomṛta.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -24393,7 +24343,7 @@
 			"titleDeva": "शाक्यसिंहस्तोत्रम्",
 			"englishTitle": "Hymn to the Lion of the Śākyas (Drawn from the Durgatipariśodhana)",
 			"summary": "A fourteen-verse Sanskrit tantric hymn praising Śākyasiṃha, eight uṣṇīṣa deities, offering goddesses, door-guardians, bodhisattvas, and directional protectors, excerpted from the Sarvadurgatipariśodhana Tantra.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -24431,7 +24381,7 @@
 			"titleDeva": "शाक्यसिंहस्तोत्रम्",
 			"englishTitle": "Hymn to the Lion of the Śākyas (Composed by the Nine Planets)",
 			"summary": "A ten-verse Sanskrit hymn praising Śākyamuni's qualities and life from his birth in the Śākya clan to his teaching in the Deer Park, attributed to the nine planets and promising freedom from planetary illness to those who recite it.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -24469,7 +24419,7 @@
 			"titleDeva": "शाक्यसिंहस्तोत्रम्",
 			"englishTitle": "Hymn to the Lion of the Śākyas (Composed by Śaṅkara)",
 			"summary": "A seven-verse Sanskrit hymn praising Śākyamuni as Śākyasiṃha, attributed to Śaṅkara (Hara) in the pañcacāmara metre and promising prosperity and rebirth in Sukhāvatī to those who recite it.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -24507,7 +24457,7 @@
 			"titleDeva": "शाक्यसिंहस्तोत्रम्",
 			"englishTitle": "Hymn to the Lion of the Śākyas (Composed by Surapati)",
 			"summary": "A nine-verse Sanskrit hymn praising Śākyamuni as Śākyasiṃha, framed as composed by Surapati (Indra) in the sragdharā metre, recounting episodes from his descent from Tuṣita to his defeat of Māra and promising protection and happiness to reciters.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -24559,7 +24509,7 @@
 			"titleDeva": "शाक्यसिंहस्तोत्रम्",
 			"englishTitle": "Hymn to the Lion of the Śākyas (Composed by Viṣṇu)",
 			"summary": "An eleven-verse Sanskrit hymn praising Śākyamuni as Śākyasiṃha, framed as composed by Viṣṇu (Mādhava) in the bhujaṅgaprayāta metre, honouring his perfections, defeat of Māra, and teachings and promising protection and rebirth in Sukhāvatī.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -24597,7 +24547,7 @@
 			"titleDeva": "शाक्यसिंहस्तोत्रम्",
 			"englishTitle": "Hymn to the Lion of the Śākyas (Composed by Yaśodharā)",
 			"summary": "An eighteen-verse Sanskrit hymn praising Śākyamuni as Śākyasiṃha, framed as Yaśodharā pointing out her son Rāhula's father and recounting key episodes of his life from Lumbinī to his first teaching in the Deer Park.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -25338,7 +25288,7 @@
 			"title": "*Saṃbādhāvakāśasūtra",
 			"summary": "The opening portion of a Sanskrit discourse on the six recollections, presenting the complete recollection of the Buddha and the first half of the recollection of the Dharma.",
 			"author": "unknown (sūtra)",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "iriab:sambadhavakasasutra-schoyen-fragment",
@@ -25628,7 +25578,7 @@
 			"englishTitle": "An Analysis of the Constructed and the Unconstructed",
 			"summary": "A surviving Sanskrit fragment of chapters 29 and 30 from Daśabalaśrīmitra's thirty-five-chapter compendium, setting out explanations of a buddha's qualities alongside the thirty-two major and eighty minor physical characteristics of a great person.",
 			"author": "Daśabalaśrīmitra",
-			"category": "sastra/sastra-other",
+			"category": "sastra/lekha",
 			"editions": [
 				{
 					"ref": "iriab:samskrtasamskrtaviniscaya-cambridge-fragment",
@@ -25814,7 +25764,7 @@
 			"titleDeva": "सम्यक्सम्बुद्धभाषितं प्रतिमालक्षणम्",
 			"englishTitle": "Characteristics of Images Spoken by the Perfectly Awakened Buddha",
 			"summary": "A sūtra-framed Sanskrit iconometric treatise in prose and fifty-four verses setting out the finger-width (aṅgula) proportions, bodily marks, facial shapes, and gaze for images of buddhas, bodhisattvas, and other beings.",
-			"category": "sciences/silpa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "gretil:sa_samyaksaMbuddhabhASitaM-pratimAlakSaNam",
@@ -25881,7 +25831,7 @@
 			"title": "Saṃyuktāgama",
 			"englishTitle": "The Connected Discourses (Parivrājakasaṃyukta, Sūtras 966–972)",
 			"summary": "Seven discourses from the Parivrājakasaṃyukta section of the Saṃyuktāgama (corresponding to Chinese SĀ 966–972), recording exchanges with non-Buddhist renunciants on views, the undeclared questions, feelings, rival claims, and three truths of the brahmins.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_saMyuktAgama-966-972-according-to-the-chinese-canon",
@@ -25938,7 +25888,7 @@
 			"titleDeva": "सङ्गीतमालिका",
 			"englishTitle": "Garland of Songs",
 			"summary": "A modern Sanskrit devotional song cycle in four sections by Jatindra Bimal Chaudhuri praising Yaśodharā, recounting her birth and wedding, and praying for peace and brotherhood in the modern world.",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "dsbc:848",
@@ -26019,7 +25969,7 @@
 			"titleDeva": "षण्मुखी धारणी",
 			"englishTitle": "The Dhāraṇī of the Six Gates",
 			"summary": "A short Mahāyāna dhāraṇī sūtra in which the Bhagavān teaches bodhisattvas six aspirations—the \"six gates\"—along with a purifying formula and the benefit of reciting it day and night.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "dsbc:19",
@@ -26055,7 +26005,7 @@
 			"title": "Sanskrit fragments from the Stein and Hoernle collections, British Library, London: northern and southern Silk Road",
 			"summary": "Eighty newly identified Sanskrit passages from the northern and southern Silk Road, spanning Vinaya, Āgama, Udānavarga, hymns of Mātṛceṭa, and Mahāyāna sūtras, with thirty-nine transliterated texts.",
 			"author": "various",
-			"category": "other/miscellaneous",
+			"category": "other/modern",
 			"editions": [
 				{
 					"ref": "iriab:sanskrit-fragments-stein-hoernle-british-library-wille",
@@ -26076,7 +26026,7 @@
 			"title": "Sanskrit Fragments in the Hirayama Collection",
 			"summary": "Nine damaged Sanskrit manuscript fragments from the Bāmiyān Valley, two from the Samādhirājasūtra and seven unidentified doctrinal, narrative, monastic, and colophon pieces.",
 			"author": "Various (fragments)",
-			"category": "other/miscellaneous",
+			"category": "other/modern",
 			"editions": [
 				{
 					"ref": "iriab:hirayama-collection-sanskrit-fragments",
@@ -26098,7 +26048,7 @@
 			"titleDeva": "सप्तबुद्धस्तोत्रम्",
 			"englishTitle": "Hymn to the Seven Buddhas",
 			"summary": "A nine-verse Sanskrit hymn paying homage in turn to the seven Buddhas of the past—from Vipaśyin to Śākyamuni—and the future Buddha Maitreya, naming their birthplaces, families, lifespans, and trees of awakening, and dedicating the merit to release.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Saptabuddha",
 			"editions": [
 				{
@@ -26150,7 +26100,7 @@
 			"titleDeva": "सप्तजिनस्तवः",
 			"englishTitle": "Hymn to the Seven Victors",
 			"summary": "A nine-verse Sanskrit hymn praising the seven Buddhas of the past—from Vipaśyin to Śākyamuni—together with the future Buddha Maitreya in the Tuṣita heaven, and dedicating the merit to the freedom from affliction of all beings.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Saptabuddha",
 			"editions": [
 				{
@@ -26188,7 +26138,7 @@
 			"titleDeva": "सप्ताक्षरस्तोत्रम्",
 			"englishTitle": "Hymn of Seven Syllables",
 			"summary": "An eight-verse Sanskrit hymn to Avalokiteśvara as Lokanātha, opening with homage to Lokanātha, Matsyendra, and Viṣṇu, praising him as giver of release and awakening, protector from spirits and serpents, and crowned with Amitābha, alongside homage to four buddha-consorts.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -26291,7 +26241,7 @@
 			"titleDeva": "सप्तविधानुत्तरस्तोत्रम्",
 			"englishTitle": "Hymn of the Sevenfold Supreme Worship",
 			"summary": "A twelve-verse Sanskrit hymn in praise of Avalokiteśvara as Lokanātha, describing his appearance, protective forms, and saving qualities, and dedicating the merit of this sevenfold worship towards Sukhāvatī.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Avalokiteśvara",
 			"editions": [
 				{
@@ -26343,7 +26293,7 @@
 			"titleDeva": "शारदाष्टकस्तोत्रम्",
 			"englishTitle": "Eight-Verse Hymn to Śāradā",
 			"summary": "An eight-verse Sanskrit hymn bowing to the goddess Śāradā (also called Bhāratī), depicting her white form, swan mount, vīṇā, crystal rosary, and golden book, and praising her as remover of delusion and giver of happiness, worldly goods, and release.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Bhagavatī",
 			"editions": [
 				{
@@ -26608,7 +26558,7 @@
 			"title": "Śārdūlakarṇāvadāna",
 			"englishTitle": "The Story of Śārdūlakarṇa",
 			"summary": "The thirty-third narrative of the Divyāvadāna, pairing the present story of Ānanda and the Mātaṅga girl Prakṛti with a past-life dialogue in which King Triśaṅku challenges the caste system and expounds astronomy, timekeeping, and divination to Puṣkarasārin.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "titus:sardulak",
@@ -26841,7 +26791,7 @@
 			"title": "Sarvajñatākāradhāraṇī",
 			"englishTitle": "The Dhāraṇī of the Form of All-Knowing",
 			"summary": "A short Sanskrit dhāraṇī sūtra belonging to the opening of the Karuṇāpuṇḍarīkasūtra, in which Śākyamuni recounts how the past Buddha Candrottama bestowed the Sarvajñatākāra dhāraṇī upon Gaganamudra and teaches numbered dhāraṇī passages linked to the factors of awakening.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_sarvajJatAkAradhAraNI",
@@ -27090,7 +27040,7 @@
 			"englishTitle": "One Hundred Verses",
 			"summary": "A collection of 107 Sanskrit aphoristic verses (nīti) attributed to Vararuci, offering maxims on learning, character, friendship, governance, avoiding deceitful people, and turning toward the Dharma in the face of impermanence and death.",
 			"author": "Vararuci",
-			"category": "literature/niti",
+			"category": "verse/anthologies",
 			"editions": [
 				{
 					"ref": "gretil:sa_vararuci-zatagAthA",
@@ -27170,7 +27120,7 @@
 			"englishTitle": "Hymn in a Hundred and Fifty Verses",
 			"summary": "A thirteen-chapter devotional hymn of about one hundred and fifty verses by Mātṛceṭa praising the Buddha's freedom from faults, compassion, speech, teaching, skill in means, and final extinguishment.",
 			"author": "Mātṛceṭa",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -27311,7 +27261,7 @@
 			"title": "Ṣaṭpāramitāstotram",
 			"titleDeva": "षट्पारमितास्तोत्रम्",
 			"summary": "A six-verse Sanskrit hymn praising the Buddha through each of the six perfections—generosity, virtue, patience, vigour, mental disposition, and wisdom—chanted in Newar Buddhist daily worship.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Prajñāpāramitā",
 			"editions": [
 				{
@@ -27348,7 +27298,7 @@
 			"title": "Ṣaṭtriṃśatsaṃvarastutiḥ",
 			"titleDeva": "षट्त्रिंशत्संवरस्तुतिः",
 			"summary": "A thirty-seven-verse tantric hymn in the Cakrasaṃvara tradition praising Śrī Saṃvara, Vārāhī, the yoginīs, and the thirty-six forms of Saṃvara with their consorts across sacred sites, body parts, gates, and directions.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Cakrasaṃvara",
 			"editions": [
 				{
@@ -27400,7 +27350,7 @@
 			"titleDeva": "सत्त्वाराधनगाथा",
 			"englishTitle": "Verses on Propitiating Beings",
 			"summary": "Eleven Sanskrit verses spoken in the voice of the Buddha, teaching that acting with compassion towards beings is the true way to honour him because he attained awakening in dependence on beings.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -27597,7 +27547,7 @@
 			"title": "Satyasūtra",
 			"englishTitle": "The Discourse on the Truths",
 			"summary": "A very short sūtra set in Śrāvastī and addressed to bhikṣus, stating that all who rightly go forth with confidence do so for knowledge of the four realisations, exhorting intense effort with awareness and clear comprehension, and closing with a wish for protection and svāhā.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_satyasUtra",
@@ -27620,7 +27570,7 @@
 			"englishTitle": "Handsome Nanda",
 			"summary": "Aśvaghoṣa's eighteen-canto Sanskrit court epic (mahākāvya) telling of the Buddha's half-brother Nanda, who is drawn away from his wife Sundarī into the Saṅgha, struggles with desire, and attains liberation through systematic practice and insight.",
 			"author": "Aśvaghoṣa",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "gretil:sa_azvaghoSa-saundarAnanda-edmatsunami",
@@ -28190,7 +28140,7 @@
 			"titleDeva": "सितातपत्राधारणी",
 			"englishTitle": "The White Parasol",
 			"summary": "A Sanskrit dhāraṇī text set in the Trāyastriṃśa heaven in which a protective spell called the invincible Sitātapatrā issues from the Buddha's uṣṇīṣa to ward off spirits, illnesses, spells, and untimely death.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_sitAtapatrA",
@@ -28451,7 +28401,7 @@
 			"titleDeva": "स्रग्धरापञ्चकस्तोत्रम्",
 			"englishTitle": "Five-Verse Hymn in the Sragdharā Metre",
 			"summary": "A five-verse Sanskrit hymn in the sragdharā metre praising the primordial Ādibuddha, offering the speaker's accumulated merit and body, and naming the five Buddhas from Vairocana to Amoghasiddhi.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Pañcabuddha",
 			"editions": [
 				{
@@ -28760,7 +28710,7 @@
 			"titleDeva": "श्रीहेवज्रभट्टारकस्य चक्रविंशतिकास्तोत्र",
 			"englishTitle": "Twenty-Verse Hymn on the Circle of Śrī Hevajra",
 			"summary": "A twenty-verse Sanskrit hymn attributed to Saroruhapāda, saluting Hevajra in union with Nairātmyā, describing his eight-faced, sixteen-armed dancing form, and paying homage in turn to each of the eight goddesses of his maṇḍala before a closing dedication of merit.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Hevajra",
 			"editions": [
 				{
@@ -28798,7 +28748,7 @@
 			"titleDeva": "श्रीहेवज्रस्य गुणस्रग्धरानामस्तुतिः",
 			"englishTitle": "Hymn Named Garland of Qualities to Śrī Hevajra",
 			"summary": "A thirty-four-verse Sanskrit hymn in sragdharā metre attributed to Śūnyasamādhivajra, praising Hevajra's wrathful form, five wisdoms, and three bodies, the protection and attainments gained through devotion, and the dedication of merit so all beings become Heruka.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Hevajra",
 			"editions": [
 				{
@@ -28917,7 +28867,7 @@
 			"titleDeva": "आर्यश्रीमहादेवीव्याकरणम्",
 			"englishTitle": "The Prophecy of the Glorious Great Goddess",
 			"summary": "A discourse set in Sukhāvatī in which the Buddha tells Avalokiteśvara of the goddess Śrī Mahādevī's past roots of virtue, prophesies her future buddhahood, and teaches thirty-six tathāgata names, her one hundred and eight names, and mantras.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_zrImahAdevIvyAkaraNa",
@@ -29129,7 +29079,7 @@
 			"title": "Stūpalakṣaṇakārikāvivecana",
 			"englishTitle": "Commentary on the Verses on the Characteristics of the Stūpa",
 			"summary": "A technical Sanskrit work on the design, proportions, and symbolism of the Buddhist stūpa, combining verses attributed to the Lokottaravāda teacher Bhadravyūha, a prose list of doctrinal correspondences, and a prose commentary.",
-			"category": "sciences/silpa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "gretil:sa_stUpalakSaNakArikAvivecana",
@@ -29150,7 +29100,7 @@
 			"title": "Subhāṣitaratnakaraṇḍakathā",
 			"englishTitle": "Discourses Forming a Casket of Jewels of Fine Sayings",
 			"summary": "A Sanskrit verse treatise of twenty-seven short discourses—attributed in its closing colophon to ācārya Śūra—urging hearers to cultivate merit, generosity, shrine devotion, and the six perfections.",
-			"category": "literature/niti",
+			"category": "verse/anthologies",
 			"editions": [
 				{
 					"ref": "gretil:sa_subhASitaratnakaraNDakathA",
@@ -29171,7 +29121,7 @@
 			"title": "Subodhālaṅkāraḥ",
 			"englishTitle": "The Subodhālaṅkāra",
 			"summary": "A five-chapter Pāli verse treatise on poetics (alaṅkāra), attributed to Saṅgharakkhita, covering literary faults, their resolution, poetic excellences, figures of meaning, and aesthetic sentiments, paired here with a Sanskrit rendering.",
-			"category": "sciences/alamkara",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:103",
@@ -29206,7 +29156,7 @@
 			"titleDeva": "सुधनकुमारावदानम्",
 			"englishTitle": "The Story of Prince Sudhana",
 			"summary": "A prose-and-verse avadāna from the Mūlasarvāstivāda tradition in which the Buddha recounts his past life as Prince Sudhana, illustrating righteous rule, the conditions for conception, and how resolute vigour and generosity serve as requisites toward awakening.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "wikisource:an-96-debya-awadan-iast",
@@ -29495,7 +29445,7 @@
 			"title": "Sumāgadhāvadāna",
 			"englishTitle": "The Story of Sumāgadhā",
 			"summary": "An avadāna set in Śrāvastī and Puṇḍravardhana about Anāthapiṇḍada’s daughter Sumāgadhā, who invites the Buddha and nineteen senior disciples to her husband’s city, followed by the past story of King Kṛkin’s ten dreams and a teaching on dark, bright, and mixed actions.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_sumAgadhAvadAna",
@@ -29624,7 +29574,7 @@
 			"englishTitle": "Hymn of the Good Dawn",
 			"summary": "A Sanskrit dawn hymn attributed to King Śrīharṣa that praises the Buddha as awake in knowledge while gods, world-guardians, and sages sleep in desire and ignorance, closing with verses on ageing, death, and daily homage to the Three Jewels.",
 			"author": "Śrīharṣadeva",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -29883,7 +29833,7 @@
 			"title": "Suvarṇavarṇāvadāna",
 			"englishTitle": "The Story of Suvarṇavarṇa",
 			"summary": "A Sanskrit avadāna set after Mahākāśyapa's final extinguishment, telling how the golden-hued merchant's son Suvarṇavarṇa is falsely condemned for murder, rescued by Ānanda, and shown the past deeds behind his fortune and ordeal.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_suvarNavarNAvadAna",
@@ -30062,7 +30012,7 @@
 		{
 			"title": "Svāgatasūtra",
 			"summary": "A short Sanskrit sūtra in seven sections in which the Bhagavān welcomes the bhikṣus, notes the rarity of a fully endowed human birth and the appearance of a Buddha, and teaches contingent coarising.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_svAgatasUtra",
@@ -30149,7 +30099,7 @@
 			"titleDeva": "श्वानस्तवकाव्यम्",
 			"englishTitle": "Poem in Praise of the Dog",
 			"summary": "A Sanskrit poem of fifty-five verses by Davuldeṇa Jñāneśvara, in which a destitute and dying master praises the loyalty and gratitude of his dog and wishes it release in extinguishment.",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "dsbc:747",
@@ -30230,7 +30180,7 @@
 			"titleDeva": "स्वप्नाध्याय",
 			"englishTitle": "Chapter on Dreams",
 			"summary": "A short Sanskrit verse treatise on dream omens, opening with homage to the Buddha and attributed to Bṛhaspati, which matches dream times and images to future outcomes.",
-			"category": "sciences/jyotisa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:770",
@@ -30311,7 +30261,7 @@
 			"titleDeva": "स्वस्त्ययनगाथा",
 			"englishTitle": "Verses of Well-being",
 			"summary": "A seventeen-verse Sanskrit blessing invoking the truth of the Buddha, Dharma, and community for protection from human and non-human harm, closely paralleling the Mahāvastu and the Pāli Ratanasutta.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "dsbc:788",
@@ -30392,7 +30342,7 @@
 			"titleDeva": "स्वयम्भूपुराण",
 			"englishTitle": "The Svayambhū Purāṇa",
 			"summary": "A ten-chapter Sanskrit chronicle of the Newar Buddhist tradition recounting the arising of the self-existent Svayambhū light in the Kathmandu Valley, the draining of its primordial lake by Mañjuśrī, and the sacred sites and royal legends of Nepal.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_svayaMbhupurANa",
@@ -30457,7 +30407,7 @@
 			"titleDeva": "स्वयंभूस्तवः",
 			"englishTitle": "Praise of Svayambhū",
 			"summary": "A seven-verse Sanskrit hymn praising Svayambhū as the luminous, all-pervading ground of buddhas, bodhisattvas, and Vedic deities alike, attributed in its closing verse and colophon to the Four Great Kings.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Svayambhū",
 			"editions": [
 				{
@@ -30495,7 +30445,7 @@
 			"titleDeva": "स्वयम्भूस्तोत्रम्",
 			"englishTitle": "Hymn to Svayambhū",
 			"summary": "A six-verse Sanskrit hymn praising Svayambhū, the self-arisen Buddha atop the lotus in the Kathmandu Valley, attributed in its colophon to Śikhin and said to be extracted from the Bṛhatsvayambhūpurāṇa.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Svayambhū",
 			"editions": [
 				{
@@ -30532,7 +30482,7 @@
 			"title": "Synonym lexicon similar to the Amarakośa",
 			"summary": "A fragmentary Sanskrit verse lexicon of synonyms grouped by topic in śloka metre, giving each headword in the genitive after its synonyms and showing close parallels to the Amarakośa.",
 			"author": "Anonymous (lexicon)",
-			"category": "sciences/vyakarana",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "iriab:synonym-lexicon-amarakosa-like-schoyen",
@@ -30554,7 +30504,7 @@
 			"titleDeva": "आर्यताराष्टोत्तरशतनामस्तोत्रम्",
 			"englishTitle": "The Hundred and Eight Names of Tārā",
 			"summary": "A Sanskrit hymn of the hundred and eight names of Tārā, taught by Avalokiteśvara on Mount Potalaka in reply to Vajrapāṇi's question about freeing beings from cyclic existence, followed by verses on the benefits of recitation.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Āryatārā",
 			"editions": [
 				{
@@ -30650,7 +30600,7 @@
 			"titleDeva": "आर्यतारास्रग्धरास्तोत्रम्",
 			"englishTitle": "Hymn to Tārā in Sragdharā Metre",
 			"summary": "A thirty-seven-verse Sanskrit hymn to Tārā in the sragdharā metre, attributed to the Kashmiri bhikṣu Sarvajñamitra, combining a devotee's plea for rescue from dissatisfaction with praise of Tārā's protection from worldly dangers and varied forms.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Āryatārā",
 			"editions": [
 				{
@@ -30716,7 +30666,7 @@
 			"titleDeva": "आर्यतारास्तुतिः",
 			"englishTitle": "Praise of Tārā",
 			"summary": "A ten-verse Sanskrit hymn to the goddess Tārā, attributed to the teacher Candradāsa, praising her compassion and describing how devotion to her rescues beings from worldly dangers and transforms wretchedness into prosperity.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Āryatārā",
 			"editions": [
 				{
@@ -31849,7 +31799,7 @@
 			"titleDeva": "त्रिरत्नसौन्दर्यगाथा",
 			"englishTitle": "Verses on the Beauty of the Three Jewels",
 			"summary": "Sundarānanda's Sanskrit poem in ornate metres opening with homage to the Three Jewels and narrating the Gorkha conquest of Nepal under Pṛthvīnārāyaṇa Śāha and the reigns of his successors down to Rājendra Vikrama Śāha.",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "dsbc:811",
@@ -32127,7 +32077,7 @@
 			"title": "Udānavarga",
 			"englishTitle": "Chapters of Inspired Utterances",
 			"summary": "A Sarvāstivāda and Mūlasarvāstivāda verse anthology in thirty-three topical chapters, opening with impermanence and closing with the brahmin, paralleling the Pāli Dhammapada and Udāna.",
-			"category": "sutra/agama",
+			"category": "verse/anthologies",
 			"editions": [
 				{
 					"ref": "gretil:sa_udAnavarga",
@@ -32439,7 +32389,7 @@
 			"title": "Upoṣadhāvadāna",
 			"titleDeva": "उपोषधावदानम्",
 			"summary": "An incomplete Sanskrit verse account of the monthly Upoṣadha observance in which Upagupta tells King Aśoka how the Buddha instructed the brahmin Vasiṣṭha to replace his hundred-year fast with the eight-day Lokeśvara rite.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "wikisource:an-97-uposadh-badhan-iast",
@@ -32477,7 +32427,7 @@
 			"title": "Uṣṇīṣavijayā Dhāraṇī",
 			"englishTitle": "The Uṣṇīṣavijayā Dhāraṇī",
 			"summary": "A Sanskrit recitation formula invoking the buddhas for purification, long life, protection from lower rebirths, and an adamantine body, preserved in Nepalese, Uyghur woodblock, and enlarged Yüan recensions.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "iriab:usnisavijaya-dharani-nepal",
@@ -32774,7 +32724,7 @@
 			"titleDeva": "वागीश्वरवर्णनास्तोत्रम्",
 			"englishTitle": "Hymn Describing Vāgīśvara",
 			"summary": "A six-verse Sanskrit hymn of praise to Vāgīśvara (\"Lord of Speech\", an epithet of Mañjuśrī), extolling his learning, virtues, and four-armed iconographic form.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Vāgīśvara",
 			"editions": [
 				{
@@ -32812,7 +32762,7 @@
 			"titleDeva": "वाग्वाणीस्तोत्रम्",
 			"englishTitle": "Hymn to Vāgvāṇī",
 			"summary": "A nine-verse Sanskrit hymn with a closing mantra in praise of the goddess Sarasvatī (Vāgvāṇī), framed as a dialogue in which Bṛhaspati asks for divine knowledge and receives her promise of eloquence and wisdom for reciters.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Bhagavatī",
 			"editions": [
 				{
@@ -33016,7 +32966,7 @@
 			"titleDeva": "वज्रदेवीस्तोत्रम्",
 			"englishTitle": "Hymn to the Vajra Goddess",
 			"summary": "A twenty-verse Sanskrit hymn of praise to Vajrayoginī, also addressed as Vajravārāhī and Vajradevī, describing her appearance, ornaments, and spiritual gifts, and attributed in its colophon to Ācārya Nāgārjuna.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrayoginī",
 			"editions": [
 				{
@@ -33068,7 +33018,7 @@
 			"titleDeva": "वज्रमहाकालस्तोत्रम्",
 			"englishTitle": "Hymn to Vajramahākāla",
 			"summary": "A nine-verse Sanskrit hymn praising the wrathful protector Mahākāla as Kṣetrapāla, filled with seed-syllables and fierce charnel-ground imagery, and attributed in its heading to Ācārya Nāgārjuna.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Mahākāla",
 			"editions": [
 				{
@@ -33120,7 +33070,7 @@
 			"titleDeva": "वज्रपाणिनामाष्टोत्तरशतस्तोत्रम्",
 			"englishTitle": "Hymn of the One Hundred and Eight Names of Vajrapāṇi",
 			"summary": "A twenty-one-verse Sanskrit hymn reciting one hundred and eight names of Vajrapāṇi, structured around the sixteen vajra-bodhisattvas of the Vajradhātu maṇḍala and closing with dedication and promised fruit of recitation.",
-			"category": "stotra/stotra-bodhisattva",
+			"category": "verse/stotra-bodhisattva",
 			"section": "Vajrapāṇi",
 			"editions": [
 				{
@@ -33308,7 +33258,7 @@
 			"titleDeva": "वज्रसत्त्वस्तोत्रम्",
 			"englishTitle": "Hymn to Vajrasattva",
 			"summary": "An eight-verse Sanskrit devotional hymn praising Vajrasattva alongside Lokanātha (Amoghapāśa), Śākyasiṃha, Tārā, and the female wisdom deities.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrasattva",
 			"editions": [
 				{
@@ -33346,7 +33296,7 @@
 			"titleDeva": "वज्रसत्त्वस्तुतिः",
 			"englishTitle": "Praise of Vajrasattva",
 			"summary": "A five-verse Sanskrit hymn in which all the tathāgatas praise Mahāvajrasattva as Yamāri, the vajra nature of four defilements and the lord of the maṇḍala.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrasattva",
 			"editions": [
 				{
@@ -33466,7 +33416,7 @@
 			"englishTitle": "The Diamond-Pointed Needle",
 			"summary": "A fifty-three-verse polemical treatise, attributed to Aśvaghoṣa, arguing from Brahmanical scriptures that brahminhood rests on virtue and conduct rather than birth or lineage.",
 			"author": "Aśvaghoṣa (attrib.)",
-			"category": "sastra/sastra-other",
+			"category": "sastra/lekha",
 			"editions": [
 				{
 					"ref": "gretil:sa_azvaghoSa-vajrasUcI",
@@ -33582,7 +33532,7 @@
 			"titleDeva": "आर्यवज्रविदारणा नाम धारणी",
 			"englishTitle": "Vajra Conqueror",
 			"summary": "A short dhāraṇī text in which Vajrapāṇi, empowered by the Buddha, proclaims protective incantations followed by verses on their benefits and a water-ablution rite.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_vajravidAraNAdhAraNI",
@@ -33647,7 +33597,7 @@
 			"titleDeva": "वज्रविलासिनीसाधनास्तवः",
 			"englishTitle": "Praise Concerning the Sādhana of Vajravilāsinī",
 			"summary": "A seven-verse Sanskrit hymn expressing the yogic practice of Vajravilāsinī, a form of Vajrayoginī, through symbolic imagery of sun, moon, lotus, and four inner stages culminating in the innate state.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrayoginī",
 			"editions": [
 				{
@@ -33685,7 +33635,7 @@
 			"titleDeva": "वज्रविलासिनीस्तोत्रम्",
 			"englishTitle": "Hymn to Vajravilāsinī",
 			"summary": "A twenty-two-verse rhymed Sanskrit hymn to Vajrayoginī (Vajravārāhī), attributed to Vibhūticandra, combining praise of her form and union with Saṃvara, confession of wrongs, and prayer for release.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrayoginī",
 			"editions": [
 				{
@@ -33818,7 +33768,7 @@
 			"title": "Vajrayoginīpraṇāmaikaviśikā",
 			"englishTitle": "Twenty-One Verses of Homage to Vajrayoginī",
 			"summary": "A twenty-one-verse Sanskrit hymn paying homage to Vajrayoginī, praising her non-dual nature, iconographic forms, and identification with the perfection of wisdom and various goddesses.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrayoginī",
 			"editions": [
 				{
@@ -33841,7 +33791,7 @@
 			"titleDeva": "वज्रयोगिन्याः पिण्डार्थस्तुतिः",
 			"englishTitle": "Hymn on the Condensed Meaning of Vajrayoginī",
 			"summary": "A sixteen-verse Sanskrit hymn attributed to Virūpa that praises the three-bodied Vajrayoginī through her epithets, non-dual and yogic symbolism, and spiritual accomplishments.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrayoginī",
 			"editions": [
 				{
@@ -33893,7 +33843,7 @@
 			"titleDeva": "वज्रयोगिन्याः स्तुतिप्रणिधानम्",
 			"englishTitle": "Praise and Aspiration to Vajrayoginī",
 			"summary": "A twenty-three-verse Sanskrit hymn and aspirational prayer attributed to Virūpa that describes a visualisation of the self-decapitated, three-bodied Vajrayoginī and asks for her favour and awakening.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vajrayoginī",
 			"editions": [
 				{
@@ -33945,7 +33895,7 @@
 			"titleDeva": "वाङ्मण्डलनमस्कारश्लोकाः",
 			"englishTitle": "Verses of Homage to the Speech Maṇḍala",
 			"summary": "Twenty verses of homage to the eight mother goddesses of the speech maṇḍala—led by Carcikā—and their attendant petal yoginīs and consonant-born gate-platform goddesses.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"editions": [
 				{
 					"ref": "dsbc:745",
@@ -34026,7 +33976,7 @@
 			"englishTitle": "The Praise of the Praiseworthy",
 			"summary": "A twelve-chapter hymn of praise to the Buddha by Mātṛceṭa, comprising nearly four hundred verses on his speech, knowledge, powers, physical marks, and the world's condition after his final extinguishment.",
 			"author": "Mātṛceṭa",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"editions": [
 				{
 					"ref": "bdrc:P7ADD2815",
@@ -34118,7 +34068,7 @@
 			"title": "Vasantatilakāstutiḥ",
 			"englishTitle": "Praise of Vasantatilakā",
 			"summary": "A four-verse Sanskrit hymn in sragdharā metre addressing Heruka and Herukī within the channels and wheels of the yogic body, also quoted in Vanaratna's Rahasyadīpikā commentary on the Vasantatilakā.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Cakrasaṃvara",
 			"editions": [
 				{
@@ -34141,7 +34091,7 @@
 			"titleDeva": "वसुधाराधारणी",
 			"englishTitle": "The Dhāraṇī of Vasudhārā",
 			"summary": "A dhāraṇī sūtra in which the Buddha, staying at Kauśāmbī, teaches the householder Sucandra the Vasudhārādhāraṇī—with its mantras, protective benefits, and worship instructions—for relief from poverty and illness.",
-			"category": "sutra/dharani",
+			"category": "tantra/dharani",
 			"editions": [
 				{
 					"ref": "gretil:sa_vasudhArAdhAraNI",
@@ -34220,7 +34170,7 @@
 			"titleDeva": "वसुधारानामधारणीस्तोत्रम्",
 			"englishTitle": "Hymn of the Names and Dhāraṇī of Vasudhārā",
 			"summary": "A twenty-four-verse Sanskrit hymn praising the goddess Vasudhārā through her hundred and eight names, identifying her with the perfections and wisdom, and promising worldly and spiritual benefits to those who recite them.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vasudhārā",
 			"editions": [
 				{
@@ -34271,7 +34221,7 @@
 			"title": "Vasudhārāstotram",
 			"englishTitle": "Hymn of Praise to Vasudhārā",
 			"summary": "A four-verse Sanskrit hymn of homage to Vasudhārā, excerpted from the Śrīvasudhārākalpa, praising her for dispelling poverty and granting abundance and refuge.",
-			"category": "stotra/stotra-deity",
+			"category": "verse/stotra-deity",
 			"section": "Vasudhārā",
 			"editions": [
 				{
@@ -34316,7 +34266,7 @@
 			"titleDeva": "विद्याक्षरस्तोत्रम्",
 			"englishTitle": "Hymn of the Knowledge Syllables",
 			"summary": "A seven-verse Sanskrit hymn paying homage to the five Tathāgatas—each with its seed syllable, colour, direction, mount, and gesture—followed by four goddesses in the intermediate directions and Vajrasattva at the centre of the shrine.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Caityabhaṭṭāraka",
 			"editions": [
 				{
@@ -34353,7 +34303,7 @@
 			"title": "Vidyāsthānopamasūtra",
 			"englishTitle": "Discourse on the Comparison with the Branches of Knowledge",
 			"summary": "A short sūtra set at Śrāvastī in which the Buddha contrasts worldly skills and branches of knowledge—which cannot end dissatisfaction—with the four realisations and the eightfold path taught by Tathāgatas.",
-			"category": "sutra/agama",
+			"category": "sutra/early-discourses",
 			"editions": [
 				{
 					"ref": "gretil:sa_vidyAsthAnopamasUtra",
@@ -34548,7 +34498,7 @@
 			"title": "Vikramāraccivaibhavam",
 			"titleDeva": "विक्रमारच्चिवैभवम्",
 			"summary": "A modern Sanskrit poem by Śāntibhikṣu Śāstrin recounting the life of the Sri Lankan physician Gabriel Perera Wickramarachchi, from his birth in Neduṅgamūva and medical studies in Calcutta to his founding of the Ayurvedic school at Gampaha.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Paṇḍita",
 			"editions": [
 				{
@@ -35181,7 +35131,7 @@
 			"title": "Viśeṣastava",
 			"titleDeva": "विशेषस्तव",
 			"summary": "A Sanskrit hymn in seventy-eight verses attributed in its colophon to Bhaṭṭa Rādhasvāmin, praising the Buddha as superior to Brahmanical deities, epic figures, and rival teachers on grounds of conduct, compassion, and philosophy.",
-			"category": "stotra/stotra-buddha",
+			"category": "verse/stotra-buddha",
 			"section": "Śākyamuni",
 			"editions": [
 				{
@@ -35218,7 +35168,7 @@
 			"title": "Viśvantarāvadāna",
 			"englishTitle": "The Story of Prince Viśvantara",
 			"summary": "A Sanskrit prose-and-verse avadāna recounting the past life of the Buddha as Prince Viśvantara, who gives away his chariot, royal elephant, children, and wife for the sake of awakening and whose greedy recipient Jujjuka is identified as Devadatta.",
-			"category": "sutra/avadana",
+			"category": "narratives/avadana",
 			"editions": [
 				{
 					"ref": "gretil:sa_vizvantarAvadAna",
@@ -35240,7 +35190,7 @@
 			"titleDeva": "विश्वप्रकाशः",
 			"summary": "Maheśvara's Sanskrit verse lexicon of homonymous nouns and indeclinables, dated to Śaka 1033 (1111 CE) and arranged in two chapters by final consonant and syllable count.",
 			"author": "Maheśvara",
-			"category": "sciences/vyakarana",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "dsbc:815",
@@ -35322,7 +35272,7 @@
 			"englishTitle": "Praise in the Form of a Garland of Metres",
 			"summary": "A 154-verse hymn to Mañjuśrī by Jñānaśrīmitra that illustrates 150 Sanskrit metres by weaving each metre's name into the praise, accompanied by Śākyarakṣita's commentary.",
 			"author": "Jñānaśrīmitra",
-			"category": "sciences/alamkara",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "gretil:sa_jJAnazrImitra-vRttamAlAstuti",
@@ -35418,7 +35368,7 @@
 			"englishTitle": "The Story of Yaśodharā",
 			"summary": "A fifty-five-verse Sanskrit poem by Davuldeṇa Jñāneśvara Mahāsthavira portraying Yaśodharā's grief at Kapilavastu after Siddhārtha's departure, her exchanges with household and park attendants, and the park-keeper's account of his birth and youth.",
 			"author": "Davuldeṇa Jñāneśvara Mahāsthavira",
-			"category": "literature/kavya",
+			"category": "verse/kavya",
 			"editions": [
 				{
 					"ref": "gretil:sa_davuldeNa-jJAnezvara-mahAsthavira-yazodharAcarita",
@@ -35520,7 +35470,7 @@
 			"titleDeva": "योगशतकम्",
 			"englishTitle": "Hundred Formulas",
 			"summary": "A 110-verse Āyurvedic handbook of medical formulas attributed to Nāgārjuna, arranged across the branches of healing together with humoral diagnostics and seasonal regimens.",
-			"category": "sciences/cikitsa",
+			"category": "other/sciences",
 			"editions": [
 				{
 					"ref": "gretil:sa_yogazataka",

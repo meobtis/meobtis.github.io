@@ -52,9 +52,9 @@ export function mapDsbcCategory(parts) {
 	if (pitaka === 'sastrapitaka') {
 		if (cat === 'stotra') {
 			const section = sub ? stotraSection(parts[2].normalize('NFC')) : undefined;
-			if (DSBC.buddhaHymns.includes(sub)) return { category: 'stotra/stotra-buddha', section };
-			if (DSBC.bodhisattvaHymns.includes(sub)) return { category: 'stotra/stotra-bodhisattva', section };
-			return { category: 'stotra/stotra-deity', section };
+			if (DSBC.buddhaHymns.includes(sub)) return { category: 'verse/stotra-buddha', section };
+			if (DSBC.bodhisattvaHymns.includes(sub)) return { category: 'verse/stotra-bodhisattva', section };
+			return { category: 'verse/stotra-deity', section };
 		}
 		const category = DSBC.sastrapitaka[cat];
 		if (!category) return null;

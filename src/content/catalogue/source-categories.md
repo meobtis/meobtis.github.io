@@ -6,20 +6,20 @@
 dsbc:
   # Categories of the Sūtrapiṭaka. Its "tantra" category is sorted into the tantra classes below.
   sutrapitaka:
-    agama: sutra/agama
-    caturagama: sutra/agama
+    agama: sutra/early-discourses
+    caturagama: sutra/early-discourses
     nirdesa: sutra/mahayana-sutra
     mahayanasutra: sutra/mahayana-sutra
     prajnaparamita: sutra/prajnaparamita
-    dharani: sutra/dharani
-    avadana: sutra/avadana
-    jataka: sutra/jataka
+    dharani: tantra/dharani
+    avadana: narratives/avadana
+    jataka: narratives/jataka
     pramana: sastra/pramana
   # Categories of the Śāstrapiṭaka. Its "stotra" category is sorted by the hymn lists below.
   sastrapitaka:
     abhidharma: sastra/abhidharma
     # Lexica; the few anthologies filed here are placed one by one in categories.md.
-    kosa: sciences/vyakarana
+    kosa: other/sciences
     sautrantika: sastra/abhidharma
     madhyamaka: sastra/madhyamaka
     yogacara: sastra/yogacara
@@ -29,7 +29,7 @@ dsbc:
     prajnaparamita: sastra/prajnaparamita-sastra
     lekha: sastra/lekha
     vinaya: vinaya/vinaya-other
-    vividha: other/miscellaneous
+    vividha: other/modern
     darsana: tantra/sadhana
     svestadevata: tantra/sadhana
     yogottaratantra: tantra/tantras
@@ -38,15 +38,15 @@ dsbc:
     yogottaratantratika: tantra/tantra-commentary
     yoginitantratika: tantra/tantra-commentary
     dharmadhatudarsanagitih: tantra/giti
-    kavya: literature/kavya
-    nataka: literature/nataka
-    niti: literature/niti
-    vyakarana: sciences/vyakarana
-    alamkara: sciences/alamkara
-    alankara: sciences/alamkara
-    jyotihsastra: sciences/jyotisa
-    cikitsavidya: sciences/cikitsa
-    silpasastra: sciences/silpa
+    kavya: verse/kavya
+    nataka: verse/kavya
+    niti: verse/anthologies
+    vyakarana: other/sciences
+    alamkara: other/sciences
+    alankara: other/sciences
+    jyotihsastra: other/sciences
+    cikitsavidya: other/sciences
+    silpasastra: other/sciences
     adhunatana: other/modern
   # The section heading of a tantra class. The order of the headings is `sections` in pages/category.md.
   tantraClasses:
@@ -93,6 +93,6 @@ sarit:
   Buddhist Epistemology and Logic: sastra/pramana
   Buddhist Philosophy: sastra/madhyamaka-yogacara
   Buddhist Tantra: tantra/sadhana
-  Poetics: sciences/alamkara
-  Buddhist Literature: literature/kavya
+  Poetics: other/sciences
+  Buddhist Literature: verse/kavya
 ---

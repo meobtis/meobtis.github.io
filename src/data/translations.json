@@ -109,6 +109,19 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Mah%C4%81vad%C4%81nas%C5%ABtra.md"
 		},
 		{
+			"slug": "mahavastu-vol-ii",
+			"title": "Mahāvastu Avadāna",
+			"englishTitle": "The Great Story",
+			"summary": "A large Mahāsāṃghika-Lokottaravāda compilation in three parts presenting itself as the opening of the school's Vinayapiṭaka, recounting the bodhisattva's ten stages, past-life jātakas, Śākyamuni's life and awakening, and the ordination of his first disciples.",
+			"hasIntro": true,
+			"ref": "mahavastu:mahavastu-vol-2-marciniak-2020",
+			"source_url": "https://github.com/meobtis/mahavastu/blob/main/texts/romanized/mahavastu-vol-2-marciniak-2020.md",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/mahavastu-vol-2-marciniak-2020.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/mahavastu-vol-2-marciniak-2020.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/mahavastu-vol-2-marciniak-2020.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/mahavastu-vol-2-marciniak-2020.md"
+		},
+		{
 			"slug": "mulamadhyamakakarika",
 			"title": "Mūlamadhyamakakārikā",
 			"englishTitle": "Root Verses on the Middle Way",

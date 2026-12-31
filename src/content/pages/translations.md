@@ -23,6 +23,9 @@ groups:
     items:
       - pravrajyavastu
       - sanghabhedavastu
+  - heading: Avadāna
+    items:
+      - mahavastu-vol-ii
   - heading: Prajñāpāramitā
     items:
       - astasahasrika-prajnaparamita
@@ -44,6 +47,7 @@ groups:
       - mulamadhyamakakarika
 # Optional sidebar and heading labels where several editions of the same work are translated.
 labels:
+  mahavastu-vol-ii: Mahāvastu (Vol. II)
   vajracchedika-prajnaparamita: Vajracchedikā Prajñāpāramitā (Schøyen)
   vajracchedika-prajnaparamita-gilgit: Vajracchedikā Prajñāpāramitā (Gilgit)
   prajnaparamitahrdayasutram-samksiptamatrka: Prajñāpāramitāhṛdayasūtra (saṃkṣiptamātṛkā)

@@ -27,18 +27,33 @@ interface Props {
 	introOf?: Map<Work, Work>;
 }
 
-const { works, categoryLabels, badges, workIds, headingLevel, nest, under, showTranslations = false, introOf } = Astro.props;
+const { works, categoryLabels, badges, workIds, headingLevel, nest, under, showTranslations = true, introOf } = Astro.props;
 const TitleTag = headingLevel === 2 ? 'h2' : headingLevel === 3 ? 'h3' : 'div';
-const translationByWork = new Map<Work, TranslationItem>();
+const translationsByWork = new Map<Work, TranslationItem[]>();
 const translationByRef = new Map<string, TranslationItem>();
 if (showTranslations) {
 	for (const t of translations) {
 		if (t.edition) translationByRef.set(t.edition.ref, t);
-		if (t.work && !translationByWork.has(t.work)) translationByWork.set(t.work, t);
+		if (t.work) {
+			const list = translationsByWork.get(t.work) ?? [];
+			list.push(t);
+			translationsByWork.set(t.work, list);
+		}
 	}
 }
-const translationFor = (w: Work) =>
-	translationByRef.get(w.editions[0].ref) ?? (introOf?.has(w) ? undefined : translationByWork.get(w));
+const translationsFor = (w: Work): TranslationItem[] => {
+	if (introOf?.has(w)) {
+		const t = translationByRef.get(w.editions[0].ref);
+		return t ? [t] : [];
+	}
+	return translationsByWork.get(w) ?? [];
+};
+const translationFor = (w: Work) => translationsFor(w)[0];
+const translationButtonLabel = (w: Work, t: TranslationItem) => {
+	if (introOf?.has(w)) return 'Translation';
+	const m = t.label.match(/\(([^)]+)\)\s*$/);
+	return m ? `Translation (${m[1]})` : 'Translation';
+};
 const englishTitleFor = (w: Work) =>
 	(introOf?.has(w) ? translationFor(w)?.englishTitle : undefined) ??
 	w.englishTitle ??
@@ -114,15 +129,16 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 					)}
 				</div>
 				<div class="work-actions">
-					{showTranslations && translationFor(w) && (
-						<a
-							class="read translate"
-							href={`/translations/${translationFor(w)!.slug}/`}
-							aria-label={`Read English translation of ${w.title}`}
-						>
-							Translation
-						</a>
-					)}
+					{showTranslations &&
+						translationsFor(w).map((t) => (
+							<a
+								class="read translate"
+								href={`/translations/${t.slug}/`}
+								aria-label={`Read English translation of ${t.label}`}
+							>
+								{translationButtonLabel(w, t)}
+							</a>
+						))}
 					<a class="read" href={readerUrl(w.editions[0])} aria-label={`Read ${w.title} (${w.editions[0].label})`}>
 						Read
 					</a>

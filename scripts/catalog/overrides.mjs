@@ -19,7 +19,7 @@ export const EDITION_TITLES = field('catalogue/titles.md', 'editionTitles', 'map
 export const TITLE_DEVA_OVERRIDES = field('catalogue/titles.md', 'devanagari', 'map');
 /** Edition notes shown in link labels where one source has several editions of a work. */
 export const EDITION_NOTES = field('catalogue/edition-notes.md', 'notes', 'map');
-/** The best edition of a work (the Read button), where the default order would put another first. */
+/** Predetermined default edition (the Read button) for every multi-edition work (required, never automated). */
 export const BEST = new Set(field('catalogue/default-editions.md', 'best', 'list'));
 /** The commentaries on each text, in listing order. */
 export const COMMENTARIES = field('catalogue/commentaries.md', 'commentaries', 'list');

@@ -148,6 +148,8 @@ const ascii = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerC
 const diacritics = (t) => t.normalize('NFD').match(/[\u0300-\u036f]/g)?.length ?? 0;
 
 const unclassified = [];
+const missingDefaults = [];
+const duplicateDefaults = [];
 const works = [];
 for (const eds of groups.values()) {
 	eds.sort(editionOrder);
@@ -243,8 +245,23 @@ for (const eds of groups.values()) {
 		const n = (shared[e.label] = (shared[e.label] ?? 0) + 1);
 		if (n > 1) e.label += ` ${n}`;
 	}
-	// The best edition goes first: it is the one the Read button opens.
-	editionsOut.sort((a, b) => BEST.has(b.ref) - BEST.has(a.ref));
+	// Default edition selection is never automated: every work with more than one Romanised (IAST) edition must have
+	// exactly one predetermined default listed in src/content/catalogue/default-editions.md (`best`).
+	const iastCount = editionsOut.filter((e) => e.script === 'iast').length;
+	const chosen = editionsOut.filter((e) => BEST.has(e.ref));
+	if (iastCount > 1) {
+		if (chosen.length === 0) {
+			missingDefaults.push(`${title}: ${editionsOut.filter((e) => e.script === 'iast').map((e) => e.ref).join(', ')}`);
+		} else if (chosen.length > 1) {
+			duplicateDefaults.push(`${title}: ${chosen.map((e) => e.ref).join(', ')}`);
+		} else {
+			const idx = editionsOut.indexOf(chosen[0]);
+			if (idx > 0) editionsOut.unshift(editionsOut.splice(idx, 1)[0]);
+		}
+	} else if (chosen.length === 1) {
+		const idx = editionsOut.indexOf(chosen[0]);
+		if (idx > 0) editionsOut.unshift(editionsOut.splice(idx, 1)[0]);
+	}
 
 	const englishTitle = eds.find((e) => e.englishTitle)?.englishTitle;
 	const summary = (eds.find((e) => !e.summaryOverride && e.summary) ?? eds.find((e) => e.summary))?.summary;
@@ -259,6 +276,18 @@ for (const eds of groups.values()) {
 		...(placement.section && { section: placement.section }),
 		editions: editionsOut,
 	});
+}
+
+if (missingDefaults.length || duplicateDefaults.length) {
+	if (missingDefaults.length) {
+		console.error(`\nMissing predetermined default edition in src/content/catalogue/default-editions.md (${missingDefaults.length} work(s)):`);
+		for (const m of missingDefaults) console.error(`  - ${m}`);
+	}
+	if (duplicateDefaults.length) {
+		console.error(`\nMultiple default editions listed for the same work in src/content/catalogue/default-editions.md (${duplicateDefaults.length} work(s)):`);
+		for (const d of duplicateDefaults) console.error(`  - ${d}`);
+	}
+	process.exit(1);
 }
 
 const collator = new Intl.Collator('en', { sensitivity: 'base' });

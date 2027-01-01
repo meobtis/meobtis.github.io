@@ -3,7 +3,7 @@
 // one "Read" button for its first edition, and the sources it is available from as plain text.
 // Works with several editions list them all, with a link to the original where there is one, in a <details> disclosure.
 // With `nest`, the commentaries on a work are listed under it; otherwise a commentary names its text.
-import { commentariesOf, readerUrl, sourceById, textOf, type Work } from '../lib/catalog';
+import { commentariesOf, readerUrl, sourceById, textOf, withoutNested, type Work } from '../lib/catalog';
 import { originalLink } from '../lib/pages';
 import { translations, type TranslationItem } from '../lib/translations';
 
@@ -17,17 +17,26 @@ interface Props {
 	workIds?: Map<Work, string>;
 	/** Heading level to use for work titles so Starlight's right-sidebar TOC and scroll-spy track them. */
 	headingLevel?: 2 | 3;
-	/** List each work's commentaries under it. */
-	nest?: boolean;
+	/** List each work's commentaries under it (`true` = all catalogued commentaries; `'listed'` = only commentaries present in `works`). */
+	nest?: boolean | 'listed';
 	/** Set on the list of commentaries under a work. */
 	under?: Work;
+	/** Internal: restricts nested commentaries to works present in the parent list when `nest === 'listed'`. */
+	allowed?: Set<Work>;
 	/** Show a button linking to the English translation where one exists. */
 	showTranslations?: boolean;
 	/** Map an edition-scoped work entry back to its base catalogue work for introduction lookup. */
 	introOf?: Map<Work, Work>;
 }
 
-const { works, categoryLabels, badges, workIds, headingLevel, nest, under, showTranslations = true, introOf } = Astro.props;
+const { works, categoryLabels, badges, workIds, headingLevel, nest, under, allowed, showTranslations = true, introOf } = Astro.props;
+const allowedSet = allowed ?? (nest === 'listed' ? new Set(works) : undefined);
+const displayWorks = nest === 'listed' && !under ? withoutNested(works) : works;
+const childCommentaries = (w: Work): Work[] => {
+	if (!nest || !w.commentaries) return [];
+	const all = commentariesOf(w);
+	return allowedSet ? all.filter((c) => allowedSet.has(c)) : all;
+};
 const TitleTag = headingLevel === 2 ? 'h2' : headingLevel === 3 ? 'h3' : 'div';
 const translationsByWork = new Map<Work, TranslationItem[]>();
 const translationByRef = new Map<string, TranslationItem>();
@@ -73,7 +82,9 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 
 <ul class:list={['works', 'not-content', { commentaries: under }]} aria-label={under && `Commentaries on ${under.title}`}>
 	{
-		works.map((w) => (
+		displayWorks.map((w) => {
+			const children = childCommentaries(w);
+			return (
 			<li class="work">
 				<div class="work-main">
 					{!under && textOf(w) && (
@@ -143,11 +154,12 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 						Read
 					</a>
 				</div>
-				{nest && w.commentaries && (
-					<Astro.self works={commentariesOf(w)} categoryLabels={categoryLabels} nest under={w} showTranslations={showTranslations} />
+				{children.length > 0 && (
+					<Astro.self works={children} categoryLabels={categoryLabels} nest={nest} under={w} allowed={allowedSet} showTranslations={showTranslations} />
 				)}
 			</li>
-		))
+			);
+		})
 	}
 </ul>
 

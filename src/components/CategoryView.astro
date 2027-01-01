@@ -66,7 +66,8 @@ for (const s of sections) {
 		headings.push({ depth: 2, slug: sSlug, text: `${s.heading} (${s.works.length})` });
 	}
 	const workDepth = s.heading ? 3 : 2;
-	for (const w of s.works) {
+	const topWorks = order ? withoutNested(s.works) : s.works;
+	for (const w of topWorks) {
 		const wSlug = uniqueSlug(slugify(w.title));
 		workIds.set(w, wSlug);
 		headings.push({ depth: workDepth, slug: wSlug, text: w.title });
@@ -129,7 +130,7 @@ const jsonLd = {
 					<>
 						<h2 id={sectionIds.get(g)}>{g.heading}</h2>
 						{g.note && <p class="group-note">{g.note}</p>}
-						<WorkList works={g.works} badges={g.badges} workIds={workIds} headingLevel={3} />
+						<WorkList works={g.works} badges={g.badges} workIds={workIds} headingLevel={3} nest="listed" />
 					</>
 				))
 			: sections.map((s) =>

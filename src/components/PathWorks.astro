@@ -2,7 +2,7 @@
 // The texts of one stage of the reading path (src/content/docs/path.mdx), named by edition reference,
 // shown as the usual list of works with links to the category pages for more.
 import WorkList from './WorkList.astro';
-import { catalog, type Edition, type Work } from '../lib/catalog';
+import { catalog, textOf, type Edition, type Work } from '../lib/catalog';
 
 interface Props {
 	refs: string[];
@@ -23,6 +23,14 @@ const resolved = refs.map((ref) => {
 const workCounts = new Map<Work, number>();
 for (const { work } of resolved) workCounts.set(work, (workCounts.get(work) ?? 0) + 1);
 
+// Enforce keeping commentaries paired with their root text in the reading path.
+for (const { work } of resolved) {
+	const root = textOf(work);
+	if (root && !workCounts.has(root)) {
+		throw new Error(`PathWorks: commentary "${work.title}" is listed without its root text "${root.title}"`);
+	}
+}
+
 const introOf = new Map<Work, Work>();
 const works: Work[] = resolved.map(({ work, edition }) => {
 	if ((workCounts.get(work) ?? 0) <= 1) return work;
@@ -40,7 +48,7 @@ const works: Work[] = resolved.map(({ work, edition }) => {
 });
 ---
 
-<WorkList works={works} introOf={introOf} showTranslations />
+<WorkList works={works} introOf={introOf} nest="listed" showTranslations />
 {
 	more.length > 0 && (
 		<p class="more not-content">

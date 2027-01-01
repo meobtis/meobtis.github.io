@@ -44,9 +44,15 @@ groups:
   - heading: Abhidharma
     items:
       - dharmaskandha
+      - abhidharmakosa
+      - abhidharmakosabhasya
+      - abhidharmadipa
   - heading: Madhyamaka
     items:
       - mulamadhyamakakarika
+  - heading: Yogācāra
+    items:
+      - abhidharmasamuccaya
   - heading: Kāvya
     items:
       - buddhacarita

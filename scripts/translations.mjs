@@ -33,7 +33,7 @@ const slugify = (s) =>
 		.replace(/[^a-z0-9]+/g, '-')
 		.replace(/^-|-$/g, '');
 
-const encodePath = (p) => p.split('/').map(encodeURIComponent).join('/');
+const encodePath = (p) => p.normalize('NFC').split('/').map(encodeURIComponent).join('/');
 
 function walkMarkdown(dir) {
 	const out = [];

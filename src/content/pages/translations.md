@@ -11,6 +11,7 @@ groups:
       - catusparisat-sutram
       - mahavadanasutra
       - mahaparinirvanasutra
+      - lalitavistara
   - heading: Core discourses
     items:
       - satyasutra
@@ -26,6 +27,7 @@ groups:
   - heading: Avadāna
     items:
       - mahavastu-vol-ii
+      - mahavastu-vol-iii
   - heading: Prajñāpāramitā
     items:
       - astasahasrika-prajnaparamita
@@ -45,9 +47,13 @@ groups:
   - heading: Madhyamaka
     items:
       - mulamadhyamakakarika
+  - heading: Kāvya
+    items:
+      - buddhacarita
 # Optional sidebar and heading labels where several editions of the same work are translated.
 labels:
   mahavastu-vol-ii: Mahāvastu (Vol. II)
+  mahavastu-vol-iii: Mahāvastu (Vol. III)
   vajracchedika-prajnaparamita: Vajracchedikā Prajñāpāramitā (Schøyen)
   vajracchedika-prajnaparamita-gilgit: Vajracchedikā Prajñāpāramitā (Gilgit)
   prajnaparamitahrdayasutram-samksiptamatrka: Prajñāpāramitāhṛdayasūtra (saṃkṣiptamātṛkā)

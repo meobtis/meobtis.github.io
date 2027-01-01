@@ -29,6 +29,19 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/A%E1%B9%A3%E1%B9%ADas%C4%81hasrik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81.md"
 		},
 		{
+			"slug": "buddhacarita",
+			"title": "Buddhacarita",
+			"englishTitle": "Acts of the Buddha",
+			"summary": "Aśvaghoṣa's Sanskrit court epic (mahākāvya) narrating the life of the Buddha, preserved in fourteen cantos in Sanskrit (with a supplement extending to seventeen) and in full twenty-eight-canto Chinese and Tibetan translations.",
+			"hasIntro": true,
+			"ref": "titus:bcar",
+			"source_url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/bskt/bcar/bcar.htm",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/buddhacarita-johnston-1935.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/buddhacarita-johnston-1935.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/buddhacarita-johnston-1935.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/buddhacarita-johnston-1935.md"
+		},
+		{
 			"slug": "catusparisat-sutram",
 			"title": "Catuṣpariṣatsūtra",
 			"englishTitle": "The Four Assemblies Sūtra",
@@ -83,6 +96,19 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/K%C4%81%C5%9Byapaparivartas%C5%ABtra.md"
 		},
 		{
+			"slug": "lalitavistara",
+			"title": "Lalitavistara",
+			"englishTitle": "The Play in Full",
+			"summary": "A Mahāyāna sūtra in twenty-seven chapters recounting the Buddha's career from his stay in Tuṣita heaven and birth through his youth, departure, austerities, victory over Māra, awakening, and first turning of the Dharma wheel.",
+			"hasIntro": true,
+			"gretil_id": "sa_lalitavistara",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_lalitavistara.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Lalitavistara.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Lalitavistara.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Lalitavistara.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Lalitavistara.md"
+		},
+		{
 			"slug": "mahaparinirvanasutra",
 			"title": "Mahāparinirvāṇasūtra",
 			"englishTitle": "The Great Final Extinguishment Sūtra",
@@ -120,6 +146,19 @@
 			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/mahavastu-vol-2-marciniak-2020.md",
 			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/mahavastu-vol-2-marciniak-2020.md",
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/mahavastu-vol-2-marciniak-2020.md"
+		},
+		{
+			"slug": "mahavastu-vol-iii",
+			"title": "Mahāvastu Avadāna",
+			"englishTitle": "The Great Story",
+			"summary": "A large Mahāsāṃghika-Lokottaravāda compilation in three parts presenting itself as the opening of the school's Vinayapiṭaka, recounting the bodhisattva's ten stages, past-life jātakas, Śākyamuni's life and awakening, and the ordination of his first disciples.",
+			"hasIntro": true,
+			"ref": "mahavastu:mahavastu-vol-3-marciniak-2019",
+			"source_url": "https://github.com/meobtis/mahavastu/blob/main/texts/romanized/mahavastu-vol-3-marciniak-2019.md",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/mahavastu-vol-3-marciniak-2019.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/mahavastu-vol-3-marciniak-2019.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/mahavastu-vol-3-marciniak-2019.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/mahavastu-vol-3-marciniak-2019.md"
 		},
 		{
 			"slug": "mulamadhyamakakarika",

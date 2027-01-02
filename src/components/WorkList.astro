@@ -50,17 +50,24 @@ if (showTranslations) {
 		}
 	}
 }
-const translationsFor = (w: Work): TranslationItem[] => {
+const translationsFor = (w: Work): { item: TranslationItem; viaCommentary: boolean }[] => {
 	if (introOf?.has(w)) {
 		const t = translationByRef.get(w.editions[0].ref);
-		return t ? [t] : [];
+		return t ? [{ item: t, viaCommentary: false }] : [];
 	}
-	return translationsByWork.get(w) ?? [];
+	const direct = translationsByWork.get(w) ?? [];
+	if (direct.length > 0) return direct.map((item) => ({ item, viaCommentary: false }));
+	if (!under && w.commentaries) {
+		const fromCommentaries = commentariesOf(w).flatMap((c) => translationsByWork.get(c) ?? []);
+		return fromCommentaries.map((item) => ({ item, viaCommentary: true }));
+	}
+	return [];
 };
-const translationFor = (w: Work) => translationsFor(w)[0];
-const translationButtonLabel = (w: Work, t: TranslationItem) => {
+const translationFor = (w: Work) => translationsFor(w)[0]?.item;
+const translationButtonLabel = (w: Work, entry: { item: TranslationItem; viaCommentary: boolean }) => {
+	if (entry.viaCommentary) return 'Translation (with commentary)';
 	if (introOf?.has(w)) return 'Translation';
-	const m = t.label.match(/\(([^)]+)\)\s*$/);
+	const m = entry.item.label.match(/\(([^)]+)\)\s*$/);
 	return m ? `Translation (${m[1]})` : 'Translation';
 };
 const englishTitleFor = (w: Work) =>
@@ -141,13 +148,13 @@ const sourcesOf = (w: Work) => [...new Set(w.editions.map((e) => sourceById[e.so
 				</div>
 				<div class="work-actions">
 					{showTranslations &&
-						translationsFor(w).map((t) => (
+						translationsFor(w).map((entry) => (
 							<a
 								class="read translate"
-								href={`/translations/${t.slug}/`}
-								aria-label={`Read English translation of ${t.label}`}
+								href={`/translations/${entry.item.slug}/`}
+								aria-label={`Read English translation of ${entry.item.label}`}
 							>
-								{translationButtonLabel(w, t)}
+								{translationButtonLabel(w, entry)}
 							</a>
 						))}
 					<a class="read" href={readerUrl(w.editions[0])} aria-label={`Read ${w.title} (${w.editions[0].label})`}>

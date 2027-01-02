@@ -42,6 +42,7 @@ groups:
       - ajitasenavyakarana
       - kasyapaparivartasutra
       - vimalakirtinirdesa
+      - samadhirajasutra
   - heading: Abhidharma
     items:
       - dharmaskandha
@@ -52,9 +53,16 @@ groups:
   - heading: Madhyamaka
     items:
       - mulamadhyamakakarika
+      - vigrahavyavartanivrtti
+      - yuktisastikakarika
   - heading: Yogācāra
     items:
+      - saddharmalankavatarasutra
+      - madhyantavibhagakarika
       - abhidharmasamuccaya
+      - vimsatika-vijnaptimatratasiddhi
+      - trimsikavijnaptikarika-with-sthiramati-s-trimsikavijnaptibhasya
+      - ratnagotravibhaga
   - heading: Kāvya
     items:
       - buddhacarita

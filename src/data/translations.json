@@ -176,6 +176,19 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Lalitavistara.md"
 		},
 		{
+			"slug": "madhyantavibhagakarika",
+			"title": "Madhyāntavibhāgakārikā",
+			"englishTitle": "Verses on Distinguishing the Middle from the Extremes",
+			"summary": "The root verses of the Madhyāntavibhāga, a five-chapter Yogācāra treatise attributed to Maitreya that sets out unreal imagination, emptiness as the middle way, obstructions, reality, path cultivation, and the unsurpassed vehicle.",
+			"hasIntro": true,
+			"gretil_id": "sa_maitreya-madhyAntavibhAgakArikA",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_maitreya-madhyAntavibhAgakArikA.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Madhy%C4%81ntavibh%C4%81gak%C4%81rik%C4%81.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Madhy%C4%81ntavibh%C4%81gak%C4%81rik%C4%81.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Madhy%C4%81ntavibh%C4%81gak%C4%81rik%C4%81.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Madhy%C4%81ntavibh%C4%81gak%C4%81rik%C4%81.md"
+		},
+		{
 			"slug": "mahaparinirvanasutra",
 			"title": "Mahāparinirvāṇasūtra",
 			"englishTitle": "The Great Final Extinguishment Sūtra",
@@ -331,6 +344,32 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Pravrajy%C4%81vastu.md"
 		},
 		{
+			"slug": "ratnagotravibhaga",
+			"title": "Ratnagotravibhāga",
+			"englishTitle": "Analysis of the Jewel Lineage",
+			"summary": "A verse treatise with prose commentary on buddha-nature (tathāgatagarbha), organised in five chapters around seven vajra topics—the Buddha, Dharma, Saṅgha, component (dhātu), awakening, buddha qualities, and buddha activity—alongside the benefits of confidence in them.",
+			"hasIntro": true,
+			"ref": "bdrc:PE018D10C",
+			"source_url": "https://github.com/Openpecha-Data/PE018D10C",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Ratnagotravibh%C4%81ga.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Ratnagotravibh%C4%81ga.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Ratnagotravibh%C4%81ga.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Ratnagotravibh%C4%81ga.md"
+		},
+		{
+			"slug": "saddharmalankavatarasutra",
+			"title": "Saddharmalaṅkāvatārasūtra",
+			"englishTitle": "The Laṅkāvatāra Sūtra",
+			"summary": "A Mahāyāna sūtra in ten chapters in which the Buddha teaches the bodhisattva Mahāmati at Laṅkā on mind-only (cittamātra), the eight consciousnesses including ālayavijñāna, tathāgatagarbha, the three intrinsic natures, and refraining from meat.",
+			"hasIntro": true,
+			"gretil_id": "sa_saddharmalaGkAvatArasUtra",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_saddharmalaGkAvatArasUtra.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Saddharmala%E1%B9%85k%C4%81vat%C4%81ras%C5%ABtra.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Saddharmala%E1%B9%85k%C4%81vat%C4%81ras%C5%ABtra.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Saddharmala%E1%B9%85k%C4%81vat%C4%81ras%C5%ABtra.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Saddharmala%E1%B9%85k%C4%81vat%C4%81ras%C5%ABtra.md"
+		},
+		{
 			"slug": "salistambasutram",
 			"title": "Śālistambasūtra",
 			"englishTitle": "The Sūtra of the Rice Stalk",
@@ -342,6 +381,19 @@
 			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/%C5%9A%C4%81listambas%C5%ABtram.md",
 			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/%C5%9A%C4%81listambas%C5%ABtram.md",
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/%C5%9A%C4%81listambas%C5%ABtram.md"
+		},
+		{
+			"slug": "samadhirajasutra",
+			"title": "Samādhirājasūtra",
+			"englishTitle": "The King of Samādhis Sūtra",
+			"summary": "A forty-chapter sūtra in prose and verse, spoken by the Buddha to Candraprabha Kumārabhūta on Vulture Peak, on the samādhi that is the sameness of the intrinsic nature of all phenomena, emptiness, bodhisattva conduct, and past-life stories.",
+			"hasIntro": true,
+			"gretil_id": "sa_samAdhirAjasUtra",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_samAdhirAjasUtra.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Sam%C4%81dhir%C4%81jas%C5%ABtra.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Sam%C4%81dhir%C4%81jas%C5%ABtra.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Sam%C4%81dhir%C4%81jas%C5%ABtra.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Sam%C4%81dhir%C4%81jas%C5%ABtra.md"
 		},
 		{
 			"slug": "samyuktagama",
@@ -384,6 +436,19 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Satyas%C5%ABtra.md"
 		},
 		{
+			"slug": "trimsikavijnaptikarika-with-sthiramati-s-trimsikavijnaptibhasya",
+			"title": "Triṃśikāvijñaptibhāṣya",
+			"englishTitle": "Commentary on the Thirty Verses",
+			"summary": "A Sanskrit prose commentary attributed to Sthiramati that quotes and explains all thirty verses of Vasubandhu's Triṃśikāvijñaptikārikā word by word across the threefold transformation of consciousness, the three natures, and the revolving of the basis.",
+			"hasIntro": true,
+			"gretil_id": "sa_vasubandhu-triMzikAvijJaptikArikA-comm",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-triMzikAvijJaptikArikA-comm.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md"
+		},
+		{
 			"slug": "vajracchedika-prajnaparamita",
 			"title": "Vajracchedikā Prajñāpāramitā",
 			"englishTitle": "The Diamond Cutter Perfection of Wisdom",
@@ -410,6 +475,19 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Vajracchedik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81-Gilgit.md"
 		},
 		{
+			"slug": "vigrahavyavartanivrtti",
+			"title": "Vigrahavyāvartanīvṛtti",
+			"englishTitle": "Commentary on the Dispeller of Disputes",
+			"summary": "Nāgārjuna's prose auto-commentary transmitted together with the seventy verses of the Vigrahavyāvartanī, unfolding the opponent's objections and Nāgārjuna's replies in full dialectical prose.",
+			"hasIntro": true,
+			"ref": "nagarjuna:vigrahavyavartani-yonezawa-2008",
+			"source_url": "https://github.com/meobtis/nagarjuna/blob/main/texts/romanized/vigrahavyavartani-yonezawa-2008.md",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/vigrahavyavartani-yonezawa-2008.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/vigrahavyavartani-yonezawa-2008.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/vigrahavyavartani-yonezawa-2008.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/vigrahavyavartani-yonezawa-2008.md"
+		},
+		{
 			"slug": "vimalakirtinirdesa",
 			"title": "Vimalakīrtinirdeśa",
 			"englishTitle": "The Teaching of Vimalakīrti",
@@ -421,6 +499,32 @@
 			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Vimalak%C4%ABrtinirde%C5%9Ba.md",
 			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Vimalak%C4%ABrtinirde%C5%9Ba.md",
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Vimalak%C4%ABrtinirde%C5%9Ba.md"
+		},
+		{
+			"slug": "vimsatika-vijnaptimatratasiddhi",
+			"title": "Viṃśikāvṛtti",
+			"englishTitle": "Commentary on the Twenty Verses",
+			"summary": "Vasubandhu's prose auto-commentary on his Twenty Verses (Viṃśikākārikā), arguing that experience is representation-only (vijñaptimātra) without external objects and answering realist objections.",
+			"hasIntro": true,
+			"gretil_id": "sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-viMzatikA-vijJaptimAtratAsiddhi.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Vi%E1%B9%83%C5%9Batik%C4%81%20vij%C3%B1aptim%C4%81trat%C4%81siddhi.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Vi%E1%B9%83%C5%9Batik%C4%81%20vij%C3%B1aptim%C4%81trat%C4%81siddhi.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Vi%E1%B9%83%C5%9Batik%C4%81%20vij%C3%B1aptim%C4%81trat%C4%81siddhi.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Vi%E1%B9%83%C5%9Batik%C4%81%20vij%C3%B1aptim%C4%81trat%C4%81siddhi.md"
+		},
+		{
+			"slug": "yuktisastikakarika",
+			"title": "Yuktiṣaṣṭikākārikā",
+			"englishTitle": "Sixty Verses on Reasoning",
+			"summary": "A sixty-verse Madhyamaka treatise attributed to Nāgārjuna examining contingent coarising, emptiness of intrinsic nature, extinguishment beyond existence and non-existence, and how positing existents gives rise to dogmatic views and defilements.",
+			"hasIntro": true,
+			"ref": "nagarjuna:yuktisastikakarika-li-ye-2014",
+			"source_url": "https://github.com/meobtis/nagarjuna/blob/main/texts/romanized/yuktisastikakarika-li-ye-2014.md",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/yuktisastikakarika-li-ye-2014.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/yuktisastikakarika-li-ye-2014.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/yuktisastikakarika-li-ye-2014.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/yuktisastikakarika-li-ye-2014.md"
 		}
 	]
 }

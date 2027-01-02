@@ -449,6 +449,20 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81%20with%20Sthiramati's%20Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptibh%C4%81%E1%B9%A3ya.md"
 		},
 		{
+			"slug": "trimsikavijnaptikarika",
+			"title": "Triṃśikāvijñaptikārikā",
+			"englishTitle": "The Thirty Verses",
+			"summary": "Vasubandhu's thirty-verse Yogācāra treatise setting out the threefold transformation of consciousness, the mental factors, representation-only, the three natures, and the revolving of the basis.",
+			"hasIntro": true,
+			"ref": "gretil:sa_vasubandhu-triMzikAvijJaptikArikA",
+			"gretil_id": "sa_vasubandhu-triMzikAvijJaptikArikA",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vasubandhu-triMzikAvijJaptikArikA.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Tri%E1%B9%83%C5%9Bik%C4%81vij%C3%B1aptik%C4%81rik%C4%81.md"
+		},
+		{
 			"slug": "vajracchedika-prajnaparamita",
 			"title": "Vajracchedikā Prajñāpāramitā",
 			"englishTitle": "The Diamond Cutter Perfection of Wisdom",

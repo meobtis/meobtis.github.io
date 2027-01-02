@@ -61,6 +61,7 @@ groups:
       - madhyantavibhagakarika
       - abhidharmasamuccaya
       - vimsatika-vijnaptimatratasiddhi
+      - trimsikavijnaptikarika
       - trimsikavijnaptikarika-with-sthiramati-s-trimsikavijnaptibhasya
       - ratnagotravibhaga
   - heading: Kāvya

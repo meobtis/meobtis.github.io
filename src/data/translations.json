@@ -16,6 +16,19 @@
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Abhidharmad%C4%ABpa.md"
 		},
 		{
+			"slug": "abhidharmadipa-with-vibhasaprabhavrtti",
+			"title": "Abhidharmadīpa with Vibhāṣāprabhāvṛtti",
+			"englishTitle": "Lamp of Abhidharma with the Vibhāṣāprabhā Commentary",
+			"summary": "An eight-chapter Sanskrit Sarvāstivāda–Vaibhāṣika verse treatise together with its prose commentary, defending Kashmir Vaibhāṣika doctrine against Vasubandhu's Abhidharmakośabhāṣya, Sautrāntika and Dārṣṭāntika positions, and Mahāyāna critics.",
+			"hasIntro": true,
+			"gretil_id": "sa_vimalamitra-abhidharmadIpa-comm",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalamitra-abhidharmadIpa-comm.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Abhidharmad%C4%ABpa%20with%20Vibh%C4%81%E1%B9%A3%C4%81prabh%C4%81v%E1%B9%9Btti.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Abhidharmad%C4%ABpa%20with%20Vibh%C4%81%E1%B9%A3%C4%81prabh%C4%81v%E1%B9%9Btti.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Abhidharmad%C4%ABpa%20with%20Vibh%C4%81%E1%B9%A3%C4%81prabh%C4%81v%E1%B9%9Btti.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Abhidharmad%C4%ABpa%20with%20Vibh%C4%81%E1%B9%A3%C4%81prabh%C4%81v%E1%B9%9Btti.md"
+		},
+		{
 			"slug": "abhidharmakosa",
 			"title": "Abhidharmakośa",
 			"englishTitle": "Treasury of the Abhidharma",
@@ -395,6 +408,19 @@
 			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Vajracchedik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81-Gilgit.md",
 			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Vajracchedik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81-Gilgit.md",
 			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Vajracchedik%C4%81%20Praj%C3%B1%C4%81p%C4%81ramit%C4%81-Gilgit.md"
+		},
+		{
+			"slug": "vimalakirtinirdesa",
+			"title": "Vimalakīrtinirdeśa",
+			"englishTitle": "The Teaching of Vimalakīrti",
+			"summary": "A Mahāyāna sūtra in twelve chapters set in Vaiśālī, where the householder bodhisattva Vimalakīrti uses an assumed illness to teach visitors and debates Mañjuśrī and senior disciples on buddha-fields, skill in means, inconceivable liberation, and non-duality.",
+			"hasIntro": true,
+			"gretil_id": "sa_vimalakIrtinirdeza",
+			"source_url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_vimalakIrtinirdeza.xml",
+			"enUrl": "https://github.com/meobtis/meobtis-en/blob/main/en/Vimalak%C4%ABrtinirde%C5%9Ba.md",
+			"enRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/en/Vimalak%C4%ABrtinirde%C5%9Ba.md",
+			"interlinearUrl": "https://github.com/meobtis/meobtis-en/blob/main/interlinear/Vimalak%C4%ABrtinirde%C5%9Ba.md",
+			"interlinearRawUrl": "https://raw.githubusercontent.com/meobtis/meobtis-en/main/interlinear/Vimalak%C4%ABrtinirde%C5%9Ba.md"
 		}
 	]
 }

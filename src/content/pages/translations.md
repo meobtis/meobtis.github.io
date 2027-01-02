@@ -41,12 +41,14 @@ groups:
       - pratityasamutpadamahayanasutra
       - ajitasenavyakarana
       - kasyapaparivartasutra
+      - vimalakirtinirdesa
   - heading: Abhidharma
     items:
       - dharmaskandha
       - abhidharmakosa
       - abhidharmakosabhasya
       - abhidharmadipa
+      - abhidharmadipa-with-vibhasaprabhavrtti
   - heading: Madhyamaka
     items:
       - mulamadhyamakakarika
